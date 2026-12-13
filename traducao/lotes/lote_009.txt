@@ -1,0 +1,600 @@
+### U01801  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_031
+JP: '褐色肌で白スーツという出で立ちの羅暁の秘書にして懐刀。羅暁に心酔する者の1人で、\n秘書として彼女に仕えるだけでなく、時には羅暁を守るために戦い、盾になる事も辞さない。\n戦闘時にはスーツの袖が伸びて帯状となり、長さや大きさを変える事で剣や盾として使用する。'
+EN: "Ragyo's secretary. \nShe rocks a white suit that serves as a lovely contrast over her dark skin.\nShe is wholly devoted to Ragyo. Not only does she serve as Ragyo's secretary, \nbut will at times fight to protect her. \nHer suit sleeves elongates and turn into beltlike structures, \nallowing her to adjust the length to act as a sword or shield at will."
+### U01802  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_032
+JP: '纏流子の父であり、鮮血を作った生命戦維の研究者。\n髭を蓄え、眼帯と白衣を身に着け杖逃に下駄で鼠を連れている風変わりな人物。\n断ち斬りバサミや神衣鮮血などの生命戦維に対抗する武器を開発するが、何者かに殺害される。'
+EN: "Ryuko's father and the Life Fiber researcher who created Senketsu. \nHe has a long beard, an eye patch, a white coat, a cane, and a pet mouse.\nHe was in the process of inventing a weapon that could withstand \nthe Life Fiber weapons like the Scissor Blades and Senketsu, \nbut was murdered before he could finish his research."
+### U01803  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_033
+JP: '父、纏一身の死の謎を追って本能字学園2年甲組に転校する。\n巨大なハサミの半分である「片太刀バサミ」を持ち、その片方を探している。\n生きたセーラー服「神衣」鮮血との出会いをきっかけに、父の死の謎を知る鬼龍院皐月との戦いに\n身を投じる。'
+EN: "She transfers to Honnouji Academy in search of the truth behind her father's death. \nHolding one half of a giant pair of scissors, known as the Scissor Blade, \nshe is in search of the other half. After meeting the talking school uniform, Kamui Senketsu, \nshe throws herself into a battle against Satsuki Kiryuin, \nwho may hold the secret behind her father's death."
+### U01804  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_034
+JP: 'マコの母親。マイペースで面倒見のいい性格だが、夫と息子には容赦がなく時として笑顔で\n辛辣な言葉をもらす。得意料理はコロッケで、美味しく作るコツは何でも細かく刻んでジャガイモに\n混ぜる事らしく、時に得体の知れないものも入っているが味は絶品。\n薔薇蔵曰く「なんだかよくわからないものを揚げさせたら日本一」。'
+EN: 'Mako\'s mother. Easygoing and caring, but is merciless against her husband and son, \noften blurting vitriol against them with a smile. Her favorite food to cook is the croquette. \nAccording to her, the secret to a good croquette is to\nchop just about anything up into bits and mix it with potatoes. \nHer Mystery Croquettes are very tasty. According to Barazo, \nshe is "top of her class when it comes to mystery frying."'
+### U01805  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_035
+JP: 'マコの父親。でっぷりとした体型によれたワイシャツ、緩めたネクタイ、ズボンは穿いておらず\nパンツ一丁という奇抜な出で立ちをしている。自宅のボロ屋で「やみいしゃまんかんしょく」を\n開業しているが、その腕はかなり怪しく、マコ曰く「助けた数より殺した数のほうが多い」。\n当の本人は「死んだ奴からクレームは来ない」と開き直っている。'
+EN: 'Mako\'s Father. He has a beer belly, wears a wrinkled dress shirt, a loose tie, \nand no pants--just underwear. He runs the "Mankanshoku Back Alley Clinic" \nfrom his beat-up home, but his skills as a doctor are questionable at best. \nAccording to Mako, he has killed more patients than he has cured.\nHis motto? "Dead people don\'t complain."'
+### U01806  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_036
+JP: '本能字学園2年甲組、テニス部所属の無星の女生徒。授業が始まった瞬間に早弁し居眠りするなど、\n自他ともに認める劣等生。自由奔放でひたすらに前向きな性格。\n流子と出会うまでは頭の中にしか友達がおらず、流子とは半ば強引に友達となったが、\n彼女もマコのポジティブな生き方や流子の事を考え危険な場所にも自ら率先して\n飛び込んでいく姿勢に感化され、いつしか互いにかけがえのない存在となった。\n無星ながら生命戦維との親和性が非常に高く、喧嘩部の部長となり二つ星極制服を身につけた際は、\n他の部長にも劣らない戦闘能力を見せた。'
+EN: "A No-Star second year student attending Honnouji Academy who is associated with the\nacademy's Tennis Club. Despite being known as an underachiever who is often found eating\nand sleeping during classes, she is very optimistic and enjoys life to its fullest.\nShe didn't have any real friends, but she somewhat forcefully made friends upon meeting\nRyuko. For better or for worse, Ryuko's contact with Mako's overly positive attitude and \nbrazen approach towards danger brought them together ever more closer with each seeing \neach other as someone precious.\nDespite being a No-Star student, she seems to synchronize well with the Life Fibers.\nThis may be why she displayed power equal to that of the other Presidents when she wore \nher Two-Star Goku Uniform as President of the Fight Club."
+### U01807  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_037
+JP: 'マコの弟。学校をサボり本能町裏袋小路を根城に仲間と共に日々悪事を働いている。\n強いものにはめっぽう弱く、弱いものにはめっぽう強い。\n町の住人の間で顔がきく事から、流子の情報収集を手伝うこともある。'
+EN: "Mako's younger brother. He skips school and gets up to all sorts of hijinks in Honnou City\nwith his friends. He is weak against the strong, and strong against the weak.\nSince he's very well known in the city, he at times helps Ryuko gather information."
+### U01808  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_038
+JP: '本能字学園2年甲組の担任で担当科目は世界史。\n転校してきた流子に熱視線を送り手助けするなど謎が多い人物。\nボサボサ頭でしがない教師のようだが、サングラスを外し髪をかきあげると耽美な美形が露わとなる。\n言動も冴えない様相とは一変し、肉体美をアピールするかのように服を脱ぎ口説き文句のような言葉を\nかけるなど、ナルシスティックな性格になる。何故か裸になると、乳首などの要所が眩く発光する。'
+EN: "Ryuko's homeroom teacher. He teaches World History. A mysterious man who keeps\nan eye on Ryuko and oft aids her. While he seems like a scruffy teacher, \nhe's actually quite beautiful once he takes his sunglasses off and pulls his hair back. \nHe becomes quite the narcissist as he strips. \nFor some reason, his nipples and other body parts shine when he becomes nude.\n"
+### U01809  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_039
+JP: '本能字学園、園芸部屋上統括部長の男生徒。\n園芸用栽培強化型二つ星極制服を使用する。\nアニメ5話に登場。花壇を荒らし、タバコを捨てた黄長瀬に激怒し勝負を挑んだ。'
+EN: 'Honnouji Academy Gardening Club Terrance General Manager. \nHe uses the Gardening-spec, Green Thumb-enhancing\nTwo-Star Goku Uniform to challenge Kinagase\nafter he littered the garden with his cigarette butt in episode 5.'
+### U01810  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_040
+JP: '本能字学園、綱渡り部部長。アニメ7話に登場。\n流子が喧嘩部に所属していた際、極制服狩りの標的にされた。\n道化服の様な見た目の二つ星極制服を使用し、バランス棒の代わりにバーベルを持ち、\nバーの上でコマを回しながら登場した。'
+EN: 'President of the Tightrope Walking Club at Honnouji Academy. \nShe appears in episode 7. She was a target of the Goku Uniform Hunt \nwhen Ryuko was in the Fight Club. \nShe wears a Two-Star Goku Uniform that looks like a clown. \nShe holds a barbell in place of a balancing pole, appearing on top of a bar with a spinning top.'
+### U01811  [-]  message/MES_COMMON:GLOSSARY_COSTUME_001
+JP: '園芸用栽培強化型二つ星極制服'
+EN: 'Gardening-spec, Green Thumb-\nenhancing Two-Star Goku Uniform'
+### U01812  [-]  message/MES_COMMON:GLOSSARY_COSTUME_002
+JP: '神衣純潔'
+EN: 'Kamui Junketsu'
+### U01813  [-]  message/MES_COMMON:GLOSSARY_COSTUME_003
+JP: '神衣鮮血'
+EN: 'Kamui Senketsu'
+### U01814  [-]  message/MES_COMMON:GLOSSARY_COSTUME_004
+JP: '喧嘩部特化型二つ星極制服'
+EN: 'Fight Club-spec \nTwo-Star Goku Uniform'
+### U01815  [-]  message/MES_COMMON:GLOSSARY_COSTUME_005
+JP: '純潔神髄'
+EN: 'Junketsu Shinzui'
+### U01816  [-]  message/MES_COMMON:GLOSSARY_COSTUME_006
+JP: '神羅纐纈'
+EN: 'Shinra-Kouketsu'
+### U01817  [-]  message/MES_COMMON:GLOSSARY_COSTUME_007
+JP: '鮮血更衣'
+EN: 'Senketsu  Kisaragi'
+### U01818  [-]  message/MES_COMMON:GLOSSARY_COSTUME_008
+JP: '三つ星極制服 誂の装'
+EN: 'Three-Star Goku Uniform: \nTailored Regalia'
+### U01819  [-]  message/MES_COMMON:GLOSSARY_COSTUME_009
+JP: '三つ星極制服 奏の装'
+EN: 'Three-Star Goku Uniform: \nSymphony Regalia'
+### U01820  [-]  message/MES_COMMON:GLOSSARY_COSTUME_010
+JP: '三つ星極制服 奏の装・改'
+EN: 'Three-Star Goku Uniform: \nSymphony Regalia MKII'
+### U01821  [-]  message/MES_COMMON:GLOSSARY_COSTUME_011
+JP: '三つ星極制服 奏の装・最終楽章'
+EN: 'Three-Star Goku Uniform: \nSymphony Regalia - Finale'
+### U01822  [-]  message/MES_COMMON:GLOSSARY_COSTUME_012
+JP: '三つ星極制服 探の装'
+EN: 'Three-Star Goku Uniform: \nProbe Regalia'
+### U01823  [-]  message/MES_COMMON:GLOSSARY_COSTUME_013
+JP: '三つ星極制服 探の装・改'
+EN: 'Three-Star Goku Uniform: \nProbe Regalia MKII'
+### U01824  [-]  message/MES_COMMON:GLOSSARY_COSTUME_014
+JP: '三つ星極制服 探の装・真理究明'
+EN: 'Three-Star Goku Uniform: \nProbe Regalia - Truth Unveiled'
+### U01825  [-]  message/MES_COMMON:GLOSSARY_COSTUME_015
+JP: '三つ星極制服 縛の装'
+EN: 'Three-Star Goku Uniform: \nShackle Regalia'
+### U01826  [-]  message/MES_COMMON:GLOSSARY_COSTUME_016
+JP: '三つ星極制服 縛の装・改'
+EN: 'Three-Star Goku Uniform: \nShackle Regalia MKII'
+### U01827  [-]  message/MES_COMMON:GLOSSARY_COSTUME_017
+JP: '三つ星極制服 縛の装・我心解放'
+EN: 'Three-Star Goku Uniform: \nShackle Regalia-Persona Unleashed'
+### U01828  [-]  message/MES_COMMON:GLOSSARY_COSTUME_018
+JP: '三つ星極制服 剣の装'
+EN: 'Three-Star Goku Uniform: \nBlade Regalia'
+### U01829  [-]  message/MES_COMMON:GLOSSARY_COSTUME_019
+JP: '三つ星極制服 剣の装・改'
+EN: 'Three-Star Goku Uniform: \nBlade Regalia MKII'
+### U01830  [-]  message/MES_COMMON:GLOSSARY_COSTUME_020
+JP: '三つ星極制服 剣の装・奥義開眼'
+EN: 'Three-Star Goku Uniform: \nBlade Regalia - Secret Unsealed'
+### U01831  [-]  message/MES_COMMON:GLOSSARY_COSTUME_021
+JP: '三つ星極制服 剣の装・更改'
+EN: 'Three-Star Goku Uniform: \nBlade Regalia MKIII'
+### U01832  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_001
+JP: 'えんげいようさいばいきょうかがたふたつぼしごくせいふく'
+EN: ''
+### U01833  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_002
+JP: 'かむいじゅんけつ'
+EN: ''
+### U01834  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_003
+JP: 'かむいせんけつ'
+EN: ''
+### U01835  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_004
+JP: 'けんかぶとっかがたふたつぼしごくせいふく'
+EN: ''
+### U01836  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_005
+JP: 'じゅんけつしんずい'
+EN: ''
+### U01837  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_006
+JP: 'しんらこうけつ'
+EN: ''
+### U01838  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_007
+JP: 'せんけつきさらぎ'
+EN: ''
+### U01839  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_008
+JP: 'みつぼしごくせいふくあつらえのそう'
+EN: ''
+### U01840  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_009
+JP: 'みつぼしごくせいふくかなでのそう'
+EN: ''
+### U01841  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_010
+JP: 'みつぼしごくせいふくかなでのそう・あらため'
+EN: ''
+### U01842  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_011
+JP: 'みつぼしごくせいふくかなでのそう・さいしゅうがくしょう'
+EN: ''
+### U01843  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_012
+JP: 'みつぼしごくせいふくさぐるのそう'
+EN: ''
+### U01844  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_013
+JP: 'みつぼしごくせいふくさぐるのそう・あらため'
+EN: ''
+### U01845  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_014
+JP: 'みつぼしごくせいふくさぐるのそう・しんりきゅうめい'
+EN: ''
+### U01846  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_015
+JP: 'みつぼしごくせいふくしばりのそう'
+EN: ''
+### U01847  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_016
+JP: 'みつぼしごくせいふくしばりのそう・あらため'
+EN: ''
+### U01848  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_017
+JP: 'みつぼしごくせいふくしばりのそう・がしんかいほう'
+EN: ''
+### U01849  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_018
+JP: 'みつぼしごくせいふくつるぎのそう'
+EN: ''
+### U01850  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_019
+JP: 'みつぼしごくせいふくつるぎのそう・あらため'
+EN: ''
+### U01851  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_020
+JP: 'みつぼしごくせいふくつるぎのそう・おうぎかいがん'
+EN: ''
+### U01852  [-]  message/MES_COMMON:GLOSSARY_COSTUME_READING_021
+JP: 'みつぼしごくせいふくつるぎのそう・さらにあらため'
+EN: ''
+### U01853  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_001
+JP: '本能字学園、園芸部屋上統括部長の矢車草之助が使用する農作業服の様な見た目の極制服。\n背中の部分に植物の生えたプランターが装着されており、それに水をやると急激に植物が成長し、\n巨大な食虫植物のような姿となり、それを武器にして戦う。'
+EN: "A Goku Uniform that Honnouji Academy's Gardening Club Terrace General Manager, \nKusanosuke Yaguruma uses. It looks like gardening attire. \nThere are planters with plants growing on it installed on the back, and when they're \nwatered they immediately grow into predatory creatures meant to be used as weapons."
+### U01854  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_002
+JP: '鬼龍院家の地下秘密研究所に保管されていた「神衣」の一着。\n流子が鮮血を手に入れた事を機に皐月が持ち出し使用した。鮮血のように意思疎通は不可能。\n普段は白いセーラー服だが皐月の血を吸うと露出度が高い「人衣圧倒」形態に変形、覚醒する。\n純潔の襟の部分は任意で変形が可能で、槍のように尖らせたり、\nアンカーのように射出して攻撃することができる。'
+EN: "A Kamui stored in the basement of the Kiryuin family's underground laboratory.\nUnlike Senketsu, it is incapable of communication. It usually maintains its form\nas a white school uniform, but once it sucks Satsuki's blood, \nit turns into its Life Fiber Override form. Junketsu's collar can morph at will; \nit can be as sharp as a spear tip, or it can fire like an anchor to attack."
+### U01855  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_003
+JP: '纏一身が娘の流子のために制作した神衣の一着。意思を持っているが、流子にしか意思疎通できない。\n普段は上下がサスペンダーで繋がった黒いセーラー服をしているが流子の血を吸うと露出度が高い\n「人衣一体」形態に変形、覚醒する。全身に鋭利な刃を形成する「鮮血尖刃」や下半身をブースターに\n変えて飛翔する「鮮血疾風」などの形態に変化することが可能。'
+EN: 'A Kamui that Isshin Matoi made for his daughter, Ryuko. It has a consciousness, \nbut is only able to communicate with Ryuko. It usually takes the\nform of a black school uniform connected with a pair of suspenders, \nbut once it sucks Ryuko\'s blood, it turns into its "Life Fiber Synchronize" form. \nIn this state, it can take various additional forms, such as the "Senketsu Senjin," \nwhich covers the entire body in sharp blades, or the "Senketsu Shippu," \nwhich morphs the lower body into boosters allowing Ryuko to fly.'
+### U01856  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_004
+JP: '本能字学園、喧嘩部所属時の満艦飾マコが使用していた極制服。\n学生帽・学ランに口に葉っぱを咥えた番長のような見た目をしている。\n釘バット・メリケンサック・鎖など、多彩な武器を装備しており、生命戦維適性が極めて高いマコが\n使っていたこともあってか、二つ星ながら神衣を着た流子と互角の戦いを繰り広げた。'
+EN: 'A Goku Uniform that Mako Mankanshoku used while she was in the Fight Club \nat Honnouji Academy. She wears a school cap and a school jacket.\nShe is equipped with a metal bat, brass knuckles, chains, and other weapons. \nPerhaps due to her high synchronicity with the Life Fibers, her Two-Star Goku Uniform\nput up a good fight against Ryuko and her Kamui.'
+### U01857  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_005
+JP: '神衣純潔が大量の生命戦維を吸収したことで生まれた純潔の強化形態。\n同じ神衣である鮮血をも上回る戦闘力を有している。'
+EN: "Junketsu's enhanced form after absorbing a large amount of Life Fibers. \nIts combat capabilities exceed that of Senketsu's, who is also a Kamui."
+### U01858  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_006
+JP: 'グランクチュリエ、針目縫が天種繭星成就の為に鬼龍院羅暁専用に制作した究極の神衣と呼べる服。\n全身を覆う白無垢のような形状をしており、\n生命戦維はおろか神衣や極制服までも無力化する絶対服従という能力を持つ。\nしかし絶対服従を使用するには、自分以外の人間から常時エネルギー供給が必要になる。'
+EN: 'The ultimate Kamui that the Grand Couturier, Nui Harime, developed for Ragyo Kiryuin \nso that she could see the Cocoon Star Nativity realized. \nCovers the entire body in pure white, and has the Absolute Domination ability, \nwhich renders both Life Fibers and Kamuis powerless. However, using the Absolute Domination\nability requires a constant supply of energy from an outside human source.'
+### U01859  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_007
+JP: '神衣鮮血が大量の生命戦維を吸収したことにより生まれた鮮血の最終強化形態。\nメインカラーが黒から赤に変化している他、鮮血の十字傷で塞がれていた右目が開放され、\n両目が大型化。スカートが変形し翼状になっているなどシルエットが大きく変化している。'
+EN: "Kamui Senketsu's ultimate form after absorbing a large amount of Life Fibers.\nIts main color changes from black to red, and Senketsu's right eye, previously\nclosed shut by a tragic wound, opens up. The skirt has also morphed into wing-like shape."
+### U01860  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_008
+JP: '伊織糸郎の三つ星極制服。他の極制服と違い、三つ目の星が襟の裏に隠されている。\n普段は白衣だが、生命戦維が覚醒状態になると背中から4本のマジックハンドが生えた姿になる。\nこの4本のマジックハンドを駆使し、短時間かつ単独での極制服の製造を可能にする。'
+EN: "Shiro Iori's Three-Star Goku Uniform. Unlike the other Goku Uniforms, \nthe third star is hidden under its collar. It usually takes the form of a white coat, \nbut once the Life Fibers awaken, four magic hands from his back emerge. \nHe uses these to construct Goku Uniforms with great speed, single handedly."
+### U01861  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_009
+JP: '蛇崩乃音の三つ星極制服。普段はドクロの付いたシャコー帽と女子制服という見た目だが、\n戦闘時には乃音が率いるマーチングバンド部の楽器と合体し、履帯を搭載した自走する巨大スピーカーの\nような見た目で、スピーカーがおこす風圧や音符型のカッターや楽器を射出しての物理攻撃が主体の\nグラーヴェと飛行形態のプレスト、乃音の帽子の砲台から音波攻撃を発するダ・カーポの三形態に\n変形する事ができる。戦闘時は上記の三形態を自在に駆使して戦う。'
+EN: "Nonon Jakuzure's Three-Star Goku Uniform. It usually takes the form of a tall hat\nwith a skull and a female school uniform, but when in battle, it unites with\nNonon's marching band, taking the form of large speakers with tank crawlers attached.\nIt can take three different forms: Grave, which focuses on physical attacks, Presto, \nwhich is a flight form, and Da Capo, which fires sonic wave attacks from Nonon's hat. \nIt can freely change between the above three forms during combat."
+### U01862  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_010
+JP: '蛇崩の三つ星極制服「奏の装」を改修した極制服。覚醒時の姿は以前よりも大幅に小型化されており、\n装甲は四肢のみと限りなく人の姿に近い形状をしている。両肩には大型のスピーカー・脚部装甲には\n推進装置・腰部には2つのプロペラントタンクのようなものが装着されており、\n奏の装プレストのように飛行能力を持つ。その他にはミサイルなどの各種武器も内蔵されている。\n積載能力も多少あり、スピーカー上部にひとり程度ならを乗せて飛ぶことが可能。'
+EN: 'An upgraded form of Jakuzure\'s Goku Uniform "Symphony Regalia." \nIts awakened form is drastically reduced in size. Its armor only applies to the four limbs, \ntaking a more human-like form. Large speakers are attached to both shoulders, \neach leg armor has a propulsion unit equipped, and the hips have propellant tanks installed. \nIt is able to fly like Symphony Regalia: Presto. It\'s also equipped with missiles. \nThe speakers are large enough to allow for up to one person to ride atop on each side.'
+### U01863  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_011
+JP: '蛇崩の三つ星極制服の最終形態であり、伊織が今までの戦闘データをフィードバックして縫製した\n最後の極制服。非覚醒時の制服形態が白地から黒地に変化している。覚醒時は巨大なドクロ型の\nシャコー帽に両肩に小型のスピーカーを装備した胴体部が大きく露出した姿になる。\nスピーカーからはハート型の音波を発射して攻撃する他、以前の奏の装と同様に飛行能力も有している。'
+EN: "The final form of Jakuzure's Goku Uniform. Iori constructed this uniform based on\nall the combat data he was able to collect. Its non-awakened form has gone from\nwhite to black. Once awakened, it turns into a large tall hat with a skull, \nand small speakers on each shoulder, leaving the midsection largely exposed. \nThe speakers fire heart shaped sound waves. this final form is also capable of flight."
+### U01864  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_012
+JP: '犬牟田宝火の三つ星極制服。普段は襟にファーが付いた学制服だが、戦闘形態になるとヘッドギアを被り、\n全身を覆うボディスーツの各所にキーボードが配置された独特な姿になる。\n解析機能に特化しており、戦闘時は敵の情報を各所のキーボードで打ち込んで解析し、\n最適な戦法をはじき出す。そのため、戦いの最中に身体のいたるところを掻いているように見える。\n解析機能の他にも自身の姿を周囲に溶け込ませ、透過させる光学迷彩を使用できる。'
+EN: "Houka Inumuta's Three-Star Goku Uniform. It usually takes the form of a school uniform \nwith fur on its collar, but in battle, it becomes headgear and a full-bodied suit with \nkeyboards installed in various positions. It specializes in analytical functions, \nstudying opponent's data during battle to produce the most strategic plan possible. \nFor this reason, it often looks as though he is scratching various parts of his body \nduring combat. The reality is that he is inputting data. Besides analytical functions it\nalso has reflective camouflage that allows him to blend in with his surroundings."
+### U01865  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_013
+JP: '犬牟田の三つ星極制服「探の装」を改修した極制服。覚醒時は青い角ばったポリゴンで覆われた\n初期の３D格闘ゲームのキャラクターのような形状をしている。\n光学迷彩と残像を生成する能力を持つが、形状のためか指先などの細かい箇所は動かない。'
+EN: "An upgraded form of Inumuta's Three-Star Goku Uniform. In its awakened state, \nit has blue, pointed polygonal corners, similar to that of old 3D fighting game characters. \nIt has reflective camouflage and afterimage generation abilities, \nbut perhaps due to its shape, smaller parts like his fingertips do not move."
+### U01866  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_014
+JP: '犬牟田の三つ星極制服の最終形態であり、\n伊織が今までの戦闘データをフィードバックして縫製した最後の極制服。\n非覚醒時の制服形態が白地から黒地に変化している。\n覚醒時は赤いゴーグルとマスクで顔全体が覆われ、体の各所に緑色のラインが走っている腹部が大きく\n露出した姿になる。今までの探の装とはうってかわり、エネルギー状のネットを束ね、\n敵を攻撃・捕縛できるなど、攻撃面の強化がはかられている。'
+EN: "The final form of Inumuta's Goku Uniform. Iori constructed it based on all the\ncombat data and feedback collected thus far. Its non-awakened form has turned\nfrom white to black. Once awakened, red goggles and a mask cover his entire face, \nwith green streaks running throughout his body. His midsection is largely\nexposed in this state. Unlike his past forms, his offensive abilities have been upgraded,\nallowing him to use an energy net to attack and capture enemies. "
+### U01867  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_015
+JP: '蟇郡の三つ星極制服。普段は各部に鋭利な突起がついた学生服だが、\n戦闘形態になるとボールギャグを咥え、全身を布で拘束されたマゾヒスティックな姿になる。\n体表を覆う布は特殊能力で強化加工された布で、\n流子の片太刀バサミの斬撃すら凌ぐ強度を持ち合わせている上、攻撃を受けるほど硬さが増す。\nまた、その硬さが限界まで達すると布の拘束から解き放たれ、死縛の装に変身する。\n縛の装で全身を覆っていた布は無数の鞭に変化し、敵を攻撃する。一定時間が経つと再び縛の装に戻る。\n尚、自身を攻撃する自縄自縛により、自力で死縛の装に変化する事も可能。'
+EN: "Gamagoori's Three-Star Goku Uniform. It usually takes the form of a fairly pointy\nschool uniform, but in battle, it resembles a bondage suit of sorts, complete\nwith ball gag and all. The cloth that covers his body is enhanced with a special\nability allowing him to not only withstand strikes from Ryuko's Scissor Blade, but\nbecome stronger with each attack. When its toughness reaches its max, Gamagoori\nis released from his shackles, unleashing Scourge Regalia. The cloth covering his\nbody during Shackle Regalia turns into numerous whips that attack the enemy.\nAfter a certain time passes, he returns to Shackle Regalia form. He is also able\nto attack himself by using Jijo-Jibaku and voluntarily turn into Scourge Regalia."
+### U01868  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_016
+JP: '蟇郡の三つ星極制服「縛の装」を改修した極制服。覚醒時は全身を白地の装甲で覆われた姿となる。\nマスク部分が開閉式となっている他、死縛の装への変形機構は廃されている。\n以前の縛の装よりも防御面が強化されており、布の装甲に加え甲手や身体の各所に装甲が装着されている。\n攻撃の際は以前と同様に全身から鞭を出し、それを武器に戦う。'
+EN: 'An upgraded form of Gamagoori\'s "Shackle Regalia." In its awakened state, \nhis white armor covers his body. His mask can open and close, and his transformation \nprocess to Scourge Regalia is removed. His defense is much higher in this form \ncompared to Shackle Regalia due to the additional armor on his wrists and other areas \nof his body. His offense is similar to his previous forms, \nattacking with whips that emerge from all over his body.'
+### U01869  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_017
+JP: '蟇郡の三つ星極制服の最終形態であり、伊織が今までの戦闘データをフィードバックして縫製した\n最後の極制服。非覚醒時の制服形態が白地から黒地に変化している。\n覚醒時は、右半身が布・左半身が鉄のような装甲で覆われ腹部だけが大きく露出した姿となる。\n右拳は炎を纏い、左半身は縛斬と同等の強度を誇る。腹部からは蟇郡の顔の形状をしたエネルギー波の\n縛解傲擲（ばくかいごうてき）を放つことができる。'
+EN: "The final form of Gamagoori's Three-Star Goku Uniform. Iori constructed it based on all \nthe combat data and feedback collected thus far. Its non-awakened form is now black. \nIn its awakened form, the right half of his body is covered in cloth, \nwhile the left half of it is covered in metal, his midsection largely exposed. \nFlames cover his right fist, making its strength comparable to that of Bakuzan. \nHe can fire an energy wave from his midsection that resembles his own face. \nIt's called Bakukai-Goteki."
+### U01870  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_018
+JP: '猿投山の三つ星極制服。普段は背中に竹刀を収める鞘を備えた学生服だが、戦闘時になるとロボットと\n見紛うような無骨で巨大な姿となる。剣の装の各所には猿投山の超常的な動体視力である「天眼通」を\n強化する眼のような機関が配置されている。\n背中には５本ずつ竹刀が収納可能な竹刀入れが備えられており、そこから竹刀を両指に装着できる他。\n両腕には竹刀を打ち出す機構を備えている。'
+EN: 'Sanageyama\'s Three-Star Goku Uniform. It usually takes the form of a school uniform \nwith a sheath on its back for his bamboo sword, but during battle, it turns into a boorish, \nrobotic-looking giant. In various parts of Blade Regalia sits eye-like structures that \nenhance Sanageyama\'s "Tengantsu" ability.\nStorage units on his back can store up to five bamboo sticks each. \nHe can equip bamboo swords in each of his fingers from there, \nas well as fire swords from his arms.'
+### U01871  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_019
+JP: '猿投山の三つ星極制服「剣の装」を改修した極制服。猿投山があえて視覚を封じた事により、\n極制服との親和性がより高まり、服が彼の目・鼻・耳の感覚を超人レベルにまで拡張させた。\n普段は背中に竹刀を収める鞘を備えた学生服だが、\n戦闘時になるとロボットと見紛うような無骨で巨大な姿となる。\n腕には竹刀を弾丸のように射出し、敵に強烈な突きを叩き込む機能など、\n剣道の実力者である猿投山に合わせた装備を施されている。'
+EN: 'An upgraded form of Sanageyama\'s Three-Star Goku Uniform, "Blade Regalia." After\nSanageyama purposely blinded himself, his synchronicity with the Goku Uniform\nincreased, making his attire act as his eyes, nose, and ears. It usually takes the\nform of a school uniform with a sheath on its back for his bamboo sword, but\nduring battle, it turns into a boorish, robotic-looking giant. His arms can deploy\nbamboo swords like bullets, allowing him to pummel his opponent with piercing\nstrikes. The equipment compliments Sanageyama\'s kendo abilities. '
+### U01872  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_020
+JP: '猿投山の三つ星極制服の最終形態であり、\n伊織が今までの戦闘データをフィードバックして縫製した最後の極制服。\n非覚醒時の制服形態が白地から黒地に変化している。\n覚醒時は今までの剣の装とうって変わり、最低限の防具を付けたようなシルエットで、\n右肩から腕を大きくはだけさせた一方で左肩、両足に頑強な防具を装備した姿をとなる。\n甲手には剣の装更改の頭部を彷彿させるような意匠が施されている他、\n武器はエネルギー状の竹刀を装備している。'
+EN: "The final form of Sanageyama's Three-Star Goku Uniform, Iori constructed it based on all \nthe combat data and feedback collected thus far. Its non-awakened form has turned black.\nUnlike his previous Blade Regalia, he has a rather minimalistic silhouette, \nwith his right shoulder and arm largely exposed, \nand his left shoulder and both legs equipped with tough armor. \nHis bracers are designed to resemble the head part of his Blade Regalia MKIII. \nHe is also equipped with an energy bamboo sword."
+### U01873  [-]  message/MES_COMMON:GLOSSARY_COSTUME_INFO_021
+JP: '猿投山の極制服「剣の装・改」を改修した極制服。以前の剣の装よりも大幅に小型化されており、\n猿投山の等身大にまでサイズダウンされている。覚醒時は白地を主とした鎧で全身を覆った姿になる。\n以前のロボットのような印象とはうって変わり、パワードスーツを彷彿とさせる。\n装備している竹刀には突き攻撃を強化する機構が施されており、\n使用した際は持ち手から薬莢が排出される。'
+EN: 'An upgraded form of Sanageyama\'s Three-Star Goku Uniform, "Blade Regalia MKII." \nIts size is drastically reduced compared to the previous form. Its awakened form covers \nhis body in armor. Unlike the robotic appearance of his previous forms, \nit is more like a powered suit. The equipped bamboo sword has a device that\ncan enhance his pierce strikes, and when used, it ejects cartridges from the handle.'
+### U01874  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_001
+JP: 'うさきち'
+EN: 'Bunny Boy'
+### U01875  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_002
+JP: '片太刀バサミ'
+EN: 'Scissor Blade'
+### U01876  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_003
+JP: 'COVERS'
+EN: 'COVERS'
+### U01877  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_004
+JP: '神神戸高校'
+EN: 'Kami-Kobe High School'
+### U01878  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_005
+JP: '神衣'
+EN: 'Kamui'
+### U01879  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_006
+JP: '京都安倍賀茂学園'
+EN: 'Kyoto Abegamo Academy'
+### U01880  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_007
+JP: '鬼龍院財閥'
+EN: 'Kiryuin Conglomerate'
+### U01881  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_008
+JP: '喧嘩部'
+EN: 'Fight Club'
+### U01882  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_009
+JP: '原初生命戦維'
+EN: 'Original Life Fiber'
+### U01883  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_010
+JP: '極制服'
+EN: 'Goku Uniform'
+### U01884  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_011
+JP: '裁縫部'
+EN: 'Sewing Club'
+### U01885  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_012
+JP: '猿投山コンニャク本舗'
+EN: 'Sanageyama Konnyaku Head Shop'
+### U01886  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_013
+JP: 'サバイバル自動車部'
+EN: 'Automotive Airsoft Club'
+### U01887  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_014
+JP: '三都制圧襲学旅行'
+EN: 'Tri-City Schools Raid Trip'
+### U01888  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_015
+JP: '心眼通'
+EN: 'Shingantsu'
+### U01889  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_016
+JP: 'ススキヶ原の決戦'
+EN: 'The Battle of Susukigahara'
+### U01890  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_017
+JP: '精神仮縫い'
+EN: 'Mind Stitch'
+### U01891  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_018
+JP: '生徒会四天王'
+EN: 'Student Council Elite Four'
+### U01892  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_019
+JP: '生命戦維'
+EN: 'Life Fiber'
+### U01893  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_020
+JP: '赤手甲'
+EN: 'Seki Tekko'
+### U01894  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_021
+JP: '戦闘強化型COVERS'
+EN: 'Combat Enhanced COVERS'
+### U01895  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_022
+JP: '対本能字学園機動兵器道頓堀ロボ'
+EN: 'Anti-HonnoujiAcademy Mechanized\nWeapon: Dotonbori Robo'
+### U01896  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_023
+JP: '第一回本能字学園壊惨総戦挙'
+EN: 'First Annual Honnouji Academy \nNaturals Election'
+### U01897  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_024
+JP: '断ち斬りバサミ'
+EN: 'Snippity-Snips'
+### U01898  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_025
+JP: 'テーラーズ・ダガー'
+EN: "Tailor's Dagger"
+### U01899  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_026
+JP: '天眼通'
+EN: 'Tengantsu'
+### U01900  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_027
+JP: '塔首頂上決戦'
+EN: 'King of the Hill Final Battle'
+### U01901  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_028
+JP: '難波金満高校'
+EN: 'Naniwakinman High School'
+### U01902  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_029
+JP: 'なんだかよくわからないコロッケ'
+EN: 'Mystery Croquettes'
+### U01903  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_030
+JP: '布型COVERS'
+EN: 'Cloth-type COVERS'
+### U01904  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_032
+JP: 'ノー遅刻デー'
+EN: 'No-Late Day'
+### U01905  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_033
+JP: '縛斬'
+EN: 'Bakuzan'
+### U01906  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_034
+JP: '絆糸'
+EN: 'Banshi'
+### U01907  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_035
+JP: '人型COVERS'
+EN: 'Humanoid COVERS'
+### U01908  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_036
+JP: '星'
+EN: 'Star'
+### U01909  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_037
+JP: '本能字学園'
+EN: 'Honnouji Academy'
+### U01910  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_038
+JP: '本能字学園大文化体育祭'
+EN: 'Honnouji Academy Cultural & \nSports Grand Festival'
+### U01911  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_039
+JP: '本能町'
+EN: 'Honnou City'
+### U01912  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_040
+JP: '繭星降誕'
+EN: 'Cocoon Star Nativity'
+### U01913  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_041
+JP: 'ミシンガン'
+EN: 'Sewing Gun'
+### U01914  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_043
+JP: 'ラギョウスタジアム'
+EN: 'Ragyo Stadium'
+### U01915  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_044
+JP: 'REVOCS社'
+EN: 'REVOCS, Inc.'
+### U01916  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_045
+JP: '量産型 道頓堀ロボ'
+EN: 'Mass Production-spec \nDotonbori Robo'
+### U01917  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_001
+JP: 'うさきち'
+EN: ''
+### U01918  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_002
+JP: 'かたたちばさみ'
+EN: ''
+### U01919  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_003
+JP: 'かばーず'
+EN: ''
+### U01920  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_004
+JP: 'かみこうべこうこう'
+EN: ''
+### U01921  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_005
+JP: 'かむい'
+EN: ''
+### U01922  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_006
+JP: 'きょうとあべがもがくえん'
+EN: ''
+### U01923  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_007
+JP: 'きりゅういんざいばつ'
+EN: ''
+### U01924  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_008
+JP: 'けんかぶ'
+EN: ''
+### U01925  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_009
+JP: 'げんしょせいめいせんい'
+EN: ''
+### U01926  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_010
+JP: 'ごくせいふく'
+EN: ''
+### U01927  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_011
+JP: 'さいほうぶ'
+EN: ''
+### U01928  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_012
+JP: 'さなげやまこんにゃくほんぽ'
+EN: ''
+### U01929  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_013
+JP: 'さばいばるじどうしゃぶ'
+EN: ''
+### U01930  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_014
+JP: 'さんとせいあつしゅうがくりょこう'
+EN: ''
+### U01931  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_015
+JP: 'しんがんつう'
+EN: ''
+### U01932  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_016
+JP: 'すすきがはらのけっせん'
+EN: ''
+### U01933  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_017
+JP: 'せいしんかりぬい'
+EN: ''
+### U01934  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_018
+JP: 'せいとかいしてんのう'
+EN: ''
+### U01935  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_019
+JP: 'せいめいせんい'
+EN: ''
+### U01936  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_020
+JP: 'せきてっこう'
+EN: ''
+### U01937  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_021
+JP: 'せんとうきょうかがたかばーず'
+EN: ''
+### U01938  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_022
+JP: 'たいほんのうじがくえんきどうへいきどうとんぼりろぼ'
+EN: ''
+### U01939  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_023
+JP: 'だいいっかいほんのうじがくえんかいさんそうせんきょ'
+EN: ''
+### U01940  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_024
+JP: 'たちきりばさみ'
+EN: ''
+### U01941  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_025
+JP: 'てーらーず・だがー'
+EN: ''
+### U01942  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_026
+JP: 'てんがんつう'
+EN: ''
+### U01943  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_027
+JP: 'とうしゅちょうじょうけっせん'
+EN: ''
+### U01944  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_028
+JP: 'なにわきんまんこうこう'
+EN: ''
+### U01945  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_029
+JP: 'なんだかよくわからないころっけ'
+EN: ''
+### U01946  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_030
+JP: 'ぬのがたかばーず'
+EN: ''
+### U01947  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_031
+JP: 'ぬーでぃすと・びーち'
+EN: ''
+### U01948  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_032
+JP: 'のーちこくでー'
+EN: ''
+### U01949  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_033
+JP: 'ばくざん'
+EN: ''
+### U01950  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_034
+JP: 'ばんし'
+EN: ''
+### U01951  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_035
+JP: 'ひとがたかばーず'
+EN: ''
+### U01952  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_036
+JP: 'ほし'
+EN: ''
+### U01953  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_037
+JP: 'ほんのうじがくえん'
+EN: ''
+### U01954  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_038
+JP: 'ほんのうじがくえんだいぶんかたいいくさい'
+EN: ''
+### U01955  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_039
+JP: 'ほんのうちょう'
+EN: ''
+### U01956  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_040
+JP: 'まゆぼしこうたん'
+EN: ''
+### U01957  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_041
+JP: 'みしんがん'
+EN: ''
+### U01958  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_042
+JP: 'むぼし'
+EN: ''
+### U01959  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_043
+JP: 'らぎょうすたじあむ'
+EN: ''
+### U01960  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_044
+JP: 'りぼっくすしゃ'
+EN: ''
+### U01961  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_READING_045
+JP: 'りょうさんがた どうとんぼりろぼ'
+EN: ''
+### U01962  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_001
+JP: '満艦飾マコの周囲に突如として現れる兎。\nマコはこのうさきちを体内に飼っているらしい。'
+EN: 'A bunny that appears around Mako out of nowhere. Apparently Mako takes care of\nthis bunny inside of her body.'
+### U01963  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_002
+JP: '流子が持つ片方だけの巨大なハサミ。\n覚醒中の生命戦維を断ち斬ることができ、流子はこのハサミを剣のようにして使用する。\n当初はギターケースに入れて持ち歩いていたが、使っているうちに数十センチの大きさにまで小型に\n変形できるようになった他、鮮血との人衣一体している時にはさらに巨大化させ両手剣のような\n武滾流猛怒（ぶったぎるもーど）に変形させる事が可能になった。'
+EN: 'One half of a large pair of scissors that Ryuko wields. This blade has the ability\nto sever an awakened Life Fiber. She initially carried it around in a guitar case, \nbut after using for a while, she is now able to shrink it down to a comfy pocket size. \nWhile Life Fiber Synchronized with Senketsu, she is capable of blowing it up into Decapitation Mode.'
+### U01964  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_003
+JP: '原初生命戦維から生み出された紳士服の様な姿をした生命戦維で戦闘するものを示す。\n人間を敵対視しており、人間を襲い取り込もうとする。\n原初生命戦維から接続索を通じてエネルギーを供給されており、\n自律して戦闘を行うことが出来る布型COVERSと、人間を取り込みエネルギーとしている人型COVERS、\n人型が強化された戦闘強化型が存在する。'
+EN: 'Militant Life Fibers born out of the Original Life Fiber. \nThey despise human beings and attempt to devour them.\nThey receive energy from the Original Life Fiber. \nThere are Cloth-type COVERS that can fight autonomously, \nHumanoid COVERS that draw energy by devouring humans, and Combat Enhanced COVERS,\nwhich are an enhanced version of the humanoid COVERS.'
+### U01965  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_004
+JP: '神戸に存在する高校。近畿圏で本能字学園の支配に抗う数少ない学校のひとつ。\n本能字学園の三都制圧襲学旅行にて蟇郡率いる神戸襲学旅団の標的にされた。\nロシアンマフィアと繋がりがあるらしく、\n本能字学園を迎撃するためにマフィアから戦車を入手していた。'
+EN: "A high school located in Kobe. One of the few schools in the Kinki region that\nrebels against the rule of Honnouji Academy. This school was a target of\nGamagoori's Kobe School Raid Brigade during the Honnouji Academy's Tri-City Schools Raid Trip. \nThe school supposedly has ties to the Russian mob, \nas it obtained tanks from the mafia to fight Honnouji Academy."
+### U01966  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_005
+JP: '「生命戦維」100％で縫製された服の総称。着用者の血を吸うことで変形・覚醒する。\n普段は普通の服だが、変形後は露出が極端に高い姿になる。\n覚醒後の神衣は鋼よりも強靭になるほか、使用者の潜在能力を限界以上にまで引き上げるが、\n常人には耐え難い負荷がかかる。'
+EN: "A generic term referring to clothes made with 100% Life Fibers. \nIt awakens by sucking the blood of the wearer. It usually takes the form of a regular piece of clothing, \nbut once transformed, it assumes an extremely revealing form. \nAn awakened Kamui not only becomes tough as steel, but it also extracts the wearer's\npotential to their maximum. However, an ordinary human wouldn't be able to\nwithstand the pressure it puts on its wearer."
+### U01967  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_006
+JP: '京都に存在する高校。近畿圏で本能字学園の支配に抗う数少ない学校のひとつ。\n本能字学園の三都制圧襲学旅行にて、蛇崩の率いる京都襲学旅団の標的にされた。\n本能字学園を迎撃するために、陰陽道を駆使して彼らに抵抗した。'
+EN: "A high school located in Kyoto. One of the few schools in the Kinki region to\nrebel against the rule of Honnouji Academy. This school was a target of\nJazkuzure's Kyoto School Raid Brigade during the Honnouji Academy's Tri-City Schools Raid Trip. \nThey used Onmyou-do to fight against Honnouji Academy."
+### U01968  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_007
+JP: '古の昔に原初生命戦維と接触した一族の末裔で、\nそれより鬼龍院一族は生命戦維を守り育てる一族となった。\n日本では明治の頃から首相の首をすげ替えることができるほど、財政会に強い影響力を持った。\n羅暁はその財力を利用してアパレルメーカREVOCS社を設立し、生命戦維入りの服を世界中に販売し、\n人間を生命戦維の贄にしようと画策した。'
+EN: 'The descendants of the family that made contact with the Original Life Fiber.\nThe Kiryuin Family thereafter became the family to protect and raise the Life Fibers. \nEver since the Meiji era in Japan, they had great political influence; \nthings like having the ability to choose prime ministers. \nRagyo utilized this power to establish REVOCS, Inc. to sell clothes made with\nLife Fibers throughout the world and turn humans into slaves of the Life Fibers.'
+### U01969  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_008
+JP: '部活の成果が家庭の待遇に直結する事を利用し、纏流子が設立した部活動。\n部長は満艦飾マコ。活動内容は皐月の息がかかっている部活と喧嘩し、極制服を狩ること。\n流子の活躍とマコの底力により、二つ星にまで上り詰め満艦飾家は豊かな生活を手に入れたが、\n後にマコの意思により廃部となり、満艦飾家は元の生活に戻った。'
+EN: "Ryuko set up this club to take advantage of the system that links a family's prosperity \nto the club's productivity, The club manager is Mako Mankanshoku. \nThe club activity consists of fighting with other clubs under Satsuki's influence to\nhunt down their Goku Uniforms. With Ryuko's fighting and Mako's efforts, \nthe Mankanshoku family rose up to a Two-Star status, gaining them a luxurious lifestyle. \nBut later, Mako made the call to end things, and the Mankanshoku family returned to normal."
+### U01970  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_009
+JP: '鬼龍院家の地下に存在する、糸宮殿に安置されている生命戦維の糸玉。地球にある生命戦維の根源。\n宇宙を放浪している存在で、遥か昔に地球に到着し人類の進化を促した後に長い眠りについた。\nこの原初生命戦維からCOVERSと呼ばれる人形生命戦維が生まれる。'
+EN: 'A ball of Life Fiber thread located in the Thread Palace under the Kiryuin household. \nIt is the origin of all Life Fibers existing on Earth. \nThey wandered the universe and landed on Earth long ago. After promoting the evolution of humanity, \nit entered a dormant state. The COVERS are born out of this Original Life Fiber.'
+### U01971  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_010
+JP: '生命戦維を織り込んだ本能字学園の学生服。一つ星・二つ星・三つ星まであり、\n一つ星は生命戦維を全体の10％、二つ星は20％、三つ星は30％織り込まれている。\n皐月が能力に合わせて生徒に支給しており、\n各部活の部長には二つ星、四天王と裁縫部の伊織には三つ星が与えられている。\nなお、極制服は全て伊織糸郎率いる裁縫部が全て縫製している。'
+EN: "School uniforms that incorporate Life Fibers. There are One, Two, and Three-Star uniforms. \n10% of a One-Star uniform is made of Life Fibers, 20% of a Two-Star is made of Life Fibers, \nand 30% of a Three-Star uniform is made of Life Fibers.\nSatsuki distributes them according to each student's abilities. \nEach club manager is given a Two-Star uniform, and each Elite Four member and Iori has a\nThree-Star uniform. All Goku Uniforms are made at the Sewing Club led by Shiro Iori. "
+### U01972  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_011
+JP: '伊織糸郎が率いる本能字学園の部活。\n本能字学園の最上階に部室があり、伊織の指揮でミシンの並んだ\n薄暗い部室で、部員たちが黙々と作業している様は縫製工場を彷彿させる。\n本能字学園の生徒に支給されている極制服は全て裁縫部で縫製されており、\nその作業の際に生命戦維のクズを吸い戦維の影響をされることを防ぐために全員マスクを着用している。'
+EN: 'A club led by Shiro Iori at Honnouji Academy. The club room is located on the top floor of the school. \nIn this dim room, numerous sewing machine are lined up next to one another \nas the club members diligently work, resembling something of a sewing factory. \nThe members all wear masks to prevent themselves from inhaling Life Fiber particles, \nwhich can have a negative affect on them. '
+### U01973  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_012
+JP: '猿投山の実家であり、全国でも有名なコンニャク製造業社。\nこのような家庭環境で育ったことから、\n猿投山自身もコンニャクを調理できる技術を取得している事など、\n並々ならぬコンニャクへの情熱を持ち合わせているが、本編で語られることは殆どない。'
+EN: "Sanageyama's home and nationally acclaimed konnyaku manufacturer. \nHaving grown up in this type of environment, Sanageyama himself is a skilled konnyaku maker, \nand has some passion toward konnyaku. However, he rarely mentions this fact in the main story."
+### U01974  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_013
+JP: '轟輌輔が部長を務める部活。壊惨総戦挙時に蟇郡と流子たちを襲った。\n元はサバイバルゲーム部と自動車部の2つの部活だったが、壊惨総戦挙を生き残るために合併した。\n主な戦法は、車上からエアガンの掃射とダイナマイト付きペットボトルロケットランチャーによる爆破。'
+EN: 'A club run by Ryosuke Todoroki. He assaulted Gamagoori and Ryuko during the Naturals Election. \nIt was originally two separate clubs: the Airsoft Club and the Automobile Club,\nbut they were merged in order to survive through the end of the Naturals Election. \nTheir main method of attack is firing air guns from the top of the vehicle, \nand explosives via the dynamite-loaded bottle rocket launcher.'
+### U01975  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_014
+JP: '本能字学園の全国学園支配に抗う大阪・神戸・京都の学校を全校をあげて襲撃するという\n本能字学園の行事。各都市の学校を襲撃する襲学旅団の指揮は四天王が直接指揮を取り、\n蟇郡は神戸・猿投山は大阪・蛇崩は京都・犬牟田は通信を介して\nそれぞれの補佐という割り振りで行われた。'
+EN: "Honnouji Academy's plan to attack all of the schools that rebel against their rule in Osaka, \nKobe, and Kyoto. Each of the brigades that conducts an assault on a school is led by a member \nof the Elite Four; Gamagoori to Kobe; Sanageyama to Osaka; Jakuzure to Kyoto; \nand Inumuta supports each of them via remote access. "
+### U01976  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_015
+JP: '流子に戦いを挑んで破れた猿投山が、自らの両目を縫い合わせたことで手に入れた天眼通の新たな境地。\n視覚を封じたことにより、それ以外のあらゆる感覚が拡大・鋭敏に研ぎ澄まされ、\n本人曰く「世界のすべてが見える」ほどの空間認識能力を得た。その反面、パソコンの画面などの\n機械が投射した別の場所の映像などは把握することはできない欠点がある。'
+EN: 'A new height of Tengantsu which Sanageyama attained after his initial defeat to Ryuko prompted \nhim to sew his own eyes shut. By blinding himself, all of his senses are heightened so much that \nhe can "see the world." The downside is that he is incapable of recognizing spaces depicted \nby other sources such as computer screens.'
+### U01977  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_016
+JP: '浅間山麓ススキヶ原で猿投山と皐月が行った決闘。\n猿投山率いる北関東番長連合の総勢500人対皐月1人という皐月の圧倒的不利な条件での対決だったが、\n結果は皐月の圧勝。気合で499人の猿投山の仲間を吹き飛ばした後、猿投山を一撃で下した。'
+EN: "A battle between Sanageyama and Satsuki that took place at Susukigahara by Asamayama. \nIt was a battle between 500 Northern Kanto Gang Leader Alliance members led by Sanageyama, \nversus Satsuki alone. Although at a severe disadvantage, Satsuki won the battle with ease. \nAfter swatting away 499 of Sanageyama's comrade with a single blow of chi, \nshe struck down Sanageyama with one strike.  "
+### U01978  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_017
+JP: '鬼龍院羅暁と針目縫が使用する技。対象となる人間の脳神経を生命戦維のしつけ糸でくくりつけ、\n縫い上げることで被対象者を意のままに操る。操ることが可能な数は計り知れず、\n数十人単位を同時に制御下におくことが可能。'
+EN: "A skill that both Ragyo Kiryuin and Nui Harime use on their opponents. \nThey tie up the subjects' brain nerves with Life Fiber threads, \nallowing them to control the subjects at will. \nThey are able to control dozens of subjects at once, \nwith the maximum number of people that can be controlled simultaneously unknown."
+### U01979  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_018
+JP: '皐月に忠誠を誓った直属の配下である「蟇郡苛」「猿投山渦」「犬牟田宝火」「蛇崩乃音」の\n4人の総称。各人はそれぞれ、本能字学園の部活・規律・情報を統括する役職についており、\n生徒たちを文武両面から支配する。\nまた4人全員に皐月から三つ星極制服が支給されており、戦闘面でも圧倒的な戦闘能力を誇る。'
+EN: "A term referring to the individuals who swore loyalty to Satsuki: \nIra Gamagoori, Uzu Sanageyama, Houka Inumuta, and Nonon Jakuzure.\nThey are responsible for overlooking Honnouji Academy's clubs, rules, and information network. \nThey exercise complete dominance over the students. Furthermore, \nthe four have Three-Star Goku Uniforms from Satsuki, giving them overwhelming combat abilities."
+### U01980  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_019
+JP: '遥か昔に地球に飛来した繊維生命体。\n到着した惑星に住む生命体に寄生し、その生物の神経電流を喰らって成長、繁殖する。\n当初は地球上の生物に直接寄生しようとしたが、生命戦維の負荷に耐える事が\nできなかったため生物の身体を覆うことで微弱な精神電流を得るようになった。\nその時大脳が一番発達していたホモ・サピエンスを宿主に選び、同時に多くの精神電流を得るために、\n脳の発達を促して人類の進化を促した。糸状ではあるものの、強靭な耐久性と再生能力を持っており、\n断ち斬りバサミなどの武器以外では容易に切断できない。'
+EN: "A fiber life form that came to Earth long ago. Lives off the life forms on the planet they arrive on, \nfeeding on their hosts' neurological energy, and reproduce. Originally tried to live directly inside \nEarth's organisms, but because they were not able to withstand the Life Fibers' load, they started to \nobtain miniscule amounts of neurological energy by covering their bodies. Since Homo Sapiens had \nthe most developed brain of all organisms, they chose them as their main hosts. \nThey also promoted their evolution to further increase their neurological energy intake. \nThough thread-shaped, nothing can sever them except for the Scissor Blade."
+### U01981  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_020
+JP: '流子の血液を効率よく鮮血に供給し、覚醒を促す道具。赤い左手用手袋の見た目をしている。\n手首にピンが取り付けられており、これを回しながら引き抜くことで内部に仕込まれた針が\n流子に刺さり、鮮血に流子の血液が供給される。\nなお、神衣が覚醒する際には神衣の表面通して全身に強力な生体エネルギーを巡らせる必要があるので、\n赤手甲がないと鮮血は完全に覚醒できない。'
+EN: 'A tool Ryuko uses to supply Senketsu with her blood to awaken him. \nIt looks like a red glove that fits over her left hand. By twisting and pulling the pin attached at the wrist, \na hidden needle pierces Ryuko, thereby supplying Senketsu with her blood. \nIn order for a Kamui to fully awaken, it must be supplied with powerful life energy \nthroughout its entire body. Thus, Senketsu is unable to fully awaken without the Seki Tekko.'
+### U01982  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_021
+JP: '戦闘に特化したCOVERS。体内に人間を取り込んでエネルギー源としており、\n原初生命戦維からエネルギーを供給されていなくても独立行動が可能。\n人型より巨大化し、前線で拳などで接近戦をして戦う。\n体内の人間を取り出されると活動を停止し、糸状の生命戦維に分解される。'
+EN: 'COVERS that specialize in combat. They swallow up humans and use them as a source of energy. \nBecause of this, they do not require a direct energy supply from the Original Life Fiber and \ncan move autonomously. Once the human inside is removed, \ntheir movement ceases, and eventually breakdown into threads of Life Fiber.'
+### U01983  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_022
+JP: '三都制圧襲学旅行にて大阪襲学旅団に襲われた宝多金男が持ち出した機動兵器。\n金色のカニのような身体上部にくいだおれ人形の様な頭部を持ち、\nその胴体部に宝多が水平に突き刺さっている様な見た目をしている。\n武装は千成瓢箪ミサイルによる爆撃に頭部からの火炎放射など多彩。'
+EN: 'A mobile weapon that Kaneo Takarada deployed while under attack by the\nOsaka Brigade during the Tri-City Schools Raid Trip.\nIts body is golden and shaped like a crab, and its head resembles that of Kuidaore Taro. \nTakarada is stuck horizontally on its torso. \nIts arsenal includes bottle gourd missiles and flame throwers.'
+### U01984  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_023
+JP: '本能字学園の生徒会長である皐月が発案した学園の体制改革制度。\n学園の体制を白紙に戻し、全ての生徒に何でもありの攻撃権を与えた上、\n宣言から7日後の8時30分に校庭にたどり着いた者で「決戦闘兵（けっせんとうひょう）」が行われ、\nそれに勝ち抜いた者に新しい地位と極制服が与えられる。\nいわば己の地位を自らで掴み直す学園行事。'
+EN: "Satsuki's academy-wide reorganization initiative for Honnouji Academy. \nThis free-for-all initiative resets the academy's organizations and grants all students\nthe right to attack freely while they race to reach the campus within 7 days.\nA final runoff election will then take place among those who successfully reach the campus, \nand whoever wins this election will be granted a new status and a Goku Uniform. "
+### U01985  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_024
+JP: '纏一身が開発した生命戦維の生命そのものを断ち斬るハサミ。\n生命戦維を切断し、再生を抑制する力を持つ。後に2つに分割されて片太刀バサミとなり、\n現在は流子と縫がそれぞれ片方ずつ所持している。'
+EN: 'A pair of scissors that Isshin Matoi created in order to sever Life Fibers directly. \nIt has the power to cut through Life Fibers and prevent them from regenerating. \nIt is later separated into two Scissor Blades, with Ryuko and Nui each having one currently.'
+### U01986  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_025
+JP: '主に黄長瀬が使用する、3枚の刃が並んだ大型ナイフの形状をした\nヌーディストビーチの対生命戦維装備。\n手袋型の対生命戦維装備のテーラーズ・グローブとセットで運用される。\n極制服の要である絆糸を切断することに特化しており、縛斬や片太刀バサミのように強靭な耐久力と\n再生力を持つ生命戦維を切断することが可能な数少ない武器。'
+EN: "Anti-Life Fiber equipment invented by Nudist Beach that Kinagase mainly uses.\nIt is shaped like a giant knife with 3 blades stacked together. It is used in\nconjunction with the glove-type anti-Life Fiber equipment, Tailor's Glove. \nIts purpose is to sever the Banshi--the heart of the Goku Uniforms--and like Bakuzan\nand the Scissor Blade, it is one of the few weapons in existence that is strong enough\nto sever Life Fibers."
+### U01987  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_026
+JP: '猿投山が身につけている相手の動きを読み取る眼力。\n人間が行動する前にかならず起こる微小な予備動作を瞬時に読み取ることで、\n相手の行動の先手を取ることができる。'
+EN: "Sanageyama's power to read through his opponent's moves. \nBy reading the subtle signals that all humans give the moment before taking action, \nhe is able to stay a step ahead of his opponents."
+### U01988  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_027
+JP: '壊惨総戦挙で勝ち残った五人の1対1の対決。\n塔は壊惨総戦挙の7日間の期間中に生徒を倒した者が多い順に\n高くなっており、低い者から勝ち抜きで対戦が行われた。\n対決の内容は本能町の住人に生放送でテレビ中継された。'
+EN: 'One-on-one battles that takes place among the 5 individuals that made it through the Naturals Election. \nThe height of the towers are dependent on the number students defeated within \nthe 7-day period of the Naturals Election. \nThe fight progressed from the shortest to tallest, and it was televised live in Honnou City.'
+### U01989  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_028
+JP: '大阪に存在する高校。近畿圏で本能字学園の支配に抗う数少ない学校のひとつ。\n生徒会のは宝多財閥の御曹司である宝多金男が務めており、本能字学園の三都制圧襲学旅行にて\n猿投山率いる大阪襲学旅団に襲撃された際は、財閥の財力に物を言わせた兵器の数々や人海戦術で、\n極制服を着た本能字学園の生徒と互角の戦いを繰り広げた。'
+EN: "A high school located in Osaka. \nOne of the few schools in the Kinki region to rebel against Honnouji Academy's rule. \nThe student council is led by the heir of the Takarada Conglomerate, Kaneo Takarada. \nWhile under attack from Sanageyama's Osaka Raid Brigade during the Tri-City Schools Raid Trip, \nhe utilized his company's financial influence to deploy numerous weapons and\nmobilize a massive army, fighting tooth and nail with the Honnouji Academy students \nand their Goku Uniforms."
+### U01990  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_029
+JP: '満艦飾家の食卓に並ぶ名物メニュー。\n満艦飾好代いわく「毒じゃないものしか入れていない」との事だが、\n内容物の正体が定かでない事に変わりはない。\nしかし、満艦飾家ではない流子が美味しいと言っていることから味自体は良いらしく好評。\n内容物によっては人生が楽しくなりすぎてバターになってしまうことも。作る際のコツは\n「なんでも細かく刻んで全部ジャガイモに混ぜる」こと。'
+EN: 'A staple food menu at the Mankanshoku Household.\n"There\'s nothing poisonous in it," says Sukuyo, but no one knows exactly what\'s inside it. \nHowever, even Ryuko, who is not a Mankanshoku family member, says it tastes good, \nso at least it receives credit there. The contents will make the \nconsumer so happy that they might melt like butter. \nThe key is to "just chop anything up and mix it with potato."'
+### U01991  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_030
+JP: '原初生命戦維から生み出された、ペラペラの紳士服の様な姿をした生命戦維。\n自律行動し戦闘を行えるが、接続索からエネルギーを供給を絶たれると活動停止・分解されるなど、\n致命的な弱点を持つ。人間を襲い取り込むことで人型COVERSに進化する。'
+EN: 'A Life Fiber that takes the shape of a flat, gentlemanly suit. Born from the Original Life Fiber. \nIt can move and fight autonomously, but once its energy supply chain is cut off, \nits movements cease and break down. \nBy swallowing human beings, it can turn into a humanoid COVERS.'
+### U01992  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_031
+JP: '生命戦維の脅威と戦う為に設立された反制服ゲリラ組織。本部は大阪の地下に作られたビーチ。\n特許などを利用して世界中の企業から資金をかき集めていることから懐は豊かで、\n数々の対生命戦維兵器やDTRなどの機動兵器を多数保有している。\n美木杉曰く「生命戦維の脅威と戦う裸の戦士」であり、構成員はほぼ全裸に\nタクティカルジャケットとサングラスを装着という出で立ちをしている。'
+EN: 'An anti-uniform guerilla faction organized to fight against the Life Fibers.\nIts headquarters are located in a man-made underground beach located in Osaka.\nUsing licenses and patents, they garnered much funding from industries around the\nglobe. Hence they are well-equipped with numerous anti-Life Fiber weapons and\nmobile weapons like the DTR.\n"We are naked troops that fight against the Life Fibers," says Mikisugi, as most\nof the members are nude, only wearing tactical jackets and sunglasses.'
+### U01993  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_032
+JP: '本能字学園の学校行事。一学期に一度、無星生徒に対して風紀部により抜き打ちで催される。\n朝4時に無星のスラム街にサイレンが鳴り、開始される。無星の生徒は風紀部が通学路に用意した\nトラップを通過し午前8時30分の始業ベルまでに学校に登校できなければ退学となる。\nマコ曰く「無星生徒が青春をかけるイベント」でその様相はさながら民族大移動に見える。'
+EN: 'A school activity at Honnouji Academy. Once every semester, \nthe Disciplinary Committee will randomly impose it upon the No-Star students. \nIt begins with a siren that goes off at 4AM in the No-Star slums. \nThe students must avoid the various traps set up on the path to the academy by the\nDisciplinary Committee, and reach the campus before the morning bell rings at 8:30AM. \nThe students who do not make it are expelled. Mako says this is\nthe "No-Star\'s event of their adolescence." \nThe whole thing resembles some kind of large scale tribal migration.'
+### U01994  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_033
+JP: '皐月が常に持ち歩いている愛刀。\n生身の際は勿論のこと、純潔を着て戦う時にも使用される。\n生命戦維はおろか神衣までも切断できる程の切れ味を誇り、\n流子の片太刀バサミよりも切れ味は優れているという。'
+EN: "Satsuki's sword. She uses it both when she's in normal clothing and while wearing Junketsu. \nThis sword is capable of cutting through not only Life Fibers but even Kamui, \nand it is said that it is sharper than Ryuko's Scissor Blade."
+### U01995  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_034
+JP: '服になろうとする意思を持たせた生命戦維。\n極制服を形作るための要の糸でこれが切断されてしまうと耐久性に関係なく極制服はバラバラに分解され、\n生命戦維に戻ってしまう。その為、攻撃が届かないように幾重にも防御が施され、隠されている。\nしかし、針目などの服に精通する人物であれば絆糸を瞬時に見抜くことが可能。'
+EN: "Life Fibers that have gained self awareness and try to become clothing.\nThis is essential to the making of Goku Uniforms, and once severed, \nthe Goku Uniforms shatter to pieces and return to Life Fiber threads no matter how\ntough they were originally built. \nThus, they are hidden and protected so that they don't sustain any damage. \nHowever, clothing masters like Nui can instantly reveal the Banshi."
+### U01996  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_035
+JP: '人間を取り込みエネルギーとしたことで、原初生命戦維からのエネルギー供給が必要なくなり、\n単独で活動できるようになった布型COVERS。ダブルスーツを彷彿とさせる姿をしている他、\n取り込まれた人間はミイラのような形状になり、ネクタイ部分にその顔が浮かぶ。'
+EN: 'Cloth-type COVERS that are capable of absorbing energy directly from humans, \nallowing them to act independently of the Original Life Fiber.\nThey assume the appearance of a two piece suit, \nand their subject humans turn into mummies with their face forming the neck tie.'
+### U01997  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_036
+JP: '極制服のランク。本能字学園では極制服の星の数で学園での地位が決まるため、\n便宜的に学内での階級の総称となっている。なお、星の数は学内での待遇だけではなく、\n学園の敷地内に存在する居住区である「本能町」での生徒や家族の住む地域も決定される。'
+EN: "Goku Uniform rankings. \nSince a student's status is defined by the number of stars on their Goku Uniforms,\nit is often used as a shorthand to refer to a student's rank within the academy. \nThe number of stars not only define student privileges within the academy, \nbut also where the students and their families get to live within Honnou-cho: \na residential district within the precincts of Honnouji Academy. "
+### U01998  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_037
+JP: '鬼龍院羅暁が理事長を務める学園。\n運営と管理は生徒会長であり羅暁の娘である皐月に一任されている。\n生徒は風紀部により厳しく律せられている他、学園での生徒の地位や待遇は、\n部活などの功績に応じて与えられる極制服の星の数によって決まるなど、\n生徒間での競争や対立を肯定し競わせるような方針を取っている。その為、\n星の数が違う者同士での格差が激しく、学内はさながら格差社会の縮図のような様相をしている。'
+EN: 'The Academy run by the Chairwoman Ragyo Kiryuin. \nNot only are the students under strict supervision by the Disciplinary Committee, \nthey must earn their status and privileges in the academy via the number of stars on \ntheir Goku Uniforms, which are earned through club activity achievements. \nIt encourages competition and rivalries among the students. \nThe number of stars on their Goku Uniforms create large inequalities between the different ranks, \nresulting in an extremely socially polarizing environment.'
+### U01999  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_038
+JP: '三都制圧襲学旅行の成功を祝して行われた祭典。\n理事長の鬼龍院羅暁が訪問するにあたり、\n彼女の名を冠したラギョウスタジアムが建設されるなど、壮大な式典となった。'
+EN: "A celebration held to commemorate the success of the Tri-City Schools Raid Trip.\nIt was a large-scale ceremony in which Ragyo Stadium was built in Ragyo Kiryuin's name."
+### U02000  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_039
+JP: '本能字学園の敷地内にある生徒および家族の居住区。\n二つ星の優等生は高級住宅街、無星の劣等生はスラム街など星の数によって住む場所が決められており、\n学園での地位＝星の数が明確に実生活にまで反映されるシステムとなっている。'
+EN: "The residential district for students and families of Honnouji Academy.\nTalented Two-Star students live in the upper-class residencies, \nwhile the No-Star underachievers live in the slums. \nStudents' living environments are directly reflected by their number of stars."

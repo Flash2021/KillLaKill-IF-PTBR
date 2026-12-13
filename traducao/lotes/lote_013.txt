@@ -1,0 +1,600 @@
+### U02601  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_156_A
+JP: 'やってやろうじゃねえか！'
+EN: 'Sure. Bring it on.'
+### U02602  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_156_B
+JP: '流子、待て！'
+EN: 'Ryuko! No!'
+### U02603  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_157_A
+JP: 'そうこなくっちゃ'
+EN: "Now that's the spirit!"
+### U02604  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_158_A
+JP: 'な、なんだ、この化け物は'
+EN: 'Wh- What the hell is that thing?!'
+### U02605  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_158_B
+JP: '失礼しちゃう'
+EN: 'Uh, ruuude!\nThese are the best clothes ever!'
+### U02606  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_158_C
+JP: 'これはサイコーの服よ'
+EN: 'Uh, ruuude!\nThese are the best clothes ever!'
+### U02607  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_159_A
+JP: '流子ちゃんは命を賭けた真剣勝負をしたことないんじゃない？'
+EN: 'I bet you never really put your life on the line in battle before... have you!'
+### U02608  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_160_A
+JP: 'なんだと！'
+EN: 'Wanna try me?!'
+### U02609  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_161_A
+JP: 'じゃあ、この子と戦って生き残れる？'
+EN: "No! But let's see if you can survive a fight with this 'lil guy!"
+### U02610  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_163_A
+JP: '行きたかったなー'
+EN: 'Awww, I coulda gone!'
+### U02611  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_163_B
+JP: '京都、神戸、大阪！'
+EN: 'Kyoto! Kobe! Osaka!'
+### U02612  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_164_A
+JP: 'タダで行きたかった！'
+EN: 'It was a free trip, darn it!'
+### U02613  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_168_A
+JP: '流子ちゃん、やるう'
+EN: 'Great job, Ryuko!'
+### U02614  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_169_A
+JP: '布きれ倒したくらいで\n皐月に勝てるほど強くなれると思えねえが'
+EN: "Pft! I beat some clothes, so what.\nI sure as hell don't feel like I can beat Satsuki after that."
+### U02615  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_170_A
+JP: 'じゃあ、次はボクが'
+EN: 'Then fight me next!'
+### U02616  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_170_B
+JP: '……あれ、ちょっと待ってね'
+EN: 'Ahhh, hold on a sec, luv.'
+### U02617  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_172_A
+JP: 'え、もう終わったの？'
+EN: "Wait. It's over already? "
+### U02618  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_172_B
+JP: 'なんか変、時間が進むの早くない？'
+EN: "That's so weird.\nIs time going faster now?"
+### U02619  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_172_C
+JP: 'ま、いっか'
+EN: 'Oh, well! Cest la vie!'
+### U02620  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_173_A
+JP: 'ごめんね、流子ちゃん'
+EN: "I'm sorry, Ryuko."
+### U02621  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_173_B
+JP: 'ボク、戻らなくちゃ'
+EN: "It's been fun and all but I have to get going now.\nThe Raid Trip is over and I have work to do."
+### U02622  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_173_C
+JP: 'なんか予定より早く、襲学旅行が終わったみたい'
+EN: "It's been fun and all but I have to get going now.\nThe Raid Trip is over and I have work to do."
+### U02623  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_174_A
+JP: 'えー！タダで行きたかったのに！'
+EN: 'Dang it!\nI wanted to go somewhere for free!'
+### U02624  [NUI/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_175_A
+JP: '皐月様が次は大文化体育祭を開催するって'
+EN: "Lady Satsuki's putting on the Cultural and Sports Grand Festival."
+### U02625  [NUI/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_175_B
+JP: '私も行かなくちゃ'
+EN: "And there's no way I'm going to miss that!"
+### U02626  [NUI/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_175_C
+JP: '鬼龍院皐月が！どういうことだ？'
+EN: "Satsuki's doin' what?\nThe hell's that supposed to be?"
+### U02627  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_176_A
+JP: '気になるなら本能字学園に行ってみれば？'
+EN: "If you're that curious, swing by Honnouji Academy and see for yourself!\nTa-taaa!"
+### U02628  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_176_B
+JP: 'じゃあ、またね'
+EN: "If you're that curious, swing by Honnouji Academy and see for yourself!\nTa-taaa!"
+### U02629  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_177_A
+JP: 'わわっ、消えた！'
+EN: "Where'd she go?!"
+### U02630  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_178_A
+JP: 'あれえ？ここにもいない'
+EN: "Wait. She's not here, either! She's nowhere!"
+### U02631  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_178_B
+JP: 'どこにもいない！'
+EN: "Wait. She's not here, either! She's nowhere!"
+### U02632  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_179_A
+JP: '鬼龍院皐月、次は何を企んでやがる'
+EN: "Satsuki Kiryuin…\nI'm gonna find out what you're up to."
+### U02633  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_179_B
+JP: '流子\nいま鬼龍院皐月に挑んでもこの前と同じ結果になるぞ'
+EN: "Ryuko.\nIf you challenge Satsuki Kiryuin now, it'll end up the same way as last time. "
+### U02634  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_180_A
+JP: 'それがどうした？'
+EN: "Quit yer worryin'."
+### U02635  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_180_B
+JP: 'あいつが何か企んでるなら、放っておくわけにはいかねえ！'
+EN: "If she's gonna be there, it's a chance for me to kick her ass."
+### U02636  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_182_A
+JP: '大文化体育祭ってなんだ？'
+EN: "The hell's a Cultural and Sports Grand Festival."
+### U02637  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_182_B
+JP: 'マコ、知ってるか？'
+EN: 'Mako... you know?'
+### U02638  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_182_C
+JP: 'ううん、知らない'
+EN: 'Nope! No idea!'
+### U02639  [MAK/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_183_A
+JP: '文化祭と体育祭がくっついたのかな？'
+EN: 'Sounds like she smooshed two festivals into one!'
+### U02640  [MAK/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_183_B
+JP: 'それ、くっつくようなものか？'
+EN: 'Sounds more like a headache...'
+### U02641  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_184_A
+JP: '流子ちゃん、早く行こう！'
+EN: "Let's go check it out!\nI bet they already got a bunch of booths set up!"
+### U02642  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_184_B
+JP: 'きっと屋台とかいっぱい出てるよ！'
+EN: "Let's go check it out!\nI bet they already got a bunch of booths set up!"
+### U02643  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R07A_185_A
+JP: 'あ、おい、マコ！待てって！'
+EN: 'Whoa, Mako! Wait for me!'
+### U02644  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_190_A
+JP: 'おいおい、どうなってやがる？'
+EN: "It's that Nui chick.\nWhat the hell's she holdin' there…"
+### U02645  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_190_B
+JP: '針目縫？'
+EN: "It's that Nui chick.\nWhat the hell's she holdin' there…"
+### U02646  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_191_A
+JP: '大変だよ、流子ちゃん！'
+EN: 'This is bad, Ryuko! Bad!'
+### U02647  [MAK/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_192_A
+JP: '屋台がひとつも出てない'
+EN: "There isn't a single booth set up anywhere!"
+### U02648  [MAK/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_192_B
+JP: 'はは、マコはそこで待ってな'
+EN: 'Yeah, I know. Stay here.'
+### U02649  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_193_A
+JP: '鮮血、行くぞ'
+EN: "C'mon, Senketsu."
+### U02650  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_200_A
+JP: '針目縫、次にバラバラになるのは貴様だ'
+EN: "Nui Harime…\nI'm going to shred you to pieces."
+### U02651  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_201_A
+JP: 'そんなにうまくいくかしら'
+EN: "You can try, but it won't be easy!"
+### U02652  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_221_A
+JP: 'なんだと！'
+EN: 'Say what?!'
+### U02653  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_221_B
+JP: '流子、お前の血が熱すぎる'
+EN: 'Careful. Your blood is getting too hot.'
+### U02654  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_268_A
+JP: '流子ちゃん、その調子だよ'
+EN: "Yes, Ryuko! C'mon!"
+### U02655  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_268_B
+JP: 'ほらほら'
+EN: 'More, more!'
+### U02656  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_269_A
+JP: 'やめろ、流子。その血の熱さは危険だ'
+EN: 'Stop it, Ryuko! Your blood is overheating!'
+### U02657  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_270_A
+JP: 'うふふ、もっと、もっとだよ\n流子ちゃん'
+EN: "That's it, Ryuko! More! More, more, more!"
+### U02658  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_271_A
+JP: 'どけえええええ！'
+EN: 'Outta my waaaaay!'
+### U02659  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_272_A
+JP: '愚か者が'
+EN: 'You fool.'
+### U02660  [SAT/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_274_A
+JP: '下がれ、針目縫'
+EN: 'Enough, Nui. '
+### U02661  [SAT/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_274_B
+JP: '私が纏流子とその神衣に引導を渡す'
+EN: 'Stand aside.\nI will finish Matoi and her Kamui off.'
+### U02662  [SAT/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_274_C
+JP: 'もー、あと一押しなのに'
+EN: 'Awww! And I was so close to doing it myself.'
+### U02663  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_275_A
+JP: '纏の次はお前だ'
+EN: "You're next, Nui."
+### U02664  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_276_A
+JP: '皐月ちゃん、そんなにボクと遊びたいの？'
+EN: 'I had no idea you wanted to play with me so badly, Satsuki!'
+### U02665  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_277_A
+JP: 'てめえ、私を見下してんじゃねえ！'
+EN: "You think I'm some kinda pushover, or something?!\nWell, guess what!"
+### U02666  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_278_A
+JP: 'お前からぶっ飛ばしてやる！'
+EN: "I'll beat you so hard, you're head'll spin!"
+### U02667  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_279_A
+JP: '神衣の力に溺れるような女など'
+EN: 'Someone like you, who drowns in the power of her Kamui…\nis no match for Satsuki Kiryuin!'
+### U02668  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_279_B
+JP: 'この鬼龍院皐月の敵ではない'
+EN: 'Someone like you, who drowns in the power of her Kamui…\nis no match for Satsuki Kiryuin!'
+### U02669  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R08A_284_A
+JP: 'せ、んけつ……'
+EN: 'Sen... ketsu..!'
+### U02670  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_288_A
+JP: 'マコ……？'
+EN: 'M- Mako...?'
+### U02671  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_288_B
+JP: '流子ちゃん！'
+EN: 'Oh my god!'
+### U02672  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_289_A
+JP: '大丈夫？'
+EN: 'Are you okay?'
+### U02673  [MAK/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_289_B
+JP: '心配したんだからね！'
+EN: 'I was so worried, I thought you were gonna die!'
+### U02674  [MAK/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_289_C
+JP: 'マ、マコ、苦しい'
+EN: "Easy Mako! Can't... Breathe!"
+### U02675  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_290_A
+JP: 'そ、そういえば、鮮血が……'
+EN: 'Wait! Senketsu! Where is he?!'
+### U02676  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_291_A
+JP: '私が弱かったばかりに、あいつを'
+EN: "He got tore up. And it's all my fault..."
+### U02677  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_291_B
+JP: '気にするな、流子'
+EN: "I'm here, Ryuko. Don't worry."
+### U02678  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_291_C
+JP: '鮮血！どこだ、鮮血！'
+EN: 'Senketsu?! Senketsu! Where are you?!'
+### U02679  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_291_D
+JP: 'あ、そうだ'
+EN: 'Oh! Almost forgot!'
+### U02680  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_292_A
+JP: 'はい、流子ちゃん'
+EN: 'Here ya go, Ryuko!'
+### U02681  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_293_A
+JP: '生きていたのか'
+EN: "You're alive!"
+### U02682  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_294_A
+JP: 'よかった'
+EN: 'Thank God!'
+### U02683  [MAK/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_295_A
+JP: '流子ちゃんが鮮血ちゃんのスカーフ握ってたんだよ'
+EN: "You were holding onto Senketsu's scarf super tight."
+### U02684  [MAK/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_295_B
+JP: 'ほかは？袖や胴やスカートは？'
+EN: "Where's the rest of him?\nThe sleeves, the top, the skirt!"
+### U02685  [MAK/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_296_A
+JP: 'ごめんね\nばれないように流子ちゃんとハサミを引きずって逃げるので精一杯だったから'
+EN: "Sorry, that's it.\nI didn't wanna get caught, so I had to drag you and your Scissor blade outta there fast."
+### U02686  [MAK/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_296_B
+JP: 'いや、マコのおかげで私も鮮血もこうして生きてる'
+EN: "You don't hafta apologize.\nYou're the reason we're still alive. Thanks."
+### U02687  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_297_A
+JP: '……流子\nバラバラになった私の身体は'
+EN: 'Ryuko... I know where the rest of my body is.'
+### U02688  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_297_B
+JP: '今、本能字学園に集められているようだ'
+EN: 'The pieces were collected and are being stored at Honnouji Academy.'
+### U02689  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_297_C
+JP: '鬼龍院皐月の仕業か'
+EN: "That bitch Satsuki's gonna pay."
+### U02690  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_298_A
+JP: '待ってろ、すぐに取り戻してやる'
+EN: "I'll go get your pieces and have you back together in nothing flat!"
+### U02691  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_298_B
+JP: '落ちつけ、流子'
+EN: "Calm down.\nYou can't fight her in your current state."
+### U02692  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_298_C
+JP: '今のお前の状態では'
+EN: "Calm down.\nYou can't fight her in your current state."
+### U02693  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_299_A
+JP: 'どうにかなるさ、頭は冷えた'
+EN: "Don't worry, I'm calm."
+### U02694  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_299_B
+JP: '次はさっきみたいな無茶はしない'
+EN: "I'm not gonna go nuts again like last time. Promise."
+### U02695  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_299_C
+JP: 'あらら、そうなの？'
+EN: "Awww! That's too bad."
+### U02696  [RYU/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_300_A (+2)
+JP: '針目縫！'
+EN: 'Nui!'
+### U02697  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_301_A
+JP: '流子、それこそ無茶だ。今の姿を見ろ'
+EN: "You just said you'd stay calm and here you are not being calm again!"
+### U02698  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_302_A
+JP: '分かってっけど、ここに挨拶しに来たわけじゃねーだろ'
+EN: 'Yeah, I know, I know!\nBut she didn\'t come here to say "hi"....'
+### U02699  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_303_A
+JP: '物分りがいい子は好きよ'
+EN: 'I love dealing with sharp people!'
+### U02700  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_303_B
+JP: 'お父さんのもとに送ってあげる'
+EN: 'Anyhoo, time to send you to see your daddy!'
+### U02701  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_304_A
+JP: '待て！'
+EN: 'Wait!'
+### U02702  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_305_A
+JP: 'あ、あなたは……'
+EN: "Hey, aren't yooooooou---"
+### U02703  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_306_A
+JP: '本能字学園裁縫部部長、伊織糸郎だ'
+EN: "Yes. I'm Shiro Iori,\nPresident of Honnouji Academy's Sewing Club."
+### U02704  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_307_A
+JP: 'チッ、こんなとこまで追ってきやがったのか'
+EN: "What're you followin me for?\nYou lookin' to fight?!"
+### U02705  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_307_B
+JP: 'やめてくれ。戦闘は専門外なんだ'
+EN: 'Please. I don\'t "do" combat.'
+### U02706  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_307_C
+JP: 'それを信じろと？'
+EN: "I'm supposed to believe that?"
+### U02707  [IOR/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_308_A
+JP: '信用できないのは当然だ。\nだからこそ手土産を持ってきた'
+EN: "I had a feeling you wouldn't trust me.\nThat's why I brought this. Here."
+### U02708  [IOR/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_308_B
+JP: 'それは'
+EN: 'What the--!'
+### U02709  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_310_A
+JP: 'あと君が持っている１枚で元に戻る'
+EN: "I patched it up myself.\nAll that's needed is the last piece you have. "
+### U02710  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_310_B
+JP: 'さぁ、どんな装いで戦うのか今すぐ決めてくれ'
+EN: 'Go ahead... put it on and see how it fits.\nIt should be ready for combat.'
+### U02711  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_311_A
+JP: 'くっ、背に腹はかえられねぇ…！'
+EN: 'I guess I got no choice...!'
+### U02712  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_312_A
+JP: 'ま、そっちを選ぶのは当然よね'
+EN: 'Oh, you silly!\nYou never had a choice to begin with!'
+### U02713  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R09A_311A
+JP: ''
+EN: 'Kamui Senketsu'
+### U02714  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_313_A
+JP: 'やっぱり仮の姿じゃだめね……'
+EN: "Guess I'll have to take care of this myself, after all."
+### U02715  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_314_A
+JP: '特に、問題はなさそうだな'
+EN: 'It feels good to me.'
+### U02716  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_314_B
+JP: 'そうだな……'
+EN: "Same here. Alright, guy.\nYou didn't do this for nothing. Whaddya want?"
+### U02717  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_315_A
+JP: 'さて、どういう風の吹き回しか教えてもらおうじゃねぇか'
+EN: "Same here. Alright, guy.\nYou didn't do this for nothing. Whaddya want?"
+### U02718  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_316_A
+JP: '纏流子、頼む'
+EN: "I'm here to beg for your help."
+### U02719  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_316_B
+JP: '皐月様を助けてくれ'
+EN: 'Please save Lady Satsuki!'
+### U02720  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_318_A
+JP: '針目縫が持ってきた神衣をまとった羅暁によって'
+EN: 'Nui Harime just delivered a special Kamui to Ragyo.'
+### U02721  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_318_B
+JP: '皐月様の神衣純潔はバラバラになってしまった'
+EN: "With it, Ragyo tore Lady Satsuki's Junketsu to shreds."
+### U02722  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_319_A
+JP: 'ちょっと待て'
+EN: 'Wait, hold the phone. '
+### U02723  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_319_B
+JP: '羅暁ってのは、皐月に首を切られたんじゃなかったのか'
+EN: "Didn't Satsuki cut Ragyo's head off?"
+### U02724  [IOR/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_320_A
+JP: '復活したんだ'
+EN: 'She revived herself.'
+### U02725  [IOR/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_320_B
+JP: 'どういうことだ？'
+EN: 'Is she a zombie...?!'
+### U02726  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_321_A
+JP: '鬼龍院羅暁は生命戦維をその身に宿している\nただの人間ではない'
+EN: "Hardly. But Ragyo's no ordinary human.\nHer body is full of Life Fibers."
+### U02727  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_322_A
+JP: 'どう思う？鮮血'
+EN: 'What do you think, Senketsu?'
+### U02728  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_322_B
+JP: 'にわかには信じがたいが……'
+EN: 'I find it too fantastic to believe.'
+### U02729  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_322_C
+JP: '冗談を言っているようには見えない'
+EN: "He doesn't seem to be lying, though."
+### U02730  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_323_A
+JP: 'ったく。子も子なら親も親ってことか'
+EN: "Man. Satsuki's family's messed up."
+### U02731  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_324_A
+JP: 'それで、皐月は今どこにいる？'
+EN: "So? Where's she at now?"
+### U02732  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_325_A
+JP: '羅暁の精神仮縫いによって、'
+EN: "She and the Elite Four are trapped in the stadium.\nRagyo's enslaved them with her Mind Stitching power."
+### U02733  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_326_A
+JP: '皐月様と四天王はラギョウスタジアムから動けない状態にある'
+EN: "She and the Elite Four are trapped in the stadium.\nRagyo's enslaved them with her Mind Stitching power."
+### U02734  [IOR/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_326_B
+JP: '意識もおそらくないだろう'
+EN: "They're unconscious, but alive."
+### U02735  [IOR/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_326_C
+JP: 'ハッ、いい気味だ'
+EN: 'Huh! Sucks to be them right now.'
+### U02736  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_327_A
+JP: 'それで私に助けを求めるなんて\n随分と都合のいい話じゃねえか、ええ？'
+EN: 'Still, your story seems pretty fishy to me.\nFor all I know, it could be a trap.'
+### U02737  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_328_A
+JP: 'すべて俺の独断だ'
+EN: "I swear, it isn't."
+### U02738  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_328_B
+JP: '皐月様を助け出せるなら、この命を差し出してもいい'
+EN: "I'd give my life for Lady Satsuki.\nRight now, you're her only hope."
+### U02739  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_330_A
+JP: 'あんたの命なんざいらない'
+EN: "Well, I don't want your life."
+### U02740  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_331_A
+JP: 'けど、手土産はありがたく受け取るよ'
+EN: "But seein' as how you brought Senketsu's pieces back..."
+### U02741  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_332_A
+JP: 'ならば'
+EN: "Then, you'll help?"
+### U02742  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_333_A
+JP: 'ああ、約束は約束だ'
+EN: "Yeah. I'm not done with Satsuki. "
+### U02743  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_333_B
+JP: 'それに鬼龍院皐月にはまだまだ聞きてぇことがあるからな'
+EN: "I got questions that need answerin'."
+### U02744  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_333_C
+JP: '寝ぼけてるっつーなら、ぶっ叩いて目を覚ましてやるさ'
+EN: "And if she's snoozin' away like you say,\nthen I'll just swoop on in and smack her 'till she wakes up. "
+### U02745  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_334_A
+JP: '……恩に着る'
+EN: 'Thank you.'
+### U02746  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_335_A
+JP: 'あー、鮮血ちゃん'
+EN: "Yay, it's Senketsu!"
+### U02747  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_336_A
+JP: '元に戻ったんだね、良かった！'
+EN: "You're back to normal again! Thank goodness!"
+### U02748  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_337_A
+JP: 'マコはここで待っていてくれ'
+EN: 'Stay here, Mako. '
+### U02749  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_337_B
+JP: 'やだ！流子ちゃんが心配だもん'
+EN: 'No way!\nWhat if something happens to you?!'
+### U02750  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_338_A
+JP: 'またピンチになったら'
+EN: 'If you end up in another pinch, I can grab you and sneak out!'
+### U02751  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_338_B
+JP: '私がこっそり流子ちゃんを引きずって'
+EN: 'If you end up in another pinch, I can grab you and sneak out!'
+### U02752  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_338_C
+JP: '逃げるんだもん'
+EN: 'If you end up in another pinch, I can grab you and sneak out!'
+### U02753  [MAK/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_339_A
+JP: '逃げるが勝ちだよ'
+EN: 'She who escapes, wins!'
+### U02754  [MAK/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_339_B
+JP: 'ったく、目立たないように隠れてろよ？'
+EN: 'Fine, you can come. Just stay hidden, okay?'
+### U02755  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_341_A
+JP: '皐月様、待っていて下さい……'
+EN: "Hang on, Lady Satsuki. We're coming."
+### U02756  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_342_A
+JP: 'おい、伊織とか言ったか'
+EN: "Yo, Iori.\nStay sharp, or I'll leave you behind. Got it?"
+### U02757  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_342_B
+JP: 'ぼうっとしてたら置いていくぞ'
+EN: "Yo, Iori.\nStay sharp, or I'll leave you behind. Got it?"
+### U02758  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R10A_342_C
+JP: 'ま、待ってくれ'
+EN: 'W- Wait for me!'
+### U02759  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R11A_347_A
+JP: 'さてと'
+EN: 'Well, well...'
+### U02760  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R11A_348_A
+JP: '精神仮縫いだったか、どうやって解放する？'
+EN: "So that's Mind Stitching, huh?\nHow do we get around it?"
+### U02761  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R11A_348_B
+JP: '解析結果から、羅暁から放たれた生命戦維が'
+EN: "I'm not sure. According to my analysis, the Life Fibers Ragyo used for it,\npierced the Kamui and Goku Uniforms and embedded themselves in their brains."
+### U02762  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R11A_348_C
+JP: '神衣や極制服から侵入し、脳を縛っていると思われる'
+EN: "I'm not sure. According to my analysis, the Life Fibers Ragyo used for it,\npierced the Kamui and Goku Uniforms and embedded themselves in their brains."
+### U02763  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R11A_349_A
+JP: 'つーことは、頭を殴ればいいんだな？'
+EN: "Oh! So, I just gotta smack 'em all in the head."
+### U02764  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R11A_349_B
+JP: '待て、話はそう単純では'
+EN: "No, wait! It's not that simple!"
+### U02765  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R11A_350_A
+JP: '…………'
+EN: '...'
+### U02766  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R11A_352_A
+JP: '動きやがった！？'
+EN: 'Look, she moved!'
+### U02767  [RYU/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R11A_352_B
+JP: '皐月様'
+EN: 'Lady Satsuki!'
+### U02768  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R11A_354_A
+JP: '手加減する余裕なんてねえから、全力でやらせてもらうぜ！'
+EN: "If I'm gonna snap her ass outta this, I gotta go full blast!"
+### U02769  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R12A_376_A
+JP: '流子、このままではまずいぞ'
+EN: "This isn't looking good, Ryuko...!"
+### U02770  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R12A_376_B
+JP: 'わーってるよ、けど'
+EN: 'I know, I know! Jeez!'
+### U02771  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R12A_378_A
+JP: 'わわ、流子ちゃんがピンチだよ'
+EN: "Oh, no!\nRyuko's in another pinch!"
+### U02772  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R12A_381_A
+JP: '流子ちゃん'
+EN: 'Ryuko!'
+### U02773  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R12A_382_A
+JP: '相手が多いなら武器を増やすといいよ！'
+EN: "My Dad says, when you're outnumbered, get more weapons!"
+### U02774  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R12A_382_B
+JP: 'マコ？'
+EN: 'Mako?'
+### U02775  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R12A_383_A
+JP: '目には目を、刃には刃だよ'
+EN: 'An eye for an eye, a blade for a blade!'
+### U02776  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R12A_384_A
+JP: '武器を増やすっつっても'
+EN: 'But where the hell am I gonna find more weapons?!'
+### U02777  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R13A_392_A (+2)
+JP: ''
+EN: '…You'
+### U02778  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14C_441A
+JP: 'あ、流子ちゃん'
+EN: 'Ah, Ryuko!'
+### U02779  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14C_441B
+JP: '待ってよー'
+EN: 'Wait for meee!'
+### U02780  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_442A
+JP: ''
+EN: 'Thread Palace'
+### U02781  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_445A
+JP: 'なんだ、こりゃ'
+EN: "The hell's this?"
+### U02782  [SEN/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_446A
+JP: 'どうやら、奥にあるのが原初生命戦維のようだな'
+EN: "That... is what's known as the Primordial Life Fiber."
+### U02783  [SEN/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_446B
+JP: 'おー、でっかいマリモみたいだね、あれ'
+EN: "Ooooh!\nIt looks like a big ol' meatball!"
+### U02784  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_447A
+JP: '流子'
+EN: 'Ryuko.'
+### U02785  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_447B
+JP: 'ああ、わかってる'
+EN: 'Yeah, I know.'
+### U02786  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_448A
+JP: 'マコ、ちょっと下がってな'
+EN: 'Mako... stay back.'
+### U02787  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_448B
+JP: 'うん、流子ちゃん、命を大事にだよ！'
+EN: "You got it, Ryuko! Don't die from blood loss!"
+### U02788  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_449A
+JP: 'いらっしゃい、流子ちゃん'
+EN: "Welcome, Ryuko! I've been waiting for youuu."
+### U02789  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_449B
+JP: '歓迎するよ'
+EN: "Welcome, Ryuko! I've been waiting for youuu."
+### U02790  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14A_451A
+JP: '焦らないで'
+EN: "No need to rush. I'm not the only one..."
+### U02791  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14A_451B
+JP: '待っていたのは'
+EN: "No need to rush. I'm not the only one..."
+### U02792  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_452A
+JP: 'ボクだけじゃないんだから'
+EN: "...who's waiting for you!"
+### U02793  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_453A
+JP: 'おうおう、これはまた大歓迎だな'
+EN: 'Aw, snap! This is a nice surprise!'
+### U02794  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_453B
+JP: 'どした？そんなに余裕がねえのか、針目縫'
+EN: "What happened, Nui? You don't look so confident now!"
+### U02795  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14A_454A
+JP: 'うるさい、このゴミカスが'
+EN: 'Shut up, you dirty old rag!'
+### U02796  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14A_454B
+JP: 'よくもボクの腕を'
+EN: 'How dare you cut my arms off!'
+### U02797  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14A_454C
+JP: 'キミの腕も斬ってあげるよ'
+EN: 'How about I cut yours off, too?!'
+### U02798  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_456A
+JP: 'ハッ、いいね'
+EN: "Ha! Whatever.\nI'd like to see you try!"
+### U02799  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R14D_456B
+JP: 'やれるもんならやってみな！'
+EN: "Ha! Whatever.\nI'd like to see you try!"
+### U02800  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_457_A
+JP: 'おかしい、原初生命戦維が近いせいか？'
+EN: "That's strange.\nIs this because the Primordial Life Fiber is near?"

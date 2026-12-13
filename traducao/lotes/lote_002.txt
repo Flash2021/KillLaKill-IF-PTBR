@@ -1,0 +1,600 @@
+### U00401  [-]  message/MES_CHAT:CHAT_C06_04_05
+JP: 'また勝負しよう。\nデータの更新もしたい\nしね'
+EN: "Let's fight again\nsome time. I'd like\nto update my data."
+### U00402  [-]  message/MES_CHAT:CHAT_C06_05_00
+JP: 'だいぶ慣れてきたし、\nハンデを上げても\n構わないよ'
+EN: "Now that I'm getting\nused to this, you\ncan raise the\nhandicap."
+### U00403  [-]  message/MES_CHAT:CHAT_C06_05_01
+JP: '少々辛くなってきたか\nら、ハンデを下げてく\nれないか？'
+EN: 'This is getting\nhard. Can you lower\nthe handicap?'
+### U00404  [-]  message/MES_CHAT:CHAT_C06_05_02
+JP: '少しハンデを貰える\nかな？'
+EN: 'Can I get a \nhandicap?'
+### U00405  [-]  message/MES_CHAT:CHAT_C06_05_03
+JP: 'ハンデを揃えてくれな\nいか？対等にいこう'
+EN: "Can you level the\nhandicap? Let's even\nthis out."
+### U00406  [-]  message/MES_CHAT:CHAT_C06_05_04
+JP: '他の場所でのデータも\n欲しい、ステージを\n変更してくれないか'
+EN: "I'd like some data\nat a new location.\nCan you change the\nstage?"
+### U00407  [-]  message/MES_CHAT:CHAT_C06_05_05
+JP: '試合時間を延ばして\nくれないか'
+EN: 'Can you extend the\ntime limit?'
+### U00408  [-]  message/MES_CHAT:CHAT_C06_05_06
+JP: '少し試合時間が\n長いね。\n短くしてくれないか'
+EN: 'The time limit is a\nlittle too long.\nCan you shorten it?'
+### U00409  [-]  message/MES_CHAT:CHAT_C06_05_07
+JP: 'SHARE機能を変更してく\nれ、衆人環視とそうで\nない場合の差が見たい'
+EN: 'Enable the SHARE\nfunction. I wish to\nsee how you perform\nwith eyes on you.'
+### U00410  [-]  message/MES_CHAT:CHAT_C06_10_00
+JP: 'お疲れ'
+EN: 'Good going.'
+### U00411  [-]  message/MES_CHAT:CHAT_C06_10_01
+JP: '少しはやるようだけど、\nまだ予測の範囲内だよ！'
+EN: "You're not bad, but \nyou're still within\nthe scope of my \npredictions!"
+### U00412  [-]  message/MES_CHAT:CHAT_C06_10_02
+JP: 'いい勝負だった。\nキミの力はデータ以上だったよ'
+EN: 'Good game. \nYour powers far \nexceeded my data.'
+### U00413  [-]  message/MES_CHAT:CHAT_C06_10_03
+JP: 'では、また会おう'
+EN: 'See you again.'
+### U00414  [-]  message/MES_CHAT:CHAT_C06_11_00
+JP: '中々楽しめたよ、\nありがとう'
+EN: 'I enjoyed that.\nThank you.'
+### U00415  [-]  message/MES_CHAT:CHAT_C06_11_01
+JP: '俺の予測を\n超えてくるとはね……'
+EN: 'You exceeded my\nexpectations...'
+### U00416  [-]  message/MES_CHAT:CHAT_C06_11_02
+JP: 'いい勝負だった、\nキミの事は記憶しておくよ'
+EN: 'Good game. I shall\nremember you.'
+### U00417  [-]  message/MES_CHAT:CHAT_C07_00_00
+JP: 'ごきげんよう、\n良い朝だな'
+EN: 'Greetings! What a\npleasant morning.'
+### U00418  [-]  message/MES_CHAT:CHAT_C07_00_01
+JP: 'ごきげんよう'
+EN: 'Good day.'
+### U00419  [-]  message/MES_CHAT:CHAT_C07_00_02
+JP: '遅くまでご苦労'
+EN: 'Working hard late, \nI see.'
+### U00420  [-]  message/MES_CHAT:CHAT_C07_00_03
+JP: 'よろしく頼むぞ'
+EN: "It's a pleasure."
+### U00421  [-]  message/MES_CHAT:CHAT_C07_00_04
+JP: '待たせたな'
+EN: 'Sorry for the wait.'
+### U00422  [-]  message/MES_CHAT:CHAT_C07_00_05
+JP: '礼を言うぞ'
+EN: 'I thank you.'
+### U00423  [-]  message/MES_CHAT:CHAT_C07_00_06
+JP: '手間をかけた'
+EN: 'Sorry for the\ntrouble.'
+### U00424  [-]  message/MES_CHAT:CHAT_C07_00_07
+JP: 'ご苦労'
+EN: 'Great work.'
+### U00425  [-]  message/MES_CHAT:CHAT_C07_00_08
+JP: 'また会おう'
+EN: 'See you again.'
+### U00426  [-]  message/MES_CHAT:CHAT_C07_00_09
+JP: 'いい夢を'
+EN: 'Sweet dreams.'
+### U00427  [-]  message/MES_CHAT:CHAT_C07_00_10
+JP: '今回は貴様を讃えてや\nろう。感謝するといい'
+EN: 'You have my praise\njust this once. Be\ngrateful.'
+### U00428  [-]  message/MES_CHAT:CHAT_C07_01_00
+JP: 'よかろう'
+EN: 'Fine.'
+### U00429  [-]  message/MES_CHAT:CHAT_C07_01_01
+JP: '却下だ'
+EN: 'No.'
+### U00430  [-]  message/MES_CHAT:CHAT_C07_01_02
+JP: '良かろう、好きにしろ'
+EN: 'Fine, do as you\nlike.'
+### U00431  [-]  message/MES_CHAT:CHAT_C07_02_00
+JP: '支度は済んだか？'
+EN: 'Are you prepared?'
+### U00432  [-]  message/MES_CHAT:CHAT_C07_02_01
+JP: '貴様が望むなら\nもう一戦してやろう'
+EN: "I'll fight you once\nmore, if you wish."
+### U00433  [-]  message/MES_CHAT:CHAT_C07_02_02
+JP: 'もう一度だ、今度は全\n力で相手をしてやろう'
+EN: 'Once more. I will\ngo all out this\ntime.'
+### U00434  [-]  message/MES_CHAT:CHAT_C07_02_03
+JP: 'フレンド登録してお\nけ、有能な者は手元に\nおいておきたい'
+EN: 'Add me as a friend.\nI like keeping\ntalented people\nclose by. '
+### U00435  [-]  message/MES_CHAT:CHAT_C07_02_04
+JP: '次で最後にすると\nしよう'
+EN: 'This is the last\none.'
+### U00436  [-]  message/MES_CHAT:CHAT_C07_03_00
+JP: '少し席を離れる'
+EN: "I'll be back\nshortly."
+### U00437  [-]  message/MES_CHAT:CHAT_C07_03_01
+JP: '急かすな、少し待て'
+EN: "Don't rush me.\nPatience."
+### U00438  [-]  message/MES_CHAT:CHAT_C07_03_02
+JP: '食事の時間だ、\n失礼する'
+EN: "Time to go eat.\nIf you'll excuse\nme."
+### U00439  [-]  message/MES_CHAT:CHAT_C07_03_03
+JP: '少し汚れたのでな、\n身体を清めるとしよう'
+EN: 'I should wash up\nright about now.'
+### U00440  [-]  message/MES_CHAT:CHAT_C07_03_04
+JP: '就寝時間だ、貴様も\n早いうちに身体を\n休めておけ'
+EN: 'Time to sleep.\nYou should get\nsome rest while\nyou can.'
+### U00441  [-]  message/MES_CHAT:CHAT_C07_03_05
+JP: '今回はこれにて解散と\nする'
+EN: "We'll disband for\nthe day."
+### U00442  [-]  message/MES_CHAT:CHAT_C07_03_06
+JP: '退出する、気が向いた\nらまた相手をしてやる'
+EN: "I'm leaving. I'll\nfight you again if\nI feel up for it."
+### U00443  [-]  message/MES_CHAT:CHAT_C07_04_00
+JP: '少しは骨があるようだ\nな'
+EN: 'Guess you have\na spine after all!'
+### U00444  [-]  message/MES_CHAT:CHAT_C07_04_01 (+1)
+JP: 'まさか、こんな事があ\nるとはな……'
+EN: 'I never thought\nthis would happen...'
+### U00445  [-]  message/MES_CHAT:CHAT_C07_04_02 (+1)
+JP: '実によい余興だったぞ'
+EN: 'That was truly\namusing.'
+### U00446  [-]  message/MES_CHAT:CHAT_C07_04_03
+JP: '私を本気にさせた事、\n後悔させてやろう！'
+EN: "I'll make you regret\ngetting me serious!"
+### U00447  [-]  message/MES_CHAT:CHAT_C07_04_04 (+1)
+JP: '実にいい勝負だったぞ'
+EN: 'Truly a good fight.'
+### U00448  [-]  message/MES_CHAT:CHAT_C07_04_05
+JP: '機会があればまた相手\nをしてやろう'
+EN: "I'll fight you again\nwhen we have the\nchance."
+### U00449  [-]  message/MES_CHAT:CHAT_C07_05_00
+JP: '少し退屈だな、早急に\nハンデを上げろ'
+EN: 'This is rather dull.\nHurry and raise the\nhandicap.'
+### U00450  [-]  message/MES_CHAT:CHAT_C07_05_01
+JP: '貴様の実力はよくわ\nかった、ハンデを下げ\nてもいいぞ'
+EN: 'I understand your\nskill level now.\nYou can lower the\nhandicap.'
+### U00451  [-]  message/MES_CHAT:CHAT_C07_05_02
+JP: 'ハンデをつけろ。その\n方が貴様も楽しめるだ\nろう'
+EN: "Give me an\nadvantage. Better\nfor you that way,\nisn't it?"
+### U00452  [-]  message/MES_CHAT:CHAT_C07_05_03
+JP: 'ハンデを揃えろ。次は\n対等に戦ってやろう'
+EN: "Remove the handicap.\nLet's fight fair\nand square this\ntime."
+### U00453  [-]  message/MES_CHAT:CHAT_C07_05_04
+JP: 'ステージ変更を行え、\n舞台も衣替えとしよう'
+EN: 'Change the stage\nand start fresh.'
+### U00454  [-]  message/MES_CHAT:CHAT_C07_05_05
+JP: '少し時間が足りない\nな、試合時間を延ばし\nなさい'
+EN: "There's just not\nenough time.\nExtend the time\nlimit."
+### U00455  [-]  message/MES_CHAT:CHAT_C07_05_06
+JP: '試合時間を短くしてく\nれ、貴様相手にこれ以\n上時間は必要なかろう'
+EN: 'Shorten the time\nlimit. I can\ndispose of you\neasily.'
+### U00456  [-]  message/MES_CHAT:CHAT_C07_05_07
+JP: '支配者は常に大衆の注\n目を浴びねばならん、\nSHARE機能を変更しろ'
+EN: 'A ruler must be the\ncenter of attention.\nEnable the SHARE\nfunction!'
+### U00457  [-]  message/MES_CHAT:CHAT_C07_10_00
+JP: '大儀であった'
+EN: 'Good work.'
+### U00458  [-]  message/MES_CHAT:CHAT_C07_11_00
+JP: 'この借りはいずれ返そう'
+EN: "I'll repay you\none day."
+### U00459  [-]  message/MES_CHAT:CHAT_C07_11_02
+JP: 'いい勝負だった、\n貴様は中々腕が立つようだな'
+EN: 'Good game. I see you\nare quite skilled.'
+### U00460  [-]  message/MES_CHAT:CHAT_C07_11_03
+JP: '今回は貴様を讃えてや\nろう。感謝するといい'
+EN: 'You have my praise \njust this once.\nBe grateful.'
+### U00461  [-]  message/MES_CHAT:CHAT_C08_00_00
+JP: 'おっはー！今日も元気\nにいってみようか！'
+EN: "Heeey! Let's get\nthis thing started!"
+### U00462  [-]  message/MES_CHAT:CHAT_C08_00_01
+JP: 'ハーイ！元気してるー？'
+EN: "Hey guys! How're\nyou doing?"
+### U00463  [-]  message/MES_CHAT:CHAT_C08_00_02
+JP: '遅くにお邪魔しちゃっ\nてゴメンネ'
+EN: 'Sorry to intrude\nso late.'
+### U00464  [-]  message/MES_CHAT:CHAT_C08_00_03
+JP: 'よっろしくぅ！'
+EN: 'Nice to meet ya!'
+### U00465  [-]  message/MES_CHAT:CHAT_C08_00_04
+JP: 'おっまたせぇ！'
+EN: "Hey, I'm here!"
+### U00466  [-]  message/MES_CHAT:CHAT_C08_00_05
+JP: 'さんきゅー！\nありがとね！'
+EN: 'Thank you!'
+### U00467  [-]  message/MES_CHAT:CHAT_C08_00_06
+JP: 'あ、ごめーん'
+EN: 'Oops, sorry.'
+### U00468  [-]  message/MES_CHAT:CHAT_C08_00_07
+JP: 'おっつかれぇ！'
+EN: 'Good job!'
+### U00469  [-]  message/MES_CHAT:CHAT_C08_00_08
+JP: 'まったね～、\nバイバイ！'
+EN: 'See ya later, bye!'
+### U00470  [-]  message/MES_CHAT:CHAT_C08_00_09
+JP: 'おやすみ、いい夢を'
+EN: 'Good night, sweet\ndreams.'
+### U00471  [-]  message/MES_CHAT:CHAT_C08_00_10 (+1)
+JP: 'よかったね！\nおめでとう！'
+EN: 'Awesome! Congrats!'
+### U00472  [-]  message/MES_CHAT:CHAT_C08_01_00
+JP: 'わかったよー'
+EN: 'Fine.'
+### U00473  [-]  message/MES_CHAT:CHAT_C08_01_01
+JP: 'えー、やだなー'
+EN: 'Ew, no.'
+### U00474  [-]  message/MES_CHAT:CHAT_C08_01_02
+JP: 'オッケー！いいよ！'
+EN: 'Alrighty!'
+### U00475  [-]  message/MES_CHAT:CHAT_C08_02_00
+JP: '準備できたぁ？'
+EN: 'Are you ready?'
+### U00476  [-]  message/MES_CHAT:CHAT_C08_02_01
+JP: 'もっかい遊ぼうよー！'
+EN: "Let's play again!"
+### U00477  [-]  message/MES_CHAT:CHAT_C08_02_02
+JP: 'ボクが負けたたまなん\nて気に食わない、\nもう一度勝負しろ！'
+EN: "I'm not gonna\nleave defeated.\nFight me again!"
+### U00478  [-]  message/MES_CHAT:CHAT_C08_02_03
+JP: 'また遊びたいから\nフレンド登録しておい\nてね！'
+EN: 'Add me as a\nfriend so we can\nplay again!'
+### U00479  [-]  message/MES_CHAT:CHAT_C08_02_04
+JP: '次で最後の勝負に\nするよ！'
+EN: 'This is the\nlast battle!'
+### U00480  [-]  message/MES_CHAT:CHAT_C08_03_00
+JP: 'ちょっと席を外すね！'
+EN: "I'll be back."
+### U00481  [-]  message/MES_CHAT:CHAT_C08_03_01
+JP: 'もー、ちょっとくらい\n待ってよ！'
+EN: 'Just give me\na little more\ntime!'
+### U00482  [-]  message/MES_CHAT:CHAT_C08_03_02
+JP: 'ご飯の時間だ！丁度\nいいしキミもそうする\nといいよ'
+EN: 'Time for supper!\nYou should also\ngo eat.'
+### U00483  [-]  message/MES_CHAT:CHAT_C08_03_03
+JP: 'お風呂入りたいから\nもう帰るね！'
+EN: "I'm gonna go home\nand take a bath!"
+### U00484  [-]  message/MES_CHAT:CHAT_C08_03_04
+JP: '眠いからボクは寝るよ'
+EN: "I'm tired so\nI'm going to sleep."
+### U00485  [-]  message/MES_CHAT:CHAT_C08_03_05
+JP: 'これで解散、またね！'
+EN: "We're disbanding\nfor today. Until\nnext time!"
+### U00486  [-]  message/MES_CHAT:CHAT_C08_03_06
+JP: '退出しまーす！\nまた遊ぼうね！'
+EN: "I'm leaving!\nLet’s play again\nsoon!"
+### U00487  [-]  message/MES_CHAT:CHAT_C08_04_00
+JP: 'すごーい！\u3000'
+EN: 'Wooow!'
+### U00488  [-]  message/MES_CHAT:CHAT_C08_04_01
+JP: 'キミ、すごいね！'
+EN: "You're pretty good!"
+### U00489  [-]  message/MES_CHAT:CHAT_C08_04_02
+JP: 'すっごく楽しかった\nよ！'
+EN: 'That was lots\nof fun!'
+### U00490  [-]  message/MES_CHAT:CHAT_C08_04_03
+JP: 'そろそろ本気出しちゃ\nおっかなー'
+EN: 'Maybe I should\nstart getting\nserious.'
+### U00491  [-]  message/MES_CHAT:CHAT_C08_04_04
+JP: 'いい勝負だった！\nキミも中々イイ線\nいってたよ！'
+EN: 'Good game! You\nwere on the right\ntrack, too!'
+### U00492  [-]  message/MES_CHAT:CHAT_C08_04_05 (+1)
+JP: 'また遊ぼうね！'
+EN: "Let's play again!"
+### U00493  [-]  message/MES_CHAT:CHAT_C08_05_00
+JP: 'ちょっと退屈だし、\nハンデあげてもいい\nよ！'
+EN: 'It’s getting a\nlittle boring. You\ncan raise the\nhandicap!'
+### U00494  [-]  message/MES_CHAT:CHAT_C08_05_01
+JP: 'もうハンデ下げても\nいいんじゃないかな'
+EN: 'I think you can\nlower the\nhandicap now.'
+### U00495  [-]  message/MES_CHAT:CHAT_C08_05_02
+JP: 'ちょっとだけハンデ\nちょうだい、お願い！'
+EN: 'Gimme a little bit\nof a handicap,\nplease!'
+### U00496  [-]  message/MES_CHAT:CHAT_C08_05_03
+JP: 'ハンデを揃えて、\n今度は普通に戦って\nあげるね！'
+EN: "Let's remove\nhandicaps so we\ncan play normally\nnow!"
+### U00497  [-]  message/MES_CHAT:CHAT_C08_05_04
+JP: 'ステージ変更して、\n舞台も衣替えにしま\nしょう！'
+EN: "Let's change the\nstage and switch\nthings up a bit!"
+### U00498  [-]  message/MES_CHAT:CHAT_C08_05_05
+JP: 'ちょっと試合時間が\n短いかなー、延ばして\nくれる？'
+EN: 'I think the time\nlimit is a little\ntoo short. Can you\nextend it?'
+### U00499  [-]  message/MES_CHAT:CHAT_C08_05_06
+JP: '試合時間が長いなー、\n短くして！'
+EN: 'The time limit\nis too long.\nReduce it!'
+### U00500  [-]  message/MES_CHAT:CHAT_C08_05_07
+JP: 'SHARE機能を変更し\nて、お客は多いほうが\nいいでしょ？'
+EN: 'Enable the SHARE\nfunction. Fights are\nmore fun with a\ncrowd, right?'
+### U00501  [-]  message/MES_CHAT:CHAT_C08_10_00
+JP: 'ごくろうさま'
+EN: 'Great job.'
+### U00502  [-]  message/MES_CHAT:CHAT_C08_10_01
+JP: 'すっごーい！\nキミも中々やるね！'
+EN: "Wow, you're good!"
+### U00503  [-]  message/MES_CHAT:CHAT_C08_10_02
+JP: 'いい勝負だった！\nキミも中々イイ線いってたよ！'
+EN: 'Good game! You\nwere on the right \ntrack, too!'
+### U00504  [-]  message/MES_CHAT:CHAT_C08_11_00
+JP: '楽しかったよ、ありがとね！'
+EN: 'That was fun!\nThanks!'
+### U00505  [-]  message/MES_CHAT:CHAT_C08_11_01
+JP: 'ただの人間がこんな力を！？'
+EN: 'How can a mere human\nexert this\nmuch power?!'
+### U00506  [-]  message/MES_CHAT:CHAT_C08_11_02
+JP: 'うん！\nいい勝負だったよ'
+EN: 'Yeah! Good game.'
+### U00507  [-]  message/MES_CHAT:CHAT_C14_00_00
+JP: 'おはようございます！'
+EN: 'Good morning!'
+### U00508  [-]  message/MES_CHAT:CHAT_C14_00_01
+JP: 'こんちわー！\nお昼だね、ご飯だね、\n楽しみだね！'
+EN: "Hello! It's noon!\nLunch time!\nI can't wait!"
+### U00509  [-]  message/MES_CHAT:CHAT_C14_00_02
+JP: 'こんばんはー！\n晩ご飯の時間だよ！'
+EN: 'Good evening!\nTime for dinner!'
+### U00510  [-]  message/MES_CHAT:CHAT_C14_00_03
+JP: 'よっろしくー！'
+EN: 'Good meeting you!'
+### U00511  [-]  message/MES_CHAT:CHAT_C14_00_04
+JP: 'ごめん、待った！？'
+EN: 'Sorry,\ndid you wait long?!'
+### U00512  [-]  message/MES_CHAT:CHAT_C14_00_05
+JP: 'ありがとね！\nサンキュー！'
+EN: 'Thank you!'
+### U00513  [-]  message/MES_CHAT:CHAT_C14_00_06
+JP: 'ゴメン！\nこのとおりだから\n許して、おねがい！'
+EN: 'Sorry!\nPlease forgive me,\nplease!'
+### U00514  [-]  message/MES_CHAT:CHAT_C14_00_07
+JP: 'おつかれさまー！'
+EN: 'Good work!'
+### U00515  [-]  message/MES_CHAT:CHAT_C14_00_08
+JP: 'ばいばーい！'
+EN: 'Bye bye!'
+### U00516  [-]  message/MES_CHAT:CHAT_C14_00_09
+JP: 'おやすみー……zz\nはっ！？今私寝てた？'
+EN: 'Good night... \nZzz... Oh!\nWas I sleeping?'
+### U00517  [-]  message/MES_CHAT:CHAT_C14_00_10
+JP: 'おめでとう、\n私も嬉しいよ！'
+EN: "Congratulations,\nI'm happy for you!"
+### U00518  [-]  message/MES_CHAT:CHAT_C14_01_00
+JP: 'うん、\n全く全然問題ないよ！'
+EN: 'Sure,\nno problems at all!'
+### U00519  [-]  message/MES_CHAT:CHAT_C14_01_01
+JP: '答えはノーです、\nそれは断じて\n受け入れられません！'
+EN: 'The answer is no. \nI cannot accept \nthat!'
+### U00520  [-]  message/MES_CHAT:CHAT_C14_01_02
+JP: 'オッケー、\nそうしよっか！'
+EN: "Okay, I'm in!"
+### U00521  [-]  message/MES_CHAT:CHAT_C14_02_00
+JP: '用意できた？\nそれじゃいくよ、\nよーいドン！'
+EN: 'Are you ready?\nOkay, ready, \nset...Go!'
+### U00522  [-]  message/MES_CHAT:CHAT_C14_02_01
+JP: 'おねがいー！もっかい\nもう一回勝負して！'
+EN: 'Please!\nOne more match,\njust one more!'
+### U00523  [-]  message/MES_CHAT:CHAT_C14_02_02
+JP: 'よーし次は負けない！\n覚悟してよね！'
+EN: "Alright,\nI'm not gonna lose\nthis time!\nBetter be ready!"
+### U00524  [-]  message/MES_CHAT:CHAT_C14_02_03
+JP: 'フレンド登録して、\n私の頭の外の友達に\nなってよ！'
+EN: 'Add me as a friend,\nso you can be\nmy friend that lives\noutside my head!'
+### U00525  [-]  message/MES_CHAT:CHAT_C14_02_04
+JP: '次で最後にしようと\n思うんだけど、\nいいかな？'
+EN: 'I think this is\ngonna be my last \nmatch.\nIs that okay?'
+### U00526  [-]  message/MES_CHAT:CHAT_C14_03_00
+JP: 'すぐ戻るから\n待っててね！'
+EN: "I'll be right back!"
+### U00527  [-]  message/MES_CHAT:CHAT_C14_03_01
+JP: 'まって、\nちょっとまってー！'
+EN: 'Wait, waaaait!'
+### U00528  [-]  message/MES_CHAT:CHAT_C14_03_02
+JP: 'あ、ゴハンの時間だ！\nご飯食べなきゃ！'
+EN: "Oh, it's time \nfor supper!\nI gotta go eat!"
+### U00529  [-]  message/MES_CHAT:CHAT_C14_03_03
+JP: 'お風呂入ってくるー！\nうっちのお風呂は\n直火炊きぃ！'
+EN: "I'm gonna go take a\nbath! Our bathtub's\ngot direct heating!"
+### U00530  [-]  message/MES_CHAT:CHAT_C14_03_04
+JP: 'そろそろ寝るね！\nおっやすみー！'
+EN: "I'm going to bed!\nGood night!"
+### U00531  [-]  message/MES_CHAT:CHAT_C14_03_05
+JP: 'これでルームを\n解散にするね、\nまったねー！'
+EN: "I'm going to disband\nthe room now!\nSee you later!"
+### U00532  [-]  message/MES_CHAT:CHAT_C14_03_06
+JP: 'これで退出するよ、\nまた会おうね！'
+EN: "I'm leaving now.\nSee you later!"
+### U00533  [-]  message/MES_CHAT:CHAT_C14_04_00 (+1)
+JP: 'やるね！'
+EN: 'Nice one!'
+### U00534  [-]  message/MES_CHAT:CHAT_C14_04_01
+JP: 'すっごく強いね！\n私も負けてらんないね'
+EN: "You're super strong!\nI gotta catch up\nto you!"
+### U00535  [-]  message/MES_CHAT:CHAT_C14_04_02 (+1)
+JP: '楽しかったよ、\nありがとね！'
+EN: 'That was fun. \nThanks!'
+### U00536  [-]  message/MES_CHAT:CHAT_C14_04_03
+JP: 'そろそろ本気\n出しちゃうんだから、\n覚悟してよね！'
+EN: "I'm about to get\nserious. Get ready!"
+### U00537  [-]  message/MES_CHAT:CHAT_C14_04_04
+JP: 'いい勝負だったね、\n私も中々やるでしょ？'
+EN: "Good game!\nI'm not too bad \neither, am I?"
+### U00538  [-]  message/MES_CHAT:CHAT_C14_04_05
+JP: 'また会おうね、\nそれまで頑張って\n練習しておくよ！'
+EN: "Let's meet again!\nI'll work hard\nuntil then!"
+### U00539  [-]  message/MES_CHAT:CHAT_C14_05_00
+JP: 'だいぶ慣れてきたし、\nハンデあげてもいいよ！'
+EN: "I'm getting pretty\nused to this now,\nso you can raise\nthe handicap!"
+### U00540  [-]  message/MES_CHAT:CHAT_C14_05_01
+JP: 'つらいよー\nしんどいよー\nハンデ下げてー！'
+EN: "It's so hard!\nOh so very tough!\nLower the handicap!"
+### U00541  [-]  message/MES_CHAT:CHAT_C14_05_02
+JP: '私、\nあんまり強くないから\nハンデちょうだい！'
+EN: "I'm not that strong,\nso I need an \nadvantage!"
+### U00542  [-]  message/MES_CHAT:CHAT_C14_05_03
+JP: '普通に勝負したいから\nハンデそろえて！'
+EN: "Let's fight for\nreal now. \nNo more handicaps!"
+### U00543  [-]  message/MES_CHAT:CHAT_C14_05_04
+JP: 'もうここ飽きたから\n他の場所にしようよー！'
+EN: "Let's go somewhere\nelse! I'm tired of\nthis place!"
+### U00544  [-]  message/MES_CHAT:CHAT_C14_05_05
+JP: '時間が足りないよー、\n試合時間伸ばして！'
+EN: "That's not enough \ntime! Extend the \ntime limit!"
+### U00545  [-]  message/MES_CHAT:CHAT_C14_05_06
+JP: '時間が長いよー、\n試合時間短くして！'
+EN: "That's too much \ntime! Shorten the\ntime limit!"
+### U00546  [-]  message/MES_CHAT:CHAT_C14_05_07
+JP: 'SHARE機能を変更して！\n見てくれる人は\n多いほうがいいよ！'
+EN: "Enable the SHARE\nfunction!\nIt's better with\nan audience!"
+### U00547  [-]  message/MES_CHAT:CHAT_C14_10_00
+JP: 'おつかれさま、\n動いたらお腹空いたね！'
+EN: "Good job!\nI bet you're hungry!"
+### U00548  [-]  message/MES_CHAT:CHAT_C14_10_02
+JP: 'いい勝負だったよ、\nキミもなかなかやるね！'
+EN: "Good game!\nYou're pretty good!"
+### U00549  [-]  message/MES_CHAT:CHAT_C14_10_03
+JP: 'また勝負しようね、\nそれまでに私も\n練習しておくよ！'
+EN: "Let's fight again!\nI'll practice a\nwhole bunch!"
+### U00550  [-]  message/MES_CHAT:CHAT_C14_11_01
+JP: 'めっちゃ強いね！'
+EN: "You're uber strong!"
+### U00551  [-]  message/MES_CHAT:CHAT_C14_11_02
+JP: 'いい勝負だったね！'
+EN: 'That was a good\ngame!'
+### U00552  [-]  message/MES_CHAT:CHAT_C14_11_03
+JP: 'よくわかんないけど\nすごいね！'
+EN: "I don't know what's\ngoing on, but that\nwas impressive!"
+### U00553  [-]  message/MES_CHAT:CHAT_C15_00_00
+JP: 'やぁ、おはよう\n訓練するには\nいい朝だな'
+EN: 'Hey, good morning.\nThe perfectmorning\nfor training.'
+### U00554  [-]  message/MES_CHAT:CHAT_C15_00_01
+JP: 'よぅ\nこんにちは、\n脱ぐにはもってこいな\n時間だね'
+EN: 'Yo. \nHello. Seems like\nthe perfect time \nto strip!'
+### U00555  [-]  message/MES_CHAT:CHAT_C15_00_02
+JP: 'こんばんは\n夜間訓練とは特殊だな\n少し付き合ってやろう'
+EN: 'Good evening.\nTraining this late\nat night? I like it.\nLet me join in.'
+### U00556  [-]  message/MES_CHAT:CHAT_C15_00_03
+JP: '宜しく頼む\nヌーディストの力\n見せてあげよう！'
+EN: "A pleasure.\nI'll show you the \npower of us nudists!"
+### U00557  [-]  message/MES_CHAT:CHAT_C15_00_04
+JP: '待たせたな\nじゃあ、行こうか'
+EN: "Sorry for the wait.\nLet's go."
+### U00558  [-]  message/MES_CHAT:CHAT_C15_00_05
+JP: 'ありがとう\n恩に着る'
+EN: 'Thank you.\nI owe you one.'
+### U00559  [-]  message/MES_CHAT:CHAT_C15_00_06
+JP: '悪いな\nごめんね'
+EN: 'Forgive me.\nSorry about that.'
+### U00560  [-]  message/MES_CHAT:CHAT_C15_00_07
+JP: 'お疲れ\nいい汗かいたね'
+EN: "Nice work.\nWorked up quite a\nsweat, didn't we?"
+### U00561  [-]  message/MES_CHAT:CHAT_C15_00_08
+JP: 'これで失礼するよ\nあばよ'
+EN: "I'm leaving\nLater."
+### U00562  [-]  message/MES_CHAT:CHAT_C15_00_09
+JP: 'おやすみ、いい夜を\nじゃあな'
+EN: 'Have a good evening.\nBye.'
+### U00563  [-]  message/MES_CHAT:CHAT_C15_00_10
+JP: 'おめでとう、\n僕も嬉しいよ\nあぁ、そうだな'
+EN: "Congratulations.\nI'm happy for you.\nYeah, agreed."
+### U00564  [-]  message/MES_CHAT:CHAT_C15_01_00
+JP: '了解、\nそれで構わないよ\n俺も異論はない'
+EN: "Roger that. I don't \nmind. I've no \nobjections either."
+### U00565  [-]  message/MES_CHAT:CHAT_C15_01_01
+JP: '却下だな\nすまないね'
+EN: 'Absolutely not.\nSorry about that.'
+### U00566  [-]  message/MES_CHAT:CHAT_C15_01_02
+JP: '問題ない\nオーケー、そうしよう'
+EN: "No problem.\nOkay, let's do that."
+### U00567  [-]  message/MES_CHAT:CHAT_C15_02_00
+JP: '準備完了だ\n用意はいいかな？'
+EN: 'Preparations \ncomplete.\nAre you ready?'
+### U00568  [-]  message/MES_CHAT:CHAT_C15_02_01
+JP: 'もう一度手合せして\nくれないかな？\n訓練は場数を\nこなしてこそだ'
+EN: 'Can we have another\nmatch? Practice\nmakes perfect.'
+### U00569  [-]  message/MES_CHAT:CHAT_C15_02_02
+JP: 'もう一度勝負だ、\n僕もまだ全て\n脱ぎきってはいないよ\nいいな？'
+EN: "Let's do one more \nround. I've yet to \nlet it all hang out!\nCool with that?"
+### U00570  [-]  message/MES_CHAT:CHAT_C15_02_03
+JP: 'フレンド登録してくれ\nさぁ、君も\nヌーディストの\n一員になろう！'
+EN: 'Add me as a friend.\nYou should become\na nudist, too!'
+### U00571  [-]  message/MES_CHAT:CHAT_C15_02_04
+JP: '次で最後にしようか\n出し惜しみは無しだ'
+EN: "Shall we make this\nour last match?\nDon't hold your \npunches."
+### U00572  [-]  message/MES_CHAT:CHAT_C15_03_00
+JP: '少し席を外すよ\nすぐに戻る'
+EN: "We're leaving\nfor a bit.\nBe back soon."
+### U00573  [-]  message/MES_CHAT:CHAT_C15_03_01
+JP: '少し待て\n脱ぐ時間が\nほしいからね！'
+EN: 'Wait a minute.\nWe need time to \nstrip!'
+### U00574  [-]  message/MES_CHAT:CHAT_C15_03_02
+JP: 'メシの時間だ\nそうだね、今日は\nどこに飲みにいこうか'
+EN: 'Time to eat.\nYep. Where should\nwe go drinking \ntoday...'
+### U00575  [-]  message/MES_CHAT:CHAT_C15_03_03
+JP: '風呂に入ってくる\nしょうがない、\n一番風呂は紬に\nゆずるとしよう'
+EN: "I'm taking a bath.\nFine, you can take\na bath first, \nTsumugu."
+### U00576  [-]  message/MES_CHAT:CHAT_C15_03_04
+JP: 'もうこんな時間か\n俺は寝る。\nお前も休めるうちに\n休んでおけ'
+EN: "Look at the time.\nI'm going to bed.\nYou should get some\nrest while you can."
+### U00577  [-]  message/MES_CHAT:CHAT_C15_03_05
+JP: 'これにて解散とする\nそれじゃ、\nこれで失礼するよ'
+EN: "That's it for this \nroom. \nI'll be leaving now."
+### U00578  [-]  message/MES_CHAT:CHAT_C15_03_06
+JP: '退出させてもらう\nきっとまた\n巡り会えるさ'
+EN: "I'm leaving.\nI'm sure\nwe'll meet again."
+### U00579  [-]  message/MES_CHAT:CHAT_C15_04_00
+JP: '少しはやるようだな\nふふふ、いいね\n期待以上だ'
+EN: "You're not bad.\nHehehe, you exceeded\nmy expectations."
+### U00580  [-]  message/MES_CHAT:CHAT_C15_04_01
+JP: '君の力は僕の想像を\n上回っているようだ…\nあぁ、だがやりようは\n幾らでもある'
+EN: 'Your powers are far\nbeyond what I \nexpected. Yeah, \nmakes it all the \nmore worthwhile.'
+### U00581  [-]  message/MES_CHAT:CHAT_C15_04_02
+JP: 'ふぅ、君との勝負\n楽しかったよ\nまたやろう'
+EN: "Whew, I had fun\nfighting you.\nLet's fight again."
+### U00582  [-]  message/MES_CHAT:CHAT_C15_04_03
+JP: 'そろそろ本気で行こうか\nやれやれ、最後の一枚を\n脱ぐことになるとはね…'
+EN: "Time to get serious.\nWell, well. Never \nthought I'd end up\nletting it all\nhang out."
+### U00583  [-]  message/MES_CHAT:CHAT_C15_04_04
+JP: 'いい勝負だった\n腕が立つやつは\n嫌いじゃない'
+EN: "Good game.\nI don't dislike\nskilled people."
+### U00584  [-]  message/MES_CHAT:CHAT_C15_04_05
+JP: 'また勝負しろ\nこちらも、より一層\n体を磨いておくよ'
+EN: "Fight us again.\nWe'll be sure to\npolish our skills\nbefore then."
+### U00585  [-]  message/MES_CHAT:CHAT_C15_05_00
+JP: 'ハンデを上げてくれ\n少し刺激がほしい\nお前が言うと\nなんだかな……'
+EN: "Raise the handicap.\nI need more \nexcitement. It\ndoesn't sound right\nwhen you say it..."
+### U00586  [-]  message/MES_CHAT:CHAT_C15_05_01
+JP: 'ハンデを下げてくれ\n無い袖は\n振れないからね'
+EN: "Lower the handicap.\nYeah, we can't give\nwhat we don't have!"
+### U00587  [-]  message/MES_CHAT:CHAT_C15_05_02
+JP: 'そのー、少しハンデを\nくれないか？\n頼む'
+EN: 'Umm, could you give\nus a little \nadvantage? Please.'
+### U00588  [-]  message/MES_CHAT:CHAT_C15_05_03
+JP: 'ハンデを揃えてくれ\n今度はありのままの姿で\n相手をしよう'
+EN: "Level the handicap.\nI'll take you on \nfair and square this\ntime."
+### U00589  [-]  message/MES_CHAT:CHAT_C15_05_04
+JP: 'ステージを変えてくれ\nここで脱ぐのは\n気が乗らないね'
+EN: "Change the stage.\nI don't feel\nlike stripping here."
+### U00590  [-]  message/MES_CHAT:CHAT_C15_05_05
+JP: '試合時間を\n延ばしてほしい\nあぁ、脱がせる時間は\n長い方がいい'
+EN: 'Extend the time \nlimit. Yeah, better \nto take time\nstripping.'
+### U00591  [-]  message/MES_CHAT:CHAT_C15_05_06
+JP: '試合時間を\n短くしてくれ\n一瞬で終わらせてやろう'
+EN: "Shorten the time \nlimit. We'll end it\nin an instant."
+### U00592  [-]  message/MES_CHAT:CHAT_C15_05_07
+JP: 'SHARE機能を\n変更してくれ\n大勢に見られる方が\n気分がいいよね'
+EN: "Change the SHARE\nfunction settings.\nIt's better to be\nseen by lots of \npeople."
+### U00593  [-]  message/MES_CHAT:CHAT_C15_10_00
+JP: 'ご苦労だった\n気持ちのいい汗が\nでたよ、ありがとう'
+EN: 'Good work.\nThat felt really\ngood. Thanks.'
+### U00594  [-]  message/MES_CHAT:CHAT_C15_10_01
+JP: 'ふーん、なかなか\nやるもんだねぇ\nあぁ、お前のことは\n覚えておこう'
+EN: "Hmmm, you're pretty\ngood. Yeah, I'll be\nsure to remember\nyour name."
+### U00595  [-]  message/MES_CHAT:CHAT_C15_10_02
+JP: 'あぁ、\n勝負ってのはいいね\nあぁ、いいねぇ……\n実にいい'
+EN: "Isn't competition\na beautiful thing?\nYeah, good.\nReal good indeed..."
+### U00596  [-]  message/MES_CHAT:CHAT_C15_10_03
+JP: '達者でな\nまた会おう！'
+EN: 'Farewell.\nWe shall meet again!'
+### U00597  [-]  message/MES_CHAT:CHAT_C15_11_00
+JP: 'ありがとう\n楽しませてもらった'
+EN: 'Thank you.\nThat was quite \nentertaining.'
+### U00598  [-]  message/MES_CHAT:CHAT_C15_11_01
+JP: '強いな…\nこの借りは一肌脱いで\n返すとしよう'
+EN: "You're strong...\nDon't worry,\nI promise to pay you\nback for that."
+### U00599  [-]  message/MES_CHAT:CHAT_C15_11_02
+JP: 'なかなか\n腕が立つようだな\nふふふ、挑むべき壁が\nあるのはいいことだ'
+EN: "Looks like you're\nquite skilled.\nHehehe, I like \nhaving a challenge \nto overcome."
+### U00600  [-]  message/MES_CHAT:CHAT_C15_11_03
+JP: 'よくやった\nそうだね、おめでとう'
+EN: 'Good going.\nYeah, congrats.'

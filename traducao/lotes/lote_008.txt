@@ -1,0 +1,600 @@
+### U01601  [-]  message/MES_COMMON:CHALLENGE_MODE_00
+JP: '1分間繊滅'
+EN: '1 Minute Brawl'
+### U01602  [-]  message/MES_COMMON:CHALLENGE_MODE_01
+JP: '100体繊滅'
+EN: '100-Man Brawl'
+### U01603  [-]  message/MES_COMMON:CHALLENGE_MODE_02
+JP: 'エンドレス繊滅'
+EN: 'Endless Brawl'
+### U01604  [-]  message/MES_COMMON:CHALLENGE_RANK_TYPE_TOTAL
+JP: '総合'
+EN: 'Total'
+### U01605  [-]  message/MES_COMMON:CHALLENGE_RANK_TYPE_CHARACTER
+JP: '個別'
+EN: 'Character'
+### U01606  [-]  message/MES_COMMON:ONLINE_PUBLISHING
+JP: '公開範囲'
+EN: 'Privacy'
+### U01607  [-]  message/MES_COMMON:ONLINE_PASSWORD
+JP: 'パスワード'
+EN: 'Password'
+### U01608  [-]  message/MES_COMMON:ONLINE_BTL_DIRECTION
+JP: '方向性'
+EN: 'Type of Room'
+### U01609  [-]  message/MES_COMMON:ONLINE_NETWORK_LINE
+JP: '回線制限'
+EN: 'Connectivity Restrictions'
+### U01610  [-]  message/MES_COMMON:ONLINE_SHARE
+JP: 'SHARE機能'
+EN: 'SHARE Functions'
+### U01611  [-]  message/MES_COMMON:ONLINE_INITIALIZE
+JP: '設定初期化'
+EN: 'Initialize Settings'
+### U01612  [-]  message/MES_COMMON:ONLINE_CHARACTER_SELECT
+JP: 'キャラクターセレクト'
+EN: 'Character Select'
+### U01613  [-]  message/MES_COMMON:ONLINE_ROOM_ID
+JP: 'ルーム検索ID'
+EN: 'Room Search ID'
+### U01614  [-]  message/MES_COMMON:ONLINE_PUBLISHING_00
+JP: 'だれでも'
+EN: 'Public'
+### U01615  [-]  message/MES_COMMON:ONLINE_PUBLISHING_01
+JP: '特定のプレイヤー'
+EN: 'Private'
+### U01616  [-]  message/MES_COMMON:ONLINE_BTL_DIRECTION_00
+JP: '不問'
+EN: 'Up for Whatever'
+### U01617  [-]  message/MES_COMMON:ONLINE_BTL_DIRECTION_01
+JP: '真剣勝負'
+EN: 'Serious Matches'
+### U01618  [-]  message/MES_COMMON:ONLINE_BTL_DIRECTION_02
+JP: 'まったり対戦'
+EN: 'Casual Matches'
+### U01619  [-]  message/MES_COMMON:ONLINE_BTL_DIRECTION_03
+JP: '修行中'
+EN: 'Training'
+### U01620  [-]  message/MES_COMMON:ONLINE_BTL_DIRECTION_04
+JP: '連戦希望'
+EN: 'Rematch Me'
+### U01621  [-]  message/MES_COMMON:ONLINE_BTL_DIRECTION_05
+JP: '配信中'
+EN: 'Streaming'
+### U01622  [-]  message/MES_COMMON:ONLINE_BTL_DIRECTION_06
+JP: '初心者歓迎'
+EN: 'Newcomers Welcome'
+### U01623  [-]  message/MES_COMMON:ONLINE_PLAYER_SKILL_00
+JP: '腕前不問'
+EN: 'Any Skill Level'
+### U01624  [-]  message/MES_COMMON:ONLINE_PLAYER_SKILL_01
+JP: '互角相当'
+EN: 'About the Same'
+### U01625  [-]  message/MES_COMMON:ONLINE_PLAYER_SKILL_02
+JP: '格上上等'
+EN: 'Higher Ranked'
+### U01626  [-]  message/MES_COMMON:ONLINE_NETWORK_LINE_00
+JP: '不問'
+EN: 'None'
+### U01627  [-]  message/MES_COMMON:ONLINE_NETWORK_LINE_01
+JP: '1以上'
+EN: '1 or More'
+### U01628  [-]  message/MES_COMMON:ONLINE_NETWORK_LINE_02
+JP: '2以上'
+EN: '2 or More'
+### U01629  [-]  message/MES_COMMON:ONLINE_NETWORK_LINE_03
+JP: '3以上'
+EN: '3 or More'
+### U01630  [-]  message/MES_COMMON:ONLINE_NETWORK_LINE_04
+JP: '4のみ'
+EN: '4 Only'
+### U01631  [-]  message/MES_COMMON:ONLINE_SHARE_00 (+2)
+JP: '不問'
+EN: 'No Preference'
+### U01632  [-]  message/MES_COMMON:ONLINE_SHARE_01
+JP: '許可'
+EN: 'Allowed'
+### U01633  [-]  message/MES_COMMON:ONLINE_SHARE_02
+JP: '不許可'
+EN: 'Not Allowed'
+### U01634  [-]  message/MES_COMMON:INVALID_PASSWORD
+JP: '未設定'
+EN: 'No Password'
+### U01635  [-]  message/MES_COMMON:INVALID_ROOM_ID
+JP: '未設定'
+EN: 'No ID'
+### U01636  [-]  message/MES_COMMON:INVALID_CHARACTER
+JP: '未登録'
+EN: 'No bans'
+### U01637  [-]  message/MES_COMMON:INVALID_ROOM_NAME (+2)
+JP: '---'
+EN: '---'
+### U01638  [-]  message/MES_COMMON:NETWORK_INITIALIZE
+JP: 'ネットワーク接続中'
+EN: 'Connecting to the network.'
+### U01639  [-]  message/MES_COMMON:NETWORK_QA_CHECK
+JP: 'PlayStationⓇPlusの加入状況を確認中'
+EN: 'Confirming PlayStation®Plus membership.'
+### U01640  [-]  message/MES_COMMON:RANK_MATCH_RATEPOINT
+JP: '真剣点'
+EN: 'Thread Count'
+### U01641  [-]  message/MES_COMMON:RANK_MATCH_RANK_01
+JP: '一つ星\u3000三等兵'
+EN: 'One-Star Third Class Soldier'
+### U01642  [-]  message/MES_COMMON:RANK_MATCH_RANK_02
+JP: '一つ星\u3000二等兵'
+EN: 'One-Star Second Class Soldier'
+### U01643  [-]  message/MES_COMMON:RANK_MATCH_RANK_03
+JP: '一つ星\u3000一等兵'
+EN: 'One-Star First Class Soldier'
+### U01644  [-]  message/MES_COMMON:RANK_MATCH_RANK_04
+JP: '二つ星\u3000補欠'
+EN: 'Two-Star Bench'
+### U01645  [-]  message/MES_COMMON:RANK_MATCH_RANK_05
+JP: '二つ星\u3000レギュラー'
+EN: 'Two-Star Starter'
+### U01646  [-]  message/MES_COMMON:RANK_MATCH_RANK_06
+JP: '二つ星\u3000副部長'
+EN: 'Two-Star Vice Chair'
+### U01647  [-]  message/MES_COMMON:RANK_MATCH_RANK_07
+JP: '二つ星\u3000部長'
+EN: 'Two-Star Chair'
+### U01648  [-]  message/MES_COMMON:RANK_MATCH_RANK_08
+JP: '三つ星\u3000少佐'
+EN: 'Three-Star Major'
+### U01649  [-]  message/MES_COMMON:RANK_MATCH_RANK_09
+JP: '三つ星\u3000中佐'
+EN: 'Three-Star Lieutenant'
+### U01650  [-]  message/MES_COMMON:RANK_MATCH_RANK_10
+JP: '三つ星\u3000大佐'
+EN: 'Three-Star Colonel'
+### U01651  [-]  message/MES_COMMON:RANK_MATCH_RANK_11
+JP: '三つ星\u3000少将'
+EN: 'Three-Star Major General'
+### U01652  [-]  message/MES_COMMON:RANK_MATCH_RANK_12
+JP: '三つ星\u3000中将'
+EN: 'Three-Star Lieutenant General'
+### U01653  [-]  message/MES_COMMON:RANK_MATCH_RANK_13
+JP: '三つ星\u3000大将'
+EN: 'Three-Star Admiral'
+### U01654  [-]  message/MES_COMMON:RANK_MATCH_RANK_14
+JP: '三つ星\u3000四天王'
+EN: 'Three-Star Elite Four'
+### U01655  [-]  message/MES_COMMON:RANK_MATCH_RANK_15
+JP: '生徒会長'
+EN: 'Student Council President'
+### U01656  [-]  message/MES_COMMON:RANK_MATCH_RANK_16
+JP: '名誉生徒会長'
+EN: 'Honorary Student Council President'
+### U01657  [-]  message/MES_COMMON:RANK_MATCH_RANK_17
+JP: '永世生徒会長'
+EN: 'Eternal Student Council President'
+### U01658  [-]  message/MES_COMMON:REPLAY_MODE_FREE
+JP: 'フリー対戦'
+EN: 'Free Battle'
+### U01659  [-]  message/MES_COMMON:REPLAY_MODE_ONLINE
+JP: 'プレイヤーマッチ'
+EN: 'Player Match'
+### U01660  [-]  message/MES_COMMON:REPLAY_MODE_RANKING
+JP: 'ランクマッチ'
+EN: 'Ranked Match'
+### U01661  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_000
+JP: '伊織 糸郎'
+EN: 'Shiro Iori'
+### U01662  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_001
+JP: '犬牟田 宝火'
+EN: 'Houka Inumuta'
+### U01663  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_002
+JP: '蠎 草田男'
+EN: 'Kusatao Uwabami'
+### U01664  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_003
+JP: '大暮 麻衣子'
+EN: 'Maiko Ogure'
+### U01665  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_004
+JP: '大林 九二'
+EN: 'Kyuji Obayashi'
+### U01666  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_005
+JP: '御倉浜 舞夢'
+EN: 'Maimu Okurahama'
+### U01667  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_006
+JP: '追手 タタム'
+EN: 'Otte Tatamu'
+### U01668  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_007
+JP: '陽炎 陰三郎'
+EN: 'Kagezaburo Kagerou'
+### U01669  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_008
+JP: 'ガッツ'
+EN: 'Guts'
+### U01670  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_009
+JP: '蟇郡 苛'
+EN: 'Ira Gamagoori'
+### U01671  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_010
+JP: '黄長瀬 紬'
+EN: 'Tsumugu Kinagase'
+### U01672  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_011
+JP: '鬼龍院 皐月'
+EN: 'Satsuki Kiryuin'
+### U01673  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_012
+JP: '鬼龍院 装一郎'
+EN: 'Soichiro Kiryuin'
+### U01674  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_013
+JP: '鬼龍院 羅暁'
+EN: 'Ragyo Kiryuin'
+### U01675  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_014
+JP: '黒井戸 滝司'
+EN: 'Takiji Kuroido'
+### U01676  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_015
+JP: '玄武 太郎'
+EN: 'Taro Genbu'
+### U01677  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_016
+JP: '桜宮 健太'
+EN: 'Kenta Sakuramiya'
+### U01678  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_017
+JP: '猿投山 渦'
+EN: 'Uzu Sanageyama'
+### U01679  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_018
+JP: '蛇崩 乃音'
+EN: 'Nonon Jakuzure'
+### U01680  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_019
+JP: 'ジャック 内藤'
+EN: 'Naito Jack'
+### U01681  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_020
+JP: '朱雀 二郎'
+EN: 'Jiro Suzaku'
+### U01682  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_021
+JP: '青龍 三郎'
+EN: 'Saburo Seiryu'
+### U01683  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_022
+JP: '鮮血'
+EN: 'Senketsu'
+### U01684  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_023
+JP: '揃 三蔵'
+EN: 'Mitsuzo Soroi'
+### U01685  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_024
+JP: '宝多 金男'
+EN: 'Kaneo Takarada'
+### U01686  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_025
+JP: '轟 輌輔'
+EN: 'Ryusuke Todoroki'
+### U01687  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_026
+JP: '函館 臣子'
+EN: 'Omiko Hakodate'
+### U01688  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_027
+JP: '針目 縫'
+EN: 'Nui Harime'
+### U01689  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_028
+JP: '白虎 四郎'
+EN: 'Taro Byakko'
+### U01690  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_029
+JP: '袋田 隆治'
+EN: 'Takaharu Fukuroda'
+### U01691  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_030
+JP: '河豚原 愛膳坊'
+EN: 'Aisenbo Fuguhara'
+### U01692  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_031
+JP: '鳳凰丸 礼'
+EN: 'Rei Hououmaru'
+### U01693  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_032
+JP: '纏 一身'
+EN: 'Isshin Matoi'
+### U01694  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_033
+JP: '纏 流子'
+EN: 'Ryuko Matoi'
+### U01695  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_034
+JP: '満艦飾 好代'
+EN: 'Sukuyo Mankanshoku'
+### U01696  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_035
+JP: '満艦飾 薔薇蔵'
+EN: 'Barazo Mankanshoku'
+### U01697  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_036
+JP: '満艦飾 マコ'
+EN: 'Mako Mankanshoku'
+### U01698  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_037
+JP: '満艦飾 又郎'
+EN: 'Mataro Mankanshoku'
+### U01699  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_038
+JP: '美木杉 愛九郎'
+EN: 'Aikuro Mikisugi'
+### U01700  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_039
+JP: '矢車 草之助'
+EN: 'Kusanosuke Yaguruma'
+### U01701  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_040
+JP: '渡 益代'
+EN: 'Masuyo Watari'
+### U01702  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_00
+JP: 'いおり しろう'
+EN: ''
+### U01703  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_01
+JP: 'いぬむた ほうか'
+EN: ''
+### U01704  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_02
+JP: 'うわばみ くさたお'
+EN: ''
+### U01705  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_03
+JP: 'おおぐれ まいこ'
+EN: ''
+### U01706  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_04
+JP: 'おおばやし きゅうじ'
+EN: ''
+### U01707  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_05
+JP: 'おくらはま まいむ'
+EN: ''
+### U01708  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_06
+JP: 'おって たたむ'
+EN: ''
+### U01709  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_07
+JP: 'かげろう かげさぶろう'
+EN: ''
+### U01710  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_08
+JP: 'がっつ'
+EN: ''
+### U01711  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_09
+JP: 'がまごおり いら'
+EN: ''
+### U01712  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_10
+JP: 'きながせ つむぐ'
+EN: ''
+### U01713  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_11
+JP: 'きりゅういん さつき'
+EN: ''
+### U01714  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_12
+JP: 'きりゅういん そういちろう'
+EN: ''
+### U01715  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_13
+JP: 'きりゅういん らぎょう'
+EN: ''
+### U01716  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_14
+JP: 'くろいど たきじ'
+EN: ''
+### U01717  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_15
+JP: 'げんぶ たろう'
+EN: ''
+### U01718  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_16
+JP: 'さくらみや けんた'
+EN: ''
+### U01719  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_17
+JP: 'さなげやま うず'
+EN: ''
+### U01720  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_18
+JP: 'じゃくずれ ののん'
+EN: ''
+### U01721  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_19
+JP: 'じゃっく ないとう'
+EN: ''
+### U01722  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_20
+JP: 'すざく じろう'
+EN: ''
+### U01723  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_21
+JP: 'せいりゅう さぶろう'
+EN: ''
+### U01724  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_22
+JP: 'せんけつ'
+EN: ''
+### U01725  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_23
+JP: 'そろい みつぞう'
+EN: ''
+### U01726  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_24
+JP: 'たからだ かねお'
+EN: ''
+### U01727  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_25
+JP: 'とどろき りょうすけ'
+EN: ''
+### U01728  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_26
+JP: 'はこだて おみこ'
+EN: ''
+### U01729  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_27
+JP: 'はりめ ぬい'
+EN: ''
+### U01730  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_28
+JP: 'びゃっこ しろう'
+EN: ''
+### U01731  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_29
+JP: 'ふくろだ たかはる'
+EN: ''
+### U01732  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_30
+JP: 'ふぐはら あいせんぼう'
+EN: ''
+### U01733  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_31
+JP: 'ほうおうまる れい'
+EN: ''
+### U01734  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_32
+JP: 'まとい いっしん'
+EN: ''
+### U01735  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_33
+JP: 'まとい りゅうこ'
+EN: ''
+### U01736  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_34
+JP: 'まんかんしょく すくよ'
+EN: ''
+### U01737  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_35
+JP: 'まんかんしょく ばらぞう'
+EN: ''
+### U01738  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_36
+JP: 'まんかんしょく まこ'
+EN: ''
+### U01739  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_37
+JP: 'まんかんしょく またろう'
+EN: ''
+### U01740  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_38
+JP: 'みきすぎ あいくろう'
+EN: ''
+### U01741  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_39
+JP: 'やぐるま くさのすけ'
+EN: ''
+### U01742  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_READING_40
+JP: 'わたり ますよ'
+EN: ''
+### U01743  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_000
+JP: 'CV.うえだゆうじ'
+EN: 'VA: Yuji Ueda'
+### U01744  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_001
+JP: 'CV.吉野裕行'
+EN: 'VA: Hiroyuki Yoshino'
+### U01745  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_003
+JP: 'CV.井上麻里奈'
+EN: 'VA: Marina Inoue'
+### U01746  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_004
+JP: 'CV.竹内良太'
+EN: 'VA: Ryota Takeuchi'
+### U01747  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_007 (+1)
+JP: 'CV.三木眞一郎'
+EN: 'VA: Shinichiro Miki'
+### U01748  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_008
+JP: 'CV.????'
+EN: 'VA: ????'
+### U01749  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_009
+JP: 'CV.稲田徹'
+EN: 'VA: Tetsu Inada'
+### U01750  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_010
+JP: 'CV.小西克幸'
+EN: 'VA: Katsuyuki Konishi'
+### U01751  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_011
+JP: 'CV.柚木涼香'
+EN: 'VA: Ryōka Yuzuki'
+### U01752  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_013
+JP: 'CV.朴 璐美'
+EN: 'VA: Romi Park'
+### U01753  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_014
+JP: 'CV.廣田行生'
+EN: 'VA: Kōsei Hirota'
+### U01754  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_017
+JP: 'CV.檜山修之'
+EN: 'VA: Nobuyuki Hiyama'
+### U01755  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_018
+JP: 'CV.新谷真弓'
+EN: 'VA: Mayumi Shintani'
+### U01756  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_022
+JP: 'CV.関俊彦'
+EN: 'VA: Toshihiko Seki'
+### U01757  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_023
+JP: 'CV.野島昭生'
+EN: 'VA: Akio Nojima'
+### U01758  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_024
+JP: 'CV.粟根まこと'
+EN: 'VA: Makoto Awane'
+### U01759  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_025
+JP: 'CV.吉開清人'
+EN: 'VA: Kiyohito Yoshikai'
+### U01760  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_026
+JP: 'CV.たかはし智秋'
+EN: 'VA: Chiaki Takahashi'
+### U01761  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_027
+JP: 'CV.田村ゆかり'
+EN: 'VA: Yukari Tamura'
+### U01762  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_029
+JP: 'CV.岩田光央'
+EN: 'VA: Mitsuo Iwata'
+### U01763  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_031 (+1)
+JP: 'CV.藤村歩'
+EN: 'VA: Ayumi Fujimura'
+### U01764  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_032
+JP: 'CV.有本欽隆'
+EN: 'VA: Kinryu Arimoto'
+### U01765  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_033
+JP: 'CV.小清水亜美'
+EN: 'VA: Ami Koshimizu'
+### U01766  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_034
+JP: 'CV.福井裕佳梨'
+EN: 'VA: Yukari Fukui'
+### U01767  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_035
+JP: 'CV.堀内賢雄'
+EN: 'VA: Kenyu Horiuchi'
+### U01768  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_036
+JP: 'CV.洲崎綾'
+EN: 'VA: Aya Suzaki'
+### U01769  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_VOICE_039
+JP: 'CV.内藤玲'
+EN: 'VA: Ryō Naitō'
+### U01770  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_000
+JP: '本能字学園、裁縫部部長。皐月の執事である揃の甥。\n常に顔の半分を覆う樹脂製マスクと裾の長い白衣を着用している。\n生徒に支給される極制服の制作や改良をする傍ら、生命戦維の分析と\n能力を最大限に引き出す研究を積極的に行っている。\n生徒会四天王の犬牟田とは公務以外でも情報や意見の交換を行っている仲。'
+EN: "Honnouji Academy Sewing Club President. Satsuki's butler Soroi's nephew.\nHe always wears a plastic mask that covers half his face, and a white coat with a long hem.\nBesides producing and upgrading the Goku Uniforms,\u3000\nhe is also involved in the analysis of the Life Fibers,\nand conducts experiments to unlock their full potential.\nHe often exchanges information and ideas with Inumuta outside of official duties."
+### U01771  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_001
+JP: '本能字学園、生徒会四天王のひとり。本能字学園生徒会の会計及び情報戦略部の委員長を務める。\nデータの収集と解析が何よりの好物で、片時も携帯端末を手放さない。普段は冷静沈着で寡黙だが、\n他人に自分の情報端末を触れられると声を荒げて怒るなど神経質な面もある。中学生時にREVOCS社に\nハッキングした際に皐月に捕らえられる。その時皐月に誘われ、本能字学園に入学した。'
+EN: "A member of the Student Council Elite Four. He is Honnouji Academy Student \nCouncil's treasurer and chair of the Information and Strategy Committee.\nData collection and analysis is his favorite pastime. He is usually quiet and reserved,\nbut when others touch his devices he becomes extremely vocal.\nHe was caught bySatsuki Kiryuin while hacking into REVOCS Inc.\u3000\nduring junior high, leading her to recruit him."
+### U01772  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_002
+JP: '本能字学園、園芸部裏庭統括部長。5話に登場。\n園芸強化型二つ星極制服を使用し、蛇崩からの命令を受け黄長瀬に勝負を挑んだ。'
+EN: "Honnouji Academy Gardening Club Backyard Garden \nGeneral Manager. He appears in Episode 5.\nUsing his Gardening-spec Two-Star Goku Uniform,\nhe challenges Kinagase under Jakuzure's command."
+### U01773  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_003
+JP: '本能字学園2年甲組、トラップ開発部部長。4話に登場。\nノー遅刻デーに頼りない無星生徒を装って流子とマコの前に現れる。\n鮮血を奪い生徒会長の皐月を凌駕しようと、流子を油断させて鮮血を奪おうと画策した。'
+EN: 'Honnouji Academy Second Year Class K, \nHead of the Trap Department. She appears in episode 4.\nShe appears in front of Ryuko and Mako by dressing up as a useless No-Star students\non No-Late Day. In hopes of surpassing the Student Council President,\nSatsuki, she plotted to take Senketsu away from Ryuko by fooling her.'
+### U01774  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_004
+JP: '神神戸高校、武闘派連合総代。アニメ14話に登場。ハイカラーの長ランに下駄、\n武器に竹刀という昔ながらの番長スタイルと言う出で立ちをしている。\n本能字学園の三都制圧襲学旅行にて、蟇郡率いる神戸襲学旅行団の標的にされた神神戸高校を防衛すべく、\n生徒やアメリカンハイスクールの生徒と共に立ち向かった。'
+EN: 'Kami-Kobe High School, Martial Arts Federation Representative.\nHe appears in episode 14. His brightly colored Meiji period Imperial Navy uniform,\nwooden sandals and bamboo sword are part of his signature style.\nIn order to defend his school against Honnouji Academy during the Tri-City Schools Raid,\nhe faces off against Gamagoori by commanding his fellow classmates as well as the students\nfrom American High School.'
+### U01775  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_005
+JP: '本能字学園、フォークダンス部部長。アニメ7話に登場。\n流子が喧嘩部に所属していた際、極制服狩りの標的にされた。\n両側面から手が生え、頭部にミキサーを被っているようなデザインの二つ星極制服を使用し、\nマイムマイムを踊りながら敵に蹴りを入れる高速マイムマイムとオクラホマミキサーという技を使う。'
+EN: 'Honnouji Academy Folk Dance Club President. She appears in episode 7. \nWhen Ryuko was in the Fight Club, she was a target of the Goku Uniform hunt.\nArms grow from both sides of her body, and wearing a Two-star Goku Uniform that \nlooks like a mixer on her head, she kicks her opponents with lightning speed \nwhile dancing the mayim mayim. She also uses a move known as the Oklahoma Mixer.'
+### U01776  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_006
+JP: '本能字学園、折り紙部部長。7話に登場。\n流子が喧嘩部に所属していた際、極制服狩りの標的にされた。\n自分を折り紙のように変形させる事ができる二つ星極制服を使用する。'
+EN: 'Honnouji Academy Origami Club President.\nHe appears in episode 7. While Ryuko was in the Fight Club,\nhe was a target of the Goku Uniform hunt.\nHe uses a Two-star Goku Uniform that allows him to fold into various shapes.\nYou know, like origami.'
+### U01777  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_007
+JP: '本能字学園、南京玉すだれ部部長。7話に登場。\n禿頭に数珠の首飾りという出で立ちをしている。\n玉すだれを簀巻きにしたような見た目の二つ星極制服を使用する。'
+EN: 'Honnouji Academy Nanjing Lily Club President. He appears in episode 7. \nHe is bald and wears a Buddhist rosary around his neck. He uses a\nTwo-Star Goku Uniform that looks like a Tamasudare wrapped in a bundle.'
+### U01778  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_008
+JP: '満艦飾家で飼われている雄犬。\n「他人の食事にがっつく」という事からガッツと名付けられた。\n犬とは思えないバイタリティと知力を持ち、時に流子やマコを助ける事も。'
+EN: "The Mankanshoku family's pet dog. His name comes from the fact \nthat every food in sight makes its way into his guts.\nHis vitality and intelligence far exceed that of an ordinary dog.\nHe has been known to come to Ryuko and Mako's rescue at times."
+### U01779  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_009
+JP: '本能字学園、生徒会四天王のひとり。\n本能字学園の風紀を取り締まる風紀部の委員長でもある。\n皐月へ絶対的な忠誠を誓っており、彼女の中学卒業を2年待ってから本能字学園に入学したという\n過去がある。そのためマコから老け顔と呼ばれる事も。生真面目な性格でルールの遵守を重んじ、\n破るものには容赦なく制裁を下すが、マコの突拍子のない言動に理解を示す寛容さも持ち合わせる。'
+EN: "A member of the Honnouji Academy Student Council Elite Four.\nChairman of the Disciplinary Committee. Has absolute loyalty toward Satsuki, \nwaiting two years until her graduation from junior high in order to join the academy.\nMako sometimes calls him old face. He's overly earnest, sticks to the rules,\nand has no mercy against those who do not comply with the rules.\nStill, he's flexible enough to understand Mako."
+### U01780  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_010
+JP: '赤いモヒカン、筋骨隆々の体躯を持った反制服組織「ヌーディストビーチ」の構成員。\nアニメ5話から登場。ハードボイルドで好戦的な性格。高い戦闘能力を持ち、\n流子から鮮血を奪うために本能字学園に現れ、ミシンガンなどの裁縫道具を模した武器を用いて\n流子に戦いを挑み彼女を苦戦させた。生命戦維に強い憎しみを抱いており、生命戦維の撲滅を狙っている。\n「二つ、いいことを教えてやろう」から始まる格言めいた忠告をする口癖がある。'
+EN: 'Founding member of the anti-uniform faction, "Nudist Beach."\nSports a red mohawk and a built physique. He has an aggressive personality. \nHe\'s skilled in tactical warfare, using his sewing machine gun and other tools to \nchallenge Ryuko in hopes of taking Senketsu away from her.\nHas a strong resentment toward Life Fibers, and fights to eradicate them.\nHe has a tendency to warn others by saying, "I\'ll tell you two things."'
+### U01781  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_011
+JP: '本能字学園、生徒会長。母であり学園の理事長である鬼龍院羅暁から学園の管理を一任されており、\n学園を武力と恐怖で支配している。有用な生徒には極制服を支給し、配下に仕立て上げる。\n性格は苛烈の一言で、人類は服を着た豚だと豪語する。常に愛刀「縛斬」を帯刀し、\n他を寄せ付けない実力を持つ。流子が鮮血を手にした折に彼女も神衣「純潔」を手にし、\n配下の四天王と共に流子の前に立ちふさがる。'
+EN: 'Student Council President. Ragyo, her mother and chairwoman of the school,\ntasked her with managing Honnouji Academy.\nSupplies talented students with the Goku Uniforms, positioning them under her command.\nShe is relentless, calling humanity "pigs wearing human clothes."\nShe wields her blade, Bakuzan, with grace. Satsuki obtains her own Kamui, Junketsu, \nand stands against Ryuko alongside her Elite Four.'
+### U01782  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_012
+JP: '皐月の父親。鬼龍院羅暁の夫であり優秀な研究者。妻の羅暁と共に生命戦維の研究をしていたが、\n皐月が5歳の時、車で走行中に不慮の事故で亡くなっている。'
+EN: "Satsuki's father. A talented researcher who was also the husband of Ragyo Kiryuin.\nHe was researching the Life Fibers with his wife,\nbut tragically died in an accident when Satsuki was five."
+### U01783  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_013
+JP: '皐月の母親。鬼龍院財閥の総帥であり、世界のアパレル産業の70％を独占するREVOCS社のCEOを務める\n傍ら本能字学園の理事長でもある。皐月以上の超絶的なカリスマ性を持つ。\n20年前に原初生命戦維と接触し、彼らの大望である天種繭星を行うために生命戦維を含んだ衣類を\n世界中に売りさばいている。'
+EN: "Satsuki's mother.\xa0She is the head of the Kiryuin Conglomerate and \nthe CEO of REVOCS, Inc., which holds a 70% share of the global apparel industry,\nas well as serving as the chairwoman of Honnouji Academy.\nShe came in contact with the Life Fibers 20 years ago,\nand in order to see Cocoon Star Nativity realized,\nshe distributes clothing embedded with Life Fibers throughout the world."
+### U01784  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_014
+JP: '鬼龍院家の筆頭執事であり、羅暁に絶対的な忠誠を誓った人物。\n鬼龍院家の屋敷の留守を任されており、皐月が地下研究所から純潔を持ち出そうとしたときは\n彼女を制止しようとしたが聞き入れられなかった。'
+EN: 'He is the primary butler of the Kiryuin family,\nand a man who has pledged absolute loyalty to Ragyo.\nHe serves as a vanguard to the Kiryuin family.\nHe tried to stop Satsuki from stealing Junketsu\nfrom the underground research laboratory, but she did not listen.'
+### U01785  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_015
+JP: '安倍賀茂学園、陰陽部。アニメ14話に登場。\n着物に亀の甲羅を背負ったような出で立ちをしている。\n本能字学園の三都制圧襲学旅行にて、蛇崩の率いる京都襲学旅団から安倍賀茂学園を防衛すべく、\n北の守護生徒として京都襲学旅団に立ち向かった。'
+EN: "A member of the Abokabe Academy Onmyou Club. He appears in episode 14 of the anime.\nHe faces off against Jakuzure's Raid Trip Brigade during their Tri-City Schools Raid Trip."
+### U01786  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_016
+JP: '神神戸高校、武闘派連合副総代。アニメ14話に登場。\n長髪に白地の学ランという出で立ちをしている。\n本能字学園の三都制圧襲学旅行にて、蟇郡率いる神戸襲学旅行団から神神戸高校を防衛すべく、\n生徒やアメリカンハイスクールの生徒と共に立ち向かった。'
+EN: "A representative of the Martial Arts Federation at Kami-Kobe High School. \nHe appears in episode 14. He sports long hair and a white school uniform.\nWith the help of his fellow students, including those from the American High School,\nhe stood against Ira Gamagoori's Kobe Raid Army\nto defend his school during the Tri-City Schools Raid Trip. \n"
+### U01787  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_017
+JP: '本能字学園、生徒会四天王のひとり。\n本能字学園の運動部を統括する運動部統括委員長でもある。\n好戦的な性格で常に背中に竹刀を差している。\n自らの能力である「天眼通」を過信して流子に敗北した際は、\n自らの目を縫い合わせて慢心を捨てるなど、勝負事に関して人並み外れた覚悟を持つ。\n中学時代に皐月に勝負を挑み敗北して以来、いつか彼女と再戦することを望んで皐月の軍門に下った。'
+EN: "A member of the Honnouji Academy Student Council Elite Four. \nHe is the Athletic Committee Chair. He demonstrated his extreme resolve toward \ncompetition when he\xa0sewed his own eyes shut after being defeated by Ryuko as \na result of his overconfidence in his Tengantsu ability. His desire to fight Satsuki \nagain after his defeat during junior high motivated him to join Satsuki's brigade."
+### U01788  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_018
+JP: '本能字学園、生徒会四天王のひとり。\n本能字学園の文化部を統括する文化部統括委員長を務める。\n小柄な体型で言葉遣いやしぐさも子供っぽいが高飛車な性格で、仲間の四天王を小馬鹿にしたあだ名で\n呼ぶなど非常に毒舌。父親が鬼龍院グループの企業の社長であり、皐月とは幼稚園からの幼馴染。\n幼少期の頃より皐月の器の大きさを知り彼女に忠誠を誓っているが、個人的な場では皐月ちゃんと\n呼ぶなど皐月とは互いに気の許せる数少ない仲。'
+EN: "A member of the Student Council Elite Four,\nserves as the school's Non-Athletic Committee Chair.\nShe looks and sounds childish from her small physique and speech,\xa0\nbut she's quite snobby, often giving her Elite Four comrades nicknames.\nHer father is a CEO of a Kiryuin Group company. She has known Satsuki since childhood.\nShe is one of the few people that Satsuki feels comfortable around."
+### U01789  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_019
+JP: '本能字学園、投げナイフ部部長。アニメ7話に登場。\n流子が喧嘩部に所属していた際、極制服狩りの標的にされた。\n全身にナイフを装着した様な見た目の二つ星極制服を使用する。'
+EN: "He is Honnouji Academy's Knife Throwing Club President. He appears in episode 7. \nHe was a target of the Goku Uniform Hunt while Ryuko was in the Fight Club. \nHe uses a Two-Star Goku Uniform that covers his entire body in knives."
+### U01790  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_020
+JP: '安倍賀茂学園、陰陽部。アニメ14話に登場。羽飾りを付けた着物を着用している。\n本能字学園の三都制圧襲学旅行にて、蛇崩の率いる京都襲学旅団から安倍賀茂学園を防衛すべく、\n南の守護生徒として京都襲学旅団に立ち向かった。'
+EN: "Member of the Onmyou Club at Abokabe Academy. He appears in episode 14.\nHe wears a kimono decorated with\xa0feathers. \nHe defends Abokabe Academy against Jakuzure's Raid Trip Brigade."
+### U01791  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_021
+JP: '安倍賀茂学園、陰陽部。アニメ14話に登場。\n着物に龍の被り物をした様な出で立ちをしている。\n本能字学園の三都制圧襲学旅行にて、蛇崩の率いる京都襲学旅団から安倍賀茂学園を防衛すべく、\n東の守護生徒として京都襲学旅団に立ち向かった。'
+EN: "Member of the Onmyou Club at Abokabe Academy. He appears in episode 14 of the anime. \nHe wears a dragon-like costume. He fights to defend Abokabe Acade\nmy from the Jakuzure's Raid Trip Brigade during the Tri-City Schools Raid Trip."
+### U01792  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_022
+JP: '流子の父・纏一身が彼女のために遺した意思を持つしゃべるセーラー服。\n生命戦維100％で縫製された「神衣」の一着で流子のみ意思疎通できる。\n美木杉の導きにより一身の研究所の焼け跡で出会い、流子の血を吸うことで目覚めた。\n流子の血で目覚めたことから、彼女に鮮血と名付けられる。\n出会って以降、流子とは私生活においてもかけがえのないパートナーとなる。\n流子の体脂肪率を勝手に測り彼女に忠告するなど、体調管理に非常に厳しい。\nアイロンかけられが趣味。'
+EN: 'A talking school uniform made by Isshin Matoi. He is 100% composed of Life Fibers, \nand only Ryuko can hear him. With Mikisugi\'s help Ryuko meets Senketsu \nat her father\'s lab. He awakens after sucking her blood. His name is derived\nfrom the Japanese characters for "fresh blood."\nThe two quickly become close friends. Very strict about her health, measuring \nher body-fat % and reporting it to her. Likes being ironed. '
+### U01793  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_023
+JP: '皐月に仕える鬼龍院家の執事であり、裁縫部の伊織糸郎の叔父。\nいつもスリーピーススーツを着用している。幼少期の頃から皐月に仕え陰ながら力添えしている。\n皐月にお茶を淹れる事が最大の喜びであり、彼女が心を許している数少ない人物の1人。\n皐月の事をお嬢様と呼ぶ。'
+EN: 'Satsuki\'s butler serving the Kiryuin family, and Shiro Iori\'s uncle.\nHe\'s always wearing a three piece suit. He has been serving\nand supporting Satsuki since she was very little.\nHis greatest joy is serving her tea.  He is one of only a few \npeople that Satsuki opens her heart to.  He calls Satsuki "Milady."'
+### U01794  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_024
+JP: '難波金満高校、生徒会長。\n虎の刺繍が入ったコートを着込み、出っ歯にZENIと書かれた入れ歯を刺している。\n宝多財閥の御曹司で、三都制圧襲学旅行にて本能字学園の襲撃を受けた際は、\n財閥の文字通り金にモノをいわせた戦法や自らも「対本能字学園機動兵器道頓堀ロボ」に乗り込み、\n猿投山と戦いを繰り広げた。'
+EN: 'Student Council President of Naniwa Kinman High School. He wears a coat embroidered \nwith a tiger design. He has an overbite and inserts that say "ZENI." \nHe is the inheritor of the Takarada Conglomerate. Upon Honnouji\'s attack during \nthe Tri-City Schools Raid Trip, he fought against Sanageyama with his Conglomerate\'s\ninvestments while riding the Anti-Honnouji Academy mechanized weapon, Dotonbori Robo.'
+### U01795  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_025
+JP: '本能字学園、サバイバル自動車部部長。8話に登場。\n自身を自動車に変形させる二つ星極制服を使用する。\n彼の所属するサバイバル自動車部はサバイバルゲーム部と自動車部が合併した部活で、\n壊惨総戦挙の際に蟇郡の車に同乗していた流子たちを襲った。'
+EN: "President of Honnouji Academy's Automotive Airsoft Club. He appears in episode 8.\nHe uses a Two-star Goku Uniform that turns him into an automobile. \nThe Automotive Airsoft Club is a fusion of the Airsoft and the Automobile Clubs. \nHe led an assault against Ryuko and her allies while \nthey were riding in Gamagoori's car during the Naturals Election."
+### U01796  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_026
+JP: '本能字学園3年丁組、テニス部部長。アニメ2話に登場。\nサンバイザーをかぶり、右目には回転式スコープレンズを装着している。\nスカートの内にテニスボールを詰め込んだような見た目の庭球用運動特化型二つ星極制服を使用し、\n極制服とセットのテニスラケットには生命戦維が張り巡らされ、\n鉄板を貫く程のサーブを打つことができる。流子とは命がけの試合を繰り広げた。'
+EN: "President of Honnouji Academy's Tennis Club. She appears in episode 2.  \nShe wears a sun visor and a rotating scope lens on her right eye. \nHer Two-Star Goku Uniform comes with tennis balls\nloaded beneath her skirt. The tennis racquet is strung with Life Fibers,\nallowing her to make steel-penetrating serves.\nShe engages in a death match against Ryuko."
+### U01797  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_027
+JP: 'REVOCS社の高次縫製士（グランクチュリエ）。ツインテールに眼帯という出で立ち。\n無邪気な笑顔でいつも明るいが本性は残忍で狂気じみている。神出鬼没で縫の行動は羅暁に、\n芸術家の気まぐれと称される。圧倒的な力を持つ皐月も警戒しており、その評価に違わず生身で\n極制服を圧倒する人間離れした戦闘力を持つ。\n流子の父の形見であり彼女が探している「片太刀バサミ」の片方を武器に使用する他、\n分身を大量生産する「モンミニヨン・プレタポルテ」という技を使う。'
+EN: 'The Grand Couturier of REVOCS, Inc. \nShe wears her hair in pigtails and sports an eyepatch. \nHer innocent smile and energetic demeanor disguise\nher inner cruelty and insanity. She is very elusive, \nand Ragyo considers her actions to be the whim of an artist. \nEven Satsuki, with her overwhelming power, fears her, \nas Nui has the combat skill to stand against Goku Uniforms with her own body. '
+### U01798  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_028
+JP: '安倍賀茂学園、陰陽部。アニメ14話に登場。\n白虎をかたどった着物を着た出で立ちをしている。\n本能字学園の三都制圧襲学旅行にて、蛇崩の率いる京都襲学旅団から安倍賀茂学園を防衛すべく、\n西の守護生徒として京都襲学旅団に立ち向かった。'
+EN: "A member of the Onmyou Club at Abekamo Academy.\nHe appears in episode 14. He wears a kimono that looks like a white tiger. \nHe defends Abekamo Academy from Jakuzure's Raid Trip Brigade."
+### U01799  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_029
+JP: '本能字学園、ボクシング部部長。アニメ1話に登場。\nトランクス・グローブ・その他に生命戦維を織り込んだ運動強化型二つ星極制服を使用する。\n鋼鉄に匹敵する強度のグロープや分裂する左ジャブを駆使して流子を苦戦させた。'
+EN: 'President of the Honnouji Academy Boxing Club. He appears in episode 1. \nHe uses a Two-Star Goku Uniform that enhances his gloves and trunks with Life Fibers. \nHe threatened Ryuko with his iron-hard gloves and \nleft jabs so fast that they could shatter clothing into pieces.'
+### U01800  [-]  message/MES_COMMON:GLOSSARY_CHARACTER_INFO_030
+JP: '本能字学園、卓球部部長。7話に登場。\n流子が喧嘩部に所属していた際、極制服狩りの標的にされた。\n身体の各所に卓球用具をかたどった装飾が施された二つ星極制服を使用する。\n口からオイルを吹き出し、玉を燃やす炎のサーブを使う。'
+EN: 'President of the Ping Pong Club at Honnouji Academy. She appears in episode 7 of the anime.\nShe was a target of the Goku Uniform Hunt when Ryuko was in the Fight Club.\nShe uses a Two-Star Goku Uniform equipped with various ping pong tools.\nShe serves by spitting out oil from her mouth and burning the ball.'

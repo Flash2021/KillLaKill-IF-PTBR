@@ -1,0 +1,200 @@
+U01401	Tela inicial das batalhas online.
+U01402	Iniciar busca de sala
+U01403	Nível do oponente
+U01404	ID de busca
+U01405	Buscando salas...
+U01406	Configure a sala que quer buscar.
+U01407	Mudar as condições e buscar de novo
+U01408	Digite o ID da sala que procura (4 dígitos).
+U01409	Criar sala
+U01410	Nível procurado
+U01411	Criando a sala...
+U01412	Configure a sala que vai criar.
+U01413	Buscando salas de novo...
+U01414	A última busca não encontrou nenhuma sala.\nEspere um pouco ou mude as condições e busque de novo.
+U01415	Entrar na sala escolhida?
+U01416	Entrando na sala...
+U01417	Digite a senha.
+U01418	Escolha a sala em que quer entrar.
+U01419	Iniciar busca de partida
+U01420	Graduação
+U01421	Enviar replay automaticamente
+U01422	(※quando estiver no topo do ranking)
+U01423	Procurando partida...
+U01424	Mesma graduação
+U01425	Graduação maior
+U01426	Não
+U01427	Sim
+U01428	[%ls] entrou na sala.
+U01429	Sair da sala?
+U01430	O convidado saiu da sala.
+U01431	Saindo da sala...
+U01432	Encerrar a sala?
+U01433	Encerrando a sala...
+U01434	Expulsar o convidado da sala?
+U01435	Expulsando o convidado...
+U01436	O convidado foi expulso da sala.
+U01437	Mudar configurações e voltar à sala
+U01438	Mudando configurações...
+U01439	Voltando à sala...
+U01440	Trocando de personagem...
+U01441	Atualizando informações...
+U01442	Procurando oponentes
+U01443	Trocando de personagem
+U01444	Mudando configurações da batalha
+U01445	Mudando vantagem
+U01446	Pronto!
+U01447	Iniciando o jogo
+U01448	Em batalha
+U01449	Vendo o resultado
+U01450	Voltando à sala
+U01451	O ID de busca foi gerado.\nO ID desta sala é [%hs].\nPasse o ID para quem quiser chamar\ne peça para buscar a sala.
+U01452	Procurando um oponente
+U01453	Parar a busca de Partida Ranqueada?
+U01454	Parando a busca...
+U01455	Retomando a busca.
+U01456	Enviando o resultado da batalha...
+U01457	Voltando ao lobby.
+U01458	Não é possível mudar as opções durante a busca de partida.
+U01459	Oponente encontrado.\nComeçar a batalha?\nFaltam %d segundos
+U01460	Esperando a resposta do oponente.
+U01461	O oponente cancelou a batalha.
+U01462	Cancelando a busca...
+U01463	A busca foi cancelada.
+U01464	O oponente não respondeu.
+U01465	Sem ação por muito tempo: cancelando a busca...
+U01466	A busca foi cancelada por falta de ação.
+U01467	A batalha vai começar.
+U01468	Derrote o máximo de COVERS que puder em 1 minuto.
+U01469	Derrote 100 COVERS o mais rápido que puder.
+U01470	Derrote o máximo de COVERS que puder até a vida acabar.
+U01471	//
+U01472	○
+U01473	Confirmar
+U01474	Confira a animação na versão final do jogo
+U01475	Essa é a diferença de poder entre mim e você!
+U01476	Golpe final: Sen'i Soushitsu!
+U01477	Vou te enquadrar até o fim!
+U01478	Que final sem graça!
+U01479	Agora, o grand finale!
+U01480	Acabou para você!
+U01481	Com isso, vai ficar partido ao meiooo!
+U01482	Rasteje no chão, que é o seu lugar!
+U01483	As vozes ainda não foram gravadas,\npor isso não serão reproduzidas.\nNa versão final, as vozes estarão presentes.
+U01484	Modo História [Parte da Ryuko] desbloqueado.
+U01485	Modo de batalha [Batalha Livre] desbloqueado.
+U01486	Modo de batalha [Partida de Jogadores] desbloqueado.
+U01487	Modo de batalha [Partida Ranqueada] desbloqueado.
+U01488	Modo de prática [Tutorial] desbloqueado.
+U01489	Modo de prática [Treino] desbloqueado.
+U01490	Modo de prática [Desafio de Vitórias Seguidas] desbloqueado.
+U01491	Modo de prática [Desafio COVERS] desbloqueado.
+U01492	Modo Galeria desbloqueado.
+U01493	[Kiryuin Ragyo] agora pode ser usada na Batalha Livre.
+U01494	[Harime Nui] agora pode ser usada na Batalha Livre.
+U01495	[Kiryuin Satsuki (Duas Lâminas)] agora pode ser usada na Batalha Livre.
+U01496	[Matoi Ryuko (Duas Lâminas)] agora pode ser usada na Batalha Livre.
+U01497	Anime [Parte da Satsuki - Episódio 1] desbloqueado.
+U01498	Anime [Parte da Satsuki - Episódio 2] desbloqueado.
+U01499	Anime [Parte da Satsuki - Episódio 3] desbloqueado.
+U01500	Anime [Parte da Satsuki - Episódio 4] desbloqueado.
+U01501	Anime [Parte da Satsuki - Episódio 5] desbloqueado.
+U01502	Anime [Parte da Satsuki - Episódio 6] desbloqueado.
+U01503	Anime [Parte da Satsuki - Episódio 7] desbloqueado.
+U01504	Anime [Parte da Satsuki - Episódio 8] desbloqueado.
+U01505	Anime [Parte da Satsuki - Episódio 9] desbloqueado.
+U01506	Anime [Parte da Satsuki - Episódio 10] desbloqueado.
+U01507	Anime [Parte da Ryuko - Episódio 1] desbloqueado.
+U01508	Anime [Parte da Ryuko - Episódio 2] desbloqueado.
+U01509	Anime [Parte da Ryuko - Episódio 3] desbloqueado.
+U01510	Anime [Parte da Ryuko - Episódio 4] desbloqueado.
+U01511	Anime [Parte da Ryuko - Episódio 5] desbloqueado.
+U01512	Anime [Parte da Ryuko - Episódio 6] desbloqueado.
+U01513	Anime [Parte da Ryuko - Episódio 7] desbloqueado.
+U01514	Anime [Parte da Ryuko - Episódio 8] desbloqueado.
+U01515	Anime [Parte da Ryuko - Episódio 9] desbloqueado.
+U01516	Anime [Parte da Ryuko - Episódio 10] desbloqueado.
+U01517	Anime [Abertura] desbloqueado.
+U01518	Anime [Encerramento] desbloqueado.
+U01519	Anime [Prévia do Próximo Episódio - Satsuki] desbloqueado.
+U01520	Anime [Prévia do Próximo Episódio - Ryuko] desbloqueado.
+U01521	Anime [Trailer do Jogo] desbloqueado.
+U01522	Anime [Primeiro Comercial de TV] desbloqueado.
+U01523	Anime [Vídeo Promocional] desbloqueado.
+U01524	Biblioteca de Vozes [Kiryuin Satsuki] desbloqueada.
+U01525	Biblioteca de Vozes [Matoi Ryuko & Senketsu] desbloqueada.
+U01526	Biblioteca de Vozes [Gamagori Ira] desbloqueada.
+U01527	Biblioteca de Vozes [Sanageyama Uzu] desbloqueada.
+U01528	Biblioteca de Vozes [Jakuzure Nonon] desbloqueada.
+U01529	Biblioteca de Vozes [Inumuta Houka] desbloqueada.
+U01530	Biblioteca de Vozes [Harime Nui] desbloqueada.
+U01531	Biblioteca de Vozes [Kiryuin Ragyo] desbloqueada.
+U01532	Biblioteca de Vozes [Iori Shiro] desbloqueada.
+U01533	Biblioteca de Vozes [Mankanshoku Mako] desbloqueada.
+U01534	Biblioteca de Vozes [Nudist Beach] desbloqueada.
+U01535	Figura Digital [Satsuki (Jinni Attou)] desbloqueada.
+U01536	Figura Digital [Satsuki (Jinni Attou, Duas Lâminas)] desbloqueada.
+U01537	Figura Digital [Satsuki (Shinzui)] desbloqueada.
+U01538	Figura Digital [Ryuko (Jinni Ittai)] desbloqueada.
+U01539	Figura Digital [Ryuko (Jinni Ittai, Duas Lâminas)] desbloqueada.
+U01540	Figura Digital [Ryuko (Kisaragi)] desbloqueada.
+U01541	Figura Digital [Gamagori (Shibari no Sou & Shibaki no Sou)] desbloqueada.
+U01542	Figura Digital [Sanageyama (Tsurugi no Sou: Aratame)] desbloqueada.
+U01543	Figura Digital [Inumuta (Saguru no Sou)] desbloqueada.
+U01544	Figura Digital [Jakuzure (Kanade no Sou: Da Capo)] desbloqueada.
+U01545	Figura Digital [Nui (Lâmina-Tesoura)] desbloqueada.
+U01546	Figura Digital [Nui (Clones)] desbloqueada.
+U01547	Figura Digital [Nui (Braços de Fibra)] desbloqueada.
+U01548	Figura Digital [Ragyo (Vestido)] desbloqueada.
+U01549	Figura Digital [Ragyo (Shinra-Koketsu)] desbloqueada.
+U01550	Figura Digital [Aluno Uma Estrela] desbloqueada.
+U01551	Figura Digital [COVERS] desbloqueada.
+U01552	Figura Digital [COVERS Reforçado] desbloqueada.
+U01553	Figura Digital [Mako (Uniforme Goku do Clube da Briga)] desbloqueada.
+U01554	Figura Digital [Nudist Beach] desbloqueada.
+U01555	Fundo de Figura Digital [Academia Honnouji] desbloqueado.
+U01556	Fundo de Figura Digital [Arena Eleitoral] desbloqueado.
+U01557	Fundo de Figura Digital [Cidade Honnou – Terreno Baldio] desbloqueado.
+U01558	KILL la KILL -IF
+U01559	Nenhum
+U01560	Matoi Ryuko (Lâmina-Tesoura)
+U01561	Matoi Ryuko (Duas Lâminas)
+U01562	Kiryuin Satsuki (Bakuzan)
+U01563	Kiryuin Satsuki (Duas Lâminas)
+U01564	Gamagori Ira
+U01565	Sanageyama Uzu
+U01566	Jakuzure Nonon
+U01567	Inumuta Houka
+U01568	Kiryuin Ragyo
+U01569	Harime Nui
+U01570	Mankanshoku Mako
+U01571	Nudist Beach
+U01572	％
+U01573	s
+U01574	PLAYER1
+U01575	PLAYER2
+U01576	CPU
+U01577	%d / %d
+U01578	Sem Estrela
+U01579	Uma Estrela
+U01580	Duas Estrelas
+U01581	Três Estrelas
+U01582	Ganho de SP
+U01583	Dano causado
+U01584	Recuperação de vida
+U01585	CARREGANDO
+U01586	 .
+U01587	 . .
+U01588	 . . .
+U01589	Cor padrão
+U01590	Cor alternativa
+U01591	Cor colaboração ARC
+U01592	Cor bônus
+U01593	Estreito
+U01594	Quadrado
+U01595	Amplo
+U01596	Circular
+U01597	?
+U01598	Sem limite
+U01599	Desafio COVERS
+U01600	Desafio de Vitórias Seguidas

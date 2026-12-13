@@ -1,0 +1,600 @@
+### U06201  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_BREAK_06_KEYWORD
+JP: 'この服、すっごい力がでるんだよ！'
+EN: 'This outfit gives me lots of strength!'
+### U06202  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_BREAK_07_KEYWORD
+JP: '努力が報われるとは限らない！'
+EN: 'Hard work is rarely recognized!'
+### U06203  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_BREAK_08_KEYWORD
+JP: '満艦飾マコ、暴れます！'
+EN: 'Mako Mankanshoku, here to rampage!'
+### U06204  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_BREAK_09_KEYWORD
+JP: 'はい、注目！'
+EN: 'Attention!'
+### U06205  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_BREAK_10_KEYWORD
+JP: 'これで決めちゃいます！'
+EN: "I'll settle the score!"
+### U06206  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SSP_BREAK_01_KEYWORD
+JP: 'うおりゃぁぁああ！'
+EN: 'Heeeeeyyaaagh!'
+### U06207  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SSP_BREAK_02_KEYWORD
+JP: 'だりゃぁぁあああ！'
+EN: 'Daryaaaaagh!!'
+### U06208  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SSP_BREAK_03_KEYWORD
+JP: 'やるときゃやりますパーーンチ！'
+EN: 'Punch of all punches!!'
+### U06209  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SSP_BREAK_04_KEYWORD
+JP: 'おっきいパーーーンチ！'
+EN: 'Humongous punch!'
+### U06210  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION0_S_UPPER_KEYWORD (+13)
+JP: '無星とは仮の姿！'
+EN: 'My No-Star ranking is just a cover!'
+### U06211  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION0_S_MIDDLE_KEYWORD (+13)
+JP: '今の私は本能字学園喧嘩部部長、満艦飾マコなのです！'
+EN: "I am Honnouji Academy's Fight Club President, Mako Mankanshoku!"
+### U06212  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION0_S_LOWER_KEYWORD (+13)
+JP: 'さあ、いざ尋常に勝負勝負！'
+EN: "Now, let's fight fair and square!"
+### U06213  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION0_P_UPPER_KEYWORD (+13)
+JP: 'よーし、やっちゃうんだから！'
+EN: "Alright, I'm doing this!"
+### U06214  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION0_P_MIDDLE_KEYWORD (+13)
+JP: 'どうだ！これが私の一張羅の力パワーだ！'
+EN: "How's that?! That's the power of my best outfit!"
+### U06215  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION0_P_LOWER_KEYWORD (+13)
+JP: 'この勢い、誰にも止められない！'
+EN: 'No one can stop this momentum!'
+### U06216  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION0_G_UPPER_KEYWORD (+13)
+JP: '誰にも邪魔はさせないんだから！'
+EN: "I won't let anybody stand in my way!"
+### U06217  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION0_G_MIDDLE_KEYWORD (+13)
+JP: 'ついさっき、うちのコロッケ食べたから今の私は100万馬力！'
+EN: "I just ate my mom's croquettes, so now I'm at one million horsepower!"
+### U06218  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION0_G_LOWER_KEYWORD (+13)
+JP: '全然負ける気がしないよ！'
+EN: 'Losing is out of the question!'
+### U06219  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION1_S_UPPER_KEYWORD (+13)
+JP: 'この勝負、勝たせてもらいます！'
+EN: "I'm taking this match!"
+### U06220  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION1_S_MIDDLE_KEYWORD (+13)
+JP: '今の満艦飾マコはひと味もふた味も違うのです！'
+EN: 'The Mako Mankanshoku you see before you is not the same as usual!'
+### U06221  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION1_S_LOWER_KEYWORD (+13)
+JP: 'どっからでもかかってこーい！'
+EN: 'Give me all you got!'
+### U06222  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION1_P_UPPER_KEYWORD (+13)
+JP: 'すごくいい気分、今の私は絶好調！'
+EN: "I feel really good. I'm doing great!"
+### U06223  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION1_P_MIDDLE_KEYWORD (+13)
+JP: '今の調子とか勢いに乗りに乗りっまくった満艦飾マコは\n誰にも止められない、止められやしない！'
+EN: "No one can stop the unstoppable Mako Mankanshoku\nwhile she's riding this unstoppable momentum!"
+### U06224  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION1_P_LOWER_KEYWORD (+13)
+JP: 'この勢いにライドオンなのです！'
+EN: 'Ride the wave!'
+### U06225  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION1_G_UPPER_KEYWORD (+13)
+JP: 'あなたに私は止められない！'
+EN: "First rule about Fight Club: you can't stop me!"
+### U06226  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION1_G_MIDDLE_KEYWORD (+13)
+JP: '邪魔をするなら殴って通る！それが喧嘩部、今の私！'
+EN: "Stand in my way and I'll punch through you! That's the Fight Club way!"
+### U06227  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION1_G_LOWER_KEYWORD (+13)
+JP: '人生はハイリスクノーリターン！常に命がけの青春です！'
+EN: 'Life is all about high risk, no return!\nA constant adolescence of life and death!'
+### U06228  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION2_S_UPPER_KEYWORD (+13)
+JP: '満艦飾マコをなめてもらっちゃ困ります！'
+EN: "I won't have you mock Mako Mankanshoku!"
+### U06229  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION2_S_MIDDLE_KEYWORD (+13)
+JP: '私は劣等生だけど、劣等生なりに劣等生としての意地がある！'
+EN: 'I might be a failure in school, but I still have my pride!'
+### U06230  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION2_S_LOWER_KEYWORD (+13)
+JP: '最底辺の力と書いて底力。思い知らせてあげましょう！'
+EN: "I'll show you the power of my rock bottom strength!"
+### U06231  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION2_P_UPPER_KEYWORD (+13)
+JP: '私は絶対、負けるわけにはいかない！'
+EN: "I can't lose this battle!"
+### U06232  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION2_P_MIDDLE_KEYWORD (+13)
+JP: '勝って勝って、流子ちゃんに追いつかなきゃいけないんだから！'
+EN: 'I gotta win, win again, and catch up to Ryuko!'
+### U06233  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION2_P_LOWER_KEYWORD (+13)
+JP: '目先の欲に目が眩んだ時の満艦飾マコをなめるな！'
+EN: "Don't underestimate Mako Mankanshoku when she's got her eyes on her prey."
+### U06234  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION2_G_UPPER_KEYWORD (+13)
+JP: '今の私は誰にも止められない！'
+EN: 'Nobody can stop me now!'
+### U06235  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION2_G_MIDDLE_KEYWORD (+13)
+JP: '私の頭の中の流子ちゃんも頑張れ頑張れってマコを応援してくれてる！'
+EN: 'The Ryuko in my head is cheering me on, too!'
+### U06236  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_DECISION2_G_LOWER_KEYWORD (+1)
+JP: 'そうだよね、流子ちゃん！'
+EN: 'Right, Ryuko!'
+### U06237  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C021_DECISION2_G_LOWER_KEYWORD (+11)
+JP: '負けるわけにいかないんだから！'
+EN: "I can't lose this for anything!"
+### U06238  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_ARREST_S_KEYWORD (+3)
+JP: 'もう怒った！簡単には許さないからね！'
+EN: "I'm mad now. I won't forgive you that easily!"
+### U06239  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_ARREST_P_KEYWORD (+3)
+JP: 'なめないでよね。私だってやる時はやるんだから！'
+EN: "Don't underestimate me.\nI can do it if I try!"
+### U06240  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_ARREST_G_KEYWORD (+3)
+JP: 'どうだ！私の力を思い知ったか！'
+EN: 'Look at that! Now you see my true power!'
+### U06241  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C021_ARREST_S_KEYWORD (+7)
+JP: 'もー、私だって怒りますよ！'
+EN: "Uuugh, I'm mad now!"
+### U06242  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C021_ARREST_P_KEYWORD (+7)
+JP: '劣等生だからって、なめてもらっちゃ困ります！'
+EN: "Just because I'm a failure doesn't mean you get to underestimate me!"
+### U06243  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C021_ARREST_G_KEYWORD (+7)
+JP: '酷いです！そこまで言わなくていいじゃないですか！'
+EN: "You're so mean! You didn't have to go that far!"
+### U06244  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_FINISHARTS_01_KEYWORD
+JP: 'これで最後だよ！'
+EN: 'This is the final blow!'
+### U06245  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_FINISHARTS_02_KEYWORD
+JP: 'やああああ！'
+EN: 'Yaaaah!'
+### U06246  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_FINISHARTS_03_KEYWORD
+JP: 'いっくよーー！'
+EN: 'Here I cooooome!'
+### U06247  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_FINISHARTS_04_KEYWORD
+JP: 'おんな17けんか道！植えて、水やって、大きくなった！ここで一花さかせます！'
+EN: "Female, 17, Fight Club member! I was sowed, watered, and now it's time to bloom!"
+### U06248  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_FINISHARTS_05_KEYWORD
+JP: '闇医者満艦飾！本能町にて絶賛営業中！父ちゃん、ちゃんと宣伝しといたよ！'
+EN: 'Mankanshoku Hospital is open for business in Honnou City! I advertised for you, Dad!'
+### U06249  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_FINISHARTS_06_KEYWORD
+JP: '喧嘩は魂と魂のぶつかりあい！この勝負、私がもらったー！'
+EN: 'Spirits clash in an epic fight! This battle is mine!'
+### U06250  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_FINISHARTS_07_KEYWORD
+JP: '喧嘩部部長、満艦飾マコ。ここにあり！'
+EN: 'Fight Club President, Mako Mankanshoku, at your service!'
+### U06251  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_FINISHARTS_08_KEYWORD
+JP: 'なんでこんなに強いかって？だって私の体は、お母さんが作ったコロッケでできている！'
+EN: "Why am I so strong? Because my body is made of my mom's croquettes!"
+### U06252  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_FINISHARTS_09_KEYWORD
+JP: 'そろそろ本気出しちゃうんだから！'
+EN: 'Time for me to get my serious face on!'
+### U06253  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_FINISHARTS_10_KEYWORD
+JP: '闇医者満艦飾！本能町にて絶賛営業中！'
+EN: 'Mankanshoku Hospital is open for business in Honnou City!'
+### U06254  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_DEFEAT_01_KEYWORD
+JP: '今日はコロッケ力が足りなかったかも、満艦飾マコ一生の不覚'
+EN: ''
+### U06255  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_DEFEAT_02_KEYWORD
+JP: 'うぅ、やっぱり流子ちゃんくらい露出してなきゃだめかな'
+EN: ''
+### U06256  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_DEFEAT_03_KEYWORD
+JP: '悔しいなんてもんじゃないよ、次は絶対勝つもんね'
+EN: ''
+### U06257  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_DEFEAT_04_KEYWORD
+JP: 'タイムイズマネー！でもお金は時間じゃ買えません！'
+EN: ''
+### U06258  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_DEFEAT_05_KEYWORD
+JP: 'うちでこんなにぼやぼやしてたら、コロッケなくなっちゃうよ！'
+EN: ''
+### U06259  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_DEFEAT_06_KEYWORD
+JP: 'もうトイレ掃除はやだよー'
+EN: ''
+### U06260  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_VICTORY_01_KEYWORD (+1)
+JP: '殴ったり殴られたりしながら一緒に過ごす、これこそ友情って感じだね！'
+EN: "Punching... Getting punched... Hanging out...\nThat's what friendship is all about!"
+### U06261  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_VICTORY_02_KEYWORD (+6)
+JP: 'ふふん！満艦飾マコはやればできる子なのです！'
+EN: 'Hahaha! Mako Mankanshoku gets things done when she tries!'
+### U06262  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_VICTORY_03_KEYWORD (+1)
+JP: 'やりすぎちゃった！？早くお医者さんに診せないと……\nって、うちが闇医者だった！なら安心だね！'
+EN: "Did I go too far?! I gotta take you to a hospit...\nOh, my house is an unlicensed clinic! You're in luck!"
+### U06263  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C012_VICTORY_02_KEYWORD (+3)
+JP: 'あれ？勝った？勝った、勝ったよー！'
+EN: 'Huh? I won? I won! I wooon!!!'
+### U06264  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C021_VICTORY_01_KEYWORD (+1)
+JP: 'おお！ラッキー！私ってば皐月様に勝っちゃった！'
+EN: 'I must be super lucky! I just won against Lady Satsuki!'
+### U06265  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C021_VICTORY_03_KEYWORD (+1)
+JP: '劣等生の意地、見てくれましたか皐月様！'
+EN: 'Now you know what a failure is capable of, Lady Satsuki!'
+### U06266  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C031_VICTORY_01_KEYWORD
+JP: 'さあ先輩、お医者さんに行きましょう！\n心配しないでください、うちは三回に一回はちゃんと治せますから！'
+EN: "Come on senpai, let's go see a doctor!\nDon't worry, our clinic gets it right one out of every three times!"
+### U06267  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C031_VICTORY_03_KEYWORD
+JP: 'まずはその格好を正すところからです！\n私もついて行きますから服を買いに行きましょう！お金は先輩持ちで！'
+EN: "First let's do something about your appearance!\nI'll go shopping with you, so let's buy some clothes! You pay, of course!"
+### U06268  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C041_VICTORY_01_KEYWORD
+JP: 'ああ！大丈夫ですか猿投山先輩！今すぐ父ちゃん呼びますから！'
+EN: "Ah! Are you alright Sanageyama-senpai! I'll call my dad right now!"
+### U06269  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C041_VICTORY_03_KEYWORD
+JP: 'どうですか猿投山先輩、これが劣等生の底力ってやつですよ！'
+EN: "How was that Sanageyama-senpai? That's the power of a failure!"
+### U06270  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C051_VICTORY_01_KEYWORD
+JP: '蛇崩先輩！劣等生でもやる時はやるってとこ、見てくれましたか！'
+EN: 'Jakuzure-senpai! Now do you see what a failure is capable of?!'
+### U06271  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C051_VICTORY_03_KEYWORD
+JP: '私の名前、覚えてくれましたか！？あ、伸びてる……\n蛇崩先輩は後が怖そうだから、ここは逃げるが勝ち！'
+EN: "She remembered my name...? Oh, it's stretched.\nI should run before Jakuzure-senpai gets mad at me again!"
+### U06272  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C061_VICTORY_01_KEYWORD
+JP: '犬牟田先輩大丈夫ですか……\nあ、先輩のパソコンが砕いた煎餅みたいになってるよ！どーしよー！'
+EN: "Are you okay Inumuta-senpai...?\nOh no, senpai's computer looks like a pile of broken crackers! What do I do?!"
+### U06273  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C061_VICTORY_03_KEYWORD
+JP: '女の子の秘密は好きな人にしか教えちゃダメなんです！\nですので、このパソコンは私が預かります！'
+EN: "A girl's secrets belong to her and her beloved only!\nI'm confiscating this computer!"
+### U06274  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C071_VICTORY_02_KEYWORD
+JP: '皐月様のお母様に勝ったー！……って\nうちの学校の理事長をやっちゃったって事！？もしかして私ピンチ！？'
+EN: "I defeated Lady Satsuki's mom...\nWait, does that mean I beat up my school's chairwoman?! Am I doomed?!"
+### U06275  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C071_VICTORY_03_KEYWORD
+JP: 'これが劣等生の底力だ！'
+EN: 'Behold the power of a failure!'
+### U06276  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C081_VICTORY_02_KEYWORD
+JP: 'ごめんね、大丈夫！？でも一回喧嘩したからもう友達だよね！'
+EN: "Sorry, are you okay?!\nBut now that we've fought once, we're friends now, right?"
+### U06277  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C081_VICTORY_03_KEYWORD
+JP: '私も一緒に謝るから、流子ちゃんに謝ろう？そうしたらみんな仲良く出来るよ！'
+EN: "Let's go apologize to Ryuko. I'll apologize with you, okay?\nThen we can all be friends!"
+### U06278  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C141_VICTORY_01_KEYWORD
+JP: 'やったー私の勝ちー！これでもうひとりの私も戻ったはず……ってまだいる！\nもしかして頭の中の私じゃなかったの！？'
+EN: "Yaaay, I won! My other self should be back inside of me...\nWait, she's still here! Weren't you the person in my head?!"
+### U06279  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C141_VICTORY_02_KEYWORD
+JP: '結局なんだかわかんないけど、喧嘩するほど仲がいいって言うし、おあいこだね！'
+EN: "I don't really get the deets,\nbut I heard that the closer you are, the more you fight! So I guess we're even!"
+### U06280  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C141_VICTORY_03_KEYWORD
+JP: 'そうだ！2人いるんだから、交代で学校に行けばいいんだよ！\nというわけで明日は学校当番よろしく！'
+EN: "I know! Since there's two of us, we can take turns going to school!\nAnyway, you're on school duty tomorrow!"
+### U06281  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C151_VICTORY_02_KEYWORD
+JP: '心配しないでください！先生達の怪我も露出癖もこの注射をすればイッパツです！'
+EN: "Don't worry! I'll cure your wounds and your exhibitionist tendencies with just a single shot!"
+### U06282  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C151_VICTORY_03_KEYWORD
+JP: '鬼！悪魔！羅生門！女の子の身ぐるみを剥ごうだなんて許せない！'
+EN: "Evil! Cruel! Savagery! I won't let you strip away my womanhood!"
+### U06283  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_KACHINUKI_START_01_KEYWORD
+JP: 'よーし、準備オッケー！どっからでもかかってこーい！'
+EN: "Alright, I'm ready! Come at me from anywhere!"
+### U06284  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_KACHINUKI_START_02_KEYWORD
+JP: 'さあ、私の相手は誰かなー！知ってる人もいるかな！？'
+EN: 'So, who wants to face me?! Anybody I know?!'
+### U06285  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_KACHINUKI_START_03_KEYWORD
+JP: '誰が相手でも負けないよ、いざ尋常に勝負だ！'
+EN: "I won't lose to anyone! On your mark, fight!"
+### U06286  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_KACHINUKI_FINISH_EXCELLENT_01_KEYWORD
+JP: 'うっしゃあ、100点満点！私もやるときはやるでしょ！'
+EN: 'Okay, 10 outta 10! I can do it if I try!'
+### U06287  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_KACHINUKI_FINISH_EXCELLENT_02_KEYWORD
+JP: 'どうどう？私ってば凄いでしょ！'
+EN: 'Well, how was I?! Amazing, right?!'
+### U06288  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_KACHINUKI_FINISH_GREAT_01_KEYWORD
+JP: 'ヤッター！私も中々やるぅ！'
+EN: 'Yaaay! I did it!'
+### U06289  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_KACHINUKI_FINISH_GREAT_02_KEYWORD
+JP: 'ふふん、今の私は一味違うのです！'
+EN: "Haha, I'm not the usual me right now!"
+### U06290  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_KACHINUKI_FINISH_GOOD_01_KEYWORD
+JP: 'んー、まぁまぁかなー。次はもっとがんばる！'
+EN: "Mmm, I guess it's alright. Next time I'll try harder!"
+### U06291  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_KACHINUKI_FINISH_GOOD_02_KEYWORD
+JP: 'よし、どんどんいってみよー！'
+EN: "Okay, let's do this thing!"
+### U06292  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_KACHINUKI_FINISH_PASS_01_KEYWORD
+JP: 'ほっ、ギリギリ赤点回避かな！'
+EN: 'Whoa, I barely passed!'
+### U06293  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_KACHINUKI_FINISH_PASS_02_KEYWORD
+JP: 'ふー、危ない危ない。首が飛んじゃうかと思ったよ！'
+EN: 'Whew, that was close. I thought my head was going to fly off!'
+### U06294  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_KACHINUKI_FINISH_BAD_01_KEYWORD
+JP: 'きょ、今日のところはもうお終いね！'
+EN: 'Th-This is good for the day!'
+### U06295  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_KACHINUKI_FINISH_BAD_02_KEYWORD
+JP: 'うー、もうだめー……明日からがんばる'
+EN: "Uugh I can't anymore... I'll come back tomorrow."
+### U06296  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_START_01_KEYWORD
+JP: 'うひゃあ、服のオバケでいっぱいだ！在庫一掃セールって感じだね！'
+EN: "Yeow, so many clothing ghosts! It's like a clearance sale!"
+### U06297  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_START_02_KEYWORD
+JP: 'どれだけ敵が多くても、引かない・逃げない・諦めない！負けられない戦いが、ここにある！'
+EN: "No matter how many enemies show up, I won't back down, run away, or give up!\nThis is a fight I can't lose!"
+### U06298  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_START_03_KEYWORD
+JP: '１・２・３・４・５……うん、とりあえず端からぶっ飛ばせば解決だね！'
+EN: "One, two, three, four, five... \nYeah, well, I'll just have to lay the smackdown on them!"
+### U06299  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_EXCELLENT_01_KEYWORD
+JP: '本気になった満艦飾マコにかかれば、この程度わけないのです！'
+EN: 'Now that Mako Mankanshoku is serious, this is a piece of cake!'
+### U06300  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_EXCELLENT_02_KEYWORD
+JP: '勢いと調子に乗った満艦飾マコは、誰にも止められないのです！'
+EN: "She's gained momentum and gotten in way over her head!\nMako Mankanshoku is unstoppable!"
+### U06301  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_GREAT_01_KEYWORD
+JP: 'よーし、いっぱい倒したぞー！ご褒美でたりしないかなー！'
+EN: "Alright, I defeated lots of them! I wonder if I'll get any prizes!"
+### U06302  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_GREAT_02_KEYWORD
+JP: 'ふふん！今の私なら、このくらいよゆーだぜ！'
+EN: "Hahah! I didn't even work up a sweat!"
+### U06303  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_GREAT_03_KEYWORD
+JP: 'うん、いい感じ！この調子でガンガン行ってみよー！'
+EN: 'Yeah, that felt great! I can keep going!'
+### U06304  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_GOOD_01_KEYWORD
+JP: 'うっしゃあ、絶好調！満艦飾マコはやる時はやるのです！'
+EN: "Oh, yeah! I'm on a roll! Mako Mankanshoku doing what she does best!"
+### U06305  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_GOOD_02_KEYWORD
+JP: 'どうだ！向かうところ敵なしって感じだね！'
+EN: "How's that?! Nothing stands a chance against me now!"
+### U06306  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_GOOD_03_KEYWORD
+JP: 'よーし、このままどんどんやっちゃおう！目指せ、在庫ゼロ！'
+EN: "Alright, let's keep this party train going!\nWe're aiming for zero leftover stock!"
+### U06307  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_PASS_01_KEYWORD
+JP: '心臓が飛び出しちゃうと思ったけど、やればなんとかなるものだね！'
+EN: 'I swore my heart was gonna burst, but it all worked out!'
+### U06308  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_PASS_02_KEYWORD
+JP: 'いやー危なかった。滑り込みセーフって感じ！'
+EN: 'Whew, that was a close call! Just like sliding into home base!'
+### U06309  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_PASS_03_KEYWORD
+JP: 'ふー……、ヒヤヒヤしたけど結果オーライだね！次はもっとがんばろう！'
+EN: 'Pathetic! No matter how many of you there are, the results will be the same!'
+### U06310  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_BAD_01_KEYWORD
+JP: '危なかったら回れ右して全力ダッシュ！満艦飾マコ、この勝負棄権します！'
+EN: 'When in doubt, turn to your right and run!\nMako Mankanshoku blasting off again!!!'
+### U06311  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_BAD_02_KEYWORD
+JP: '三十六計逃げるに如かずだね！満艦飾マコ、今回は退散します！'
+EN: 'The smartest thing to do in a tight situation is to beat a retreat!\nI, Mako Mankanshoku, will do better next time!'
+### U06312  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_COVERS_FINISH_BAD_03_KEYWORD
+JP: 'うー、お腹へってもう動けなーい……'
+EN: "Ugh, I'm so hungry that I can't move..."
+### U06313  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_ENTRY_1P_01_KEYWORD_01 (+1)
+JP: 'どうだい流子くん。我らヌーディストビーチの技術の結晶\nアルティメット・ダブル・ネイキッド・D・T・Rの雄姿は！'
+EN: "So, Ryuko. What do you think of the Ultimate Double Naked DTR?\nIt's the pinnacle of Nudist Beach's advanced tech!"
+### U06314  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_ENTRY_1P_01_KEYWORD_02 (+1)
+JP: 'この姿ならお前を脱がせることは造作もない'
+EN: 'This is gonna make it way easier for us to strip you.'
+### U06315  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_ENTRY_1P_02_KEYWORD_01 (+1)
+JP: 'さあ、始めようか！脱ぎ惜しみはしないよ'
+EN: "We bare it all for the sake of humanity! Now... let's do this."
+### U06316  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_ENTRY_1P_02_KEYWORD_02 (+1)
+JP: '綻びができた服は脱がさなければならない。覚悟しろ、纏！'
+EN: "Get ready, Matoi! I'm gonna bust some seams! And strip all clothes away!"
+### U06317  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_ENTRY_2P_01_KEYWORD_01
+JP: 'ただ露出しているわけじゃない。この姿は僕達の信念そのものさ！'
+EN: "Just so we're clear... being a nudist isn't just a lifestyle choice! It's who we are!"
+### U06318  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_ENTRY_2P_01_KEYWORD_02 (+1)
+JP: '纏、痛い目を見たくなかったらその神衣をよこすんだな'
+EN: "Matoi, if you don't wanna get hurt... hand over that Kamui."
+### U06319  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_ENTRY_2P_02_KEYWORD_01 (+1)
+JP: 'ふざけてなんかいないよ。この姿は僕たちの信念が体現されたもの'
+EN: "It's not a robot. It's a gorgeous tool to save humanity... The Double-Naked DTR!"
+### U06320  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_ENTRY_2P_02_KEYWORD_02 (+1)
+JP: 'この姿こそ生命戦維を根絶やしにするための最適な形だ！'
+EN: 'If you wanna kill Life Fibers, you need a bad-ass piece of gear like this to do it!'
+### U06321  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C012_ENTRY_2P_01_KEYWORD_01
+JP: '流子くんに見せてあげよう。このアルティメット・ダブル・ネイキッド・D・T・Rの素晴らしさを！'
+EN: "It's time for you to witness the true beauty of my Ultimate Double Naked DTR!"
+### U06322  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C021_ENTRY_1P_01_KEYWORD_01 (+1)
+JP: '鬼龍院皐月を相手にパンツの脱ぎ惜しみはしてられないな'
+EN: "If I'm going to fight Satsuki Kiryuin, I can't afford to keep my underwear on."
+### U06323  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C021_ENTRY_1P_01_KEYWORD_02 (+1)
+JP: 'その神衣、脱がして裁断する'
+EN: "I'll strip that Kamui off you and tear it to pieces!"
+### U06324  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C021_ENTRY_1P_02_KEYWORD_01 (+1)
+JP: '一筋縄ではいかない相手だ、こっちも本気だよ！'
+EN: "This isn't going to be easy. We gotta go at her with all we've got."
+### U06325  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C021_ENTRY_1P_02_KEYWORD_02 (+1)
+JP: '生命戦維打倒の為、鬼龍院皐月……お前を排除する'
+EN: "If taking you down means I can destroy some Life Fibers, then goddammit, you're going down!"
+### U06326  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C021_ENTRY_2P_01_KEYWORD_01
+JP: '鬼龍院皐月が僕たちの相手とはね……'
+EN: "I never thought I'd get to fight THE Satsuki Kiryuin herself..."
+### U06327  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C021_ENTRY_2P_01_KEYWORD_02 (+1)
+JP: 'その神衣、脱がして裁断する！'
+EN: "I'm gonna strip your Kamui off and shred it to bits!"
+### U06328  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C021_ENTRY_2P_02_KEYWORD_01
+JP: 'バレてしまった以上、全てを曝け出して戦うしかないね'
+EN: "Now that everything's laid bare, I suppose we should get to fighting!"
+### U06329  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C021_ENTRY_2P_02_KEYWORD_02
+JP: '生命戦維にへつらう一族が……滅ぶべき愚者は貴様らの方だ'
+EN: 'Any human that cozies up to Life Fibers... is a fool that deserves to be destroyed.'
+### U06330  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C022_ENTRY_2P_01_KEYWORD_01
+JP: 'やれやれ。この状況じゃ、僕も本気を出さないとまずいか'
+EN: "Uh oh! We've been... exposed. Guess it's time to put our game face on!"
+### U06331  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C022_ENTRY_2P_02_KEYWORD_01
+JP: '大義がなんだい、心も体も曝け出してこそ人間というものさ'
+EN: "Grand cause or not, exposing your body and soul is what being human's all about!"
+### U06332  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C022_ENTRY_2P_02_KEYWORD_02
+JP: '貴様ら生命戦維の傀儡に騙る大義など有りはしない！'
+EN: "You Life Fiber puppets don't even have a cause!"
+### U06333  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_ENTRY_1P_01_KEYWORD_01 (+3)
+JP: '敵は生徒会四天王の一角……油断はできないね'
+EN: "He's one of the Elite Four. We can't underestimate him."
+### U06334  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_ENTRY_1P_01_KEYWORD_02
+JP: '学園の最強の盾だろうが生命戦維は寄生虫だ。全て駆除する'
+EN: "I don't care who's shield you are.\nLife Fibers are parasites and we're here to destroy 'em all!"
+### U06335  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_ENTRY_1P_02_KEYWORD_01
+JP: '見れば見るほど惜しい人材だ。どうだい、ヌーディストビーチの一員になる気はないか？'
+EN: "You keep yourself in good shape. It's a shame you aren't a member of Nudist Beach.\nWhat do you say? Wanna join us?"
+### U06336  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_ENTRY_1P_02_KEYWORD_02 (+2)
+JP: '生命戦維に加担する反逆者……貴様らは生かしておくわけにはいかない'
+EN: "If you support the Life Fibers... I'm gonna put you in a box, six feet under."
+### U06337  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_ENTRY_2P_01_KEYWORD_01
+JP: '僕は教師として、光り輝く肉体はどんな服にも勝るということを君に教えてあげよう！'
+EN: 'I am a teacher. And I can show you how a beautiful body is superior to clothing. Take it off, son!'
+### U06338  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_ENTRY_2P_01_KEYWORD_02
+JP: '生命戦維は寄生虫だ。全て排除する。服を脱げ！'
+EN: "Life Fibers are parasites and we're here to kill 'em.\nNow, take your clothes off!"
+### U06339  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_ENTRY_2P_02_KEYWORD_01
+JP: 'いいね、その気合い。では、僕も全てを曝け出して戦おうじゃないか！'
+EN: "You got spirit, kid. I'll give you that. But watch out.\nI'm exposing everything in this fight!"
+### U06340  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_ENTRY_2P_02_KEYWORD_02
+JP: 'ふん。その自信、俺が打ち砕いてやろう'
+EN: "Hmph. If anyone gets purged here, it'll be you."
+### U06341  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C041_ENTRY_1P_01_KEYWORD_02
+JP: '見えようが見えまいが倒せば同じ。その極制服を着るもの最期だ'
+EN: "I don't care if you're blind.\nWhen I get through with you, you'll never wear that uniform again."
+### U06342  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C041_ENTRY_1P_02_KEYWORD_01
+JP: '本能字学園四天王随一の戦闘狂が相手とは、恐ろしくて尻が冷えるね'
+EN: "Facing off against the Elite Four's martial artist scares the bejeezus out of me!\nGood thing you can't see me sweat. "
+### U06343  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C041_ENTRY_2P_01_KEYWORD_01
+JP: 'ふっ。この無駄を極限にまで削ぎ落とした美しさがわからないとはね'
+EN: "Heh! It's sad you don't understand the beauty of simplicity. You'll regret it."
+### U06344  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C041_ENTRY_2P_01_KEYWORD_02 (+2)
+JP: '生命戦維は寄生虫だ。全て排除する。服を脱げ！'
+EN: "Life Fibers are parasites and we're here to kill 'em. Now, take your clothes off!"
+### U06345  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C041_ENTRY_2P_02_KEYWORD_01
+JP: 'この姿こそ、僕にとって戦装束。なにひとつ恥じる要素などない！'
+EN: "I have nothing to be ashamed of. This is my uniform! I just can't pin any medals on it!"
+### U06346  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C041_ENTRY_2P_02_KEYWORD_02
+JP: '二ついいことを教えてやる。\n一つ、恥を知るのは貴様の方だ。二つ、生命戦維に加担する奴に慈悲はかけん。全て排除する！'
+EN: "There are two things you need to know. One... You should be ashamed of your words and actions.\nTwo... anyone that sides with Life Fibers gets no mercy. You're gonna burn with 'em!"
+### U06347  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C051_ENTRY_1P_01_KEYWORD_02
+JP: '二度と生命戦維を着られないようにしてやろう'
+EN: "I'll make sure you can't wear the Life Fibers ever again."
+### U06348  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C051_ENTRY_1P_02_KEYWORD_01
+JP: '本能字学園四天王といえど女子高生……この美しさは目に毒だろうが致し方ない'
+EN: "She may be an Elite, but she's still a high school girl.\nIt's sad she can't appreciate this beauty. Oh, well! Her loss."
+### U06349  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C051_ENTRY_1P_02_KEYWORD_02
+JP: '生命戦維に加担する反逆者……貴様らは生かしておくわけにはいかない'
+EN: "I can't let these traitors live. If they support Life Fibers, they can suck it."
+### U06350  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C051_ENTRY_2P_01_KEYWORD_01
+JP: 'おや、僕の美しさは女子高生には少し刺激が強かったかな？'
+EN: "What a reaction! I guess for a high school girl like you,\nthe sight of my naked beauty's too much to handle."
+### U06351  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C051_ENTRY_2P_02_KEYWORD_01
+JP: '正々堂々戦おうじゃないか。このアルティメット・ダブル・ネイキッド・D・T・Rで！'
+EN: "We're going to fight you gorgeously in our custom-built Ultimate Double Naked DTR!"
+### U06352  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C051_ENTRY_2P_02_KEYWORD_02
+JP: '今回は逃げるつもりはない。その極制服を脱がして裁断してやる！'
+EN: "I'm done running. I'll strip that Goku Uniform off you and shred it to pieces!"
+### U06353  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C061_ENTRY_1P_01_KEYWORD_02
+JP: 'アルティメット・ダブル・ネイキッド・D・T・Rのデータを取られる前に倒す'
+EN: "You're not gonna get any data on the Ultimate Double Naked DTR!"
+### U06354  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C061_ENTRY_1P_02_KEYWORD_01
+JP: 'データに頼る君が僕たちに勝てるかな'
+EN: "How can you beat us if you're so focused on our data?"
+### U06355  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C061_ENTRY_2P_01_KEYWORD_01
+JP: '洗練されたものは美しさを兼ね備える！このフォルムは断じて欠陥ではない！'
+EN: "There's nothing ridiculous about it.\nIt's proud and polished, like the nudists who pilot it!"
+### U06356  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C061_ENTRY_2P_01_KEYWORD_02
+JP: 'そういうことだ。しっかりその体に刻んでやろう'
+EN: "You want our data? How 'bout I carve it into your body!"
+### U06357  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C061_ENTRY_2P_02_KEYWORD_01
+JP: 'そんな事を言っていいのかな？\nこのアルティメット・ダブル・ネイキッド・D・T・Rの力、君に見せてあげよう！'
+EN: "Are you sure about that?\n'Cuz once you see my Ultimate Double Naked DTR in action... it'll take your breath away!"
+### U06358  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_ENTRY_1P_01_KEYWORD_01
+JP: '鬼龍院羅暁、お前の野望は僕たちヌーディストビーチが阻止してみせる！'
+EN: 'Ragyo Kiryuin. We, of Nudist Beach, shall destroy your ambitions!'
+### U06359  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_ENTRY_1P_01_KEYWORD_02
+JP: '貴様の罪は貴様の命で購ってもらうぞ！'
+EN: "Lady... You're gonna pay for what you've done... with your life!"
+### U06360  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_ENTRY_1P_02_KEYWORD_01 (+1)
+JP: 'REVOCSのCEO自らお出ましか……脱ぎ惜しみは無しだ、全力で行く！'
+EN: "Well, if it isn't the CEO of REVOCS herself.\nAll right... now's the time to bare it all and get viciously naked!"
+### U06361  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_ENTRY_1P_02_KEYWORD_02 (+1)
+JP: '生命戦維に魂を売ったクズが！お前はここで始末する！'
+EN: "You sold your soul to the Life Fibers! And now... I'm gonna end you!"
+### U06362  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_ENTRY_2P_02_KEYWORD_01
+JP: '千載一遇のチャンス！今こそ裸のヌーディスト魂を剥き出しにする時だ！'
+EN: "This is the chance we've been waiting for!\nWe're going to cut our nudist spirits loose and take a stand for humanity!"
+### U06363  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_ENTRY_2P_02_KEYWORD_02
+JP: '俺たちは何があろうと貴様ら生命戦維に屈指はしない。たとえ裸一貫になろうと戦い続ける！'
+EN: "We'll never surrender to the Life Fibers!\nYou can beat us down, you can kill us, but we'll keep right on fighting!"
+### U06364  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C081_ENTRY_1P_01_KEYWORD_01 (+1)
+JP: 'REVOCSのグランクチュリエが相手となると、脱ぎ惜しみしてる余裕はないな'
+EN: "Unless I bare it all, I won't survive a fight with the Grand Couturier of REVOCS."
+### U06365  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C081_ENTRY_1P_01_KEYWORD_02 (+1)
+JP: '生命戦維の化物が……すぐに始末してやる'
+EN: "You're a Life Fiber monster. And I'm gonna end you!"
+### U06366  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C081_ENTRY_1P_02_KEYWORD_01
+JP: '僕らの未来のために、君をここで倒させてもらう'
+EN: "For the sake of humanity... We'll fight you and destroy you."
+### U06367  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C081_ENTRY_1P_02_KEYWORD_02
+JP: '人類に巣食う寄生虫は、この世界に必要ない！'
+EN: "This planet's got enough parasites! Get ready to burn! "
+### U06368  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C081_ENTRY_2P_02_KEYWORD_01
+JP: 'やれやれ、この美しさが理解出来ないとは。尻を笑う者は尻に泣くぞ'
+EN: "It's a shame you can't see the beauty of our DTR.\nIn the end, those who laugh at the butt, will die by the butt."
+### U06369  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C081_ENTRY_2P_02_KEYWORD_02
+JP: '害虫は貴様らのほうだ！人に巣食うダニが！'
+EN: "We'll wipe you and those goddam parasites off the goddam planet!"
+### U06370  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C141_ENTRY_1P_01_KEYWORD_01
+JP: '満艦飾くん、君にこの姿を見せる日が来るとは思いもしなかったよ'
+EN: "Mankanshoku... I never thought the day would come when I'd show you my TRUE form."
+### U06371  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C141_ENTRY_1P_01_KEYWORD_02
+JP: 'お前は纏の友人だったか……だが極制服を着ている以上容赦はしない。狩らせてもらうぞ！'
+EN: "I know you're Matoi's friend.\nBut as long as you're wearing that Goku Uniform, you're a threat. So take it off!"
+### U06372  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C141_ENTRY_1P_02_KEYWORD_01
+JP: '年頃の女子高生に僕の本当の姿は目に毒だろうけど、これが僕の本来の姿だよ'
+EN: 'I know this might be shocking for a kid your age to see.\nBut this... THIS! Is my true form.'
+### U06373  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C141_ENTRY_1P_02_KEYWORD_02
+JP: 'お前も生命戦維を着るというのか……今すぐ脱がせてやる'
+EN: 'So, the Life Fibers got you hooked, too. Stand still and let me strip you!'
+### U06374  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C141_ENTRY_2P_01_KEYWORD_01
+JP: 'ははは、清々しいくらいに酷い言いようだね満艦飾くん。後で職員室に来なさい'
+EN: "Hahaha, your childlike naiveté is refreshing, Ms. Mankanshoku.\nI'll see you in my office later."
+### U06375  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C141_ENTRY_2P_01_KEYWORD_02
+JP: '……あとは任せる'
+EN: "Yeah, that's all on you."
+### U06376  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C141_ENTRY_2P_02_KEYWORD_01
+JP: '君も参加するとはね。ヌーディストになるならいつでも歓迎だよ'
+EN: "I didn't expect to see you here. You're always welcome to join the nudist cause!"
+### U06377  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C141_ENTRY_2P_02_KEYWORD_02
+JP: 'よくわからんが生命戦維を着ている以上、お前を逃がす訳にはいかない。排除させてもらう'
+EN: "I don't know what your deal is, but as long as you're wearing Life Fibers, you're a threat.\nSo, I'm gonna strip you."
+### U06378  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_ENTRY_1P_01_KEYWORD_01
+JP: '僕と同じ姿……まさか乳首やあらぬ所が光るというのか！？'
+EN: "My God, he looks just like me!\nWait... does that mean he's got glowing nipples and bits, too...?"
+### U06379  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_ENTRY_1P_01_KEYWORD_02
+JP: 'なんだ、これも生命戦維の仕業か！？'
+EN: 'What the hell?! Is this a Life Fiber trick?!'
+### U06380  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_ENTRY_1P_02_KEYWORD_01
+JP: 'まるで鏡を見ているようだ。一体何が起きている！？'
+EN: "Amazing... It's like I'm standing in front of a mirror!"
+### U06381  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_ENTRY_1P_02_KEYWORD_02
+JP: '俺と同じ姿だと！？貴様は何者だ？'
+EN: 'He looks just like me. WHY DO YOU LOOK LIKE ME?!'
+### U06382  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_ENTRY_2P_01_KEYWORD_01
+JP: '奴もあらぬ所から光が……ならば、どちらの輝きが強いか試させてもらおう！'
+EN: "He's sparkling, too. All right... let's see which one of us sparkles brighter!"
+### U06383  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_ENTRY_2P_01_KEYWORD_02
+JP: 'なんでもいい。立ちはだかるのなら排除する！'
+EN: "I don't care if you're me. Get in my way and I'm going down!"
+### U06384  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_ENTRY_2P_02_KEYWORD_01
+JP: 'これは……生命戦維の仕業と見て間違いない。そうと分かればやることは一つだ'
+EN: "This is so weird, the Life Fibers have to be behind it.\nNow that they've gone this far, there's only one thing to do."
+### U06385  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_ENTRY_2P_02_KEYWORD_02
+JP: '力づくでも貴様の正体、確かめさせてもらうぞ！'
+EN: "I'll find out who you are, even if I have to kill you to do it!"
+### U06386  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_NEAR_01_KEYWORD
+JP: 'これはどうかなあっ'
+EN: 'How about this?'
+### U06387  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_NEAR_02_KEYWORD
+JP: 'この素晴らしいフォルムを見よ！'
+EN: 'Look at this great form!'
+### U06388  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_NEAR_03_KEYWORD
+JP: '僕の胸に飛び込んでごらん！'
+EN: 'Jump into my arms!'
+### U06389  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_NEAR_04_KEYWORD
+JP: '裸になろう！'
+EN: "Let's get naked!"
+### U06390  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_NEAR_05_KEYWORD
+JP: 'これも人類の為っ'
+EN: 'For humanity!'
+### U06391  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_NEAR_06_KEYWORD
+JP: '服を取り払ってあげるよ！'
+EN: "I'll strip you down!"
+### U06392  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SSP_NEAR_01_KEYWORD
+JP: '脱がせてやる！'
+EN: "I'll strip you down!"
+### U06393  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SSP_NEAR_02_KEYWORD
+JP: 'はあっ'
+EN: 'Haah!'
+### U06394  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SSP_NEAR_03_KEYWORD
+JP: 'これを喰らって動けるかな'
+EN: 'Can you move after this?'
+### U06395  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SSP_NEAR_04_KEYWORD
+JP: '僕の美しさに怖気づいたかな'
+EN: "I'm not letting you go!"
+### U06396  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SSP_NEAR_05_KEYWORD
+JP: '服を脱げ！'
+EN: 'Take off your clothes!'
+### U06397  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SSP_NEAR_06_KEYWORD
+JP: 'くたばれ！'
+EN: "You're going down!"
+### U06398  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_FAR_01_KEYWORD
+JP: 'ハッハッハッハ！'
+EN: 'Hahahaha!'
+### U06399  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_FAR_02_KEYWORD
+JP: 'やあああああ！'
+EN: 'Yaaaah!'
+### U06400  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_FAR_03_KEYWORD
+JP: '愛の雨を感じてくれ'
+EN: "I'll shower you with love!"

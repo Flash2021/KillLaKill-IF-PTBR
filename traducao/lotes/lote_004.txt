@@ -1,0 +1,600 @@
+### U00801  [-]  message/MES_CMD_LIST:KILLERMOVE_02-2_3_SKILL
+JP: '光芒一閃'
+EN: 'Glint of Steel'
+### U00802  [-]  message/MES_CMD_LIST:SUPERKILLERMOVE_02-2_1_SKILL
+JP: '天上天下一騎倒繊'
+EN: 'Tenjo-Tenge: One for All'
+### U00803  [-]  message/MES_CMD_LIST:ARCANUM_02-2_1_SKILL
+JP: '覇道'
+EN: 'Martial Law'
+### U00804  [-]  message/MES_CMD_LIST:KILLERMOVE_02-2_2_INPUT
+JP: '{SP} + {LA}\n⇒{JU}'
+EN: '{SP} + {LA}\n⇒{JU}'
+### U00805  [-]  message/MES_CMD_LIST:CHARACTER_02-3
+JP: '鬼龍院 皐月 (純潔神髄)'
+EN: 'Satsuki Kiryuin (Junketsu Shinzui)'
+### U00806  [-]  message/MES_CMD_LIST:POINT_02-3
+JP: '四天王の極制服を取り込んだ純潔の最終形態\n必殺技をヒットさせることで血威レベルを上げ、戦維喪失奥義でトドメを刺せ！'
+EN: "Junketsu's final form after absorbing all of the Elite Four's Goku Uniforms. \nRaise your Valor Level by hitting your opponent with special attacks, then finish them off with a SEN-I-SOSHITSU Secret Art!"
+### U00807  [-]  message/MES_CMD_LIST:BUILDUP_02-3_3
+JP: '血威レベル3\n血威圧倒状態になり、SPゲージが自動上昇\n戦維喪失奥義 解禁'
+EN: 'Valor Level 3\nEnter Bloody Valor Overpowered state and automatically gains SP gauge.\nSEN-I-SOSHITSU Secret Art unsealed.'
+### U00808  [-]  message/MES_CMD_LIST:ATKCOMBO_02-3_1_SKILL
+JP: '一騎討繊'
+EN: 'One for All'
+### U00809  [-]  message/MES_CMD_LIST:ATKCOMBO_02-3_2_SKILL
+JP: '鋭鋒・極致'
+EN: 'Cutting Edge: Perfection'
+### U00810  [-]  message/MES_CMD_LIST:SHTCOMBO_02-3_1_SKILL
+JP: '天衣武葬'
+EN: 'Heavenly\xa0Shroud'
+### U00811  [-]  message/MES_CMD_LIST:SHTCOMBO_02-3_2_SKILL
+JP: '斬波・幕無'
+EN: 'Endless Slash Wave'
+### U00812  [-]  message/MES_CMD_LIST:SHTCOMBO_02-3_3_SKILL
+JP: '斬波・疾風'
+EN: 'Gale Slash Wave'
+### U00813  [-]  message/MES_CMD_LIST:BRKCOMBO_02-3_1_SKILL
+JP: '双衝・禍裁ち'
+EN: 'Dual Impact: Calamity'
+### U00814  [-]  message/MES_CMD_LIST:BRKCOMBO_02-3_2_SKILL
+JP: '双衝・疾風'
+EN: 'Dual Impact: Gale'
+### U00815  [-]  message/MES_CMD_LIST:KILLERMOVE_02-3_1_SKILL
+JP: '誅伐'
+EN: 'Execution'
+### U00816  [-]  message/MES_CMD_LIST:KILLERMOVE_02-3_2_SKILL
+JP: '断罪'
+EN: 'Judgment'
+### U00817  [-]  message/MES_CMD_LIST:KILLERMOVE_02-3_3_SKILL
+JP: '征伐'
+EN: 'Conquest'
+### U00818  [-]  message/MES_CMD_LIST:ARCANUM_02-3_1_SKILL
+JP: '宿業裁断'
+EN: 'Karmic Judgment'
+### U00819  [-]  message/MES_CMD_LIST:KILLERMOVE_02-3_2_INPUT
+JP: '{SP} + {LA} ⇒ {←} or {→}で移動'
+EN: '{SP} + {LA} ⇒ Move with {←} or {→}'
+### U00820  [-]  message/MES_CMD_LIST:CHARACTER_03-1
+JP: '蟇郡 苛 (死縛の装)'
+EN: 'Ira Gamagoori (Scourge Regalia)'
+### U00821  [-]  message/MES_CMD_LIST:POINT_03_1
+JP: '縛の装で受けたダメージをチャージし、死縛の装で解放する変則的なパワーキャラ\n動きは遅いが体力はトップクラス！'
+EN: 'This power type character uses Shackle Regalia to charge absorb damage and Scourge Regalia to turn it back on the enemy. \nHis mobility is slow, but his endurance is top-class!'
+### U00822  [-]  message/MES_CMD_LIST:ABILITY_03
+JP: 'ダメージチャージ (以下、DC)\n一部のアクションで縛の装に変身し、ブレイク攻撃以外の被ダメージを専用ゲージとしてチャージできる。\nチャージしたダメージを各種攻撃で消費することで強力なアクションを発動できるようになる。'
+EN: 'Damage Charge\nYou can charge the Damage Gauge (DC) by taking non-break attack damage while wearing the Shackle Regalia.\nCertain attacks can use this gauge for additional power.'
+### U00823  [-]  message/MES_CMD_LIST:BUILDUP_03_1
+JP: '血威レベル1\nDCを最大300％までチャージできるようになる。(血威レベル0は最大100％)\nDC消費のブレイク攻撃がパワーアップ\n血威アクション時にDC上昇'
+EN: 'Valor Level 1\nMaximum DC increased to 300% (100% at Level 0).\nBreak attacks that use DC are enhanced.\nCharge DC after Valor Action.'
+### U00824  [-]  message/MES_CMD_LIST:BUILDUP_03_2 (+2)
+JP: '血威レベル2\n必殺遠距離が超必殺技にパワーアップ'
+EN: 'Valor Level 2\nSpecial long range attacks powered up to super attacks.'
+### U00825  [-]  message/MES_CMD_LIST:ABILITYACTION_03_1_SKILL
+JP: '縛の装・変身'
+EN: 'Shackle Regalia: Transform'
+### U00826  [-]  message/MES_CMD_LIST:ABILITYACTION_03_1_INPUT
+JP: '{LA}\nor {GD}長押し\nor {GD} + {LA}'
+EN: '{LA}\nor\u3000{GD} Hold\nor\u3000{GD} + {LA}'
+### U00827  [-]  message/MES_CMD_LIST:ABILITYACTION_03_2_SKILL
+JP: '縛の装・跳躍'
+EN: 'Shackle Regalia: Leap'
+### U00828  [-]  message/MES_CMD_LIST:ABILITYACTION_03_2_POSITION (+2)
+JP: '縛の装状態'
+EN: 'During Shackle Regalia'
+### U00829  [-]  message/MES_CMD_LIST:ATKCOMBO_03_1_SKILL
+JP: '破れかぶれの右ストレート'
+EN: 'Right Straight of Destruction'
+### U00830  [-]  message/MES_CMD_LIST:ATKCOMBO_03_1_POSITION
+JP: '地上\n(DC0％時)'
+EN: 'Ground (at 0% DC)'
+### U00831  [-]  message/MES_CMD_LIST:ATKCOMBO_03_2_SKILL
+JP: '教鞭・二連\n⇒教鞭・叩きつけ\n⇒教鞭・極戒'
+EN: 'Discipline: Double\n⇒Discipline: Slam\n⇒Discipline: Cruel Restraint'
+### U00832  [-]  message/MES_CMD_LIST:ATKCOMBO_03_2_INPUT (+5)
+JP: '{CA} ⇒ {CA} ⇒ {CA}'
+EN: '{CA}\u3000⇒\u3000{CA}\u3000⇒\u3000{CA}'
+### U00833  [-]  message/MES_CMD_LIST:ATKCOMBO_03_3_SKILL
+JP: '教鞭・薙ぎ払い\n⇒教鞭・叩きつけ\n⇒教鞭・死縛回し'
+EN: 'Discipline: Wipeout\n⇒Discipline: Slam\n⇒Discipline: Scourge Spin'
+### U00834  [-]  message/MES_CMD_LIST:ATKCOMBO_03_3_INPUT (+2)
+JP: '{←} or {→} + {CA} \n⇒ {CA} ⇒ {←} or {→} + {CA}'
+EN: '{←} or {→} + {CA}\u3000\n⇒\u3000{CA}\u3000⇒\u3000{←} or {→} + {CA}'
+### U00835  [-]  message/MES_CMD_LIST:ATKCOMBO_03_4_SKILL
+JP: '教鞭・振り上げ\n⇒教鞭・叩きつけ\n⇒教鞭・昇打'
+EN: 'Discipline: Swing-Up\n⇒Discipline: Slam\n⇒Discipline: Upper Strike'
+### U00836  [-]  message/MES_CMD_LIST:ATKCOMBO_03_4_INPUT (+2)
+JP: '{↑} or {↓} + {CA} \n⇒ {CA} ⇒ {↑} or {↓} + {CA}'
+EN: '{↑} or {↓} + {CA}\u3000\n⇒\u3000{CA}\u3000⇒\u3000{↑} or {↓} + {CA}'
+### U00837  [-]  message/MES_CMD_LIST:ATKCOMBO_03_5_SKILL
+JP: '教鞭・二連\n⇒教鞭・叩きつけ\n⇒縛の装・戒束'
+EN: 'Discipline: Double\n⇒Discipline: Slam\n⇒Shackle Regalia: Restriction'
+### U00838  [-]  message/MES_CMD_LIST:ATKCOMBO_03_5_INPUT
+JP: '{CA} ⇒ {CA} ⇒ {LA}'
+EN: '{CA}\u3000⇒\u3000{CA}\u3000⇒\u3000{LA}'
+### U00839  [-]  message/MES_CMD_LIST:ATKCOMBO_03_6_SKILL
+JP: '教鞭・二連\n⇒教鞭・叩きつけ\n⇒巨影拳骨'
+EN: 'Discipline: Double\n⇒Discipline: Slam\n⇒Goliath Fist'
+### U00840  [-]  message/MES_CMD_LIST:ATKCOMBO_03_6_INPUT
+JP: '{CA} ⇒ {CA} ⇒ {BR}'
+EN: '{CA}\u3000⇒\u3000{CA}\u3000⇒\u3000{BR}'
+### U00841  [-]  message/MES_CMD_LIST:ATKCOMBO_03_7_SKILL
+JP: '巨影来襲\n⇒巨影怒涛'
+EN: 'Goliath Raid\n⇒Goliath Waves'
+### U00842  [-]  message/MES_CMD_LIST:ATKCOMBO_03_8_SKILL
+JP: '教鞭・一襲'
+EN: 'Discipline: Assault'
+### U00843  [-]  message/MES_CMD_LIST:ATKCOMBO_03_9_SKILL
+JP: '教鞭・引き寄せ'
+EN: 'Discipline: Draw'
+### U00844  [-]  message/MES_CMD_LIST:SHTCOMBO_03_1_SKILL
+JP: '教鞭・折檻'
+EN: 'Discipline: Castigate'
+### U00845  [-]  message/MES_CMD_LIST:SHTCOMBO_03_1_POSITION
+JP: '地上/空中\n/縛の装状態'
+EN: 'Ground/Aerial\n/During Shackle Regalia'
+### U00846  [-]  message/MES_CMD_LIST:SHTCOMBO_03_2_SKILL
+JP: '縛の装・自戒'
+EN: 'Shackle Regalia: Self-Inflict'
+### U00847  [-]  message/MES_CMD_LIST:SHTCOMBO_03_2_POSITION
+JP: '地上\n/縛の装状態'
+EN: 'Ground\n/During Shackle Regalia'
+### U00848  [-]  message/MES_CMD_LIST:SHTCOMBO_03_2_INPUT (+2)
+JP: '{LA}連打'
+EN: '{LA} Mash'
+### U00849  [-]  message/MES_CMD_LIST:SHTCOMBO_03_3_SKILL
+JP: '縛の装・自重'
+EN: 'Shackle Regalia: Dead Weight'
+### U00850  [-]  message/MES_CMD_LIST:SHTCOMBO_03_4_SKILL
+JP: '縛の装・戒束'
+EN: 'Shackle Regalia: Restriction'
+### U00851  [-]  message/MES_CMD_LIST:BRKCOMBO_03_1_SKILL
+JP: '巨影驀進\n⇒追撃ダッシュ'
+EN: 'Goliath Dash\n⇒Homing Dash'
+### U00852  [-]  message/MES_CMD_LIST:BRKCOMBO_03_2_SKILL
+JP: '巨影鉄槌\n⇒追撃ダッシュ'
+EN: 'Goliath Iron Hammer\n⇒Homing Dash'
+### U00853  [-]  message/MES_CMD_LIST:BRKCOMBO_03_2_POSITION
+JP: '空中\n/縛の装状態'
+EN: 'Aerial\n/During Shackle Regalia'
+### U00854  [-]  message/MES_CMD_LIST:BRKCOMBO_03_3_SKILL
+JP: '巨影怒涛\n⇒追撃ダッシュ'
+EN: 'Goliath Waves\n⇒Homing Dash'
+### U00855  [-]  message/MES_CMD_LIST:BRKCOMBO_03_4_SKILL
+JP: '巨影跳躍'
+EN: 'Goliath Leap'
+### U00856  [-]  message/MES_CMD_LIST:KILLERMOVE_03_1_SKILL
+JP: '粛清'
+EN: 'Purge'
+### U00857  [-]  message/MES_CMD_LIST:KILLERMOVE_03_2_SKILL
+JP: '自縄自爆'
+EN: 'Jijo-Jibaku'
+### U00858  [-]  message/MES_CMD_LIST:KILLERMOVE_03_3_SKILL
+JP: '巨影踏破'
+EN: 'Goliath Traverse'
+### U00859  [-]  message/MES_CMD_LIST:SUPERKILLERMOVE_03_1_SKILL
+JP: '自縄自爆・難行苦行'
+EN: 'Jijo-Jibaku: Pain and Suffering'
+### U00860  [-]  message/MES_CMD_LIST:ARCANUM_03_1_SKILL
+JP: '綱紀粛正'
+EN: 'Disciplinary Measures'
+### U00861  [-]  message/MES_CMD_LIST:CHARACTER_04-1
+JP: '猿投山 渦 (剣の装・改)'
+EN: 'Uzu Sanageyama (Blade Regalia MKII)'
+### U00862  [-]  message/MES_CMD_LIST:POINT_04_1
+JP: '接近時の怒涛の連撃と巨大竹刀によるリーチで叩き伏せる大型ラッシュキャラ\n必殺近接は面→胴→小手の順番で追撃に成功するとダメージが大幅アップ！'
+EN: 'A rushdown character that utilizes both short and long ranged heavy-hitting combos. \nHis special close range attacks greatly increase in damage after a successful Men→Dou→Kote chain!'
+### U00863  [-]  message/MES_CMD_LIST:BUILDUP_04_1
+JP: '血威レベル1\n特殊アクションの心眼ステップ 解禁\nダッシュ攻撃強化'
+EN: 'Valor Level 1\nUnique action "Shingan Step" unsealed.\nIncreased dash attack damage.'
+### U00864  [-]  message/MES_CMD_LIST:ABILITYACTION_04_INDEX
+JP: '●特殊アクション (血威レベル1以上)'
+EN: '●Unique Actions (requires Valor Level 1 or more)'
+### U00865  [-]  message/MES_CMD_LIST:ABILITYACTION_04_1_SKILL
+JP: '心眼ステップ'
+EN: 'Shingan Step'
+### U00866  [-]  message/MES_CMD_LIST:ABILITYACTION_04_1_POSITION
+JP: '地上、かつガード成功'
+EN: 'On the ground, \non successful guard.'
+### U00867  [-]  message/MES_CMD_LIST:ATKCOMBO_04_1_SKILL
+JP: '面打ち ⇒胴小手・乱舞\n⇒面打ち・剛剣\n⇒胴小手・剛剣 ⇒面打ち・極剣'
+EN: 'Men ⇒Dou, Kote: Frenzy\n⇒Men: Brave Blade\n⇒Dou, Kote: Brave Blade ⇒Men: Goku Blade'
+### U00868  [-]  message/MES_CMD_LIST:ATKCOMBO_04_1_INPUT
+JP: '{CA} ⇒ {CA}{CA} ⇒ {CA}\n⇒ {CA}{CA} ⇒ {CA}'
+EN: '{CA}\u3000⇒\u3000{CA}{CA}\u3000⇒\u3000{CA}\n⇒\u3000{CA}{CA}\u3000⇒\u3000{CA}'
+### U00869  [-]  message/MES_CMD_LIST:ATKCOMBO_04_2_SKILL
+JP: '面打ち・跳 ⇒胴小手・乱舞\n⇒胴打ち・一閃\n⇒剛剣・乱打 ⇒胴打ち・極一閃'
+EN: 'Men: Hop ⇒Dou, Kote: Frenzy\n⇒Dou: Flash\n⇒Brave Blade: Pummel\n⇒Dou: Goku Flash'
+### U00870  [-]  message/MES_CMD_LIST:ATKCOMBO_04_2_INPUT
+JP: '{←} or {→} + {CA} ⇒ {CA}{CA} \n⇒ {←} or {→} + {CA}\n⇒ {CA}{CA} ⇒ {←} or {→} + {CA}'
+EN: '{←} or {→} + {CA}\u3000⇒\u3000{CA}{CA}\u3000\n⇒\u3000{←} or {→} + {CA}\n⇒\u3000{CA}{CA}\n⇒\u3000{←} or {→} + {CA}'
+### U00871  [-]  message/MES_CMD_LIST:ATKCOMBO_04_3_SKILL
+JP: '面打ち・豪 ⇒胴小手・乱舞\n⇒剛剣・翔刃 ⇒ 面打ち・猛翔\n⇒胴小手・剛剣 ⇒剛剣・極翔刃'
+EN: 'Men: Torrent ⇒Dou, Kote: Frenzy\n⇒Brave Blade: Blade Uppercut \n⇒Men: Fierce Rising\u3000\n⇒Dou, Kote: Brave Blade \n⇒Brave Blade: Goku Blade Uppercut'
+### U00872  [-]  message/MES_CMD_LIST:ATKCOMBO_04_3_INPUT
+JP: '{↑} or {↓} + {CA} ⇒ {CA}{CA} \n⇒ {↑} or {↓} + {CA} ⇒ {CA} \n⇒ {CA}{CA} ⇒ {↑} or {↓} + {CA}'
+EN: '{↑} or {↓} + {CA}\u3000⇒\u3000{CA}{CA}\u3000\n⇒\u3000{↑} or {↓} + {CA}⇒\u3000{CA}\u3000\n⇒\u3000{CA}{CA}\n⇒\u3000{↑} or {↓} + {CA}'
+### U00873  [-]  message/MES_CMD_LIST:ATKCOMBO_04_4_SKILL
+JP: '面打ち ⇒胴打ち・猛打\n⇒小手打ち・猛打'
+EN: 'Men ⇒Dou: Fierce Strike\n⇒Kote: Fierce Strike'
+### U00874  [-]  message/MES_CMD_LIST:ATKCOMBO_04_4_POSITION
+JP: '地上、\nかつカウンターヒット'
+EN: 'Ground, on counter hit'
+### U00875  [-]  message/MES_CMD_LIST:ATKCOMBO_04_5_SKILL
+JP: '面打ち ⇒胴小手・乱舞\n⇒面打ち・剛剣 ⇒剛剣・刺突\n⇒剛剣・乱舞 ⇒剛剣・瞬突'
+EN: 'Men ⇒Dou, Kote: Frenzy\n⇒Men: Brave Blade ⇒Brave Blade: Pierce\n⇒Brave Blade: Frenzy \n⇒Brave Blade: Blink Lunge'
+### U00876  [-]  message/MES_CMD_LIST:ATKCOMBO_04_5_INPUT
+JP: '{CA} ⇒ {CA}{CA} ⇒ {CA}\n⇒ {LA} ⇒ {CA}{CA} ⇒ {BR}'
+EN: '{CA}\u3000⇒\u3000{CA}{CA}\u3000⇒\u3000{CA}\n⇒\u3000{LA}\u3000⇒\u3000{CA}{CA}\u3000⇒\u3000{BR}'
+### U00877  [-]  message/MES_CMD_LIST:ATKCOMBO_04_6_SKILL
+JP: '面打ち・翔打'
+EN: 'Men: Rising Strike'
+### U00878  [-]  message/MES_CMD_LIST:ATKCOMBO_04_7_SKILL
+JP: '剛剣・乱打\n⇒刺突・渾身'
+EN: 'Brave Blade: Pummel\n⇒Thrust: Full Body'
+### U00879  [-]  message/MES_CMD_LIST:ATKCOMBO_04_7_INPUT
+JP: '{CA}{CA}{CA} ⇒ {LA}'
+EN: '{CA}{CA}{CA}\u3000⇒\u3000{LA}'
+### U00880  [-]  message/MES_CMD_LIST:SHTCOMBO_04_1_SKILL
+JP: '刺突・疾駆'
+EN: 'Thrust: Gallop'
+### U00881  [-]  message/MES_CMD_LIST:SHTCOMBO_04_2_SKILL
+JP: '刺突・多段'
+EN: 'Thrust: Multi-Hit'
+### U00882  [-]  message/MES_CMD_LIST:SHTCOMBO_04_3_SKILL
+JP: '剛剣・刺突\n⇒剛剣・連突 ⇒刺突・渾身'
+EN: 'Brave Blade: Thrust\n⇒Brave Blade: Multi-Thrust ⇒Thrust: Full Body'
+### U00883  [-]  message/MES_CMD_LIST:SHTCOMBO_04_3_INPUT (+1)
+JP: '{LA} ⇒ {LA} ⇒ {LA}'
+EN: '{LA}\u3000⇒\u3000{LA}\u3000⇒\u3000{LA}'
+### U00884  [-]  message/MES_CMD_LIST:SHTCOMBO_04_4_SKILL
+JP: '刺突・渾身'
+EN: 'Thrust: Full Body'
+### U00885  [-]  message/MES_CMD_LIST:BRKCOMBO_04_1_SKILL
+JP: '剛剣・射突\n⇒追撃ダッシュ'
+EN: 'Brave Blade: Lunge\n⇒Homing Dash'
+### U00886  [-]  message/MES_CMD_LIST:BRKCOMBO_04_2_SKILL
+JP: '射突・旋打\n⇒追撃ダッシュ'
+EN: 'Lunge: Encircling Strike\n⇒Homing Dash'
+### U00887  [-]  message/MES_CMD_LIST:KILLERMOVE_04_1_SKILL
+JP: '八相乱舞'
+EN: 'Hasso Ranbu'
+### U00888  [-]  message/MES_CMD_LIST:KILLERMOVE_04_1_INPUT (+1)
+JP: '{SP} + {CA}\n⇒{CA} or {LA} or {BR}で追撃'
+EN: '{SP} + {CA}\n⇒Follow up with {CA} or {LA} or {BR}'
+### U00889  [-]  message/MES_CMD_LIST:KILLERMOVE_04_2_SKILL
+JP: '神速鋒閃突き'
+EN: 'Godspeed Thrust'
+### U00890  [-]  message/MES_CMD_LIST:KILLERMOVE_04_3_SKILL
+JP: '心眼千本突き'
+EN: 'Shingan Thousand Strikes'
+### U00891  [-]  message/MES_CMD_LIST:SUPERKILLERMOVE_04_1_SKILL
+JP: '八相乱舞・剛剣'
+EN: 'Hasso Ranbu: Brave Blade'
+### U00892  [-]  message/MES_CMD_LIST:ARCANUM_04_1_SKILL
+JP: '心眼一閃'
+EN: 'Shingan Issen'
+### U00893  [-]  message/MES_CMD_LIST:KILLERMOVE_04_3_INPUT
+JP: '{SP} + {BR}\n⇒{CA} or {LA} or {BR} or {JU}連打'
+EN: '{SP} + {BR}\n⇒Mash {CA} or {LA} or {BR} or {JU}'
+### U00894  [-]  message/MES_CMD_LIST:CHARACTER_05-1
+JP: '蛇崩 乃音 (奏の装・ダ・カーポ)'
+EN: 'Nonon Jakuzure (Symphony Regalia: Da Capo)'
+### U00895  [-]  message/MES_CMD_LIST:POINT_05_1
+JP: '音波の弾やレーザーによるロングレンジが得意なキャラ\nチャージ遠距離や残響弾をうまく使い分ければ敵がどこにいようと死角無し！'
+EN: 'This character specializes in long ranged combat using her sonic bullets and lasers. \nShe uses her charged long range attacks and Reverb Bullet to entrap her opponent!'
+### U00896  [-]  message/MES_CMD_LIST:ABILITY_05_1
+JP: '残響弾\nチャージ遠距離、必殺遠距離の音符弾が炸裂する際に残響弾が残る\n残響弾は蛇崩が近づくことで装着、近接攻撃による共鳴攻撃、ブレイク攻撃による吸収などで利用することができる'
+EN: 'Reverb Bullet\nReverb Bullets are left behind when performing charged and special long range attacks.\nIf Nonon gets close to them, she can pick them up to add special effects to her close range and break attacks.'
+### U00897  [-]  message/MES_CMD_LIST:ABILITY_05_2
+JP: '多重チャージ\n必殺遠距離を除く全ての遠距離攻撃を長押しで強化できる\n長押し時間によってチャージ無し・チャージ・最大チャージの3段階を使い分けることができる'
+EN: 'Multi-Level Charge\nYou can hold the button down to charge and enhance all non-special long range attacks. \nDepending on how long you hold the button, \nthe attacks can be released with 3 different levels of charge: uncharged, charged, and fully charged.'
+### U00898  [-]  message/MES_CMD_LIST:BUILDUP_05_1
+JP: '血威レベル1\n残響弾を共鳴させるアクションがパワーアップ\n残響弾がステージ上に6個まで設置できるようになる(血威レベル0は3個まで)'
+EN: 'Valor Level 1\nIncreased damage for actions that harmonize with Reverb Bullets.\nMaximum amount of on-stage Reverb Bullets increased to 6 (3 at Valor Level 0).'
+### U00899  [-]  message/MES_CMD_LIST:ATKCOMBO_05_1_SKILL
+JP: '響鳴弾'
+EN: 'Sound Shot'
+### U00900  [-]  message/MES_CMD_LIST:ATKCOMBO_05_2_SKILL
+JP: '響鳴弾・奏射'
+EN: 'Sound Shot: Machine Gun'
+### U00901  [-]  message/MES_CMD_LIST:ATKCOMBO_05_2_INPUT (+1)
+JP: '{←} or {→} + {CA} \n⇒ {←} or {→} + {CA}'
+EN: '{←} or {→} + {CA}\u3000\n⇒\u3000{←} or {→} + {CA}'
+### U00902  [-]  message/MES_CMD_LIST:ATKCOMBO_05_3_SKILL
+JP: '響鳴弾・斉射'
+EN: 'Sound Shot: Volley'
+### U00903  [-]  message/MES_CMD_LIST:ATKCOMBO_05_3_INPUT (+1)
+JP: '{↑} or {↓} + {CA} \n⇒ {↑} or {↓} + {CA}'
+EN: '{↑} or {↓} + {CA}\u3000\n⇒\u3000{↑} or {↓} + {CA}'
+### U00904  [-]  message/MES_CMD_LIST:ATKCOMBO_05_4_SKILL
+JP: '響鳴弾・滞空射劇'
+EN: 'Sound Shot: Anti-Air Fire'
+### U00905  [-]  message/MES_CMD_LIST:ATKCOMBO_05_5_SKILL
+JP: '響鳴弾・曲射'
+EN: 'Sound Shot: High-Angle Fire'
+### U00906  [-]  message/MES_CMD_LIST:SHTCOMBO_05_1_SKILL
+JP: '響鳴弾・円舞曲'
+EN: 'Sound Shot: Waltz'
+### U00907  [-]  message/MES_CMD_LIST:SHTCOMBO_05_2_SKILL
+JP: '響鳴弾・円舞曲\n⇒響鳴弾'
+EN: 'Sound Shot: Waltz\n⇒Sound Shot'
+### U00908  [-]  message/MES_CMD_LIST:SHTCOMBO_05_2_INPUT
+JP: '{LA}{LA}{LA} ⇒ {CA}{CA}'
+EN: '{LA}{LA}{LA}\u3000⇒\u3000{CA}{CA}'
+### U00909  [-]  message/MES_CMD_LIST:SHTCOMBO_05_3_SKILL
+JP: '響鳴弾・輪唱'
+EN: 'Sound Shot: Round'
+### U00910  [-]  message/MES_CMD_LIST:SHTCOMBO_05_4_SKILL
+JP: '響鳴弾・組曲'
+EN: 'Sound Shot: Suite'
+### U00911  [-]  message/MES_CMD_LIST:BRKCOMBO_05_1_SKILL
+JP: '響鳴波'
+EN: 'Sound Wave'
+### U00912  [-]  message/MES_CMD_LIST:BRKCOMBO_05_2_SKILL
+JP: '響鳴波・滞空奏射'
+EN: 'Sound Wave: Anti-Air Machine Gun'
+### U00913  [-]  message/MES_CMD_LIST:BRKCOMBO_05_3_SKILL
+JP: '響鳴波・照射'
+EN: 'Sound Wave: Bombardment'
+### U00914  [-]  message/MES_CMD_LIST:KILLERMOVE_05_1_SKILL
+JP: '奏の装・攻響曲'
+EN: 'Symphony Regalia: Symphony'
+### U00915  [-]  message/MES_CMD_LIST:KILLERMOVE_05_2_SKILL
+JP: '奏の装・協葬曲'
+EN: 'Symphony Regalia: Concerto'
+### U00916  [-]  message/MES_CMD_LIST:KILLERMOVE_05_3_SKILL
+JP: '奏の装・独葬曲'
+EN: 'Symphony Regalia: Solo'
+### U00917  [-]  message/MES_CMD_LIST:SUPERKILLERMOVE_05_1_SKILL
+JP: '奏の装・追葬曲'
+EN: 'Symphony Regalia: Canon'
+### U00918  [-]  message/MES_CMD_LIST:ARCANUM_05_1_SKILL
+JP: '奏の装・掃葬曲'
+EN: 'Symphony Regalia: Requiem'
+### U00919  [-]  message/MES_CMD_LIST:CHARACTER_06-1
+JP: '犬牟田 宝火 (探の装)'
+EN: 'Houka Inumuta (Probe Regalia)'
+### U00920  [-]  message/MES_CMD_LIST:POINT_06_1
+JP: '素早い移動とホログラムを駆使するトリッキーキャラ\n敵を解析して放つ一撃は非常に強力！'
+EN: 'A technical character with high mobility who uses holograms to trick his foes. \nHe can analyze his opponents to power up his attacks!'
+### U00921  [-]  message/MES_CMD_LIST:ABILITY_06_1
+JP: 'アナライズゲージ (以下、AG)\n遠距離攻撃のキューブを相手にぶつけることで、専用ゲージが増加する\nAGを消費することでブレイク攻撃のダメージアップや特殊なコンボキャンセルができる'
+EN: 'Analysis Gauge (AG).\nThis unique gauge is charged by attacking the opponent with a long range cube attack. \nConsume AG to increase your break attack damage or perform special cancels during combos.'
+### U00922  [-]  message/MES_CMD_LIST:ABILITY_06_2
+JP: '光学迷彩\n必殺近接など一部の攻撃を当てることで光学迷彩状態となりAGを消費した強力な攻撃アクションを使える\n光学迷彩状態はステップ操作やダメージを受けることで解除される'
+EN: 'Thermo Optical Camouflage\nBy hitting the opponent with certain attacks, such as special close range attacks, \nyou activate Thermo Optical Camouflage, allowing you to use powerful actions that consume AG. \nThermo Optical Camouflage is disabled by performing a step or taking damage.'
+### U00923  [-]  message/MES_CMD_LIST:BUILDUP_06_1
+JP: '血威レベル1\nブレイク攻撃ヒット時のAG消費追撃を5メモリまで行えるようになる\n迷彩状態の攻撃をブレイク攻撃の構えや空中追尾ダッシュ中からも行えるようになる\nブレイク攻撃強化'
+EN: 'Valor Level 1\nUp to 5 units of AG can be used after a break attack connects. \nThermo Optical Camouflage attacks can be used from break attack startups or during a homing dash .\nIncreased break attack damage.'
+### U00924  [-]  message/MES_CMD_LIST:ABILITYACTION_06_1_SKILL
+JP: 'D&D'
+EN: 'D&D'
+### U00925  [-]  message/MES_CMD_LIST:ABILITYACTION_06_1_POSITION
+JP: '迷彩状態の攻撃中'
+EN: 'During Thermo Optical \nCamouflage attack'
+### U00926  [-]  message/MES_CMD_LIST:ATKCOMBO_06_1_SKILL
+JP: 'セットアップ・キャプチャー\n⇒PH・スクランブル\n⇒シャットダウン'
+EN: 'Setup Capture\n⇒PH Scramble\n⇒Shutdown'
+### U00927  [-]  message/MES_CMD_LIST:ATKCOMBO_06_2_SKILL
+JP: 'WA・サーチ\n⇒PH・スクランブル\n⇒PH・ダイアログ'
+EN: 'WA Search\n⇒PH Scramble\n⇒PH Dialogue'
+### U00928  [-]  message/MES_CMD_LIST:ATKCOMBO_06_2_INPUT
+JP: '{←} or {→} + {CA}{CA}{CA}\n⇒ {CA} ⇒ {←} or {→} + {CA}'
+EN: '{←} or {→} + {CA}{CA}{CA}\n⇒\u3000{CA}\u3000⇒\u3000{←} or {→} + {CA}'
+### U00929  [-]  message/MES_CMD_LIST:ATKCOMBO_06_3_SKILL
+JP: 'FW・サマーソルト\n⇒PH・スクランブル\n⇒フォース・スクロール'
+EN: 'FW Somersault\n⇒PH Scramble\n⇒Force Scroll'
+### U00930  [-]  message/MES_CMD_LIST:ATKCOMBO_06_4_SKILL
+JP: 'ポップアップ・キック'
+EN: 'Pop-Up Kick'
+### U00931  [-]  message/MES_CMD_LIST:ATKCOMBO_06_5_SKILL
+JP: 'PH・スライダー'
+EN: 'PH Slider'
+### U00932  [-]  message/MES_CMD_LIST:ATKCOMBO_06_6_SKILL
+JP: 'PH・ダイアログ\n⇒シャットダウン・if\n⇒VB・サマーソルト'
+EN: 'PH Dialogue\n⇒Shutdown if\n⇒VB Somersault'
+### U00933  [-]  message/MES_CMD_LIST:ATKCOMBO_06_6_POSITION (+2)
+JP: '光学迷彩かつ地上'
+EN: 'During Thermo Optical\nCamouflage on the ground'
+### U00934  [-]  message/MES_CMD_LIST:ATKCOMBO_06_7_SKILL
+JP: 'PH・スライダー・if\n⇒VB・サマーソルト'
+EN: 'PH Slider if\n⇒VB Somersault'
+### U00935  [-]  message/MES_CMD_LIST:ATKCOMBO_06_7_POSITION (+2)
+JP: '光学迷彩かつ空中'
+EN: 'During Thermo Optical\nCamouflage in the air'
+### U00936  [-]  message/MES_CMD_LIST:ATKCOMBO_06_7_INPUT
+JP: '{CA} ⇒ {CA}'
+EN: '{CA}\u3000⇒\u3000{CA}'
+### U00937  [-]  message/MES_CMD_LIST:SHTCOMBO_06_1_SKILL
+JP: 'C＆P'
+EN: 'C＆P'
+### U00938  [-]  message/MES_CMD_LIST:SHTCOMBO_06_2_SKILL
+JP: 'アクセスポインター\n⇒バックドア'
+EN: 'Access Pointer\n⇒Back Door'
+### U00939  [-]  message/MES_CMD_LIST:SHTCOMBO_06_2_INPUT
+JP: '{LA}{LA} ⇒ {LA}'
+EN: '{LA}{LA}\u3000⇒\u3000{LA}'
+### U00940  [-]  message/MES_CMD_LIST:SHTCOMBO_06_3_SKILL
+JP: 'アクセスポート'
+EN: 'Access Port'
+### U00941  [-]  message/MES_CMD_LIST:SHTCOMBO_06_4_SKILL
+JP: 'アクセスポート・パーシャル'
+EN: 'Access Port: Partial'
+### U00942  [-]  message/MES_CMD_LIST:SHTCOMBO_06_5_SKILL
+JP: 'トロイ'
+EN: 'Troy'
+### U00943  [-]  message/MES_CMD_LIST:SHTCOMBO_06_6_SKILL
+JP: 'ロールバック\n⇒バックドア・if\n⇒ハック＆クラッシュ'
+EN: "Rollback \n⇒Backdoor if\n⇒Hack 'n Clash"
+### U00944  [-]  message/MES_CMD_LIST:SHTCOMBO_06_7_SKILL
+JP: 'トロイ・if\n⇒ハック＆クラッシュ'
+EN: "Troy if\n⇒Hack 'n Clash"
+### U00945  [-]  message/MES_CMD_LIST:BRKCOMBO_06_1_SKILL
+JP: 'トラッキング'
+EN: 'Tracking'
+### U00946  [-]  message/MES_CMD_LIST:BRKCOMBO_06_1_INPUT (+2)
+JP: '{BR}\n⇒{CA} or {LA} or {BR}連打'
+EN: '{BR}\n⇒Mash {CA} or {LA} or {BR}'
+### U00947  [-]  message/MES_CMD_LIST:BRKCOMBO_06_2_SKILL
+JP: 'TT・セパレータ'
+EN: 'TT Separator'
+### U00948  [-]  message/MES_CMD_LIST:BRKCOMBO_06_3_SKILL
+JP: 'PH・クラッシュ'
+EN: 'PH Crush'
+### U00949  [-]  message/MES_CMD_LIST:BRKCOMBO_06_4_SKILL
+JP: 'TT・セパレータ・if\n⇒追撃ダッシュ'
+EN: 'TT Separator if\n⇒Homing Dash'
+### U00950  [-]  message/MES_CMD_LIST:BRKCOMBO_06_5_SKILL
+JP: 'PH・クラッシュ・if\n⇒追撃ダッシュ'
+EN: 'PH Crush if\n⇒Homing Dash'
+### U00951  [-]  message/MES_CMD_LIST:KILLERMOVE_06_1_SKILL
+JP: '探の装・実証試験'
+EN: 'Probe Regalia: Live Experiment'
+### U00952  [-]  message/MES_CMD_LIST:KILLERMOVE_06_2_SKILL
+JP: '探の装・不正侵入'
+EN: 'Probe Regalia: Trespass'
+### U00953  [-]  message/MES_CMD_LIST:KILLERMOVE_06_3_SKILL
+JP: '探の装・立証'
+EN: 'Probe Regalia: Demonstration'
+### U00954  [-]  message/MES_CMD_LIST:KILLERMOVE_06_3_INPUT (+1)
+JP: '{SP} + {BR} ⇒ 攻撃を受けると反撃'
+EN: '{SP} + {BR}\u3000\n⇒Counter attack when receiving an attack'
+### U00955  [-]  message/MES_CMD_LIST:SUPERKILLERMOVE_06_1_SKILL
+JP: '真理討究'
+EN: 'Pursuit of Truth'
+### U00956  [-]  message/MES_CMD_LIST:ARCANUM_06_1_SKILL
+JP: 'QED'
+EN: 'QED'
+### U00957  [-]  message/MES_CMD_LIST:CHARACTER_07-1
+JP: '鬼龍院 羅暁 (ドレス)'
+EN: 'Ragyo Kiryuin (Dress)'
+### U00958  [-]  message/MES_CMD_LIST:POINT_07_1
+JP: '生命戦維を使った近接・遠距離の攻撃範囲はトップクラス！\n歩きやジャンプはゆったりと遅いが、ステップや追尾ダッシュは非常に素早いピーキーな移動能力を持つ'
+EN: 'Her Life Fiber attacks excel in both close and long range combat! \nHer walks and jumps are slow, but her step and homing dash are extremely fast.'
+### U00959  [-]  message/MES_CMD_LIST:BUILDUP_07_1
+JP: '血威レベル1\n血威表明縁絶の反論で勝利して与える反撃ダメージが増加する\n反撃バーストがカウンターヒットすると生命戦維ワイヤーで追撃をするようになる'
+EN: 'Valor Level 1\nIncrease damage dealt when winning Bloody Valor as a defender.\nYou can follow up with a Life Fiber wire attack if your counter burst successfully counter hits.'
+### U00960  [-]  message/MES_CMD_LIST:ATKCOMBO_07_1_SKILL
+JP: '戦維・仕付け\n⇒懲罰殴酬\n⇒叛臣粛清'
+EN: 'Fiber: Baste\n⇒Disciplinary Strike\n⇒Purge the Rebels\n'
+### U00961  [-]  message/MES_CMD_LIST:ATKCOMBO_07_1_INPUT
+JP: '{CA} ⇒ {CA}{CA}{CA}{CA} ⇒ {CA}'
+EN: '{CA}\u3000⇒\u3000{CA}{CA}{CA}{CA}\u3000⇒\u3000{CA}'
+### U00962  [-]  message/MES_CMD_LIST:ATKCOMBO_07_2_SKILL
+JP: '戦維・横断\n⇒懲罰殴酬\n⇒戦維・鞭刑'
+EN: 'Fiber: Transect\n⇒Disciplinary Strike\n⇒Fiber: Whiplash'
+### U00963  [-]  message/MES_CMD_LIST:ATKCOMBO_07_3_SKILL
+JP: '戦維・縦断\n⇒懲罰殴酬\n⇒戦維・裁断'
+EN: 'Fiber: Vertical Section\n⇒Disciplinary Strike\n⇒Fiber: Shear'
+### U00964  [-]  message/MES_CMD_LIST:ATKCOMBO_07_4_SKILL
+JP: '戦維・仕付け\n⇒懲罰殴酬\n⇒威光・磔刑'
+EN: 'Fiber: Baste\n⇒Disciplinary Strike\n⇒Authority: Crucifixion\n'
+### U00965  [-]  message/MES_CMD_LIST:ATKCOMBO_07_4_INPUT
+JP: '{CA} ⇒ {CA}{CA}{CA}{CA} ⇒ {BR}'
+EN: '{CA}\u3000⇒\u3000{CA}{CA}{CA}{CA}\u3000⇒\u3000{BR}'
+### U00966  [-]  message/MES_CMD_LIST:ATKCOMBO_07_5_SKILL
+JP: '戦維・絡糸\n⇒逆賊矯正'
+EN: 'Fiber: Tangling Yarn\n⇒Crush the Resistance\n'
+### U00967  [-]  message/MES_CMD_LIST:ATKCOMBO_07_5_INPUT
+JP: '{CA} ⇒ {CA}{CA}'
+EN: '{CA} ⇒\u3000{CA}{CA}'
+### U00968  [-]  message/MES_CMD_LIST:ATKCOMBO_07_6_SKILL
+JP: '兇徒打擲'
+EN: 'Crooked Beatdown'
+### U00969  [-]  message/MES_CMD_LIST:ATKCOMBO_07_6_POSITION
+JP: 'ダッシュ/各ステップ'
+EN: 'Dash/Step'
+### U00970  [-]  message/MES_CMD_LIST:SHTCOMBO_07_1_SKILL
+JP: '戦維弾・追随'
+EN: 'Fiber Bullet: Homing'
+### U00971  [-]  message/MES_CMD_LIST:SHTCOMBO_07_2_SKILL
+JP: '戦維弾\n⇒戦維弾・追討'
+EN: 'Fiber Bullet\n⇒Fiber Bullet: Chasedown'
+### U00972  [-]  message/MES_CMD_LIST:SHTCOMBO_07_2_INPUT
+JP: '{LA} ⇒ {LA}{LA}'
+EN: '{LA}\u3000⇒\u3000{LA}{LA}'
+### U00973  [-]  message/MES_CMD_LIST:SHTCOMBO_07_3_SKILL
+JP: '戦維弾\n⇒戦維弾・追討\n⇒戦維・仮縫い\n⇒威光・磔刑'
+EN: 'Fiber Bullet\n⇒Fiber Bullet: Chasedown\n⇒Fiber Bullet: Tacking\n⇒Authority: Crucifixion'
+### U00974  [-]  message/MES_CMD_LIST:SHTCOMBO_07_3_INPUT
+JP: '{LA} ⇒ {LA} ⇒ {CA} ⇒ {BR}'
+EN: '{LA}\u3000⇒\u3000{LA}\u3000⇒\u3000{CA}\u3000⇒\u3000{BR}'
+### U00975  [-]  message/MES_CMD_LIST:SHTCOMBO_07_4_SKILL
+JP: '戦維弾・篠突'
+EN: 'Fiber Bullet: Pour'
+### U00976  [-]  message/MES_CMD_LIST:SHTCOMBO_07_5_SKILL
+JP: '戦維弾・茫漠\n⇒戦維弾・制縛'
+EN: 'Fiber Bullet: Obscurity\n⇒Fiber Bullet: Constrict'
+### U00977  [-]  message/MES_CMD_LIST:SHTCOMBO_07_6_SKILL
+JP: '戦維弾・茫漠\n⇒戦維・仮縫い\n⇒威光・磔刑'
+EN: 'Fiber Bullet: Obscurity\n⇒Fiber Bullet: Tacking\n⇒Authority: Crucifixion'
+### U00978  [-]  message/MES_CMD_LIST:SHTCOMBO_07_6_INPUT
+JP: '{LA} ⇒ {CA} ⇒ {BR}'
+EN: '{LA}\u3000⇒\u3000{CA}\u3000⇒\u3000{BR}'
+### U00979  [-]  message/MES_CMD_LIST:SHTCOMBO_07_7_SKILL
+JP: '戦維弾・誘蛾'
+EN: 'Fiber Bullet: Moth to Flame'
+### U00980  [-]  message/MES_CMD_LIST:BRKCOMBO_07_1_SKILL
+JP: '威光'
+EN: 'Authority'
+### U00981  [-]  message/MES_CMD_LIST:BRKCOMBO_07_2_SKILL
+JP: '威光・包囲'
+EN: 'Authority: Enclose'
+### U00982  [-]  message/MES_CMD_LIST:BRKCOMBO_07_3_SKILL
+JP: '威光・噴流'
+EN: 'Authority: Jetstream'
+### U00983  [-]  message/MES_CMD_LIST:KILLERMOVE_07_1_SKILL
+JP: '叛臣繊滅'
+EN: 'Annihilate the Rebellion'
+### U00984  [-]  message/MES_CMD_LIST:KILLERMOVE_07_2_SKILL
+JP: '戦維弾・纏縛'
+EN: 'Fiber Bullet: Bind'
+### U00985  [-]  message/MES_CMD_LIST:KILLERMOVE_07_3_SKILL
+JP: '威光迸発'
+EN: 'Authoritarian Burst'
+### U00986  [-]  message/MES_CMD_LIST:SUPERKILLERMOVE_07_1_SKILL
+JP: '威光越流'
+EN: 'Authoritarian Overflow'
+### U00987  [-]  message/MES_CMD_LIST:ARCANUM_07_1_SKILL
+JP: '威虹収斂'
+EN: 'Multicolored Cruelty'
+### U00988  [-]  message/MES_CMD_LIST:CHARACTER_08-1
+JP: '針目 縫 (片太刀バサミ)'
+EN: 'Nui Harime (Scissor Blade)'
+### U00989  [-]  message/MES_CMD_LIST:POINT_08_INDEX
+JP: 'ふわふわと空中戦を得意とするトリッキータイプ\n分身も交えた緩急ある挙動で敵を翻弄しよう！'
+EN: 'Nui is a technical character that excels at aerial combat. \nShe can control the pace of combat by using her clones to catch her opponent off-guard!'
+### U00990  [-]  message/MES_CMD_LIST:BUILDUP_08_1
+JP: '血威レベル1\nEX分身攻撃がパワーアップ\nSPゲージ使用後のクールタイム短縮'
+EN: 'Valor Level 1\nClone attacks stronger.\nCool-down time after using the SP gauge is reduced.'
+### U00991  [-]  message/MES_CMD_LIST:ATKCOMBO_08_1_SKILL
+JP: 'ディッシキュティー\n⇒テゼミュザント\n⇒セッタ・ディフェッツ'
+EN: "Déchiqueter (Shred)\n⇒Très amusant! (How Fun!)\n⇒C'est ta défaite！(This Is the End!)"
+### U00992  [-]  message/MES_CMD_LIST:ATKCOMBO_08_2_SKILL
+JP: 'クーペ\n⇒テゼミュザント\n⇒ヴァ・ケールクパー'
+EN: 'Coupe (Snip)\n⇒Très amusant! (How Fun!)\n⇒Va quelque part! (Get Lost!)'
+### U00993  [-]  message/MES_CMD_LIST:ATKCOMBO_08_3_SKILL
+JP: 'セフォンドレ\n⇒テゼミュザント\n⇒テュエ・フェブラ'
+EN: "S'effondrer (Collapse)\n⇒Très amusant! (How Fun!)\n⇒Tu es faible! (You're Weak!)"
+### U00994  [-]  message/MES_CMD_LIST:ATKCOMBO_08_4_SKILL
+JP: 'イグゼクセペレント'
+EN: 'Extempérant (How Maddening)'
+### U00995  [-]  message/MES_CMD_LIST:ATKCOMBO_08_4_POSITION
+JP: '地上\n(SPゲージ25％消費)'
+EN: 'Ground(Requires 25% SP Gauge)'
+### U00996  [-]  message/MES_CMD_LIST:ATKCOMBO_08_4_INPUT (+1)
+JP: '{CA} + {LA}'
+EN: '{CA} + {LA}'
+### U00997  [-]  message/MES_CMD_LIST:ATKCOMBO_08_5_SKILL
+JP: 'ドンソン・アンサンブレ'
+EN: "Dansons ensemble！(Let's Dance!)"
+### U00998  [-]  message/MES_CMD_LIST:ATKCOMBO_08_6_SKILL
+JP: 'ヴォリ グラシューズモント'
+EN: 'Voler gracieusement (Graceful Glide)'
+### U00999  [-]  message/MES_CMD_LIST:ATKCOMBO_08_6_POSITION (+1)
+JP: '空中\n(SPゲージ25％消費)'
+EN: 'Aerial (Requires 25% SP Gauge)'
+### U01000  [-]  message/MES_CMD_LIST:ATKCOMBO_08_7_SKILL
+JP: 'ジュッティエ・タピー'
+EN: "Je t'ai attrapé (Gotcha)"

@@ -1,0 +1,600 @@
+### U00601  [-]  message/MES_CMD_LIST:CMN_BASE_CONTROL
+JP: '基本操作'
+EN: 'Basic Controls'
+### U00602  [-]  message/MES_CMD_LIST:CMN_IN_LANDING
+JP: '地上'
+EN: 'Ground'
+### U00603  [-]  message/MES_CMD_LIST:CMN_IN_JUMPING
+JP: '空中'
+EN: 'Aerial'
+### U00604  [-]  message/MES_CMD_LIST:CMN_IN_LAND_JUMP
+JP: '地上/空中'
+EN: 'Ground/Aerial'
+### U00605  [-]  message/MES_CMD_LIST:CMN_IN_DASH
+JP: 'ダッシュ/前後ステップ'
+EN: 'Dash/Vertical Step'
+### U00606  [-]  message/MES_CMD_LIST:CMN_IN_DAMAGING
+JP: '喰らい時'
+EN: 'When taking damage'
+### U00607  [-]  message/MES_CMD_LIST:CMN_IN_KETSUI_DEMO
+JP: '血威表明縁絶時'
+EN: 'During Bloody Valor'
+### U00608  [-]  message/MES_CMD_LIST:CMN_DESC_03 (+1)
+JP: 'フロントステップ'
+EN: 'Front Step'
+### U00609  [-]  message/MES_CMD_LIST:CMN_DESC_04
+JP: 'サイドステップ'
+EN: 'Side Step'
+### U00610  [-]  message/MES_CMD_LIST:CMN_DESC_05 (+1)
+JP: 'バックステップ'
+EN: 'Back Step'
+### U00611  [-]  message/MES_CMD_LIST:CMN_DESC_06 (+2)
+JP: '追尾ダッシュ'
+EN: 'Homing Dash'
+### U00612  [-]  message/MES_CMD_LIST:CMN_DESC_07
+JP: '血威バースト\n(SPゲージ50％消費)'
+EN: 'Valor Burst (Requires 50% SP Gauge)'
+### U00613  [-]  message/MES_CMD_LIST:CMN_DESC_09
+JP: '空中ステップ'
+EN: 'Aerial Step'
+### U00614  [-]  message/MES_CMD_LIST:CMN_DESC_10
+JP: '反撃バースト\n(SPゲージ50％消費)'
+EN: 'Counter Burst (Requires 50% SP Gauge)'
+### U00615  [-]  message/MES_CMD_LIST:CMN_DESC_11
+JP: '罵倒 主張/反論\n(主張側は成功で体力回復)'
+EN: 'Mock Attack/Defend\n(Attacker recovers HP when successful)'
+### U00616  [-]  message/MES_CMD_LIST:CMN_DESC_12
+JP: '挑発 主張/反論\n(主張側は成功でSPゲージ上昇)'
+EN: 'Provoke Attack/Defend\n(Attacker gains SP Gauge when successful)'
+### U00617  [-]  message/MES_CMD_LIST:CMN_DESC_13
+JP: '愚弄 主張/反論\n(主張側は成功で与ダメージアップ)'
+EN: 'Taunt Attack/Defend\n(Attacker deals more damage when successful)'
+### U00618  [-]  message/MES_CMD_LIST:CMN_KEY_01 (+3)
+JP: '{JU}'
+EN: '{JU}'
+### U00619  [-]  message/MES_CMD_LIST:CMN_KEY_02
+JP: '{GD} 押し続け'
+EN: 'Hold {GD}'
+### U00620  [-]  message/MES_CMD_LIST:CMN_KEY_03
+JP: '{GD} + 敵方向'
+EN: '{GD} + Toward opponent'
+### U00621  [-]  message/MES_CMD_LIST:CMN_KEY_04
+JP: '{GD} + {←} or {→}'
+EN: '{GD} + {←} or {→}'
+### U00622  [-]  message/MES_CMD_LIST:CMN_KEY_05
+JP: '{GD} + 敵逆方向'
+EN: '{GD} + Away from opponent'
+### U00623  [-]  message/MES_CMD_LIST:CMN_KEY_06
+JP: '{GD} + {JU}'
+EN: '{GD} + {JU}'
+### U00624  [-]  message/MES_CMD_LIST:CMN_KEY_07 (+1)
+JP: '{SP} + {GD}'
+EN: '{L1} + {R1}'
+### U00625  [-]  message/MES_CMD_LIST:CMN_KEY_09 (+5)
+JP: '{GD} + {LS}'
+EN: '{GD} + {LS}'
+### U00626  [-]  message/MES_CMD_LIST:CMN_KEY_10
+JP: '{SP} + {GD}'
+EN: '{SP} + {GD}'
+### U00627  [-]  message/MES_CMD_LIST:CMN_KEY_11
+JP: '{□}'
+EN: '{□}'
+### U00628  [-]  message/MES_CMD_LIST:CMN_KEY_12
+JP: '{△}'
+EN: '{△}'
+### U00629  [-]  message/MES_CMD_LIST:CMN_KEY_13
+JP: '{○}'
+EN: '{○}'
+### U00630  [-]  message/MES_CMD_LIST:HEADLINE_FEAT
+JP: 'キャラ特徴'
+EN: 'Character Traits'
+### U00631  [-]  message/MES_CMD_LIST:HEADLINE_KETSUI
+JP: '血威強化'
+EN: 'Valor Enhancement'
+### U00632  [-]  message/MES_CMD_LIST:HEADLINE_UNIQUE_SPEC
+JP: '特殊能力 '
+EN: 'Unique Abilities'
+### U00633  [-]  message/MES_CMD_LIST:HEADLINE_COMBO_CA
+JP: '●近接コンボルート例'
+EN: '●Close Range Combo Route Example'
+### U00634  [-]  message/MES_CMD_LIST:HEADLINE_COMBO_LA
+JP: '●遠距離コンボルート例'
+EN: '●Long Range Combo Route Example'
+### U00635  [-]  message/MES_CMD_LIST:HEADLINE_COMBO_BR
+JP: '●ブレイクコンボルート例'
+EN: '●Break Combo Route Example'
+### U00636  [-]  message/MES_CMD_LIST:HEADLINE_SPECIAL
+JP: '●必殺技 (SPゲージ50％消費)'
+EN: '●Special Attack (Requires 50% SP Gauge)'
+### U00637  [-]  message/MES_CMD_LIST:HEADLINE_SPECIAL2
+JP: '●超必殺技 (SPゲージ50％消費、かつ血威レベル2以上)'
+EN: '●Super Attack (Requires 50% SP Gauge and Valor Level 2 or higher)'
+### U00638  [-]  message/MES_CMD_LIST:HEADLINE_FINISH_ARTS
+JP: '●戦維喪失奥義 (SPゲージ100％消費、かつ血威レベル3)'
+EN: '●SEN-I-SOSHITSU Secret Art (Requires 100 % SP Gauge and Valor Level 3)'
+### U00639  [-]  message/MES_CMD_LIST:HEADLINE_UNIQUE_ACTION
+JP: '●特殊アクション'
+EN: '●Unique Action'
+### U00640  [-]  message/MES_CMD_LIST:CMN_KEY_SP_CA (+1)
+JP: '{SP} + {CA}'
+EN: '{SP} + {CA}'
+### U00641  [-]  message/MES_CMD_LIST:CMN_KEY_SP_LA
+JP: '{SP} + {LA}'
+EN: '{SP} + {LA}'
+### U00642  [-]  message/MES_CMD_LIST:CMN_KEY_SP_BR
+JP: '{SP} + {BR}'
+EN: '{SP} + {BR}'
+### U00643  [-]  message/MES_CMD_LIST:CHARACTER_01-1
+JP: '纏 流子 (片太刀バサミ)'
+EN: 'Ryuko Matoi (Scissor Blade)'
+### U00644  [-]  message/MES_CMD_LIST:POINT_01-1
+JP: 'リーチは短めだがスピードの速いインファイター\n血威レベルを上げることでそのスピードはトップクラスに！'
+EN: 'Her range is short, but she makes up for it in speed. Once her Valor Level is increased, her speed is truly top-class!'
+### U00645  [-]  message/MES_CMD_LIST:BUILDUP_01-1_1
+JP: '血威レベル1\nスピードアップ\n地上近接1左右・上下からのコンボルート変化  \n武滾流猛怒(ぶったぎるモード)で攻撃するアクションのダメージアップ'
+EN: 'Valor Level 1\nIncreased speed.\nCombo route from grounded close range horizontal/vertical attack 1 changes.\nIncreased damage for Decapitation Mode attacks.'
+### U00646  [-]  message/MES_CMD_LIST:BUILDUP_01-1_2 (+3)
+JP: '血威レベル2\n必殺ブレイクが超必殺技にパワーアップ'
+EN: 'Valor Level 2\nSpecial break attacks powered up to super attacks.'
+### U00647  [-]  message/MES_CMD_LIST:BUILDUP_01-1_3 (+10)
+JP: '血威レベル3\n血威圧倒状態になり、SPゲージが自動上昇\n戦維喪失奥義 解禁'
+EN: 'Valor Level 3\nEnter Bloody Valor Overpowered state and gain a boost to your SP gauge.\nSEN-I-SOSHITSU Secret Art unsealed.'
+### U00648  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_1_SKILL
+JP: '片太刀鋏・裁ち斬り\n⇒片太刀鋏・乱撃\n⇒片太刀鋏・威討両断(いっとうりょうだん)'
+EN: 'Scissor Blade: Snippit\n⇒Scissor Blade: Frenzy\n⇒Scissor Blade: Cleaver'
+### U00649  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_1_INPUT (+3)
+JP: '{CA} ⇒ {CA}{CA} ⇒ {CA}'
+EN: '{CA}\u3000⇒\u3000{CA}{CA}\u3000⇒\u3000{CA}'
+### U00650  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_2_SKILL
+JP: '片太刀鋏・裁断\n⇒片太刀鋏・乱撃\n⇒片太刀鋏・叛流威打(ほんるいだ)'
+EN: 'Scissor Blade: Shear\n⇒Scissor Blade: Frenzy\n⇒Scissor Blade: Homerun'
+### U00651  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_2_INPUT (+3)
+JP: '{←} or {→} + {CA} \n⇒ {CA}{CA} ⇒ {←} or {→} + {CA}'
+EN: '{←} or {→} + {CA}\u3000\n⇒\u3000{CA}{CA}\u3000⇒\u3000{←} or {→} + {CA}'
+### U00652  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_3_SKILL
+JP: '片太刀鋏・昇打\n⇒片太刀鋏・乱撃\n⇒片太刀鋏・圧覇亜克斗(あっぱーかっと)'
+EN: 'Scissor Blade: Rising Strike\n⇒Scissor Blade: Frenzy\n⇒Scissor Blade: Uppercut'
+### U00653  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_3_INPUT (+3)
+JP: '{↑} or {↓} + {CA} \n⇒ {CA}{CA} ⇒ {↑} or {↓} + {CA}'
+EN: '{↑} or {↓} + {CA}\u3000\n⇒\u3000{CA}{CA}\u3000⇒\u3000{↑} or {↓} + {CA}'
+### U00654  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_4_SKILL
+JP: '片太刀鋏・裁ち斬り\n⇒片太刀鋏・乱撃\n⇒片太刀鋏・斬烈波'
+EN: 'Scissor Blade: Snippit\n⇒Scissor Blade: Frenzy\n⇒Scissor Blade: Rampant Blade'
+### U00655  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_4_INPUT (+3)
+JP: '{CA} ⇒ {CA}{CA} ⇒ {LA}'
+EN: '{CA}\u3000⇒\u3000{CA}{CA}\u3000⇒\u3000{LA}'
+### U00656  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_5_SKILL
+JP: '片太刀鋏・裁ち斬り\n⇒片太刀鋏・乱撃\n⇒飛打流珠斗烈威徒(ひだりすとれーと)'
+EN: 'Scissor Blade: Snippit\n⇒Scissor Blade: Frenzy\n⇒Scissor Blade: Left Straight'
+### U00657  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_5_INPUT (+2)
+JP: '{CA} ⇒ {CA}{CA} ⇒ {BR}'
+EN: '{CA}\u3000⇒\u3000{CA}{CA}\u3000⇒\u3000{BR}'
+### U00658  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_6_SKILL
+JP: '片太刀鋏・禍魔威裁(かまいたち)'
+EN: 'Scissor Blade: Kamaitachi'
+### U00659  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_6_INPUT (+8)
+JP: '{CA}{CA}'
+EN: '{CA}{CA}'
+### U00660  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_7_SKILL
+JP: '片太刀鋏・禍魔威裁(かまいたち)\n⇒流迫威蹴離(りゅうせいげり)'
+EN: 'Scissor Blade: Kamaitachi\n⇒Dragon Kick'
+### U00661  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_7_INPUT (+1)
+JP: '{CA} ⇒ {BR}'
+EN: '{CA}\u3000⇒\u3000{BR}'
+### U00662  [-]  message/MES_CMD_LIST:ATK_COMBO_01-1_8_SKILL
+JP: '処流打亜汰躯流(しょるだーたっくる)'
+EN: 'Shoulder Tackle'
+### U00663  [-]  message/MES_CMD_LIST:SHT_COMBO_01-1_1_SKILL
+JP: '片太刀鋏・翔牙鬼覇(しょうげきは)'
+EN: 'Scissor Blade: Shock Wave'
+### U00664  [-]  message/MES_CMD_LIST:SHT_COMBO_01-1_1_INPUT (+16)
+JP: '{LA}長押し'
+EN: '{LA} Hold'
+### U00665  [-]  message/MES_CMD_LIST:SHT_COMBO_01-1_2_SKILL
+JP: '片太刀鋏・斬波\n⇒片太刀鋏・魔布断(まっぷたつ)'
+EN: 'Scissor Blade: Slash Wave\n⇒Scissor Blade: Split Demon'
+### U00666  [-]  message/MES_CMD_LIST:SHT_COMBO_01-1_2_INPUT (+2)
+JP: '{LA}{LA} ⇒ {CA}'
+EN: '{LA}{LA}\u3000⇒\u3000{CA}'
+### U00667  [-]  message/MES_CMD_LIST:SHT_COMBO_01-1_3_SKILL
+JP: '片太刀鋏・斬波\n⇒殴烈威舞離(おれいまいり)'
+EN: 'Scissor Blade: Slash Wave\n⇒Payback'
+### U00668  [-]  message/MES_CMD_LIST:SHT_COMBO_01-1_3_INPUT
+JP: '{LA} ⇒ {BR}\nor {LA}{LA} ⇒ {BR}'
+EN: '{LA}\u3000⇒\u3000{BR}\nor\u3000{LA}{LA}\u3000⇒\u3000{BR}'
+### U00669  [-]  message/MES_CMD_LIST:SHT_COMBO_01-1_4_SKILL
+JP: '片太刀鋏・翔牙鬼覇(しょうげきは)\n⇒片太刀鋏・嘩血虎魅(かちこみ)'
+EN: 'Scissor Blade: Shock Wave\n⇒Scissor Blade: Raid'
+### U00670  [-]  message/MES_CMD_LIST:SHT_COMBO_01-1_4_INPUT
+JP: '{LA} ⇒ {CA}'
+EN: '{LA}\u3000⇒\u3000{CA}'
+### U00671  [-]  message/MES_CMD_LIST:SHT_COMBO_01-1_5_SKILL
+JP: '片太刀鋏・伏刃斬波'
+EN: 'Scissor Blade: Ambushing Slice'
+### U00672  [-]  message/MES_CMD_LIST:BRK_COMBO_01-1_1_SKILL
+JP: '殴烈威舞離(おれいまいり)\n⇒追撃ダッシュ'
+EN: 'Payback\n⇒Homing Dash'
+### U00673  [-]  message/MES_CMD_LIST:BRK_COMBO_01-1_1_INPUT (+22)
+JP: '{BR}\n⇒{CA} or {LA} or {BR} or {JU}'
+EN: '{BR}\n⇒{CA} or {LA} or {BR} or {JU}'
+### U00674  [-]  message/MES_CMD_LIST:BRK_COMBO_01-1_2_SKILL
+JP: '流迫威蹴離(りゅうせいげり)\n⇒追撃ダッシュ'
+EN: 'Dragon Kick\n⇒Homing Dash'
+### U00675  [-]  message/MES_CMD_LIST:BRK_COMBO_01-1_3_SKILL
+JP: '飛打流珠斗烈威徒(ひだりすとれーと)\n⇒追撃ダッシュ'
+EN: 'Left Straight\n⇒Homing Dash'
+### U00676  [-]  message/MES_CMD_LIST:KILLERMOVE_01-1_1_SKILL
+JP: '武滾流猛怒・武血鬼離(ぶっちぎり)'
+EN: 'Decapitation Mode: Blood Ripper'
+### U00677  [-]  message/MES_CMD_LIST:KILLERMOVE_01-1_2_SKILL
+JP: '武滾流猛怒・禍魔威裁血(かまいたち)'
+EN: 'Decapitation Mode: Kamaitachi'
+### U00678  [-]  message/MES_CMD_LIST:KILLERMOVE_01-1_3_SKILL
+JP: '片太刀鋏・殲斧討鬼離(せんぷうぎり)'
+EN: 'Scissor Blade: Fanning Blade'
+### U00679  [-]  message/MES_CMD_LIST:KILLERMOVE_01-1_3_INPUT (+5)
+JP: '{SP} + {BR} ⇒ {LS}で移動'
+EN: '{SP} + {BR}\u3000⇒\u3000Move with {LS}'
+### U00680  [-]  message/MES_CMD_LIST:SUPERKILLERMOVE_01-1_1_SKILL
+JP: '片太刀鋏・殲斧討斬波(せんぷうざんぱ)'
+EN: 'Scissor Blade: Fanning Blade Wave'
+### U00681  [-]  message/MES_CMD_LIST:ARCANUM_01-1_1_SKILL
+JP: '必殺！ 戦 維 喪 失'
+EN: 'SEN-I-SOSHITSU'
+### U00682  [-]  message/MES_CMD_LIST:CHARACTER_01-2
+JP: '纏 流子 (二刀流)'
+EN: 'Ryuko Matoi (DUAL WIELD)'
+### U00683  [-]  message/MES_CMD_LIST:POINT_01-2
+JP: '遠近バランスよい性能を持つハイスタンダードキャラ\n{CA}⇒{LA}など別攻撃への連携を混ぜることで弩血盛武滾流猛怒(どっちもぶったぎるモード)コンボになりパワーアップ！'
+EN: 'A capable attacker at both close and long range. \nYou can mix different attacks in combos, \nsuch as {CA}⇒{LA} to execute Double-Edged Decapitation Mode combos!'
+### U00684  [-]  message/MES_CMD_LIST:BUILDUP_01-2_1
+JP: '血威レベル1\n弩血盛武滾流猛怒(どっちもぶったぎるモード)で攻撃するアクションのダメージアップ\nスピードアップ\n地上近接1左右・上下からのコンボルート変化  '
+EN: 'Valor Level 1\nIncreased damage for Double-Edged Decapitation Mode attacks.\nIncreased speed.\nCombo route from grounded close range horizontal/vertical attack 1 changes.'
+### U00685  [-]  message/MES_CMD_LIST:ATK_COMBO_01-2_1_SKILL
+JP: '断ち斬りバサミ・双刀\n⇒断ち斬りバサミ・挟斬\n⇒武滾流猛怒・断裁'
+EN: 'Snippity-Snips: Twin Blades\n⇒Snippity-Snips: Guillotine\n⇒Decapitation Mode: Cleave'
+### U00686  [-]  message/MES_CMD_LIST:ATK_COMBO_01-2_2_SKILL
+JP: '断ち斬りバサミ・揃斬\n⇒断ち斬りバサミ・挟斬\n⇒武滾流猛怒・刃旋風'
+EN: 'Snippity-Snips: Rend \n⇒Snippity-Snips: Guillotine\n⇒Decapitation Mode: Whirlblade'
+### U00687  [-]  message/MES_CMD_LIST:ATK_COMBO_01-2_3_SKILL
+JP: '断ち斬りバサミ・一揃\n⇒断ち斬りバサミ・挟斬\n⇒断ち斬りバサミ・翔揃'
+EN: 'Snippity-Snips: One-to-One\n⇒Snippity-Snips: Guillotine\n⇒Snippity-Snips: Aerial Assortment\n'
+### U00688  [-]  message/MES_CMD_LIST:ATK_COMBO_01-2_4_SKILL
+JP: '断ち斬りバサミ・双刀\n⇒断ち斬りバサミ・挟斬\n⇒断ち斬りバサミ・跳梁伐懲(ちょうりょうばっこ)'
+EN: 'Snippity-Snips: Twin Blades\n⇒Snippity-Snips: Guillotine\n⇒Snippity-Snips: Domination'
+### U00689  [-]  message/MES_CMD_LIST:ATK_COMBO_01-2_5_SKILL
+JP: '断ち斬りバサミ・双刀\n⇒断ち斬りバサミ・挟斬\n⇒断ち斬りバサミ・怒髏武斬躯(どろっぷきっく)'
+EN: 'Snippity-Snips: Twin Blades\n⇒Snippity-Snips: Guillotine\n⇒Snippity-Snips: Drop Kick'
+### U00690  [-]  message/MES_CMD_LIST:ATK_COMBO_01-2_6_SKILL
+JP: '断ち斬りバサミ・追武迅斬離(つむじぎり)'
+EN: 'Snippity-Snips: Screw Blade'
+### U00691  [-]  message/MES_CMD_LIST:ATK_COMBO_01-2_6_INPUT (+5)
+JP: '{CA}{CA}{CA}'
+EN: '{CA}{CA}{CA}'
+### U00692  [-]  message/MES_CMD_LIST:ATK_COMBO_01-2_7_SKILL
+JP: '断ち斬りバサミ・追武迅斬離(つむじぎり)\n⇒断ち斬りバサミ・嘩血虎魅(かちこみ)'
+EN: 'Snippity-Snips: Screw Blade\n⇒Snippity-Snips: Raid'
+### U00693  [-]  message/MES_CMD_LIST:ATK_COMBO_01-2_7_INPUT
+JP: '{CA} ⇒ {LA}'
+EN: '{CA}\u3000⇒\u3000{LA}'
+### U00694  [-]  message/MES_CMD_LIST:ATK_COMBO_01-2_8_SKILL
+JP: '断ち斬りバサミ・追仁斬(つじぎり)'
+EN: 'Snippity-Snips: First Blood'
+### U00695  [-]  message/MES_CMD_LIST:SHT_COMBO_01-2_1_SKILL
+JP: '断ち斬りバサミ・跳梁伐懲(ちょうりょうばっこ)'
+EN: 'Snippity-Snips: Domination'
+### U00696  [-]  message/MES_CMD_LIST:SHT_COMBO_01-2_1_INPUT (+1)
+JP: '{LA}長押し ⇒ {LA}'
+EN: '{LA} Hold\u3000⇒\u3000{LA}'
+### U00697  [-]  message/MES_CMD_LIST:SHT_COMBO_01-2_2_SKILL
+JP: '断ち斬りバサミ・轢断\n⇒武滾流猛怒・挟斬\n⇒武滾流猛怒・断裁'
+EN: 'Snippity-Snips: Maul\n⇒Decapitation Mode: Guillotine\n⇒Decapitation Mode: Cleave'
+### U00698  [-]  message/MES_CMD_LIST:SHT_COMBO_01-2_2_INPUT
+JP: '{LA}{LA} ⇒ {CA}{CA} ⇒ {CA}'
+EN: '{LA}{LA}\u3000⇒\u3000{CA}{CA}\u3000⇒\u3000{CA}'
+### U00699  [-]  message/MES_CMD_LIST:SHT_COMBO_01-2_3_SKILL
+JP: '断ち斬りバサミ・断劾'
+EN: 'Snippity-Snips: Banishment'
+### U00700  [-]  message/MES_CMD_LIST:SHT_COMBO_01-2_4_SKILL
+JP: '断ち斬りバサミ・斬波\n⇒断ち斬りバサミ・武突刃刺(ぶっとばし)'
+EN: 'Snippity-Snips: Slash Wave\n⇒Snippity-Snips: Beatdown'
+### U00701  [-]  message/MES_CMD_LIST:SHT_COMBO_01-2_4_INPUT (+5)
+JP: '{LA} ⇒ {LA}'
+EN: '{LA}\u3000⇒\u3000{LA}'
+### U00702  [-]  message/MES_CMD_LIST:SHT_COMBO_01-2_5_SKILL
+JP: '断ち斬りバサミ・武突刃刺(ぶっとばし)'
+EN: 'Snippity-Snips: Beatdown'
+### U00703  [-]  message/MES_CMD_LIST:BRK_COMBO_01-2_1_SKILL
+JP: '殴襲惨打(おうしゅうさんだ)\n⇒追撃ダッシュ'
+EN: 'Triple Threat\n⇒Homing Dash'
+### U00704  [-]  message/MES_CMD_LIST:BRK_COMBO_01-2_2_SKILL
+JP: '断ち斬りバサミ・破定津威(はじょうつい)\n⇒追撃ダッシュ'
+EN: 'Snippity-Snips: Lawbreaker\n⇒Homing Dash'
+### U00705  [-]  message/MES_CMD_LIST:BRK_COMBO_01-2_3_SKILL
+JP: '断ち斬りバサミ・怒髏武斬躯(どろっぷきっく)\n⇒追撃ダッシュ'
+EN: 'Snippity-Snips: Drop Kick\n⇒Homing Dash'
+### U00706  [-]  message/MES_CMD_LIST:KILLERMOVE_01-2_1_SKILL
+JP: '断ち斬りバサミ・滅滾離(めったぎり)'
+EN: 'Snippity Snips: Mince'
+### U00707  [-]  message/MES_CMD_LIST:KILLERMOVE_01-2_2_SKILL
+JP: '弩血盛武滾流猛怒・蹂鏖武塵(じゅうおうむじん)'
+EN: 'Double-Edged Decapitation Mode: \nUnchained Carnage'
+### U00708  [-]  message/MES_CMD_LIST:KILLERMOVE_01-2_2_INPUT
+JP: '{SP} + {LA} ⇒ {LA} ⇒ {LA}'
+EN: '{SP} + {LA}\u3000⇒\u3000{LA}\u3000⇒\u3000{LA}'
+### U00709  [-]  message/MES_CMD_LIST:KILLERMOVE_01-2_3_SKILL
+JP: '断ち斬りバサミ・颶風(ぐふう)'
+EN: 'Snippity-Snips: Twister'
+### U00710  [-]  message/MES_CMD_LIST:SUPERKILLERMOVE_01-2_1_SKILL
+JP: '断ち斬りバサミ・威魑猛打刃(いちもうだじん)'
+EN: "Snippity-Snips: Devil's Roundup"
+### U00711  [-]  message/MES_CMD_LIST:ARCANUM_01-2_1_SKILL
+JP: '弩血盛武滾流猛怒・因果双討'
+EN: 'Double-Edged Decapitation Mode:\xa0Doom'
+### U00712  [-]  message/MES_CMD_LIST:CHARACTER_01-3
+JP: '纏 流子 (鮮血更衣)'
+EN: 'Ryuko Matoi (Senketsu Kisaragi)'
+### U00713  [-]  message/MES_CMD_LIST:POINT_01-3
+JP: '無数の生命戦維を取り込んだ鮮血の最終形態\n純潔神髄はダメージをすぐ回復してしまうため、戦維喪失奥義で決着を付けろ！'
+EN: 'After absorbing countless numbers of life Fibers, Senketsu has reached his final form!\xa0\nJunketsu Shinzui will constantly recover from damage, so settle the score with a SEN-I-SOSHITSU Secret Art!'
+### U00714  [-]  message/MES_CMD_LIST:BUILDUP_01-3_1 (+1)
+JP: '血威レベル1\n体力大回復'
+EN: 'Valor Level 1\nGreatly recover HP.'
+### U00715  [-]  message/MES_CMD_LIST:BUILDUP_01-3_2 (+1)
+JP: '血威レベル2\n体力大回復'
+EN: 'Valor Level 2\nGreatly recover HP.'
+### U00716  [-]  message/MES_CMD_LIST:BUILDUP_01-3_3
+JP: '血威レベル3\n体力大回復\n血威圧倒状態になり、SPゲージが自動上昇\n戦維喪失奥義 解禁\nSPゲージ100％時に必殺技を発動しヒットさせると、戦維喪失奥義へ連携'
+EN: 'Valor Level 3\nGreatly recover HP.\nEnter Bloody Valor Overpowered state and gain a boost to your SP gauge.\nSEN-I-SOSHITSU Secret Art unsealed.\nSuccessfully hit your opponent with your special attack when your SP gauge is 100% to combo into your SEN-I-SOSHITSU Secret Art.'
+### U00717  [-]  message/MES_CMD_LIST:ATKCOMBO_01-3_1_SKILL
+JP: '断ち斬りバサミ・二之裁ち'
+EN: 'Snippity-Snips:\xa0Two-handed Cut'
+### U00718  [-]  message/MES_CMD_LIST:ATKCOMBO_01-3_2_SKILL
+JP: '猛進一蹴'
+EN: 'Tackle Kick'
+### U00719  [-]  message/MES_CMD_LIST:SHTCOMBO_01-3_1_SKILL
+JP: '断ち斬りバサミ・風刃斬り'
+EN: 'Snippity-Snips: Windslash'
+### U00720  [-]  message/MES_CMD_LIST:SHTCOMBO_01-3_2_SKILL
+JP: '断ち斬りバサミ・撫斬り'
+EN: 'Snippity-Snips: Clean Sweep'
+### U00721  [-]  message/MES_CMD_LIST:SHTCOMBO_01-3_2_INPUT (+2)
+JP: '{LA}{LA}'
+EN: '{LA}{LA}'
+### U00722  [-]  message/MES_CMD_LIST:SHTCOMBO_01-3_3_SKILL
+JP: '断ち斬りバサミ・断絶'
+EN: 'Snippity-Snips:\xa0Severance'
+### U00723  [-]  message/MES_CMD_LIST:BRKCOMBO_01-3_1_SKILL
+JP: '絶拳一討\n⇒追撃ダッシュ'
+EN: 'Zekken Strike\n⇒Homing Dash'
+### U00724  [-]  message/MES_CMD_LIST:KILLERMOVE_01-3_1_SKILL
+JP: '断ち斬りバサミ・天下無双\n⇒血威バースト'
+EN: 'Snippity-Snips:\xa0The Unparalleled\n⇒Valor Burst'
+### U00725  [-]  message/MES_CMD_LIST:KILLERMOVE_01-3_2_SKILL
+JP: '断ち斬りバサミ・捲土重来\n⇒血威バースト'
+EN: 'Snippity-Snips:\xa0Multi-Ground Reel\n⇒Valor Burst'
+### U00726  [-]  message/MES_CMD_LIST:KILLERMOVE_01-3_3_SKILL
+JP: '断ち斬りバサミ・天地鳴動\n⇒血威バースト'
+EN: 'Snippity-Snips:\xa0Rumbling Earth\n⇒Valor Burst'
+### U00727  [-]  message/MES_CMD_LIST:ARCANUM_01-3_1_SKILL
+JP: '弩血盛武滾流猛怒・災禍討滅'
+EN: 'Double-Edged Decapitation Mode:\xa0Doomsday'
+### U00728  [-]  message/MES_CMD_LIST:BRKCOMBO_01-3_1_IN
+JP: '地上/空中\nダッシュ/前後ステップ'
+EN: 'Ground/Aerial\nDash/Vertical Step'
+### U00729  [-]  message/MES_CMD_LIST:CHARACTER_02-1
+JP: '鬼龍院 皐月 (縛斬)'
+EN: 'Satsuki Kiryuin (Bakuzan)'
+### U00730  [-]  message/MES_CMD_LIST:POINT_02-1
+JP: '使いやすいアクションが多いバランスタイプ\n純潔を着る負担から体力が少な目な点に注意！'
+EN: 'A balanced fighter with an assortment of useful skills. \nBe careful though--because she wears Junketsu, her life is relatively low!'
+### U00731  [-]  message/MES_CMD_LIST:BUILDUP_02-1_1 (+1)
+JP: '血威レベル1\n必殺近接以外の全ての近接攻撃がパワーアップ'
+EN: 'Valor Level 1\nIncreased damage for all normal close range attacks.'
+### U00732  [-]  message/MES_CMD_LIST:BUILDUP_02-1_2 (+3)
+JP: '血威レベル2\n必殺近接が超必殺技にパワーアップ'
+EN: 'Valor Level 2\nSpecial close range attacks powered up to super attacks.'
+### U00733  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_1_SKILL
+JP: '縛斬・袈裟\n⇒縛斬・乱舞\n⇒剛剣一克'
+EN: 'Bakuzan: Splice\n⇒Bakuzan: Mad Dance\n⇒Unbreakable Slash'
+### U00734  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_1_INPUT
+JP: '{CA} ⇒ {CA}{CA}{CA} ⇒ {CA}'
+EN: '{CA}\u3000⇒\u3000{CA}{CA}{CA}\u3000⇒\u3000{CA}'
+### U00735  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_2_SKILL
+JP: '縛斬・一閃\n⇒縛斬・乱舞\n⇒快刀乱麻'
+EN: 'Bakuzan: Flash\n⇒Bakuzan: Mad Dance\n⇒Cutting Resolve'
+### U00736  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_3_SKILL
+JP: '縛斬・昇刃\n⇒縛斬・乱舞\n⇒昇刃二連'
+EN: 'Bakuzan: Rising Blade\n⇒Bakuzan: Mad Dance\n⇒Rising Double Blade'
+### U00737  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_3_INPUT
+JP: '{↑} or {↓} + {CA} \n⇒ {CA}{CA}{CA} ⇒ {↑} or {↓} + {CA}'
+EN: '{↑} or {↓} + {CA}\u3000\n⇒\u3000{CA}{CA}{CA}\u3000⇒\u3000{↑} or {↓} + {CA}'
+### U00738  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_4_SKILL
+JP: '縛斬・袈裟\n⇒縛斬・乱舞\n⇒翔閃・烈破'
+EN: 'Bakuzan: Splice\n⇒Bakuzan: Mad Dance\n⇒Soaring Flash: Bombardment'
+### U00739  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_4_INPUT
+JP: '{CA} ⇒ {CA}{CA}{CA} ⇒ {LA}'
+EN: '{CA}\u3000⇒\u3000{CA}{CA}{CA}\u3000⇒\u3000{LA}'
+### U00740  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_5_SKILL
+JP: '縛斬・袈裟\n⇒縛斬・乱舞\n⇒威刀・爆斬'
+EN: 'Bakuzan: Splice\n⇒Bakuzan: Mad Dance\n⇒Conquering Blade: Blasting Slash'
+### U00741  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_5_INPUT
+JP: '{CA} ⇒ {CA}{CA}{CA} ⇒ {BR}'
+EN: '{CA}\u3000⇒\u3000{CA}{CA}{CA}\u3000⇒\u3000{BR}'
+### U00742  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_6_SKILL
+JP: '縛斬・追討'
+EN: 'Bakuzan: Chase Strike'
+### U00743  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_7_SKILL
+JP: '縛斬・追討\n⇒翔閃・烈破'
+EN: 'Bakuzan: Chase Strike\n⇒Soaring Flash: Bombardment'
+### U00744  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_7_INPUT
+JP: '{CA}{CA} ⇒ {LA}'
+EN: '{CA}{CA}\u3000⇒\u3000{LA}'
+### U00745  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_8_SKILL
+JP: '縛斬・追討\n⇒威刀・爆斬'
+EN: 'Bakuzan: Chase Strike\n⇒Conquering Blade: Blasting Slash'
+### U00746  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_8_INPUT
+JP: '{CA}{CA} ⇒ {BR}'
+EN: '{CA}{CA}\u3000⇒\u3000{BR}'
+### U00747  [-]  message/MES_CMD_LIST:ATKCOMBO_02-1_9_SKILL
+JP: '縛斬・鋭鋒'
+EN: 'Bakuzan: Cutting Edge'
+### U00748  [-]  message/MES_CMD_LIST:SHTCOMBO_02-1_1_SKILL
+JP: '翔閃・烈破'
+EN: 'Soaring Flash: Bombardment'
+### U00749  [-]  message/MES_CMD_LIST:SHTCOMBO_02-1_1_INPUT
+JP: '{LA}長押し'
+EN: '{LA} Charge'
+### U00750  [-]  message/MES_CMD_LIST:SHTCOMBO_02-1_2_SKILL
+JP: '縛斬・翔閃\n⇒翔閃・幕無'
+EN: 'Bakuzan: Soaring Flash\n⇒Soaring Flash: Void Veil'
+### U00751  [-]  message/MES_CMD_LIST:SHTCOMBO_02-1_2_INPUT
+JP: '{LA} ⇒ {LA}{LA}{LA}'
+EN: '{LA}\u3000⇒\u3000{LA}{LA}{LA}'
+### U00752  [-]  message/MES_CMD_LIST:SHTCOMBO_02-1_3_SKILL
+JP: '縛斬・翔閃\n⇒翔閃・幕無\n⇒縛斬・二之太刀'
+EN: 'Bakuzan: Soaring Flash\n⇒Soaring Flash: Void Veil\n⇒Bakuzan: Second Slash'
+### U00753  [-]  message/MES_CMD_LIST:SHTCOMBO_02-1_3_INPUT
+JP: '{LA} ⇒ {LA}{LA} ⇒ {CA}'
+EN: '{LA}\u3000⇒\u3000{LA}{LA}\u3000⇒\u3000{CA}'
+### U00754  [-]  message/MES_CMD_LIST:SHTCOMBO_02-1_4_SKILL
+JP: '縛斬・翔閃\n⇒翔閃・幕無\n⇒威刀・爆斬'
+EN: 'Bakuzan: Soaring Flash\n⇒Soaring Flash: Void Veil\n⇒Conquering Blade: Blasting Slash'
+### U00755  [-]  message/MES_CMD_LIST:SHTCOMBO_02-1_4_INPUT
+JP: '{LA} ⇒ {LA}{LA} ⇒ {BR}'
+EN: '{LA}\u3000⇒\u3000{LA}{LA}\u3000⇒\u3000{BR}'
+### U00756  [-]  message/MES_CMD_LIST:SHTCOMBO_02-1_5_SKILL
+JP: '翔閃・隠刃'
+EN: 'Soaring Flash: Hidden Blade'
+### U00757  [-]  message/MES_CMD_LIST:SHTCOMBO_02-1_6_SKILL
+JP: '翔閃・三段'
+EN: 'Soaring Flash: Tri-step'
+### U00758  [-]  message/MES_CMD_LIST:SHTCOMBO_02-1_6_INPUT (+2)
+JP: '{LA}{LA}{LA}'
+EN: '{LA}{LA}{LA}'
+### U00759  [-]  message/MES_CMD_LIST:SHTCOMBO_02-1_7_SKILL
+JP: '翔閃・三段\n⇒縛斬・空閃'
+EN: 'Soaring Flash: Tri-step\n⇒Bakuzan: Solar Flash'
+### U00760  [-]  message/MES_CMD_LIST:SHTCOMBO_02-1_8_SKILL
+JP: '翔閃・斬破'
+EN: 'Soaring Flash: Crushing Slash'
+### U00761  [-]  message/MES_CMD_LIST:BRKCOMBO_02-1_1_SKILL
+JP: '縛斬・威刀\n⇒追撃ダッシュ'
+EN: 'Bakuzan: Conquering Blade\n⇒Homing Dash'
+### U00762  [-]  message/MES_CMD_LIST:BRKCOMBO_02-1_2_SKILL
+JP: '威刀・爆斬\n⇒追撃ダッシュ'
+EN: 'Conquering Blade: Blasting Slash\n⇒Homing Dash'
+### U00763  [-]  message/MES_CMD_LIST:BRKCOMBO_02-1_3_SKILL
+JP: '威刀・二之太刀\n⇒追撃ダッシュ'
+EN: 'Conquering Blade: Second Slash\n⇒Homing dash'
+### U00764  [-]  message/MES_CMD_LIST:KILLERMOVE_02-1_1_SKILL
+JP: '恐怖'
+EN: 'Fear'
+### U00765  [-]  message/MES_CMD_LIST:KILLERMOVE_02-1_2_SKILL
+JP: '矛盾'
+EN: 'Contradiction'
+### U00766  [-]  message/MES_CMD_LIST:KILLERMOVE_02-1_3_SKILL
+JP: '君臨'
+EN: 'Subjugation'
+### U00767  [-]  message/MES_CMD_LIST:SUPERKILLERMOVE_02-1_1_SKILL
+JP: '屈服'
+EN: 'Surrender'
+### U00768  [-]  message/MES_CMD_LIST:ARCANUM_02-1_1_SKILL
+JP: '皇道'
+EN: 'Imperial Path'
+### U00769  [-]  message/MES_CMD_LIST:CHARACTER_02-2
+JP: '鬼龍院 皐月 (二刀流)'
+EN: 'Satsuki Kiryuin (DUAL WIELD)'
+### U00770  [-]  message/MES_CMD_LIST:POINT_02-2
+JP: 'スピード＆ラッシュのインファイタータイプ\n地上から空中へと繋がるコンボダメージは全キャラ随一！'
+EN: 'A speedy rushdown character with phenomenal ground-to-air combo damage!'
+### U00771  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_1_SKILL
+JP: '虎龍・双斬\n⇒虎龍・刻斬'
+EN: 'Tiger & Dragon: Twin Slash\n⇒Tiger & Dragon: Carve'
+### U00772  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_1_INPUT
+JP: '{CA} ⇒ {CA}{CA}{CA}'
+EN: '{CA}\u3000⇒\u3000{CA}{CA}{CA}'
+### U00773  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_2_SKILL
+JP: '虎龍・挟斬\n⇒虎龍・刻斬'
+EN: 'Tiger & Dragon: Guillotine\n⇒Tiger & Dragon: Carve'
+### U00774  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_2_INPUT
+JP: '{←} or {→} + {CA}  ⇒ {CA}{CA}{CA}'
+EN: '{←} or {→} + {CA}\u3000⇒\u3000{CA}{CA}{CA}'
+### U00775  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_3_SKILL
+JP: '虎龍・昇斬\n⇒虎龍・刻斬'
+EN: 'Tiger & Dragon: Rising Slash\n⇒Tiger & Dragon: Carve'
+### U00776  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_3_INPUT
+JP: '{↑} or {↓} + {CA}  ⇒ {CA}{CA}{CA}'
+EN: '{↑} or {↓} + {CA}\u3000⇒\u3000{CA}{CA}{CA}'
+### U00777  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_4_SKILL
+JP: '虎龍・双斬\n⇒虎龍・乱舞'
+EN: 'Tiger & Dragon: Twin Slash\n⇒Tiger & Dragon: Rampage'
+### U00778  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_5_SKILL
+JP: '虎龍・双斬\n⇒虎龍・乱舞\n⇒虎龍・双討'
+EN: 'Tiger & Dragon: Twin Slash\n⇒Tiger & Dragon: Rampage\n⇒Tiger & Dragon: Dual Strike'
+### U00779  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_6_SKILL
+JP: '蛟龍・昇刃\n⇒虎龍・斬裂\n⇒龍虎双刃'
+EN: 'Dragon: Rising Blade\n⇒Tiger & Dragon: Beatdown\n⇒Sibling Swords'
+### U00780  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_7_SKILL
+JP: '蛟龍・昇刃\n⇒虎龍・斬裂\n⇒龍虎乱刃'
+EN: 'Dragon: Rising Blade\n⇒Tiger & Dragon: Beatdown\n⇒Swords of Rebellion'
+### U00781  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_7_INPUT
+JP: '{CA} ⇒ {CA}{CA} \n⇒ {←} or {→} + {CA}'
+EN: '{CA}\u3000⇒\u3000{CA}{CA}\u3000\n⇒\u3000{←} or {→} + {CA}'
+### U00782  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_8_SKILL
+JP: '蛟龍・昇刃\n⇒虎龍・斬裂\n⇒龍虎征伐'
+EN: 'Dragon: Rising Blade\n⇒Tiger & Dragon: Beatdown\n⇒Swords of Subjugation'
+### U00783  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_8_INPUT
+JP: '{CA} ⇒ {CA}{CA} \n⇒ {↑} or {↓} + {CA}'
+EN: '{CA}\u3000⇒\u3000{CA}{CA}\u3000\n⇒\u3000{↑} or {↓} + {CA}'
+### U00784  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_9_SKILL
+JP: '蛟龍・昇刃\n⇒虎龍・斬裂\n⇒翔閃・双破'
+EN: 'Dragon: Rising Blade\n⇒Tiger & Dragon: Beatdown\n⇒Soaring Flash: Dual Destruction'
+### U00785  [-]  message/MES_CMD_LIST:ATKCOMBO_02-2_10_SKILL
+JP: '虎龍・鋭鋒'
+EN: 'Tiger & Dragon: Cutting Edge'
+### U00786  [-]  message/MES_CMD_LIST:SHTCOMBO_02-2_INDEX
+JP: '●遠距離攻撃コンボルート例'
+EN: '●Long Range Combo Route Example'
+### U00787  [-]  message/MES_CMD_LIST:SHTCOMBO_02-2_1_SKILL
+JP: '翔閃・双破'
+EN: 'Soaring Flash: Dual Destruction'
+### U00788  [-]  message/MES_CMD_LIST:SHTCOMBO_02-2_2_SKILL
+JP: '翔閃・呵成'
+EN: 'Soaring Flash: Punishment'
+### U00789  [-]  message/MES_CMD_LIST:SHTCOMBO_02-2_2_INPUT (+2)
+JP: '{LA}{LA}{LA}{LA}'
+EN: '{LA}{LA}{LA}{LA}'
+### U00790  [-]  message/MES_CMD_LIST:SHTCOMBO_02-2_3_SKILL
+JP: '翔閃・呵成\n⇒虎龍・瞬閃'
+EN: 'Soaring Flash: Punishment\n⇒Tiger & Dragon: Instant Flash'
+### U00791  [-]  message/MES_CMD_LIST:SHTCOMBO_02-2_3_INPUT (+1)
+JP: '{LA}{LA}{LA} ⇒ {CA}'
+EN: '{LA}{LA}{LA}\u3000⇒\u3000{CA}'
+### U00792  [-]  message/MES_CMD_LIST:SHTCOMBO_02-2_4_SKILL
+JP: '翔閃・追刃'
+EN: 'Soaring Flash: Chase Blade'
+### U00793  [-]  message/MES_CMD_LIST:SHTCOMBO_02-2_5_SKILL
+JP: '虎龍・鎌刃'
+EN: 'Tiger & Dragon: Claw Blade'
+### U00794  [-]  message/MES_CMD_LIST:SHTCOMBO_02-2_6_SKILL
+JP: '虎龍・鎌刃\n⇒虎龍・瞬閃'
+EN: 'Tiger & Dragon: Claw Blade\n⇒Tiger & Dragon: Instant Flash'
+### U00795  [-]  message/MES_CMD_LIST:SHTCOMBO_02-2_7_SKILL
+JP: '虎龍・乱舞'
+EN: 'Tiger & Dragon: Rampage'
+### U00796  [-]  message/MES_CMD_LIST:BRKCOMBO_02-2_1_SKILL
+JP: '虎龍・双衝\n⇒追撃ダッシュ'
+EN: 'Tiger & Dragon: Dual Impact\n⇒Homing Dash'
+### U00797  [-]  message/MES_CMD_LIST:BRKCOMBO_02-2_2_SKILL
+JP: '蛟龍・捲土\n⇒追撃ダッシュ'
+EN: 'Dragon: Ground Reel\n⇒Homing Dash'
+### U00798  [-]  message/MES_CMD_LIST:BRKCOMBO_02-2_3_SKILL
+JP: '虎龍・双討\n⇒追撃ダッシュ'
+EN: 'Tiger & Dragon: Dual Strike\n⇒Homing Dash'
+### U00799  [-]  message/MES_CMD_LIST:KILLERMOVE_02-2_1_SKILL
+JP: '剛毅果断'
+EN: 'Unwavering Resolve'
+### U00800  [-]  message/MES_CMD_LIST:KILLERMOVE_02-2_2_SKILL
+JP: '一超直入\n⇒追撃ダッシュ'
+EN: 'Direct Confrontation\n⇒Homing Dash'

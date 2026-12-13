@@ -1,0 +1,200 @@
+U00601	Controles Básicos
+U00602	No chão
+U00603	No ar
+U00604	Chão/Ar
+U00605	Investida/Passo\nfrente-trás
+U00606	Ao sofrer dano
+U00607	Durante o Ketsui\nHyoumei Enzetsu
+U00608	Passo para Frente
+U00609	Passo Lateral
+U00610	Passo para Trás
+U00611	Investida Teleguiada
+U00612	Ketsui Burst\n(gasta 50% do Medidor de SP)
+U00613	Passo Aéreo
+U00614	Burst de Contra-ataque\n(gasta 50% do Medidor de SP)
+U00615	Ofensa: Argumentar/Rebater\n(quem argumenta recupera vida se acertar)
+U00616	Provocação: Argumentar/Rebater\n(quem argumenta ganha SP se acertar)
+U00617	Deboche: Argumentar/Rebater\n(quem argumenta causa mais dano se acertar)
+U00618	{JU}
+U00619	Segure {GD}
+U00620	{GD} + na direção do inimigo
+U00621	{GD} + {←} ou {→}
+U00622	{GD} + na direção oposta ao inimigo
+U00623	{GD} + {JU}
+U00624	{SP} + {GD}
+U00625	{GD} + {LS}
+U00626	{SP} + {GD}
+U00627	{□}
+U00628	{△}
+U00629	{○}
+U00630	Características
+U00631	Reforço de Ketsui
+U00632	Habilidades Especiais
+U00633	●Exemplo de combo corpo a corpo
+U00634	●Exemplo de combo à distância
+U00635	●Exemplo de combo de Break
+U00636	●Especial (gasta 50% do Medidor de SP)
+U00637	●Superespecial (50% do Medidor de SP e Nível de Ketsui 2 ou mais)
+U00638	●Técnica Secreta Sen'i Soushitsu (100% do Medidor de SP e Nível de Ketsui 3)
+U00639	●Ação Especial
+U00640	{SP} + {CA}
+U00641	{SP} + {LA}
+U00642	{SP} + {BR}
+U00643	Matoi Ryuko (Lâmina-Tesoura)
+U00644	Lutadora de curta distância, alcance curto mas muito veloz.\nSubindo o Nível de Ketsui, a velocidade dela vira das melhores do jogo!
+U00645	Nível de Ketsui 1\nMais velocidade\nMuda a rota do combo a partir do corpo a corpo no chão 1 (lados/cima e baixo)\nMais dano nas ações do Modo Decapitação
+U00646	Nível de Ketsui 2\nO Break Especial vira Superespecial
+U00647	Nível de Ketsui 3\nEntra no estado Ketsui Avassalador e o Medidor de SP sobe sozinho\nTécnica Secreta Sen'i Soushitsu liberada
+U00648	Lâmina-Tesoura: Tachikiri\n⇒Lâmina-Tesoura: Rangeki\n⇒Lâmina-Tesoura: Ittou Ryoudan
+U00649	{CA} ⇒ {CA}{CA} ⇒ {CA}
+U00650	Lâmina-Tesoura: Saidan\n⇒Lâmina-Tesoura: Rangeki\n⇒Lâmina-Tesoura: Honruida
+U00651	{←} ou {→} + {CA} \n⇒ {CA}{CA} ⇒ {←} ou {→} + {CA}
+U00652	Lâmina-Tesoura: Shouda\n⇒Lâmina-Tesoura: Rangeki\n⇒Lâmina-Tesoura: Appaa Katto
+U00653	{↑} ou {↓} + {CA} \n⇒ {CA}{CA} ⇒ {↑} ou {↓} + {CA}
+U00654	Lâmina-Tesoura: Tachikiri\n⇒Lâmina-Tesoura: Rangeki\n⇒Lâmina-Tesoura: Zanreppa
+U00655	{CA} ⇒ {CA}{CA} ⇒ {LA}
+U00656	Lâmina-Tesoura: Tachikiri\n⇒Lâmina-Tesoura: Rangeki\n⇒Hidari Sutoreeto
+U00657	{CA} ⇒ {CA}{CA} ⇒ {BR}
+U00658	Lâmina-Tesoura: Kamaitachi
+U00659	{CA}{CA}
+U00660	Lâmina-Tesoura: Kamaitachi\n⇒Ryuusei Geri
+U00661	{CA} ⇒ {BR}
+U00662	Shorudaa Takkuru
+U00663	Lâmina-Tesoura: Shougekiha
+U00664	Segure {LA}
+U00665	Lâmina-Tesoura: Zanpa\n⇒Lâmina-Tesoura: Mapputatsu
+U00666	{LA}{LA} ⇒ {CA}
+U00667	Lâmina-Tesoura: Zanpa\n⇒Orei Mairi
+U00668	{LA} ⇒ {BR}\nou {LA}{LA} ⇒ {BR}
+U00669	Lâmina-Tesoura: Shougekiha\n⇒Lâmina-Tesoura: Kachikomi
+U00670	{LA} ⇒ {CA}
+U00671	Lâmina-Tesoura: Fukujin Zanpa
+U00672	Orei Mairi\n⇒Investida de Perseguição
+U00673	{BR}\n⇒{CA} ou {LA} ou {BR} ou {JU}
+U00674	Ryuusei Geri\n⇒Investida de Perseguição
+U00675	Hidari Sutoreeto\n⇒Investida de Perseguição
+U00676	Modo Decapitação: Bucchigiri
+U00677	Modo Decapitação: Kamaitachi
+U00678	Lâmina-Tesoura: Senpuu Giri
+U00679	{SP} + {BR} ⇒ mova com {LS}
+U00680	Lâmina-Tesoura: Senpuu Zanpa
+U00681	Hissatsu! SEN'I SOUSHITSU
+U00682	Matoi Ryuko (Duas Lâminas)
+U00683	Personagem padrão e versátil, equilibrada de perto e de longe.\nCombos como {CA}⇒{LA} ativam o Modo Decapitação Duplo e ficam mais fortes!
+U00684	Nível de Ketsui 1\nMais dano nas ações do Modo Decapitação Duplo\nMais velocidade\nMuda a rota do combo a partir do corpo a corpo no chão 1 (lados/cima e baixo)
+U00685	Tesoura Retalhadora: Soutou\n⇒Tesoura Retalhadora: Kyouzan\n⇒Modo Decapitação: Dansai
+U00686	Tesoura Retalhadora: Soroegiri\n⇒Tesoura Retalhadora: Kyouzan\n⇒Modo Decapitação: Jinsenpuu
+U00687	Tesoura Retalhadora: Hitosoroi\n⇒Tesoura Retalhadora: Kyouzan\n⇒Tesoura Retalhadora: Shouzoroi
+U00688	Tesoura Retalhadora: Soutou\n⇒Tesoura Retalhadora: Kyouzan\n⇒Tesoura Retalhadora: Chouryou Bakko
+U00689	Tesoura Retalhadora: Soutou\n⇒Tesoura Retalhadora: Kyouzan\n⇒Tesoura Retalhadora: Doroppu Kikku
+U00690	Tesoura Retalhadora: Tsumujigiri
+U00691	{CA}{CA}{CA}
+U00692	Tesoura Retalhadora: Tsumujigiri\n⇒Tesoura Retalhadora: Kachikomi
+U00693	{CA} ⇒ {LA}
+U00694	Tesoura Retalhadora: Tsujigiri
+U00695	Tesoura Retalhadora: Chouryou Bakko
+U00696	Segure {LA} ⇒ {LA}
+U00697	Tesoura Retalhadora: Rekidan\n⇒Modo Decapitação: Kyouzan\n⇒Modo Decapitação: Dansai
+U00698	{LA}{LA} ⇒ {CA}{CA} ⇒ {CA}
+U00699	Tesoura Retalhadora: Dangai
+U00700	Tesoura Retalhadora: Zanpa\n⇒Tesoura Retalhadora: Buttobashi
+U00701	{LA} ⇒ {LA}
+U00702	Tesoura Retalhadora: Buttobashi
+U00703	Oushuu Sanda\n⇒Investida de Perseguição
+U00704	Tesoura Retalhadora: Hajoutsui\n⇒Investida de Perseguição
+U00705	Tesoura Retalhadora: Doroppu Kikku\n⇒Investida de Perseguição
+U00706	Tesoura Retalhadora: Mettagiri
+U00707	Modo Decapitação Duplo: \nJuuou Mujin
+U00708	{SP} + {LA} ⇒ {LA} ⇒ {LA}
+U00709	Tesoura Retalhadora: Gufuu
+U00710	Tesoura Retalhadora: Ichimou Dajin
+U00711	Modo Decapitação Duplo: Inga Soutou
+U00712	Matoi Ryuko (Senketsu Kisaragi)
+U00713	A forma final do Senketsu, que absorveu incontáveis Fibras Vitais.\nO Junketsu Shinzui recupera o dano rapidinho, então acabe com ele usando a Técnica Secreta Sen'i Soushitsu!
+U00714	Nível de Ketsui 1\nGrande recuperação de vida
+U00715	Nível de Ketsui 2\nGrande recuperação de vida
+U00716	Nível de Ketsui 3\nGrande recuperação de vida\nEntra no estado Ketsui Avassalador e o Medidor de SP sobe sozinho\nTécnica Secreta Sen'i Soushitsu liberada\nCom o Medidor de SP em 100%, acerte um Especial para emendar na Técnica Secreta Sen'i Soushitsu
+U00717	Tesoura Retalhadora: Ni no Tachi
+U00718	Moushin Isshuu
+U00719	Tesoura Retalhadora: Fuujingiri
+U00720	Tesoura Retalhadora: Nadegiri
+U00721	{LA}{LA}
+U00722	Tesoura Retalhadora: Danzetsu
+U00723	Zekken Ittou\n⇒Investida de Perseguição
+U00724	Tesoura Retalhadora: Tenka Musou\n⇒Ketsui Burst
+U00725	Tesoura Retalhadora: Kendo Chourai\n⇒Ketsui Burst
+U00726	Tesoura Retalhadora: Tenchi Meidou\n⇒Ketsui Burst
+U00727	Modo Decapitação Duplo: Saika Toumetsu
+U00728	Chão/Ar\nInvestida/Passo frente-trás
+U00729	Kiryuin Satsuki (Bakuzan)
+U00730	Tipo equilibrado, com muitas ações fáceis de usar.\nCuidado: pelo peso de vestir o Junketsu, a vida dela é um pouco menor!
+U00731	Nível de Ketsui 1\nCorpo a corpo mais forte (menos o Especial Corpo a Corpo)
+U00732	Nível de Ketsui 2\nO Especial Corpo a Corpo vira Superespecial
+U00733	Bakuzan: Kesa\n⇒Bakuzan: Ranbu\n⇒Gouken Ikkoku
+U00734	{CA} ⇒ {CA}{CA}{CA} ⇒ {CA}
+U00735	Bakuzan: Issen\n⇒Bakuzan: Ranbu\n⇒Kaitou Ranma
+U00736	Bakuzan: Shoujin\n⇒Bakuzan: Ranbu\n⇒Shoujin Niren
+U00737	{↑} ou {↓} + {CA} \n⇒ {CA}{CA}{CA} ⇒ {↑} ou {↓} + {CA}
+U00738	Bakuzan: Kesa\n⇒Bakuzan: Ranbu\n⇒Shousen: Reppa
+U00739	{CA} ⇒ {CA}{CA}{CA} ⇒ {LA}
+U00740	Bakuzan: Kesa\n⇒Bakuzan: Ranbu\n⇒Itou: Bakuzan
+U00741	{CA} ⇒ {CA}{CA}{CA} ⇒ {BR}
+U00742	Bakuzan: Tsuitou
+U00743	Bakuzan: Tsuitou\n⇒Shousen: Reppa
+U00744	{CA}{CA} ⇒ {LA}
+U00745	Bakuzan: Tsuitou\n⇒Itou: Bakuzan
+U00746	{CA}{CA} ⇒ {BR}
+U00747	Bakuzan: Eihou
+U00748	Shousen: Reppa
+U00749	Segure {LA}
+U00750	Bakuzan: Shousen\n⇒Shousen: Makunashi
+U00751	{LA} ⇒ {LA}{LA}{LA}
+U00752	Bakuzan: Shousen\n⇒Shousen: Makunashi\n⇒Bakuzan: Ni no Tachi
+U00753	{LA} ⇒ {LA}{LA} ⇒ {CA}
+U00754	Bakuzan: Shousen\n⇒Shousen: Makunashi\n⇒Itou: Bakuzan
+U00755	{LA} ⇒ {LA}{LA} ⇒ {BR}
+U00756	Shousen: Injin
+U00757	Shousen: Sandan
+U00758	{LA}{LA}{LA}
+U00759	Shousen: Sandan\n⇒Bakuzan: Kuusen
+U00760	Shousen: Zanpa
+U00761	Bakuzan: Itou\n⇒Investida de Perseguição
+U00762	Itou: Bakuzan\n⇒Investida de Perseguição
+U00763	Itou: Ni no Tachi\n⇒Investida de Perseguição
+U00764	Kyoufu
+U00765	Mujun
+U00766	Kunrin
+U00767	Kuppuku
+U00768	Koudou
+U00769	Kiryuin Satsuki (Duas Espadas)
+U00770	Lutadora de curta distância, de velocidade e pressão.\nO dano dos combos que ligam do chão para o ar é o maior de todos os personagens!
+U00771	Koryuu: Souzan\n⇒Koryuu: Kokuzan
+U00772	{CA} ⇒ {CA}{CA}{CA}
+U00773	Koryuu: Kyouzan\n⇒Koryuu: Kokuzan
+U00774	{←} ou {→} + {CA}  ⇒ {CA}{CA}{CA}
+U00775	Koryuu: Shouzan\n⇒Koryuu: Kokuzan
+U00776	{↑} ou {↓} + {CA}  ⇒ {CA}{CA}{CA}
+U00777	Koryuu: Souzan\n⇒Koryuu: Ranbu
+U00778	Koryuu: Souzan\n⇒Koryuu: Ranbu\n⇒Koryuu: Soutou
+U00779	Kouryuu: Shoujin\n⇒Koryuu: Zanretsu\n⇒Ryuuko Soujin
+U00780	Kouryuu: Shoujin\n⇒Koryuu: Zanretsu\n⇒Ryuuko Ranjin
+U00781	{CA} ⇒ {CA}{CA} \n⇒ {←} ou {→} + {CA}
+U00782	Kouryuu: Shoujin\n⇒Koryuu: Zanretsu\n⇒Ryuuko Seibatsu
+U00783	{CA} ⇒ {CA}{CA} \n⇒ {↑} ou {↓} + {CA}
+U00784	Kouryuu: Shoujin\n⇒Koryuu: Zanretsu\n⇒Shousen: Souha
+U00785	Koryuu: Eihou
+U00786	●Exemplo de combo à distância
+U00787	Shousen: Souha
+U00788	Shousen: Kasei
+U00789	{LA}{LA}{LA}{LA}
+U00790	Shousen: Kasei\n⇒Koryuu: Shunsen
+U00791	{LA}{LA}{LA} ⇒ {CA}
+U00792	Shousen: Tsuijin
+U00793	Koryuu: Renjin
+U00794	Koryuu: Renjin\n⇒Koryuu: Shunsen
+U00795	Koryuu: Ranbu
+U00796	Koryuu: Soushou\n⇒Investida de Perseguição
+U00797	Kouryuu: Kendo\n⇒Investida de Perseguição
+U00798	Koryuu: Soutou\n⇒Investida de Perseguição
+U00799	Gouki Kadan
+U00800	Icchou Jikinyuu\n⇒Investida de Perseguição

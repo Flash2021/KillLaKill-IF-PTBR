@@ -1,0 +1,600 @@
+### U00001  [-]  message/MES_ACTION:C01_1_00_DecStageBuff_01
+JP: 'スピードアップ'
+EN: 'Speed Boost'
+### U00002  [-]  message/MES_ACTION:C01_1_00_DecStageBuff_02 (+4)
+JP: '必殺ブレイク強化'
+EN: 'Special Break Attack Boost'
+### U00003  [-]  message/MES_ACTION:C01_2_00_DecStageBuff_01
+JP: '武滾流猛怒アクション強化'
+EN: 'Decapitation Mode Boost'
+### U00004  [-]  message/MES_ACTION:C01_3_00_DecStageBuff_01 (+4)
+JP: '体力大回復'
+EN: 'HP Recovery'
+### U00005  [-]  message/MES_ACTION:C02_1_00_DecStageBuff_01
+JP: '近接攻撃強化'
+EN: 'Normal Attack Boost'
+### U00006  [-]  message/MES_ACTION:C02_1_00_DecStageBuff_02 (+3)
+JP: '必殺近接強化'
+EN: 'Special Close Range Attack Boost'
+### U00007  [-]  message/MES_ACTION:C02_2_00_DecStageBuff_01
+JP: '近接攻撃リーチ上昇'
+EN: 'Normal Attack Distance Boost'
+### U00008  [-]  message/MES_ACTION:C03_1_00_DecStageBuff_01
+JP: 'ダメージチャージ上限300％'
+EN: 'Damage Charge MAX 300%'
+### U00009  [-]  message/MES_ACTION:C03_1_00_DecStageBuff_02 (+3)
+JP: '必殺遠距離強化'
+EN: 'Special Long Range Attack Boost'
+### U00010  [-]  message/MES_ACTION:C04_1_00_DecStageBuff_01
+JP: '心眼ステップ解放'
+EN: 'Shingan Step Awakened'
+### U00011  [-]  message/MES_ACTION:C05_1_00_DecStageBuff_01
+JP: '共鳴攻撃強化'
+EN: 'Reverb Bullet Boost'
+### U00012  [-]  message/MES_ACTION:C06_1_00_DecStageBuff_01
+JP: 'ブレイクアクション拡張'
+EN: 'Modified Break Attack'
+### U00013  [-]  message/MES_ACTION:C07_1_00_DecStageBuff_01
+JP: '血威反論強化'
+EN: 'Bloody Valor Defend Boost'
+### U00014  [-]  message/MES_ACTION:C08_1_00_DecStageBuff_01 (+1)
+JP: 'EX分身攻撃強化'
+EN: 'EX Clone Attack Boost'
+### U00015  [-]  message/MES_ACTION:C14_1_00_DecStageBuff_01
+JP: 'なんだかよくわからないパワーアップ！'
+EN: 'Some kind of power-up thingy!'
+### U00016  [-]  message/MES_ACTION:C15_1_00_DecStageBuff_01
+JP: '武装アクション強化'
+EN: 'Mobile Weapon Action Boost'
+### U00017  [-]  message/MES_ACTION:PIC_FONT_INS1_1_00_00 (+2)
+JP: '移動'
+EN: 'Move'
+### U00018  [-]  message/MES_ACTION:PIC_FONT_INS1_1_01_00 (+1)
+JP: '{LS}'
+EN: '{LS}'
+### U00019  [-]  message/MES_ACTION:PIC_FONT_INS1_2_00_00 (+3)
+JP: 'ジャンプ'
+EN: 'Jump'
+### U00020  [-]  message/MES_ACTION:PIC_FONT_INS1_2_01_00
+JP: '{JU}ボタン'
+EN: '{JU} button'
+### U00021  [-]  message/MES_ACTION:PIC_FONT_INS1_3_00_00 (+2)
+JP: 'ガード'
+EN: 'Guard'
+### U00022  [-]  message/MES_ACTION:PIC_FONT_INS1_3_01_00
+JP: '{GD}ボタン'
+EN: '{GD} button'
+### U00023  [-]  message/MES_ACTION:PIC_FONT_INS1_4_00_00
+JP: 'ステップ'
+EN: 'Step'
+### U00024  [-]  message/MES_ACTION:PIC_FONT_INS1_4_01_00
+JP: '{GD}ボタン+{LS}'
+EN: '{GD} + {LS}'
+### U00025  [-]  message/MES_ACTION:PIC_FONT_INS1_5_00_00
+JP: '地上追尾ダッシュ'
+EN: 'Homing Dash'
+### U00026  [-]  message/MES_ACTION:PIC_FONT_INS1_5_01_00
+JP: '{GD}ボタン＋{JU}ボタン'
+EN: '{GD} + {JU}'
+### U00027  [-]  message/MES_ACTION:PIC_FONT_INS1_6_00_00 (+1)
+JP: '空中追尾ダッシュ'
+EN: 'Air Homing Dash'
+### U00028  [-]  message/MES_ACTION:PIC_FONT_INS1_6_01_00
+JP: 'ジャンプ中{JU}ボタン'
+EN: '{JU} button while jumping'
+### U00029  [-]  message/MES_ACTION:PIC_FONT_INS2_1_00_00
+JP: '近接攻撃'
+EN: 'Close Ranged Attack'
+### U00030  [-]  message/MES_ACTION:PIC_FONT_INS2_1_01_00
+JP: '{CA}ボタン'
+EN: '{CA} button'
+### U00031  [-]  message/MES_ACTION:PIC_FONT_INS2_2_00_00
+JP: '対空攻撃'
+EN: 'Anti-Air Attack'
+### U00032  [-]  message/MES_ACTION:PIC_FONT_INS2_2_01_00
+JP: '{LS}{↑} or {↓}＋{CA}ボタン'
+EN: '{LS} {↑} or {↓}+{CA} button'
+### U00033  [-]  message/MES_ACTION:PIC_FONT_INS2_2_01_01
+JP: '{↑} or {↓}＋{CA}ボタン'
+EN: ' {↑} or {↓}+{CA} button'
+### U00034  [-]  message/MES_ACTION:PIC_FONT_INS2_3_00_00
+JP: '範囲攻撃'
+EN: 'Area Attack'
+### U00035  [-]  message/MES_ACTION:PIC_FONT_INS2_3_01_00
+JP: '{LS}{←} or {→}＋{CA}ボタン'
+EN: '{LS} {←} or {→}＋{CA} button'
+### U00036  [-]  message/MES_ACTION:PIC_FONT_INS2_3_01_01
+JP: '{←} or {→}＋{CA}ボタン'
+EN: ' {←} or {→}＋{CA} button'
+### U00037  [-]  message/MES_ACTION:PIC_FONT_INS2_4_00_00
+JP: '近接コンボ'
+EN: 'Close Range Combo'
+### U00038  [-]  message/MES_ACTION:PIC_FONT_INS2_4_01_00
+JP: '{CA}・{CA}・{CA}・{CA}'
+EN: '{CA}・{CA}・{CA}・{CA} '
+### U00039  [-]  message/MES_ACTION:PIC_FONT_INS2_5_00_00
+JP: '近接フィニッシュ'
+EN: 'Final Blow'
+### U00040  [-]  message/MES_ACTION:PIC_FONT_INS2_5_01_00
+JP: '近接コンボ後\u3000{CA}ボタン'
+EN: 'After Close Range Combo, {CA} button'
+### U00041  [-]  message/MES_ACTION:PIC_FONT_INS3_1_00_00
+JP: '遠距離攻撃'
+EN: 'Long Ranged Attack'
+### U00042  [-]  message/MES_ACTION:PIC_FONT_INS3_1_01_00
+JP: '{LA}ボタン'
+EN: '{LA} button'
+### U00043  [-]  message/MES_ACTION:PIC_FONT_INS3_2_00_00
+JP: '遠距離コンボ'
+EN: 'Long Range Combo'
+### U00044  [-]  message/MES_ACTION:PIC_FONT_INS3_2_01_00
+JP: '{LA}・{LA}・{LA}・{LA}'
+EN: '{LA}・{LA}・{LA}・{LA}'
+### U00045  [-]  message/MES_ACTION:PIC_FONT_INS3_3_00_00
+JP: 'チャージ遠距離'
+EN: 'Charged Long Range Attack'
+### U00046  [-]  message/MES_ACTION:PIC_FONT_INS3_3_01_00
+JP: '{LA}長押し⇒{LA}離す'
+EN: 'Hold {LA} button⇒Release {LA} button'
+### U00047  [-]  message/MES_ACTION:PIC_FONT_INS4_1_00_00 (+2)
+JP: 'ブレイク攻撃'
+EN: 'Break Attack'
+### U00048  [-]  message/MES_ACTION:PIC_FONT_INS4_1_01_00
+JP: '{BR}ボタン'
+EN: '{BR} button'
+### U00049  [-]  message/MES_ACTION:PIC_FONT_INS4_2_00_00
+JP: '追撃ダッシュ'
+EN: 'Homing Dash'
+### U00050  [-]  message/MES_ACTION:PIC_FONT_INS4_2_01_00
+JP: 'ブレイク攻撃ヒット後\u3000{JU}ボタン'
+EN: 'After Break Attack hits, press {JU} button'
+### U00051  [-]  message/MES_ACTION:PIC_FONT_INS5_1_00_00
+JP: 'ダッシュ近接攻撃'
+EN: 'Dashing Close Range Attack'
+### U00052  [-]  message/MES_ACTION:PIC_FONT_INS5_1_01_00
+JP: '{GD}ボタン＋{JU}ボタン ⇒ {CA}ボタン'
+EN: '{GD} + {JU} ⇒ {CA}'
+### U00053  [-]  message/MES_ACTION:PIC_FONT_INS5_2_00_00
+JP: 'ダッシュ遠距離攻撃'
+EN: 'Dashing Long Range Attack'
+### U00054  [-]  message/MES_ACTION:PIC_FONT_INS5_2_01_00
+JP: '{GD}ボタン＋{JU}ボタン ⇒ {LA}ボタン'
+EN: '{GD} + {JU} ⇒ {LA}'
+### U00055  [-]  message/MES_ACTION:PIC_FONT_INS5_3_00_00
+JP: 'ダッシュブレイク攻撃'
+EN: 'Dashing Break Attack'
+### U00056  [-]  message/MES_ACTION:PIC_FONT_INS5_3_01_00
+JP: '{GD}ボタン＋{JU}ボタン ⇒ {BR}ボタン'
+EN: '{GD} + {JU} ⇒ {BR}'
+### U00057  [-]  message/MES_ACTION:PIC_FONT_INS5_4_00_00
+JP: '空中近接攻撃'
+EN: 'Aerial Close Range Attack'
+### U00058  [-]  message/MES_ACTION:PIC_FONT_INS5_4_01_00
+JP: '{JU}ボタン ⇒ {CA}ボタン'
+EN: '{JU} Button ⇒ {CA} Button'
+### U00059  [-]  message/MES_ACTION:PIC_FONT_INS5_5_00_00
+JP: '空中遠距離攻撃'
+EN: 'Aerial Long Range Attack'
+### U00060  [-]  message/MES_ACTION:PIC_FONT_INS5_5_01_00
+JP: '{JU}ボタン ⇒ {LA}ボタン'
+EN: '{JU} Button ⇒ {LA} Button'
+### U00061  [-]  message/MES_ACTION:PIC_FONT_INS5_6_00_00
+JP: '空中ブレイク攻撃'
+EN: 'Aerial Break Attack'
+### U00062  [-]  message/MES_ACTION:PIC_FONT_INS5_6_01_00
+JP: '{JU}ボタン ⇒ {BR}ボタン'
+EN: '{JU} Button ⇒ {BR} Button'
+### U00063  [-]  message/MES_ACTION:PIC_FONT_INS6_1_00_00
+JP: '必殺近接'
+EN: 'Close Range Deathblow'
+### U00064  [-]  message/MES_ACTION:PIC_FONT_INS6_1_01_00
+JP: 'SPゲージ50％以上 {SP}ボタン＋{CA}ボタン'
+EN: 'While SP is 50% or more, press {SP} + {CA}'
+### U00065  [-]  message/MES_ACTION:PIC_FONT_INS6_2_00_00
+JP: '必殺遠距離'
+EN: 'Long Range Deathblow'
+### U00066  [-]  message/MES_ACTION:PIC_FONT_INS6_2_01_00
+JP: 'SPゲージ50％以上 {SP}ボタン＋{LA}ボタン'
+EN: 'While SP is 50% or more, press {SP} + {LA}'
+### U00067  [-]  message/MES_ACTION:PIC_FONT_INS6_3_00_00
+JP: '必殺ブレイク'
+EN: 'Deathblow Break'
+### U00068  [-]  message/MES_ACTION:PIC_FONT_INS6_3_01_00
+JP: 'SPゲージ50％以上 {SP}ボタン＋{BR}ボタン'
+EN: 'While SP is 50% or more, press {SP} + {BR}'
+### U00069  [-]  message/MES_ACTION:PIC_FONT_INS7_1_00_00
+JP: '血威表明縁絶'
+EN: 'Bloody Valor'
+### U00070  [-]  message/MES_ACTION:PIC_FONT_INS7_1_01_00
+JP: 'SPゲージ50％以上 {L1}＋{R1}'
+EN: 'While your SP Gauge is 50% or more, press {L1} button + {R1} button'
+### U00071  [-]  message/MES_ACTION:ACT_SP
+JP: '{SP}'
+EN: '{SP}'
+### U00072  [-]  message/MES_ACTION:ACT_GD
+JP: '{GD}'
+EN: '{GD}'
+### U00073  [-]  message/MES_ACTION:ACT_CA (+12)
+JP: '{CA}'
+EN: '{CA}'
+### U00074  [-]  message/MES_ACTION:ACT_LA (+14)
+JP: '{LA}'
+EN: '{LA}'
+### U00075  [-]  message/MES_ACTION:ACT_BR (+13)
+JP: '{BR}'
+EN: '{BR}'
+### U00076  [-]  message/MES_ACTION:サンプル (+1)
+JP: '↓会話文↓'
+EN: ''
+### U00077  [-]  message/MES_ACTION:CT_000_001_00
+JP: 'その程度の動きしかできないのか、纏！'
+EN: ''
+### U00078  [-]  message/MES_ACTION:CT_000_001_01 (+1)
+JP: 'なんだと！'
+EN: ''
+### U00079  [-]  message/MES_ACTION:CT_000_002_00
+JP: 'そんな志なき者に語る言葉はない！'
+EN: ''
+### U00080  [-]  message/MES_ACTION:CT_000_002_01
+JP: 'その口ぶりが、気に入らねえんだよ！'
+EN: ''
+### U00081  [-]  message/MES_ACTION:CT_000_003_00
+JP: 'ぶっつぶしてやるよ！'
+EN: ''
+### U00082  [-]  message/MES_ACTION:CT_000_003_01
+JP: 'なに！？'
+EN: ''
+### U00083  [-]  message/MES_ACTION:CT_000_004_00
+JP: '野望とか志とかご大層に並べてる能書きを全部ひっくるめて私がぶっつぶす!'
+EN: ''
+### U00084  [-]  message/MES_ACTION:CT_000_004_01
+JP: '面白い。私の野望を貴様がつぶすというのか'
+EN: ''
+### U00085  [-]  message/MES_ACTION:CT_000_005_00
+JP: '勝ったらすべてを話してもらうぞ'
+EN: ''
+### U00086  [-]  message/MES_ACTION:CT_000_005_01
+JP: '約束しよう'
+EN: ''
+### U00087  [-]  message/MES_ACTION:CT_000_006_00 (+1)
+JP: 'お前は私には勝てない！'
+EN: ''
+### U00088  [-]  message/MES_ACTION:CT_000_006_01
+JP: 'それはどうかな'
+EN: ''
+### U00089  [-]  message/MES_ACTION:CT_000_007_00
+JP: 'なにも知らぬお前では、絶対に勝てない'
+EN: ''
+### U00090  [-]  message/MES_ACTION:CT_000_007_01
+JP: 'だから、いろいろ教えろっつってんだろが！'
+EN: ''
+### U00091  [-]  message/MES_ACTION:CT_000_008_00
+JP: 'つくづく失望したぞ、纏！'
+EN: ''
+### U00092  [-]  message/MES_ACTION:CT_000_009_00
+JP: '決着をつけるか'
+EN: ''
+### U00093  [-]  message/MES_ACTION:CT_000_010_00
+JP: '燕雀安んぞ鴻鵠の志を知らんや！\n貴様が何をやろうとそれは小人の浅知恵だ！'
+EN: ''
+### U00094  [-]  message/MES_ACTION:CT_000_011_00
+JP: '確かにとんでもないね。だけど、気持ちで負けてちゃ先はない！'
+EN: ''
+### U00095  [-]  message/MES_ACTION:CT_000_012_00
+JP: '貴様は、ただその神衣の中に無自覚な肉体を突っ込んでいるだけに過ぎない'
+EN: ''
+### U00096  [-]  message/MES_ACTION:CT_000_012_01
+JP: 'だったらてめえはどうだって言うんだ'
+EN: ''
+### U00097  [-]  message/MES_ACTION:CT_000_013_00
+JP: '捨て身こそ死中の活か。だが、それでもお前は私には勝てない！'
+EN: ''
+### U00098  [-]  message/MES_ACTION:CT_000_014_00
+JP: '言葉だけでなく、行動を示せ！'
+EN: ''
+### U00099  [-]  message/MES_ACTION:CT_000_015_00
+JP: 'この鬼龍院皐月、わが野望成就のためならば天下に乳房をさらそうと、\n恥もなければ怯みもない。我が行動に一点の曇りなし！'
+EN: ''
+### U00100  [-]  message/MES_ACTION:CT_000_016_00
+JP: '教えてもらうぜ、鬼龍院皐月。お前がとうさんを殺したのか'
+EN: ''
+### U00101  [-]  message/MES_ACTION:CT_000_016_01
+JP: 'それを知ってどうする'
+EN: ''
+### U00102  [-]  message/MES_ACTION:CT_000_017_00
+JP: '鬼龍院皐月'
+EN: ''
+### U00103  [-]  message/MES_ACTION:CT_000_017_01
+JP: '纏流子'
+EN: ''
+### U00104  [-]  message/MES_CHAT:CHAT_C00_00_00
+JP: 'おはよう'
+EN: 'Good morning.'
+### U00105  [-]  message/MES_CHAT:CHAT_C00_00_01
+JP: 'こんにちは'
+EN: 'Good afternoon.'
+### U00106  [-]  message/MES_CHAT:CHAT_C00_00_02
+JP: 'こんばんは'
+EN: 'Good evening.'
+### U00107  [-]  message/MES_CHAT:CHAT_C00_00_03
+JP: 'よろしく'
+EN: 'Nice to meet you.'
+### U00108  [-]  message/MES_CHAT:CHAT_C00_00_04
+JP: 'お待たせしました'
+EN: 'Sorry to keep you waiting.'
+### U00109  [-]  message/MES_CHAT:CHAT_C00_00_05 (+1)
+JP: 'ありがとう'
+EN: 'Thank you.'
+### U00110  [-]  message/MES_CHAT:CHAT_C00_00_06
+JP: 'ごめんなさい'
+EN: "I'm sorry."
+### U00111  [-]  message/MES_CHAT:CHAT_C00_00_07
+JP: 'おつかれさま'
+EN: 'Good work.'
+### U00112  [-]  message/MES_CHAT:CHAT_C00_00_08 (+1)
+JP: 'さようなら'
+EN: 'Goodbye.'
+### U00113  [-]  message/MES_CHAT:CHAT_C00_00_09
+JP: 'おやすみ'
+EN: 'Nighty night.'
+### U00114  [-]  message/MES_CHAT:CHAT_C00_00_10
+JP: 'おめでとう！'
+EN: 'Congratulations!'
+### U00115  [-]  message/MES_CHAT:CHAT_C00_01_00 (+1)
+JP: 'はい'
+EN: 'Yes'
+### U00116  [-]  message/MES_CHAT:CHAT_C00_01_01 (+1)
+JP: 'いいえ'
+EN: 'No'
+### U00117  [-]  message/MES_CHAT:CHAT_C00_01_02
+JP: 'ＯＫ'
+EN: 'OK'
+### U00118  [-]  message/MES_CHAT:CHAT_C00_02_00
+JP: '準備ＯＫ？'
+EN: 'Are you ready?'
+### U00119  [-]  message/MES_CHAT:CHAT_C00_02_01
+JP: 'もう一戦お願い！'
+EN: 'One more match!'
+### U00120  [-]  message/MES_CHAT:CHAT_C00_02_02
+JP: 'リベンジさせて！'
+EN: 'Let me have my revenge!'
+### U00121  [-]  message/MES_CHAT:CHAT_C00_02_03
+JP: 'フレンド登録していい？'
+EN: 'Can I register you as a friend?'
+### U00122  [-]  message/MES_CHAT:CHAT_C00_02_04
+JP: '次でラストにします'
+EN: 'The next one will be my last set.'
+### U00123  [-]  message/MES_CHAT:CHAT_C00_03_00
+JP: '少し席を外します'
+EN: "I'll be right back."
+### U00124  [-]  message/MES_CHAT:CHAT_C00_03_01
+JP: '少し待って'
+EN: 'Wait a second.'
+### U00125  [-]  message/MES_CHAT:CHAT_C00_03_02
+JP: '食事します'
+EN: "I'm going to go eat."
+### U00126  [-]  message/MES_CHAT:CHAT_C00_03_03
+JP: 'お風呂に入ります'
+EN: "I'm gonna take a bath."
+### U00127  [-]  message/MES_CHAT:CHAT_C00_03_04
+JP: 'そろそろ寝ます'
+EN: "I'm heading to bed."
+### U00128  [-]  message/MES_CHAT:CHAT_C00_03_05
+JP: 'ルームを解散します'
+EN: "I'm disbanding the room."
+### U00129  [-]  message/MES_CHAT:CHAT_C00_03_06
+JP: '退出します'
+EN: "I'm leaving."
+### U00130  [-]  message/MES_CHAT:CHAT_C00_04_00
+JP: 'やるな！'
+EN: 'Not bad!'
+### U00131  [-]  message/MES_CHAT:CHAT_C00_04_01 (+1)
+JP: 'つ、強い！'
+EN: "Y-You're strong!"
+### U00132  [-]  message/MES_CHAT:CHAT_C00_04_02
+JP: '楽しかった！'
+EN: 'That was fun!'
+### U00133  [-]  message/MES_CHAT:CHAT_C00_04_03
+JP: 'そろそろ本気を出す！'
+EN: 'Time to get serious!'
+### U00134  [-]  message/MES_CHAT:CHAT_C00_04_04
+JP: 'いい勝負でした！'
+EN: 'Good game!'
+### U00135  [-]  message/MES_CHAT:CHAT_C00_04_05
+JP: 'また戦いましょう！'
+EN: "Let's fight again!"
+### U00136  [-]  message/MES_CHAT:CHAT_C00_05_00
+JP: 'ハンデを上げて！'
+EN: 'Raise the handicap!'
+### U00137  [-]  message/MES_CHAT:CHAT_C00_05_01
+JP: 'ハンデを下げて！'
+EN: 'Lower the handicap!'
+### U00138  [-]  message/MES_CHAT:CHAT_C00_05_02
+JP: 'ハンデをください！'
+EN: 'Give me a handicap!'
+### U00139  [-]  message/MES_CHAT:CHAT_C00_05_03
+JP: 'ハンデをそろえて！'
+EN: 'Even the handicap!'
+### U00140  [-]  message/MES_CHAT:CHAT_C00_05_04
+JP: 'ステージを替えて！'
+EN: 'Change the stage!'
+### U00141  [-]  message/MES_CHAT:CHAT_C00_05_05
+JP: '試合時間を延ばして！'
+EN: 'Extend the match time!'
+### U00142  [-]  message/MES_CHAT:CHAT_C00_05_06
+JP: '試合時間を短くして！'
+EN: 'Shorten the match time!'
+### U00143  [-]  message/MES_CHAT:CHAT_C00_05_07
+JP: 'SHARE機能を変更して！'
+EN: 'Change the SHARE settings!'
+### U00144  [-]  message/MES_CHAT:CHAT_C00_10_00
+JP: 'おつかれさま'
+EN: 'Great work.'
+### U00145  [-]  message/MES_CHAT:CHAT_C00_10_01
+JP: 'やるな'
+EN: 'Not bad.'
+### U00146  [-]  message/MES_CHAT:CHAT_C00_10_02 (+1)
+JP: 'いい勝負でした'
+EN: 'Good game.'
+### U00147  [-]  message/MES_CHAT:CHAT_C00_11_03
+JP: 'おめでとう'
+EN: 'Congratulations.'
+### U00148  [-]  message/MES_CHAT:CHAT_C01_00_00
+JP: 'おはようさん'
+EN: "G'morning."
+### U00149  [-]  message/MES_CHAT:CHAT_C01_00_01
+JP: 'ちわっす、\n調子はどうだ？'
+EN: 'Sup, how you doing?'
+### U00150  [-]  message/MES_CHAT:CHAT_C01_00_02
+JP: 'よお、放課後の喧嘩\nたぁ、古風な真似する\nじゃねぇか'
+EN: "Hey, an after school\nbrawl? That's pretty\nold-school."
+### U00151  [-]  message/MES_CHAT:CHAT_C01_00_03
+JP: 'それじゃあ、\nよろしく頼むぜ！'
+EN: 'Alright, good to\nmeetcha!'
+### U00152  [-]  message/MES_CHAT:CHAT_C01_00_04
+JP: 'わりぃ、待たせたな'
+EN: 'Sorry for the wait.'
+### U00153  [-]  message/MES_CHAT:CHAT_C01_00_05 (+1)
+JP: 'あ、ありがとな！'
+EN: 'Oh, thanks!'
+### U00154  [-]  message/MES_CHAT:CHAT_C01_00_06
+JP: 'すみませんしたぁ！'
+EN: "I'm sorry!"
+### U00155  [-]  message/MES_CHAT:CHAT_C01_00_07 (+1)
+JP: 'おつかれさーん'
+EN: 'Good games.'
+### U00156  [-]  message/MES_CHAT:CHAT_C01_00_08 (+1)
+JP: 'そんじゃあな'
+EN: 'See ya.'
+### U00157  [-]  message/MES_CHAT:CHAT_C01_00_09
+JP: 'おやすみ、\nもう寝るわ'
+EN: "G'night. I'm going\nto bed."
+### U00158  [-]  message/MES_CHAT:CHAT_C01_00_10
+JP: 'おめでとさん。\n良かったな'
+EN: 'Congrats. Good\nfor you.'
+### U00159  [-]  message/MES_CHAT:CHAT_C01_01_00
+JP: '上等だ！'
+EN: 'Bring it!'
+### U00160  [-]  message/MES_CHAT:CHAT_C01_01_01
+JP: '却下だ、却下！'
+EN: 'Nope, not happening!'
+### U00161  [-]  message/MES_CHAT:CHAT_C01_01_02
+JP: 'オッケー！'
+EN: 'Okay!'
+### U00162  [-]  message/MES_CHAT:CHAT_C01_02_00
+JP: '準備はいいか？'
+EN: 'You ready?'
+### U00163  [-]  message/MES_CHAT:CHAT_C01_02_01
+JP: 'おっ、まだやるか？\nそれなら相手になって\nやる！'
+EN: "Oh, you wanna go\nagain? I'll take\nyou on!"
+### U00164  [-]  message/MES_CHAT:CHAT_C01_02_02
+JP: 'もう一度だ！\n私はまだ戦えるぞ！'
+EN: 'One more! I can\nstill fight!'
+### U00165  [-]  message/MES_CHAT:CHAT_C01_02_03
+JP: '一度戦った仲だ、\nフレンド登録してくれ\nよな！'
+EN: 'Add me as a friend!\nWe did fight, after\nall!'
+### U00166  [-]  message/MES_CHAT:CHAT_C01_02_04
+JP: '次で最後の勝負に\nするぞ'
+EN: "Let's make the\nnext fight the\nlast."
+### U00167  [-]  message/MES_CHAT:CHAT_C01_03_00
+JP: 'すぐ戻る、そこから\n動くんじゃねぇぞ！'
+EN: "Be right back.\nDon't go away!"
+### U00168  [-]  message/MES_CHAT:CHAT_C01_03_01
+JP: 'タンマ！\nちょっとまってくれ！'
+EN: 'Wait! Hold on!'
+### U00169  [-]  message/MES_CHAT:CHAT_C01_03_02
+JP: '腹減ったからメシに\nするわ'
+EN: "Imma go eat.\nI'm hungry as hell."
+### U00170  [-]  message/MES_CHAT:CHAT_C01_03_03
+JP: 'フロに入るから、\nこれで解散な'
+EN: 'Gonna go take a\nbath. Catch you\nlater.'
+### U00171  [-]  message/MES_CHAT:CHAT_C01_03_04
+JP: 'そろそろ寝るわ。お前\nもほどほどにしとけよ'
+EN: "I'm hittin' the\nsack. Take it\neasy, pal."
+### U00172  [-]  message/MES_CHAT:CHAT_C01_03_05
+JP: 'ルームを解散するぞ'
+EN: "I'm disbanding the\nroom."
+### U00173  [-]  message/MES_CHAT:CHAT_C01_03_06
+JP: '退出するぜ。\nそんじゃあな'
+EN: 'Leaving now. Peace.'
+### U00174  [-]  message/MES_CHAT:CHAT_C01_04_00
+JP: 'ちったぁやるじゃねぇ\nか'
+EN: "You ain't half bad."
+### U00175  [-]  message/MES_CHAT:CHAT_C01_04_01
+JP: '中々やるじゃねぇか！\nそれでこそ倒しがいが\nあるってもんだぜ！'
+EN: 'Not bad! Makes it\nworthwhile to beat\nyou!'
+### U00176  [-]  message/MES_CHAT:CHAT_C01_04_02
+JP: 'サンキュー、\n楽しかったぜ！'
+EN: 'Thanks, that was\nfun!'
+### U00177  [-]  message/MES_CHAT:CHAT_C01_04_03
+JP: 'そろそろ本気で\nいくぜ！'
+EN: 'Alright, time to\nget serious!'
+### U00178  [-]  message/MES_CHAT:CHAT_C01_04_04 (+2)
+JP: 'いい勝負だったぜ、お\n前なかなかやるなあ！'
+EN: "Good game. You\nain't half bad!"
+### U00179  [-]  message/MES_CHAT:CHAT_C01_04_05
+JP: 'また勝負しようぜ、\n次は白黒はっきりさせ\nてやるからよ！'
+EN: "Let's fight again.\nNext time, I'll\nsettle the score!"
+### U00180  [-]  message/MES_CHAT:CHAT_C01_05_00
+JP: '余裕あるし、ハンデを\nあげても構わないぜ'
+EN: 'That was easy.\nYou can raise the\nhandicap if you\nwant.'
+### U00181  [-]  message/MES_CHAT:CHAT_C01_05_01
+JP: 'ハンデを下げてくれ、\nちとスリルがありす\nぎる'
+EN: "Can you lower the\nhandicap a bit?\nIt's a little too\nintense."
+### U00182  [-]  message/MES_CHAT:CHAT_C01_05_02
+JP: 'ハンデをつけてくれ、\nそっちのほうが楽しく\nやれそうだ'
+EN: "Let's get a handicap\ngoing. I'll be able\nto enjoy myself\nbetter that way."
+### U00183  [-]  message/MES_CHAT:CHAT_C01_05_03
+JP: 'ハンデを揃えてくれ、\n今度は対等に真剣勝負\nといこうぜ！'
+EN: "Level the handicap.\nThis time, let's\nmake it a fair and\nserious fight!"
+### U00184  [-]  message/MES_CHAT:CHAT_C01_05_04
+JP: '次は場所を変えて、\n仕切り直しと行こうぜ'
+EN: "Let's change the\nlocation and start\nfresh."
+### U00185  [-]  message/MES_CHAT:CHAT_C01_05_05
+JP: 'こんな短い時間じゃ決\n着なんてつかねぇ、試\n合時間を延ばしてくれ'
+EN: "Ain't no way we can\nfinish without more\ntime. Extend it!"
+### U00186  [-]  message/MES_CHAT:CHAT_C01_05_06
+JP: '試合時間を短くして\nくれ、さっさとケリを\n付けてやるからよ！'
+EN: "Shorten the time\nlimit. I'll finish\nyou off in no time!"
+### U00187  [-]  message/MES_CHAT:CHAT_C01_05_07
+JP: 'SHARE機能を変更して\nくれ、見てる奴がいれ\nばフェアに戦えるだろ？'
+EN: 'Enable the SHARE\nfunction. Easier to\nfight fair when we\ngot an audience!'
+### U00188  [-]  message/MES_CHAT:CHAT_C01_10_01
+JP: 'ちったぁやるじゃねぇか'
+EN: "You ain't half bad."
+### U00189  [-]  message/MES_CHAT:CHAT_C01_11_01
+JP: '中々やるじゃねぇか！それでこそ\n倒しがいがあるってもんだぜ！'
+EN: 'Not bad! Makes it\nworthwhile to beat\nyou!'
+### U00190  [-]  message/MES_CHAT:CHAT_C01_11_03
+JP: 'おめでとさん。良かったな'
+EN: 'Congrats. Good\nfor you.'
+### U00191  [-]  message/MES_CHAT:CHAT_C02_00_00
+JP: 'おはよう。\nいい日和だな'
+EN: "Good morning. It's\nrather nice today."
+### U00192  [-]  message/MES_CHAT:CHAT_C02_00_01
+JP: 'ごきげんよう'
+EN: 'Greetings.'
+### U00193  [-]  message/MES_CHAT:CHAT_C02_00_02
+JP: 'ごきげんよう。夜間は\n公務外なのだが、特別\nに相手をしてやろう'
+EN: "Greetings. I'm off\nin the evening, but\nI'll take you on\nregardless."
+### U00194  [-]  message/MES_CHAT:CHAT_C02_00_03
+JP: 'よろしく頼む'
+EN: 'Good to meet you.'
+### U00195  [-]  message/MES_CHAT:CHAT_C02_00_04
+JP: '待たせたな'
+EN: 'Thanks for waiting.'
+### U00196  [-]  message/MES_CHAT:CHAT_C02_00_05 (+1)
+JP: '礼を言う'
+EN: 'Thanks.'
+### U00197  [-]  message/MES_CHAT:CHAT_C02_00_06
+JP: 'すまんな'
+EN: 'Sorry.'
+### U00198  [-]  message/MES_CHAT:CHAT_C02_00_07 (+1)
+JP: 'うむ、ご苦労だったな'
+EN: 'Mm, good work.'
+### U00199  [-]  message/MES_CHAT:CHAT_C02_00_08 (+2)
+JP: 'さらばだ'
+EN: 'Farewell.'
+### U00200  [-]  message/MES_CHAT:CHAT_C02_00_09
+JP: 'おやすみ。いい夜を'
+EN: 'Have a good night.'

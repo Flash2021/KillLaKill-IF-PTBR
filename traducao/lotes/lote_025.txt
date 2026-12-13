@@ -1,0 +1,600 @@
+### U05001  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C071_VICTORY_03_KEYWORD
+JP: '親が親なら子も子、という事か……'
+EN: 'Tough as nails. Like mother like daughter.'
+### U05002  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C081_VICTORY_01_KEYWORD
+JP: '皐月様に非礼を働く輩は、この俺が全て排除する！'
+EN: 'I will destroy anyone who disrespects Lady Satsuki! No exceptions!'
+### U05003  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C081_VICTORY_02_KEYWORD
+JP: '相手を侮り、慢心する者など俺の敵ではない！'
+EN: "As long as you disrespect your opponents and flaunt your arrogance, you'll never beat me!"
+### U05004  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C081_VICTORY_03_KEYWORD
+JP: '皐月様に刃向かう者は、この蟇郡苛が粛清する！'
+EN: 'You brought this on yourself. I shall purge anyone who defies Lady Satsuki! '
+### U05005  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C141_VICTORY_01_KEYWORD
+JP: '満艦飾、お前は生徒手帳を百万回読み直しの罰だ'
+EN: 'Mankanshoku! As punishment, you must read the student handbook a million times.'
+### U05006  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C141_VICTORY_02_KEYWORD
+JP: '満艦飾、お前の勇気は認めよう。だが今回ばかりは無謀が過ぎたな'
+EN: 'You were brave to face me, Mankanshoku.\nBut you were reckless. Let that be a lesson.'
+### U05007  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C141_VICTORY_03_KEYWORD
+JP: '俺は皐月様の絶対の盾！満艦飾、いくらお前が極制服を上手く使おうが結果は揺るがぬ！'
+EN: "I am Lady Satsuki's shield!\nNo matter how well you use the Goku Uniform, I will always be your superior in battle!"
+### U05008  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_VICTORY_01_KEYWORD
+JP: '服を着ろ！貴様らは公共の風紀を乱している！'
+EN: 'Have you no respect for public decency?! Put some clothes on! '
+### U05009  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_VICTORY_02_KEYWORD
+JP: 'そのような珍妙な武器で、この蟇郡苛を倒せるとでも思っていたか！'
+EN: 'You thought you could beat me with... with whatever that is?! Fat chance!'
+### U05010  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_VICTORY_03_KEYWORD
+JP: '皐月様に逆らう裸の愚者が……大人しくお縄につけ！'
+EN: "You naked fools defied Lady Satsuki's will! Surrender! "
+### U05011  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_KACHINUKI_START_01_KEYWORD
+JP: '誰が相手であろうと、俺は負けん！'
+EN: "I won't lose to anyone! EVER!"
+### U05012  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_KACHINUKI_START_02_KEYWORD
+JP: 'どこの馬の骨とも判らん奴に負けるわけにはいかん！'
+EN: "I won't lose to some rando! Get lost!"
+### U05013  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_KACHINUKI_START_03_KEYWORD
+JP: '誰であろうと俺を膝づかせる事はできん！'
+EN: "I won't yield to anyone, especially you!"
+### U05014  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_KACHINUKI_FINISH_EXCELLENT_01_KEYWORD
+JP: '俺は生徒の模範となる者。結果を出すのは当然の事だ！'
+EN: 'I set the example for all students. Producing results is part of my job!'
+### U05015  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_KACHINUKI_FINISH_EXCELLENT_02_KEYWORD
+JP: '継続は力なり。日々の成果が出たということだな'
+EN: 'My daily training has paid off. Persistence is power! '
+### U05016  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_KACHINUKI_FINISH_GREAT_01_KEYWORD
+JP: '上々の成果だ。だが、これで満足する俺ではない！'
+EN: "That was good, but I could've done better. Next time, I will!"
+### U05017  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_KACHINUKI_FINISH_GREAT_02_KEYWORD
+JP: 'この程度では足りん……足りんぞおおお！'
+EN: "This isn't enough. It's never enooouuugh!"
+### U05018  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_KACHINUKI_FINISH_GOOD_01_KEYWORD
+JP: 'ふむ、悪くない成果だ。次はもっと上を目指すとしよう。'
+EN: "Hm, not bad at all. But next time, I'll strive to do better."
+### U05019  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_KACHINUKI_FINISH_GOOD_02_KEYWORD
+JP: 'まだまだだ！俺はもっと強くならねばならん！'
+EN: "I'm not done yet! I have to get stronger!"
+### U05020  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_KACHINUKI_FINISH_PASS_01_KEYWORD
+JP: '及第点だな'
+EN: "It's a passing grade, I guess."
+### U05021  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_KACHINUKI_FINISH_PASS_02_KEYWORD
+JP: '俺もまだまだ修行が足りんな'
+EN: 'I must train more. A lot more.'
+### U05022  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_KACHINUKI_FINISH_BAD_01_KEYWORD
+JP: 'くっ、俺としたことが、何たる不覚……！'
+EN: 'Kgh! Why am I such a bone head?!'
+### U05023  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_KACHINUKI_FINISH_BAD_02_KEYWORD
+JP: '情けない、情けないぞおおお！'
+EN: 'That was pathetic! Absolutely pathetic!'
+### U05024  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_START_01_KEYWORD
+JP: '何体束になろうが、俺を打ち負かすことなどできん！'
+EN: "Go ahead. Call ALL your friends. You won't beat me!"
+### U05025  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_START_02_KEYWORD
+JP: 'ふん！貴様らがどれだけ居ようが、キッチリ畳んでやろう！'
+EN: "Hmph! It doesn't matter how many of you there are, I'll smash you all!"
+### U05026  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_START_03_KEYWORD
+JP: '貴様らなど俺一人で十分だ。纏めて返り討ちにしてくれる！'
+EN: "I can handle you all by myself. I'll strike you all down with one blow!"
+### U05027  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_EXCELLENT_01_KEYWORD
+JP: 'この蟇郡苛が貴様ら如きに遅れをとるなど、断じてありえん！'
+EN: "There's no way I'll fall to the likes of you! Put 'em up and bring it on!"
+### U05028  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_EXCELLENT_02_KEYWORD
+JP: '俺は皐月様の絶対の盾。貴様ら布切れに跪きはせん！'
+EN: "I am Lady Satsuki's invincible shield. I shall never yield to a bunch of rags!"
+### U05029  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_GREAT_01_KEYWORD
+JP: 'ふん！この程度、物の数ではないわ！'
+EN: 'Hmph! With a group like that, I have nothing to fear!'
+### U05030  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_GREAT_02_KEYWORD
+JP: 'フハハハ！この結果は日頃からの積み重ねあってのもの、当然である！'
+EN: 'Huhahaha! KNEW IT! This outcome is all thanks to my daily training!'
+### U05031  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_GREAT_03_KEYWORD
+JP: '当然だ！貴様ら如きがいくら束になろうと、この蟇郡苛、怯みはせん！'
+EN: "I win... OBVIOUSLY!\nNo matter how many of you pop up, I'll stand FIRM and POUND you into oblivion!"
+### U05032  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_GOOD_01_KEYWORD
+JP: '目的は果たした。今回はこれで良しとしよう'
+EN: "This is enough for now. I've reached my goal for today."
+### U05033  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_GOOD_02_KEYWORD
+JP: 'まだだ。この程度の戦果で満足はせんぞ！'
+EN: "I'm not satisfied with these results. Not yet!"
+### U05034  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_GOOD_03_KEYWORD
+JP: '悪くない。だが、この程度の結果で自惚れはせん！'
+EN: "Not bad. But I could've done a lot better!"
+### U05035  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_PASS_01_KEYWORD
+JP: '想定より結果が芳しくない。改善が必要か……'
+EN: 'I expected to do better. I should train some more. '
+### U05036  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_PASS_02_KEYWORD
+JP: '生徒の模範となるべき者が、及第点ごときで満足など許されん！'
+EN: 'A passing grade is unacceptable as an exemplary figure for the students!'
+### U05037  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_PASS_03_KEYWORD
+JP: '次だ！この程度の戦果では皐月様に顔向けできん！'
+EN: "With results like that, I'll never be worthy of Lady Satsuki!"
+### U05038  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_BAD_01_KEYWORD
+JP: '俺は跪かん、跪かんぞ……'
+EN: "I will not yield! I won't...!"
+### U05039  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_BAD_02_KEYWORD
+JP: '何たる様だ……情けないぞ！'
+EN: 'Look at me… Shameful!'
+### U05040  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_COVERS_FINISH_BAD_03_KEYWORD
+JP: 'この雪辱、いつか果たさせてもらうぞ……！'
+EN: "I'll be back to clear my name of this disgrace!"
+### U05041  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_ENTRY_1P_01_KEYWORD
+JP: '覚悟しろ！今日こそ貴様との因縁に終止符を打つ！'
+EN: "Get ready! We're gonna settle the score today, once and for all!"
+### U05042  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_ENTRY_1P_02_KEYWORD
+JP: '貴様が皐月様と戦うに相応しいか、俺が見定めてやる'
+EN: "I'll decide if you're worthy to fight Lady Satsuki, or not... hot shot."
+### U05043  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_ENTRY_2P_01_KEYWORD
+JP: 'ならば俺の剣、退けてみせるがいい！'
+EN: "Let's see what my blade says about that... big mouth!"
+### U05044  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_ENTRY_2P_02_KEYWORD
+JP: 'この時を待っていた！いざ尋常に、勝負！'
+EN: "Just what I've been waiting for! Let's fight, fair and square!"
+### U05045  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C012_ENTRY_1P_01_KEYWORD
+JP: '二刀流とは面白い。だが、即席の未熟な技では俺は倒せんぞ！'
+EN: "Two blades at once, huh? Sure, you look tough.\nBut your half-ass style won't help against me."
+### U05046  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C012_ENTRY_1P_02_KEYWORD
+JP: '片太刀バサミを増やしたか。だが、多少手数が増えたところで何も変わりはしない！'
+EN: "Makes no difference how many Scissor Blades you got.\nYou're fighting me now and there's no way you'll beat me!"
+### U05047  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C012_ENTRY_2P_01_KEYWORD
+JP: 'かかってこい纏流子。決着をつけてやる！'
+EN: "Bring it on, Matoi. I'm ready when you are!"
+### U05048  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C012_ENTRY_2P_02_KEYWORD
+JP: 'ひとりで何を言ってるか知らんがまあいい、かかってくるがいい！'
+EN: "Who're you talking to...? Ah, never mind! Let's fight already!"
+### U05049  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_ENTRY_1P_01_KEYWORD (+1)
+JP: '皐月様、今回は勝たせてもらいますよ！'
+EN: "Lady Satsuki... this time, I'm gonna win."
+### U05050  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_ENTRY_1P_02_KEYWORD (+1)
+JP: '本気の勝負、期待していますよ！'
+EN: 'A serious match with you is all I want.'
+### U05051  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_ENTRY_2P_01_KEYWORD
+JP: '皐月様の期待に応えられるよう、全力でいかせてもらいます！'
+EN: "I'll do my best to live up to your expectations, Lady Satsuki."
+### U05052  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_ENTRY_2P_02_KEYWORD
+JP: 'そう言われちゃ、俺も張り切らない訳にはいきませんね！'
+EN: "Don't hold backy, m'Lady. 'Cuz I sure won't!"
+### U05053  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C022_ENTRY_2P_01_KEYWORD
+JP: '臨むところです！困難な試練ほど乗り越え甲斐があるというもの！'
+EN: "Challenge accepted!\nI live to fight hard. It's the only kinda fight worth having!"
+### U05054  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C022_ENTRY_2P_02_KEYWORD
+JP: 'いいでしょう。今度こそ貴方を超えてみせる！'
+EN: "You got it. This time, I'll beat you!"
+### U05055  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C031_ENTRY_1P_01_KEYWORD
+JP: '俺の矛とお前の盾、どちらが強いかハッキリさせてやるぜ！'
+EN: "Now, we'll see which is stronger... my sword, or your shield!"
+### U05056  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C031_ENTRY_1P_02_KEYWORD
+JP: 'お前は皐月様の盾を自称するくらいだ。ヤワなものではあるまいな！'
+EN: "You call yourself Lady Satsuki's shield.\nI hope you can hold up against me!"
+### U05057  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C031_ENTRY_2P_01_KEYWORD
+JP: 'お前とも戦ってみたかったところだ。全力で来い！'
+EN: "I've always wanted to fight you. Give me everything you got!"
+### U05058  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C031_ENTRY_2P_02_KEYWORD
+JP: '望むところだ！お前の盾、真っ向から突き破ってやる！'
+EN: "You're on, big guy! Let's see how you hold up against my attacks!"
+### U05059  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C041_ENTRY_1P_01_KEYWORD
+JP: 'この奇妙な感覚……貴様、何者だ！'
+EN: "I'm getting weird vibes from this one. Who the hell are you?!"
+### U05060  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C041_ENTRY_1P_02_KEYWORD
+JP: '自分が化けて出るとは、奇妙な体験もあるものだな'
+EN: "I never thought I'd be fighting myself. It's trippin' me out."
+### U05061  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C041_ENTRY_2P_01_KEYWORD
+JP: '誰だか知らんが、俺の邪魔をするなら容赦しない！'
+EN: "I don't know what you're deal is, but you're two seconds away from a beatdown!"
+### U05062  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C041_ENTRY_2P_02_KEYWORD
+JP: '丁度いい！今こそ自分自身を超える時だ。全力でかかってこい！'
+EN: "I'm cool with this!\nI always wondered what it's like to fight me! Hope I don't disappoint!"
+### U05063  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C051_ENTRY_1P_01_KEYWORD
+JP: 'お前のどんちゃん騒ぎが俺に通用すると思うなよ！'
+EN: "All that noise you're kicking up is just that... noise!"
+### U05064  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C051_ENTRY_1P_02_KEYWORD
+JP: 'お前の演奏はしつこいからな。早々に決着を付けさせてもらうぞ！'
+EN: "Your performance, or whatever, is so damn boring.\nI'm bringing the curtain down on ya!"
+### U05065  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C051_ENTRY_2P_01_KEYWORD
+JP: '御免被る。俺には騒音を聴く趣味はない'
+EN: 'No thanks. I got better things to do than listen to your static.'
+### U05066  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C051_ENTRY_2P_02_KEYWORD
+JP: '試すまでもない！お前の飛び道具を全て叩き落として、切り伏せるまでだ！'
+EN: "I say bring on your missiles!\nI'll strike down all of 'em and take you out in nothin' flat!"
+### U05067  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C061_ENTRY_1P_01_KEYWORD
+JP: '俺の実力、データごときで測れると思うなよ！'
+EN: "Your processing power's all weak and flabby.\nYou can't measure my strength!"
+### U05068  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C061_ENTRY_1P_02_KEYWORD
+JP: '今までの奴はいざ知らず、簡単に勝てると思わん事だ！'
+EN: "I bet you think I'll be easy, like the others.\nBut brother... you couldn't be more wrong!"
+### U05069  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C061_ENTRY_2P_01_KEYWORD
+JP: '俺を相手にデータを取る暇があると思うなよ！'
+EN: "Dude, you're gonna be out cold before you can get it!"
+### U05070  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C061_ENTRY_2P_02_KEYWORD
+JP: 'よほど自信があるようだが……その自信、慢心ではあるまいな？'
+EN: "If you're bluffing, you just talked yourself into a world of hurt. I won't hold back."
+### U05071  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C071_ENTRY_1P_01_KEYWORD (+1)
+JP: '皐月様の母上ならば尚のこと。全力にてお相手する！'
+EN: "I can't hold back against Lady Satsuki's mom.\nShe's as serious as it gets!"
+### U05072  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C071_ENTRY_1P_02_KEYWORD (+1)
+JP: '圧倒的なこの気配。ならばその気配の上を行くだけだ！'
+EN: "Her presence is overwhelming...!\nScrew it. I'm gonna be even more overwhelming! "
+### U05073  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C081_ENTRY_1P_01_KEYWORD
+JP: '対するは怪物……相手にとって不足はない！'
+EN: "I couldn't ask for a better fight! You're not a chick, you're a beast! "
+### U05074  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C081_ENTRY_1P_02_KEYWORD
+JP: '貴様のような化物を放置はできん。ここで斬り捨てる！'
+EN: "I can't let a monster like you run around my campus. I'm gonna cut you down!"
+### U05075  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C081_ENTRY_2P_01_KEYWORD
+JP: '対するは怪物……相手にとって不足はないな'
+EN: "You're one tough cookie. I couldn't ask for a better fight."
+### U05076  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C081_ENTRY_2P_02_KEYWORD
+JP: 'それだけじゃない。俺は一分一秒と成長している。以前の俺と思わんことだ！'
+EN: "Every minute, I get stronger and stronger, so watch out.\nI'm nothing like I was the last time we fought!"
+### U05077  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C141_ENTRY_1P_01_KEYWORD
+JP: '貴様はテニス部だろう？何故メリケンサックを付けている！？'
+EN: "I thought you were in the tennis club. Why're you wearing brass knuckles?"
+### U05078  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C141_ENTRY_1P_02_KEYWORD
+JP: '二つ星と三つ星、その力の差を知らぬわけではあるまいな？'
+EN: "You do know there's a difference in power between a Two-Star and a Three-Star... yeah?"
+### U05079  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C141_ENTRY_2P_01_KEYWORD
+JP: 'おい、テニス部はいつからラケットの代わりにメリケンサックを付けるようになった'
+EN: "Heeey... When'd the tennis team start using brass knuckles?\nThat's not regulation."
+### U05080  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C141_ENTRY_2P_02_KEYWORD
+JP: 'ち、違う！これはハチマキじゃないって……ああ面倒くせえ！とにかく勝負だ、満艦飾！'
+EN: "Wait, what? No, this ain't a bandana, it's a-- Oh, never mind!\nC'mon. Are we gonna fight, or what?!"
+### U05081  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_ENTRY_1P_01_KEYWORD
+JP: '面妖なハダカザルが！そのような虚仮威し、俺には通じん！'
+EN: "Your bluffs won't work on me!\nAnd put some clothes on, or get off the battlefield! Weirdos."
+### U05082  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_ENTRY_1P_02_KEYWORD
+JP: 'そのようなふざけた姿で戦いの場に現れるとは、恥を知れ！'
+EN: 'You should be ashamed, going around naked like that!\nGet a uniform, losers!'
+### U05083  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_ENTRY_2P_01_KEYWORD
+JP: '反制服ゲリラごときに、俺の相手が務まるものか！'
+EN: "You anti-uniform guerillas are no match for me! Let's do this!"
+### U05084  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_ENTRY_2P_02_KEYWORD
+JP: '面妖な格好のハダカザルが、そんな虚仮威しで俺に勝てると思うなよ！'
+EN: "Whatever, you naked weirdos.\nThis is one fight you can't bluff your way out of!"
+### U05085  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_NEAR_01_KEYWORD
+JP: '参る！'
+EN: 'Oh yeah!'
+### U05086  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_NEAR_02_KEYWORD
+JP: '（□で面！△で胴！○で小手！）'
+EN: ''
+### U05087  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_NEAR_03_KEYWORD
+JP: '喰らえええ！'
+EN: 'Take thiiis!'
+### U05088  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_NEAR_04_KEYWORD
+JP: 'くたばれえええっ！'
+EN: 'Get some!'
+### U05089  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SSP_NEAR_01_KEYWORD
+JP: '推して参る！'
+EN: 'Going in!'
+### U05090  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SSP_NEAR_03_KEYWORD
+JP: 'もらったああ！'
+EN: 'Gotchaa!'
+### U05091  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SSP_NEAR_04_KEYWORD
+JP: '我が剣舞、受けてみよ！'
+EN: 'Watch my sword dance!'
+### U05092  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SSP_NEAR_05_KEYWORD
+JP: 'トドメだあああ！'
+EN: 'This is the end!'
+### U05093  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SSP_NEAR_06_KEYWORD
+JP: 'ひれ伏すがいい！'
+EN: 'Bow down!'
+### U05094  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_FAR_01_KEYWORD
+JP: '神速の突き、受けてみよ！'
+EN: 'Try to keep up with my strikes!'
+### U05095  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_FAR_02_KEYWORD
+JP: '我が剣尖は雷鳴の如し'
+EN: 'Sword of lightning!'
+### U05096  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_FAR_03_KEYWORD
+JP: '我が剣尖からは逃れられん！'
+EN: "You can't escape my sword!"
+### U05097  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_FAR_04_KEYWORD
+JP: '突きいいい！'
+EN: 'Piieerce!'
+### U05098  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_BREAK_01_KEYWORD
+JP: '逃がさん！'
+EN: 'No escape!'
+### U05099  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_BREAK_02_KEYWORD
+JP: '喰らえ！心眼千本突き！'
+EN: 'Take this! Shingan Senbonzuki!'
+### U05100  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_BREAK_03_KEYWORD
+JP: 'はあぁぁぁぁ！'
+EN: 'Haaaaah!'
+### U05101  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_BREAK_04_KEYWORD
+JP: '喰らうがいい！'
+EN: 'En garde!'
+### U05102  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_BREAK_05_KEYWORD
+JP: 'とくと味わえ！'
+EN: 'Have some of this!'
+### U05103  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_BREAK_06_KEYWORD
+JP: '突き突き突き突き突き突き突きぃ！'
+EN: 'Jab jab jab jab JAB!'
+### U05104  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_BREAK_07_KEYWORD
+JP: 'てやああああああ！'
+EN: 'Teyaaaah!'
+### U05105  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_BREAK_08_KEYWORD
+JP: '必殺、心眼千本突き！'
+EN: 'Finishing Move: Shingan Senbonzuki!'
+### U05106  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_SP_BREAK_09_KEYWORD
+JP: 'これで、終わりだ！'
+EN: "You're done!"
+### U05107  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION0_S_UPPER_KEYWORD (+11)
+JP: '無駄な足掻きは止めるんだな！'
+EN: "Don't fight back! It's pointless!"
+### U05108  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION0_S_MIDDLE_KEYWORD (+10)
+JP: '貴様如きが我等の大望を阻むなど、ただの世迷い言にすぎん！'
+EN: "What're you, crazy?! No one gets in the way of our cause! Especially you!"
+### U05109  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION0_S_LOWER_KEYWORD (+13)
+JP: '剣の装・改の露と消えろ！'
+EN: 'Blade Regalia Mark Three!'
+### U05110  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION0_P_UPPER_KEYWORD (+11)
+JP: 'どうした、お前の力はこんなものか！'
+EN: "What's up? Is that all you got for me?!"
+### U05111  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION0_P_MIDDLE_KEYWORD (+13)
+JP: '大口をたたいた割にはこの程度の力しか持ち合わせていなかったとはな！'
+EN: "After all that big talk, is that the best you can do? Friggin' loser!"
+### U05112  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION0_P_LOWER_KEYWORD (+13)
+JP: '呆気ない、呆気ないぞ！'
+EN: 'That sucked! Shame on you!'
+### U05113  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION0_G_UPPER_KEYWORD (+11)
+JP: '潔く観念するんだな！'
+EN: 'Surrender with honor, dork!'
+### U05114  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION0_G_MIDDLE_KEYWORD (+13)
+JP: 'その程度の腕では俺の剣を打ち破るなど到底かなわん！'
+EN: "What're you thinking?\nHow are you gonna block my sword, if your skills are so lame?"
+### U05115  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION0_G_LOWER_KEYWORD (+11)
+JP: '鍛え直してくるんだな！'
+EN: "Come back after you train s'more!"
+### U05116  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION1_S_UPPER_KEYWORD (+10)
+JP: '貴様、俺を馬鹿にしているのか！'
+EN: 'Are you making fun of me? Wanna die?!'
+### U05117  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION1_S_MIDDLE_KEYWORD (+10)
+JP: '俺を倒せると高をくくり勝負を挑んだ、それこそ貴様の驕りだ！'
+EN: 'You got ahead of yourself!\nYou underestimated me and thought you could beat me. '
+### U05118  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION1_S_LOWER_KEYWORD (+13)
+JP: 'その慢心、俺が正してやる！'
+EN: 'Good thing for you, I can straighten out that ego!'
+### U05119  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION1_P_UPPER_KEYWORD (+11)
+JP: '調子に乗るのも大概にしろ！'
+EN: "Don't get so full of yourself!"
+### U05120  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION1_P_MIDDLE_KEYWORD (+11)
+JP: 'なんの覚悟も持ち合わせていない奴に俺を倒すことはできん！'
+EN: "If you don't have the will to win, you won't beat me. Period!"
+### U05121  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION1_P_LOWER_KEYWORD (+11)
+JP: '出直してくるんだな！'
+EN: 'Try that again!'
+### U05122  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION1_G_UPPER_KEYWORD (+10)
+JP: '貴様のその身で体感するが良い！'
+EN: "You're gonna be hurting after this!"
+### U05123  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION1_G_MIDDLE_KEYWORD (+13)
+JP: '俺が光を失った分、俺の剣は光を超えた！'
+EN: 'Whatever I lack, my sword can overcome it!'
+### U05124  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION1_G_LOWER_KEYWORD (+10)
+JP: '貴様に俺の剣は捉えられん！'
+EN: "You can't hold out against my sword!"
+### U05125  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION2_S_UPPER_KEYWORD (+10)
+JP: '貴様との勝負は決した！'
+EN: 'Score is settled!'
+### U05126  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION2_S_MIDDLE_KEYWORD (+10)
+JP: '今のお前に万に一つも逆転の術は残されてはいない！'
+EN: "You're on the road to loser-ville and there's no going back!"
+### U05127  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION2_S_LOWER_KEYWORD (+10)
+JP: '貴様にコンニャクの味一つ分かるものか！'
+EN: "You can't appreciate the taste of Konnyaku!"
+### U05128  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION2_P_UPPER_KEYWORD (+11)
+JP: '無駄だ、お前の動きは見えている！'
+EN: 'I can see everything! '
+### U05129  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION2_P_MIDDLE_KEYWORD (+13)
+JP: '俺の眼は光を失った代わりに世界の全てを見通す！'
+EN: 'My eyes might not work, but I can still see in three-sixty!'
+### U05130  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION2_P_LOWER_KEYWORD (+13)
+JP: '我が剣から逃れることはできん！'
+EN: 'You can never escape my blade!'
+### U05131  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION2_G_UPPER_KEYWORD (+10)
+JP: '貴様が何をしようが全て無駄だ！'
+EN: "No matter what you do, it'll end the same way!"
+### U05132  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION2_G_MIDDLE_KEYWORD (+10)
+JP: 'お前の息遣い、お前の心の動きが全て手に取るようにわかる！'
+EN: 'I can sense your breathing, your heart beat, everything!'
+### U05133  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_DECISION2_G_LOWER_KEYWORD (+10)
+JP: 'お前は俺に絶対勝てない！'
+EN: "You're never gonna beat me!"
+### U05134  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION0_S_UPPER_KEYWORD (+1)
+JP: '無駄な足掻きですよ！'
+EN: "Don't bother resisting."
+### U05135  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION0_S_MIDDLE_KEYWORD (+1)
+JP: 'この程度で大望を望むなど、世迷い言でしかない！'
+EN: "You think you can beat me with that level of strength? What're you, high?"
+### U05136  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION0_P_UPPER_KEYWORD (+1)
+JP: 'どうしました？貴方の力はこんなものか！'
+EN: "What's the matter? Is that all the power you got?"
+### U05137  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION0_G_UPPER_KEYWORD (+1)
+JP: '潔く観念して下さいよ！'
+EN: "Give up, m'Lady!"
+### U05138  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION0_G_LOWER_KEYWORD (+1)
+JP: '昔の方が強かったんじゃないですか！？'
+EN: 'You were a lot stronger back then!'
+### U05139  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION1_S_UPPER_KEYWORD (+1)
+JP: '俺を馬鹿にしているんですか！'
+EN: 'Are you making fun of me?!'
+### U05140  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION1_S_MIDDLE_KEYWORD (+1)
+JP: '俺を倒せると高をくくり勝負を挑んだ。それは貴方の驕りだ！'
+EN: 'You underestimated me and thought you could beat me.\nThat was your mistake.'
+### U05141  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION1_P_UPPER_KEYWORD (+1)
+JP: '遅い、遅いですよ！'
+EN: 'Too slow! Way too slow!'
+### U05142  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION1_P_MIDDLE_KEYWORD (+1)
+JP: '俺はいつだって勝利の為に日々鍛錬し生きている！'
+EN: "I'm training hard every single day to be the best!"
+### U05143  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION1_P_LOWER_KEYWORD (+1)
+JP: 'その覚悟を見よ！'
+EN: 'Check out my resolve!'
+### U05144  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION1_G_UPPER_KEYWORD (+1)
+JP: 'その身体で体感していただきましょう！'
+EN: "You're gonna feel the pain, m'Lady!"
+### U05145  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION1_G_LOWER_KEYWORD (+1)
+JP: '貴方でも俺の剣は捉えられない！'
+EN: "You won't hold out against my sword!"
+### U05146  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION2_S_UPPER_KEYWORD (+2)
+JP: 'この勝負は決した！'
+EN: 'This match is mine!'
+### U05147  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION2_S_MIDDLE_KEYWORD (+1)
+JP: 'この状況から逆転しようなど、万に一つもありえません'
+EN: "There's no way you could come back from this! You're done!"
+### U05148  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION2_S_LOWER_KEYWORD (+1)
+JP: 'なぜなら俺はコンニャクの味が分かる男！'
+EN: "I'm a guy that appreciates the taste of Konnyaku!"
+### U05149  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION2_P_UPPER_KEYWORD (+1)
+JP: '無駄だ、貴方の動きは見えている！'
+EN: 'I can see everything! '
+### U05150  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION2_G_UPPER_KEYWORD (+2)
+JP: 'もう何をしようが全て無駄だ！'
+EN: "Everything you do's a waste of time!"
+### U05151  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION2_G_MIDDLE_KEYWORD (+1)
+JP: '貴方の息遣い、貴方の心の動きが全て手に取るようにわかる！'
+EN: 'I can sense your breathing, your heart beat, everything!'
+### U05152  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_DECISION2_G_LOWER_KEYWORD (+2)
+JP: '俺には絶対勝てない！'
+EN: "You can't beat me!"
+### U05153  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_DECISION0_S_MIDDLE_KEYWORD
+JP: '貴様ら如きが我等の大望を阻むなど、ただの世迷い言にすぎん！'
+EN: "You can't stop us! You're a couple of naked dudes poking out of a robot."
+### U05154  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_DECISION1_S_UPPER_KEYWORD
+JP: '俺を馬鹿にしているのか！'
+EN: 'Are you making fun of me?!'
+### U05155  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_DECISION1_S_MIDDLE_KEYWORD
+JP: '俺を倒せると高をくくり勝負を挑んだ。それこそ貴様らの驕りだ！'
+EN: 'You got ahead of yourself!\nYou underestimated me and thought you could beat me. '
+### U05156  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_DECISION1_G_UPPER_KEYWORD
+JP: 'その身で体感するがいい！'
+EN: "You're gonna be hurting after this!"
+### U05157  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_DECISION1_G_LOWER_KEYWORD
+JP: '貴様らに俺の剣は捉えられん！'
+EN: "You can't hold out against my sword!"
+### U05158  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_DECISION2_S_MIDDLE_KEYWORD
+JP: '今のお前らに万に一つも逆転の術は残されてはいない！'
+EN: "You can't turn the tables on me! You pervs!"
+### U05159  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_DECISION2_S_LOWER_KEYWORD
+JP: '貴様らにコンニャクの味一つ分かるものか！'
+EN: "You can't appreciate the taste of Konnyaku!"
+### U05160  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_DECISION2_G_MIDDLE_KEYWORD
+JP: 'お前らの息遣い、お前らの心の動きが全て手に取るようにわかる！'
+EN: 'I can sense your breathing, your heart beat, everything!'
+### U05161  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_ARREST_S_KEYWORD (+5)
+JP: 'やかましい！黙っていろ！'
+EN: 'God, would you shut up already!'
+### U05162  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_ARREST_P_KEYWORD (+5)
+JP: '下らん、出直してこい！'
+EN: 'That sucked. Try again!'
+### U05163  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_ARREST_G_KEYWORD (+5)
+JP: 'それが何だ、知った事ではない！'
+EN: 'So what? Do I look like I care?!'
+### U05164  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_ARREST_S_KEYWORD (+1)
+JP: 'おっと、隙だらけですよ！'
+EN: "Uh-oh! You're wide open!"
+### U05165  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_ARREST_P_KEYWORD (+1)
+JP: 'どうした、こんなもんじゃないでしょう！'
+EN: "What's wrong? You're stronger than that!"
+### U05166  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_ARREST_G_KEYWORD (+1)
+JP: '口数が多い！戦士に言葉は不要ですよ！'
+EN: "Quit talking. Warriors don't need words!"
+### U05167  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C071_ARREST_S_KEYWORD
+JP: 'どうしました、大口を叩いておいてその程度ではないでしょう？'
+EN: "What's wrong?  After all that talk, this isn't the only thing you've got to show, is it?"
+### U05168  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C071_ARREST_P_KEYWORD
+JP: '甘いですよ、その程度でこの俺は倒せはしない！'
+EN: "You're too weak to beat me! Might as well give up!"
+### U05169  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C071_ARREST_G_KEYWORD
+JP: '傲りは自身の破滅を招く、それを自覚することだ！'
+EN: "Your pride's gonna destroy you some day! Don't say I didn't warn you!"
+### U05170  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C081_ARREST_S_KEYWORD
+JP: 'どうした、大口を叩いておいてその程度か！'
+EN: "Oh, come on! After all that talk, that's the best you can do?!"
+### U05171  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C081_ARREST_P_KEYWORD
+JP: '甘い、その程度で俺は倒せんぞ！'
+EN: "You can't beat me! You're too weak!"
+### U05172  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C081_ARREST_G_KEYWORD
+JP: '愚かな、傲りは自身の破滅を招くと知れ！'
+EN: 'Yo, that pride of yours is gonna destroy you one day.'
+### U05173  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C141_ARREST_S_KEYWORD
+JP: '甘いぞ！多少の力を手に入れた程度で俺を超えられると思うな！'
+EN: "Don't think 'cuz you got some power now, you can kick my ass!\nYou got a long way to go!"
+### U05174  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C141_ARREST_P_KEYWORD
+JP: 'ええい鬱陶しい！わけのわからんことをほざくな！'
+EN: "God, you're so annoying! Stop talking and start fighting!"
+### U05175  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C141_ARREST_G_KEYWORD
+JP: '良い気迫だ。だが、まだ足りんぞ！'
+EN: "It's great you're all fired up, but that won't help you!"
+### U05176  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_ARREST_S_KEYWORD
+JP: '諦めるんだな、俺がいる限り貴様らの好きにはさせん！'
+EN: "Give it up already. As long as I'm around you can't do jack!"
+### U05177  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_ARREST_P_KEYWORD
+JP: '気色悪い！珍妙ななりで近づいてくるな！'
+EN: 'Ewww! Get away from me, you pervs!'
+### U05178  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_ARREST_G_KEYWORD
+JP: 'その程度で俺達に対抗しようとは、片腹痛いぞ！'
+EN: 'You thought you could beat us with that?!\nWhat a couple of dumb-asses!'
+### U05179  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_S030_ARREST_G_KEYWORD (+1)
+JP: 'いやあああっ！'
+EN: 'Eyaaah!'
+### U05180  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_FINISHARTS_01_KEYWORD
+JP: 'もう遅い！'
+EN: 'Too late!'
+### U05181  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_FINISHARTS_02_KEYWORD
+JP: '貴様の動きは既に見切っている！'
+EN: 'I see all your moves!'
+### U05182  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_FINISHARTS_03_KEYWORD
+JP: '呆気ない幕引きだったな'
+EN: 'What a pathetic end.'
+### U05183  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_FINISHARTS_05_KEYWORD
+JP: '引導を渡してやる！'
+EN: 'End of the line!'
+### U05184  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_FINISHARTS_06_KEYWORD
+JP: '言ったはずだ、世界の全てが見えていると！'
+EN: 'I told you. I see everything.'
+### U05185  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_FINISHARTS_07_KEYWORD
+JP: '勝敗は決した。潔く散るがいい！'
+EN: 'This match is over. LOSER!'
+### U05186  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_FINISHARTS_08_KEYWORD
+JP: 'この結果は必然だ'
+EN: "I knew you'd lose!"
+### U05187  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_FINISHARTS_09_KEYWORD
+JP: 'ざっと、こんなものだな'
+EN: "Guess that's it, huh!"
+### U05188  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_FINISHARTS_10_KEYWORD
+JP: '面！'
+EN: 'Men!'
+### U05189  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_FINISHARTS_11_KEYWORD
+JP: '胴！'
+EN: 'Dou!'
+### U05190  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_FINISHARTS_12_KEYWORD
+JP: '小手！'
+EN: 'Kote!'
+### U05191  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_FINISHARTS_13_KEYWORD
+JP: '面！！'
+EN: 'Men!!'
+### U05192  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_DEFEAT_01_KEYWORD
+JP: 'ふ、不覚……！'
+EN: 'I failed...!'
+### U05193  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_DEFEAT_02_KEYWORD
+JP: 'なにっ、時間切れ！？'
+EN: 'What-?! Time over?!'
+### U05194  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_VICTORY_01_KEYWORD (+1)
+JP: '見たか！これが北関東のコンニャク魂だ！'
+EN: 'Born in North Kanto, raised on Konnyaku!'
+### U05195  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_VICTORY_02_KEYWORD (+1)
+JP: 'どんな相手だろうが、俺の剣から逃れることはできん！'
+EN: "I don't care who you are, babe. You can't escape my sword!"
+### U05196  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C011_VICTORY_03_KEYWORD (+1)
+JP: 'お前の力がこの程度だったとは……拍子抜けだぞ、纏！'
+EN: "I thought you'd be tougher than that. I'm disappointed, Matoi!"
+### U05197  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_VICTORY_01_KEYWORD (+1)
+JP: '今回は俺の勝ちですね、皐月様'
+EN: 'Looks like I win this time, Lady Satsuki.'
+### U05198  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_VICTORY_02_KEYWORD (+1)
+JP: '手合わせ、ありがとうございました'
+EN: 'Thanks for the match.'
+### U05199  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C021_VICTORY_03_KEYWORD (+1)
+JP: '今回は俺に天からの配剤があったということですね'
+EN: "Don't feel bad. The heavens must have blessed me this time around."
+### U05200  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C031_VICTORY_01_KEYWORD
+JP: '俺の矛に勝る盾なしってことだな'
+EN: "Looks like your shield couldn't hold up against my sword."

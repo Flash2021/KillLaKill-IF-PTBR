@@ -1,0 +1,600 @@
+### U03601  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_513_A
+JP: '勝手にすりゃいいさ\n私は父さんの仇が討てればいい'
+EN: "Whatever. Do what you gotta do.\nI'm here to get revenge for my dad and that's it. "
+### U03602  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_513_B
+JP: '今さら、お前らと仲良しごっこするつもりはねえぜ'
+EN: "I ain't here to make friends with you all."
+### U03603  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_515_A
+JP: 'わかっている\nだが、気をつけろ'
+EN: "As you wish, but be careful.\nNui Harime's body has been infused with Life Fibers. She's very dangerous."
+### U03604  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_515_B
+JP: '針目縫もまた、その体内に生命戦維を宿している'
+EN: "As you wish, but be careful.\nNui Harime's body has been infused with Life Fibers. She's very dangerous."
+### U03605  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_516_A
+JP: 'てめえに言われるまでもねえ'
+EN: "Huh! Tell me something I don't know!"
+### U03606  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_518_A
+JP: '今度こそ、ケリをつけてやるぜ'
+EN: "I'm gonna kill that loli bitch!"
+### U03607  [GAM/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_519_A
+JP: 'よろしいのですか？'
+EN: 'You let her go?!'
+### U03608  [GAM/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_519_B
+JP: 'どうせ私が言っても素直に聞くような玉ではない'
+EN: "She doesn't strike me as the type who listens to reason."
+### U03609  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_520_A
+JP: 'その代わり、お前達は纏流子の後を追え'
+EN: "That said, I'd like the four of you to go after her."
+### U03610  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_520_B
+JP: '必要があれば助けてやれ'
+EN: 'Protect her, if necessary.'
+### U03611  [JYA/INU/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_521_A
+JP: 'なんで、私達が転校生の尻拭いを…'
+EN: 'Uch, great. Why do we hafta babysit the new girl?'
+### U03612  [JYA/INU/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_521_B
+JP: '纏流子の方も嫌がりそうだけどね'
+EN: 'I doubt Matoi will want our help anyway.'
+### U03613  [JYA/INU/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_521_C
+JP: 'なんにしても、あいつには借りがある'
+EN: 'Yeah, well... we owe her for saving us.'
+### U03614  [JYA/INU/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_521_D
+JP: 'それを返す前に死なれては困る'
+EN: "I'd rather pay her back before she dies."
+### U03615  [GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_522_A
+JP: '纏のことはともかく、皐月様はどうなさるのですか'
+EN: "While we're gone, what will you do, Lady Satsuki?"
+### U03616  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_523_A
+JP: '私はＣＯＶＥＲＳに取り込まれた生徒の安否確認と\n救護手配を行ってから向かう'
+EN: "I'll make sure all students are freed from the COVERS and once\nI've arranged for their rescue, I will join you."
+### U03617  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_523_B
+JP: '伊織に頼みたいこともある'
+EN: 'Iori, I have a favor to ask.'
+### U03618  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_524_A
+JP: '神衣純潔の修復であれば、準備ができております'
+EN: "If it's about repairing Junketsu, it's already good to go."
+### U03619  [SAT/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_525_A
+JP: '縛斬を二刀にあつらえ直すことはできるか？'
+EN: 'Can you make two swords out of Bakuzan for me?'
+### U03620  [SAT/IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_525_B
+JP: '縛斬を？'
+EN: 'What?'
+### U03621  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_526_A
+JP: '…なるほど、少しばかり時間をいただければ'
+EN: "I could, but it'll take some time."
+### U03622  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_527_A
+JP: 'よし、では、行動を開始せよ'
+EN: 'All right. We all know what to do now.'
+### U03623  [SAT/GAM/INU/IOR/JYA/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_528_A
+JP: '各自、為すべきことを為せ'
+EN: 'Let us end this nightmare once and for all!'
+### U03624  [SAT/GAM/INU/IOR/JYA/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S14A_528_B
+JP: 'ハッ'
+EN: "M'Lady!"
+### U03625  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S15A_539_A
+JP: 'ちぇ、ばれちゃった'
+EN: "Darn it! I've been caught."
+### U03626  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S15A_541_A
+JP: '皐月ちゃんの相手もちゃんと用意してるよ'
+EN: "Don't worry, Satsuki.\nI have something you can play with!"
+### U03627  [SAT/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S15A_542_A
+JP: 'さっさと来い'
+EN: 'Out of my way. '
+### U03628  [SAT/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S15A_542_B
+JP: '私が用があるのは鬼龍院羅暁だ'
+EN: 'I have business with Ragyo.'
+### U03629  [SAT/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S15A_542_C
+JP: '相変わらず、つれないわ'
+EN: 'Are you ever not grumpy?'
+### U03630  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_547_A
+JP: '他愛もない'
+EN: 'Ridiculous.'
+### U03631  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_552_A
+JP: '皐月か……'
+EN: "Satsuki. You're looking... well."
+### U03632  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_553_A
+JP: '純潔を復活させたか'
+EN: 'I see you revived Junketsu, too.'
+### U03633  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_554_A
+JP: '鬼龍院羅暁、今度こそ決着をつける'
+EN: "Surprised?\nIt's time we settled things, Ragyo. "
+### U03634  [RAG/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_555_A
+JP: '決着……\u3000決着か'
+EN: '"Settle"...? You poor, misguided little thing.'
+### U03635  [RAG/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_555_B
+JP: 'わかっているのか？それがどういう意味か'
+EN: "You have no idea what you're saying."
+### U03636  [RAG/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_555_C
+JP: '貴様の野望の阻止'
+EN: 'I will not allow you to destroy humanity.'
+### U03637  [RAG/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_555_D
+JP: 'それこそが、私の宿願でもある'
+EN: 'I swore to stop you and I shall!'
+### U03638  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_556_A
+JP: 'やはりお前はわかっていない'
+EN: 'You cannot hope to understand, dear.'
+### U03639  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_556_B
+JP: 'いや、だからこそか'
+EN: 'I suppose, though,\nthat your obliviousness is what brought this situation about in the first place.'
+### U03640  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_556_C
+JP: '自覚なき愚者こそが、現状を生み出した'
+EN: 'I suppose, though,\nthat your obliviousness is what brought this situation about in the first place.'
+### U03641  [TS_S16_SAT03_A]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_557_A
+JP: '世迷言を'
+EN: "If you're trying to distract me, it won't work. "
+### U03642  [TS_S16_SAT03_A]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_557_B
+JP: 'お前の息の根と共に'
+EN: 'My mission is clear.\nI will put an end to you and the Primordial Life Fiber!'
+### U03643  [TS_S16_SAT03_A]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_557_C
+JP: 'そこの原初生命戦維も滅ぼしてくれる'
+EN: 'My mission is clear.\nI will put an end to you and the Primordial Life Fiber!'
+### U03644  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_558_A
+JP: 'そう、このような歪んだ世界であろうと'
+EN: 'A distorted world such as this can transcend space and time. '
+### U03645  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_558_B
+JP: '原初生命戦維であれば'
+EN: 'One such as this can even be spun into a single yarn\nwith the Primordial Life Fiber.'
+### U03646  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_558_C
+JP: '時空を超えて一本の糸に紡ぐことができる'
+EN: 'One such as this can even be spun into a single yarn\nwith the Primordial Life Fiber.'
+### U03647  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_559_A
+JP: '私は貴様の妄言に惑わされぬ'
+EN: 'Speak your drivel if it comforts you.'
+### U03648  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S16A_560_A
+JP: '覚悟はいいか、鬼龍院羅暁！'
+EN: 'Prepare to die, Ragyo Kiryuin'
+### U03649  [RYU/JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_565_A
+JP: 'これで終わりなのか？'
+EN: "That's it? It's over?"
+### U03650  [RYU/JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_565_B
+JP: '何よ転校生'
+EN: "What's wrong, new girl? You sound disappointed."
+### U03651  [RYU/JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_565_C
+JP: '文句でもあるの？'
+EN: "What's wrong, new girl? You sound disappointed."
+### U03652  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_566_A
+JP: 'そういうわけじゃねぇけど'
+EN: 'Get off my back!'
+### U03653  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_568_A
+JP: '原初生命戦維を滅ぼしてこそ私の宿願は果たされる'
+EN: "Ragyo Kiryuin, the agent of the COVERS' will, has fallen. "
+### U03654  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_568_B
+JP: 'ＣＯＶＥＲＳの意志の代弁者たる鬼龍院羅暁は倒れた'
+EN: 'And once the Primordial Life Fiber has been destroyed, my purpose will be fulfilled. '
+### U03655  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_569_A
+JP: '人は服の奴隷にはならない'
+EN: 'Humans will not become slaves to clothing.'
+### U03656  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_570_A
+JP: 'これが私の'
+EN: "As long as I live... I won't allow it!"
+### U03657  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_570_B
+JP: 'ヒトの答えだ！'
+EN: "As long as I live... I won't allow it!"
+### U03658  [SAN/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_577_A
+JP: '最後の悪あがきか'
+EN: "This thing doesn't know when to give up!"
+### U03659  [GAM/JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_577_B
+JP: 'しつこいアプローチは女の子に嫌われるわよ'
+EN: "FYI... Girls don't like it when you're too persistent!"
+### U03660  [SAN/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_578_A
+JP: 'さすがにもう精神仮縫いを受けたりはしない'
+EN: "You're not going to trap us with your Mind Stitching again."
+### U03661  [GAM/JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_578_B
+JP: '最後まで皐月様に逆らうとは度し難い'
+EN: "Defying Lady Satsuki 'till the end. How futile!"
+### U03662  [INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_582_A
+JP: 'いけない！'
+EN: 'Look out!'
+### U03663  [INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_582_B
+JP: '羅暁の生命戦維を原初生命戦維が吸収してしまう！'
+EN: "The Primordial Life Fiber is trying to absorb Ragyo's Life Fibers!"
+### U03664  [SAN/JYA/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_587_A
+JP: 'まさか俺たちが倒したＣＯＶＥＲＳまで吸収している？'
+EN: "Whoa! It's sucking up all the COVERS we beat, too!"
+### U03665  [SAN/JYA/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_587_B
+JP: 'ちょっと犬くん、これどうなってんのよ'
+EN: "Inu! You're the smarty-pants! What the hell's going on?! "
+### U03666  [SAN/JYA/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_587_C
+JP: 'どうも自身の危機に原初生命戦維が'
+EN: "It seems the Primordial Life Fiber knows it's in danger.\nIt's trying to save itself by absorbing all the Life Fibers!"
+### U03667  [SAN/JYA/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_588_A
+JP: 'その本能からあらゆる生命戦維を取り込もうとしているようだね'
+EN: "It seems the Primordial Life Fiber knows it's in danger.\nIt's trying to save itself by absorbing all the Life Fibers!"
+### U03668  [GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_588_B
+JP: '気をつけろ'
+EN: "Careful!\nThere's a chance you'll be sucked in along with your Goku Uniform!"
+### U03669  [GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_588_C
+JP: '油断すると我々ごと極制服も取り込まれるぞ'
+EN: "Careful!\nThere's a chance you'll be sucked in along with your Goku Uniform!"
+### U03670  [AS_HAN_SAT_005/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_593_A
+JP: 'させるかよ！'
+EN: 'Not gonna happen!'
+### U03671  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_597_A
+JP: 'くそ、復活するぞ'
+EN: "Crap, it's reforming!\nThat ain't no ordinary Life Fiber!"
+### U03672  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_597_B
+JP: 'ただのＣＯＶＥＲＳってわけじゃねえな'
+EN: "Crap, it's reforming!\nThat ain't no ordinary Life Fiber!"
+### U03673  [INU/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_598_A
+JP: 'こ、こんなことはありえない'
+EN: "This is crazy.\nWe're not strong enough to handle this!"
+### U03674  [INU/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_598_B
+JP: '物理的におかしいじゃないか！'
+EN: "This is crazy.\nWe're not strong enough to handle this!"
+### U03675  [INU/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_598_C
+JP: '落ちつけ、犬牟田'
+EN: 'Calm down, Inumuta.'
+### U03676  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_601_A
+JP: 'どうなっている？'
+EN: "What's going on?!"
+### U03677  [AS_HAN_SAT_007/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_601_B
+JP: 'なんだこれは？'
+EN: 'What is this...?!'
+### U03678  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_606_A
+JP: 'あの野郎、どこに行こうってんだ'
+EN: "Heeeey. Where does she think she's going?!"
+### U03679  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_609_A
+JP: '鬼龍院皐月！'
+EN: 'What the hell?! '
+### U03680  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_609_B
+JP: 'あいつ何をボウっとしてやがる'
+EN: "Why's Satsuki just standing there?!"
+### U03681  [GAM/JYA/SAN/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_611_A
+JP: '本能字学園風紀部委員長、蟇郡苛'
+EN: "I am Ira Gamagoori!\nHonnouji Academy's Disciplinary Chair and Satsuki Kiryuin's living shield!"
+### U03682  [GAM/JYA/SAN/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_611_B
+JP: '鬼龍院皐月の生きた楯と知れ！'
+EN: "I am Ira Gamagoori!\nHonnouji Academy's Disciplinary Chair and Satsuki Kiryuin's living shield!"
+### U03683  [GAM/JYA/SAN/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_611_C
+JP: '蟇ちゃんだけに見せ場は譲らないわよ'
+EN: "There's no way I'm gonna let Gama steal the spotlight!"
+### U03684  [GAM/JYA/SAN/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_611_D
+JP: '四人揃って本能字四天王だ！'
+EN: "We're Honnouji Academy's Elite Four!"
+### U03685  [GAM/JYA/SAN/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_611_E
+JP: 'と、いうわけで\n皐月様を倒すならおれたちを先に倒してほしいね'
+EN: "If you want to get to Lady Satsuki…\nyou're going to have to deal with us first!"
+### U03686  [GAM/INU/JYA/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_612_A
+JP: 'うおおおお'
+EN: 'Uuuooooh!!'
+### U03687  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_615_A
+JP: 'くっ、なんだ！'
+EN: 'Ngh! Now what?!'
+### U03688  [GAM/INU/JYA/SAN/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_624_A
+JP: 'お前たちすまない'
+EN: "I'm sorry, everyone."
+### U03689  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_624_B
+JP: 'もう大丈夫だ'
+EN: "It's alright now."
+### U03690  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_631_A
+JP: '裸の我々では歯牙にもかけないか'
+EN: "We're powerless like this."
+### U03691  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S17A_632_A
+JP: '……だが、それでも私は諦めん！'
+EN: 'Regardless... I will NOT give up now!'
+### U03692  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S18A_635B
+JP: ''
+EN: 'Junketsu Shinzui'
+### U03693  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S18A_636_A
+JP: '本能字学園に存在する極制服の生命戦維をすべて'
+EN: 'I used all the Life Fibers from the Goku Uniforms we had left at the Academy,\nto make repairs and enhancements to Junketsu. '
+### U03694  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S18A_636_B
+JP: '神衣純潔の修復と改良に使用いたしました'
+EN: 'I used all the Life Fibers from the Goku Uniforms we had left at the Academy,\nto make repairs and enhancements to Junketsu. '
+### U03695  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S18A_636_C
+JP: '着心地はいかがでしょうか、皐月様'
+EN: 'Well, Lady Satsuki? How does it feel?'
+### U03696  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S18A_637_A
+JP: '……見事だ、伊織'
+EN: 'Very impressive, Iori.'
+### U03697  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S18A_638_A
+JP: 'お前達の極制服、着させてもらう'
+EN: "Listen up, everyone!\nI'll be borrowing your uniforms."
+### U03698  [GAM/SAN/JYA/INU/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S18A_639_A
+JP: '皐月様、ご武運を'
+EN: 'Good luck, Lady Satsuki.'
+### U03699  [GAM/SAN/JYA/INU/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S18A_639_B
+JP: '俺たちの分もぶん殴ってきてください'
+EN: "Go kick that thing's ass for us m'Lady!"
+### U03700  [GAM/SAN/JYA/INU/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S18A_639_C
+JP: '皐月様、絶対帰ってきてね'
+EN: 'Make sure you come back safe, Lady Satsuki!'
+### U03701  [GAM/SAN/JYA/INU/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S18A_639_D
+JP: '原初生命戦維は\n現在、本能字学園上空に滞空しています'
+EN: "The Primordial Life Fiber is hovering over Honnouji Academy.\nIt seems as though it's waiting for something. But what?"
+### U03702  [GAM/SAN/JYA/INU/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S18A_639_E
+JP: 'まるで、何かを待っているようです'
+EN: "The Primordial Life Fiber is hovering over Honnouji Academy.\nIt seems as though it's waiting for something. But what?"
+### U03703  [GAM/SAN/JYA/INU/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S18A_639_F
+JP: '何を待っていようが、私にとっては都合がいい'
+EN: 'It could be a trap, but it is risk I must take.\nThis is my chance to destroy it once and for all!'
+### U03704  [GAM/SAN/JYA/INU/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S18A_639_G
+JP: '今度こそ、滅ぼしてくれる！'
+EN: 'It could be a trap, but it is risk I must take.\nThis is my chance to destroy it once and for all!'
+### U03705  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_653_A
+JP: 'そうたやすく滅ぼせはしないか'
+EN: "You're not making this easy for me."
+### U03706  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_653_B
+JP: 'だが、何度甦ろうとも―――'
+EN: 'But no matter how many times you regenerate...'
+### U03707  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_653_C
+JP: '同じこと……！'
+EN: '...I will end you!'
+### U03708  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_668_A
+JP: 'くっ、私は……'
+EN: 'What...?'
+### U03709  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_669_A
+JP: 'やっとお目覚めか'
+EN: "Mornin', sunshine."
+### U03710  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_670_A
+JP: '手間かけさせやがって'
+EN: "You're such a pain in the ass."
+### U03711  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_672_A
+JP: '鬼龍院皐月'
+EN: 'Here, Satsuki. '
+### U03712  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_672_B
+JP: 'これを使え'
+EN: 'Use this.'
+### U03713  [SAT/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_673_A
+JP: '断ち斬りバサミ？'
+EN: 'The Rending Scissors...'
+### U03714  [SAT/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_673_B
+JP: '察しのいいお前のことだ'
+EN: "You're a sharp chick. "
+### U03715  [SAT/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_673_C
+JP: 'どうせ薄々気づいてんだろ？'
+EN: "I bet'chya already got it figured out."
+### U03716  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_674_A
+JP: '何を……'
+EN: 'What?'
+### U03717  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_675_A
+JP: '全ての原因は皐月、お前の性ゆえの事──'
+EN: 'All of this is because of you, Satsuki.\nBecause of who you are. '
+### U03718  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_675_B
+JP: 'やはりお前は分かっていない'
+EN: 'You cannot hope to understand, dear.'
+### U03719  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_675_C
+JP: 'いや、だからこそか'
+EN: 'I suppose, though...'
+### U03720  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_675_D
+JP: '自覚無き愚者こそが現状を生み出した'
+EN: '...That your obliviousness is what brought this situation about in the first place.'
+### U03721  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_676_A
+JP: 'この世界を断ち切ることができるのは、誰でもねえ'
+EN: "Jeez. That you're the only person who can snip this world off.\nThat's what!"
+### U03722  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_676_B
+JP: 'お前だけだ'
+EN: "Jeez. That you're the only person who can snip this world off.\nThat's what!"
+### U03723  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_677_A
+JP: '……そういうことか'
+EN: 'So I am...'
+### U03724  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_689_A
+JP: 'そこか！'
+EN: 'Die!'
+### U03725  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_705_A
+JP: '纏流子'
+EN: 'Ryuko Matoi... '
+### U03726  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_705_B
+JP: '迷惑をかけた'
+EN: 'Thank you.\nI am sorry for all the trouble.'
+### U03727  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_705_C
+JP: '感謝する'
+EN: 'Thank you.\nI am sorry for all the trouble.'
+### U03728  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_706_A
+JP: 'らしくねえ'
+EN: "Huh! Don't get all mushy.\nBesides, there's a few things we still gotta settle."
+### U03729  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_706_B
+JP: 'それに、まだ始まってもいねえよ'
+EN: "Huh! Don't get all mushy.\nBesides, there's a few things we still gotta settle."
+### U03730  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_707_A
+JP: 'それもそうか'
+EN: 'Indeed we have. Until we meet again.'
+### U03731  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_707_B
+JP: 'ならば、また会おう'
+EN: 'Indeed we have. Until we meet again.'
+### U03732  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_712_A
+JP: '嫌な夢を見た……'
+EN: 'I had a bad dream...'
+### U03733  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_717_A
+JP: 'あんたがこの学校で一番偉いんだって？'
+EN: "Sorry to interrupt, but I hear you're the queen bee here."
+### U03734  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S19A_718_A
+JP: 'だったら聞きたいことがある'
+EN: 'I got a question for ya.'
+### U03735  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S20A_999_A
+JP: '望んだ世界が仮初めだったとき、果たしてヒトは真実を直視することができるのか。'
+EN: 'When humans realize the world they desire is a fleeting thing,\nwill they be able to accept it?'
+### U03736  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S20A_999_B
+JP: 'まったく出番がなかった私も次は大活躍！ マコも登場！'
+EN: "I didn't get much action this time around,\nbut next time I will! And so will Mako!"
+### U03737  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_S20A_999_C
+JP: '次回、キルラキル・ザ・ゲーム異布\n纏流子編『帰らざる日のために』'
+EN: 'On the next episode of Kill la Kill The Game - IF: it\'s the Ryuko Matoi Chapter.\n"For Days Long Gone."'
+### U03738  [GAM]  KlkResources/S701_MES/MES_STORY_BATTLE:S030_STAGEIN_01_KEYWORD_01_C031 (+1)
+JP: 'ぐぅ……もう、しわけ……あり、ません……'
+EN: "Grrgh... I'm s-- sor...ry..."
+### U03739  [SAN]  KlkResources/S701_MES/MES_STORY_BATTLE:S030_STAGEIN_02_KEYWORD_01_C041 (+2)
+JP: 'ぬおおおお……'
+EN: 'Daaagh...'
+### U03740  [JYA]  KlkResources/S701_MES/MES_STORY_BATTLE:S030_STAGEIN_03_KEYWORD_01_C051 (+2)
+JP: 'うっ……くうぅ……'
+EN: 'Ugh... Kgghh...'
+### U03741  [INU]  KlkResources/S701_MES/MES_STORY_BATTLE:S030_STAGEIN_04_KEYWORD_01_C061 (+2)
+JP: 'くっ、あああ……'
+EN: 'Kgh, aaagh...'
+### U03742  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S030_STAGEIN_04_KEYWORD_02_C021
+JP: '立ち塞がるものは排除する。貴様らとて例外ではない……'
+EN: "I'll eliminate all who stand in my way. No exceptions."
+### U03743  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S070_STAGEIN_01_KEYWORD_01_C031
+JP: '申し訳ありません、お待たせしました！'
+EN: 'I apologize for making you wait!'
+### U03744  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S070_STAGEIN_01_KEYWORD_02_C021
+JP: 'いや、さすがは風紀部委員長。ちょうどいいタイミングだ'
+EN: 'Nice timing. As expected of the Disciplinary Committee Chair.'
+### U03745  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S070_STAGEIN_02_KEYWORD_01_C041
+JP: '皐月様、助太刀します！'
+EN: "Lady Satsuki! We're here to help!"
+### U03746  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S070_STAGEIN_02_KEYWORD_02_C021
+JP: '頼んだ。最後まで気は抜くなよ'
+EN: "I'm counting on you. Don't lose focus."
+### U03747  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S070_STAGEIN_03_KEYWORD_01_C051
+JP: '乃音、ただ今参りました！'
+EN: 'Nonon here! At your service!'
+### U03748  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S070_STAGEIN_03_KEYWORD_02_C021
+JP: 'お前の力、頼りにさせてもらうぞ、乃音'
+EN: "I'm counting on you, Nonon. Stay sharp out there."
+### U03749  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S070_STAGEIN_04_KEYWORD_01_C061
+JP: '皐月様、加勢させていただきますよ'
+EN: 'Lady Satsuki...? Permission to join you!'
+### U03750  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S070_STAGEIN_04_KEYWORD_02_C021
+JP: '貴様の情報戦の力、ここで存分に活かしてくれ'
+EN: 'Now is your chance to put your data-driven combat strategy to use.'
+### U03751  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_01_KEYWORD_01_C012
+JP: '他人の喧嘩に首突っ込む趣味はねぇが、乗りかかった船だ。今回だけは手を貸してやるよ'
+EN: "I don't usually stick my nose in other people's business. But since I'm here, eh whatevs. I'll help you out this once."
+### U03752  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_01_KEYWORD_02_C022
+JP: 'まさか貴様と肩を並べる日が来るとはな'
+EN: "I never thought we'd fight together, side by side."
+### U03753  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_02_KEYWORD_01_C031
+JP: '皐月様の行く道を阻むものは、この蟇郡苛が打ち砕く！'
+EN: "I, Ira Gamagoori, shall crush all who stand in Lady Satsuki's path!"
+### U03754  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_02_KEYWORD_02_C022
+JP: 'いくぞ！服にへつらう豚に鉄槌を下してやれ！'
+EN: "Let's go! Punish all the pigs who side with clothing!"
+### U03755  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_03_KEYWORD_01_C031
+JP: '鬼龍院皐月居るところに蟇郡苛あり！\u3000この俺が居る限り、皐月様に手出しはさせん！'
+EN: "Where ever you find Satsuki Kiryuin, you'll find me! As long as I live, you shall not lay a finger on her!"
+### U03756  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_03_KEYWORD_02_C022
+JP: 'ふっ、頼りにしているぞ蟇郡'
+EN: "Heh! I'm counting on you, Gamagoori."
+### U03757  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_04_KEYWORD_01_C041
+JP: '猿投山渦、推して参る！'
+EN: 'Awwww yeah! Here I go! '
+### U03758  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_04_KEYWORD_02_C022
+JP: '正念場だ。心してかかれよ猿投山！'
+EN: 'This is the moment of truth. Fight with all your heart!'
+### U03759  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_05_KEYWORD_01_C041
+JP: '我らの大望成就の為、貴様は此処で斬り捨てる！'
+EN: "For the sake of humanity, I'll cut you down right where you stand!"
+### U03760  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_05_KEYWORD_02_C022
+JP: 'ああ、羅暁を倒さん限り、人類に未来はない！'
+EN: 'Indeed. As long as we let Ragyo live, humanity is doomed!'
+### U03761  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_06_KEYWORD_01_C051
+JP: '羅暁おばさま、お覚悟！'
+EN: 'Here I come, Auntie Ragyo!'
+### U03762  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_06_KEYWORD_02_C022
+JP: '旧知の仲だが相手は化物だ。手加減は無用だぞ、乃音！'
+EN: "Regardless of the circumstances, our opponent is a monster. Don't hold back!"
+### U03763  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_07_KEYWORD_01_C051
+JP: '誰が相手だとしても、皐月ちゃんの邪魔はさせない！'
+EN: "I don't care who I have to fight, I won't let you get in Satsuki's way!"
+### U03764  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_07_KEYWORD_02_C022
+JP: '行くぞ乃音。決着をつけるぞ！'
+EN: "It's time to settle this, Nonon! Let's go!"
+### U03765  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_08_KEYWORD_01_C061
+JP: '俺たちの力を理事長にお披露目と行きましょうか'
+EN: "It's time to show you our power... Director!"
+### U03766  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_08_KEYWORD_02_C022
+JP: 'そうだな。我らの力を骨の髄まで味わって頂こう'
+EN: "That's right. It's time for them to experience the full scope of our power!"
+### U03767  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_09_KEYWORD_01_C061
+JP: '我々の宿願、果たす時が来たようですね'
+EN: 'The time has come to realize our ambitions.'
+### U03768  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:S090_STAGEIN_09_KEYWORD_02_C022
+JP: 'ああ、だが羅暁の次も控えている。気を引き締めてかかれ！'
+EN: "Yes. But Ragyo isn't the last of them, I'm afraid. Stay focused!"
+### U03769  [GAM]  KlkResources/S701_MES/MES_STORY_BATTLE:R040_STAGEIN_01_KEYWORD_01_C031 (+1)
+JP: 'ぐ……ぬおおおお……'
+EN: 'Gh... Nrrrgghh...'
+### U03770  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R040_STAGEIN_01_KEYWORD_02_C011
+JP: 'ったく、風紀部委員長様がこれじゃかたなしだな。私がしっかり更生させてやるよ！'
+EN: "Uch. That's not how the Disciplinary Committee Chair's supposed to act. Don't worry, I'll whip you back into shape!"
+### U03771  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R040_STAGEIN_02_KEYWORD_01_C061
+JP: 'ぐっ……ああ……'
+EN: 'Gh... Agh...'
+### U03772  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R040_STAGEIN_02_KEYWORD_02_C011
+JP: '叩いた拍子にご自慢の機械が壊れちまうかもしれねぇが、悪く思うなよ！'
+EN: "Don't come cryin' to me if I break your fancy keyboards, dork!"
+### U03773  [SAN]  KlkResources/S701_MES/MES_STORY_BATTLE:R040_STAGEIN_03_KEYWORD_01_C041 (+2)
+JP: 'く、ぬううう……'
+EN: 'Grgh. Nrrggh...'
+### U03774  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R040_STAGEIN_03_KEYWORD_02_C011
+JP: '猿投山、こんな形でてめぇと再戦する事になるとはな！'
+EN: "Huh! Didn't expect to have a rematch with you so soon, Sanageyama!"
+### U03775  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R040_STAGEIN_04_KEYWORD_01_C051
+JP: 'ぐ……さつきちゃん……'
+EN: 'Gh... Satsuki...'
+### U03776  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R040_STAGEIN_04_KEYWORD_02_C011
+JP: 'ちっ、約束は約束だ。さっさと目ぇ覚まさせてやるよ！'
+EN: "Tch! I hope you're ready, 'cuz I'm about to blow your mind!"
+### U03777  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R040_STAGEIN_05_KEYWORD_01_C021
+JP: 'まだだ……私はここでは……終われん……'
+EN: 'Not yet! I am not... done... Yet!'
+### U03778  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R040_STAGEIN_05_KEYWORD_02_C011
+JP: '大した執念だぜ。気に食わねぇが、その根性だけは認めてやるよ'
+EN: "I hate your big, fat ego, but you got guts. I'll give you that."
+### U03779  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R060_STAGEIN_01_KEYWORD_01_C051
+JP: '仕方ないから手伝ってあげるわ、感謝なさい！'
+EN: "Okay, I'll help. But you owe me one!"
+### U03780  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R060_STAGEIN_01_KEYWORD_02_C012
+JP: 'こいつ……さっき助けて貰った事、もう忘れてんじゃねぇだろうな？'
+EN: "Uch, whatta brat. I saved her ass and she's still talkin' down to me!"
+### U03781  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R060_STAGEIN_02_KEYWORD_01_C061
+JP: '皐月様の命により、君を援護する'
+EN: "I'll help you, too. For Lady Satsuki. "
+### U03782  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R060_STAGEIN_02_KEYWORD_02_C012
+JP: 'ちっ、これはあいつの差金か。いらねぇお節介しやがって……'
+EN: "So, that's her plan. She should mind her own friggin' business."
+### U03783  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R060_STAGEIN_03_KEYWORD_01_C041
+JP: '貴様にはこんな所でくたばってもらっちゃ困るからな！'
+EN: "We don't want you dyin' on us yet, Matoi."
+### U03784  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R060_STAGEIN_03_KEYWORD_02_C012
+JP: 'はっ！でかい口叩いたんだ、取り巻きにやられんじゃねぇぞ！'
+EN: "I sure hope your pals don't kick your ass for comin' up short!"
+### U03785  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R060_STAGEIN_04_KEYWORD_01_C031
+JP: '随分手こずってるようだな。手を貸そう'
+EN: 'You seem to be having some trouble. I can help.'
+### U03786  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R060_STAGEIN_04_KEYWORD_02_C012
+JP: 'けっ、勝手なこと言いやがって'
+EN: 'Yeah, yeah.'
+### U03787  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R080_STAGEIN_01_KEYWORD_01_C061
+JP: '状況が状況だ。ここは俺達の指示に従ってくれ'
+EN: "Given the circumstances, you'd be smart to listen to us!"
+### U03788  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R080_STAGEIN_01_KEYWORD_02_C012
+JP: '乗りかかった船だ、今回だけは手を貸してやるよ'
+EN: "I guess at this point, there's no turning back. Okay, I'm in."
+### U03789  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R080_STAGEIN_02_KEYWORD_01_C031
+JP: '強敵だぞ、気を引き締めてかかれ'
+EN: "This enemy's no joke! Stay sharp!"
+### U03790  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R080_STAGEIN_02_KEYWORD_02_C012
+JP: 'わかってるよ、手を抜いて勝てる相手じゃなさそうだしな'
+EN: "Yeah, I know. This doesn't look like it's gonna be easy."
+### U03791  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R080_STAGEIN_03_KEYWORD_01_C041
+JP: '俺とお前で皐月様へ道を開くぞ！'
+EN: 'You and me are gonna cut a path for Lady Satsuki!'
+### U03792  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R080_STAGEIN_03_KEYWORD_02_C012
+JP: '指図されるのは癪だが、今回は我慢してやるよ'
+EN: "I don't like bein' ordered around. I'll let this one slide."
+### U03793  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R080_STAGEIN_04_KEYWORD_01_C051
+JP: '私たちの脚を引っ張らないでちょうだいね！'
+EN: 'You better not hold us back, new girl!'
+### U03794  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R080_STAGEIN_04_KEYWORD_02_C012
+JP: 'はっ！てめぇこそ、私の邪魔すんじゃねぇぞ！'
+EN: 'Hah! And you better not get in my way either!'
+### U03795  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R080_STAGEIN_05_KEYWORD_01_C022
+JP: 'これは私の問題だ。身内の恥は身内でかたをつける！'
+EN: 'This is my problem. I will rid my family of its disgrace!'
+### U03796  [-]  KlkResources/S701_MES/MES_STORY_BATTLE:R080_STAGEIN_05_KEYWORD_02_C012
+JP: 'はっ、散々巻き込みやがったくせによく言うぜ'
+EN: 'Ha! Says the chick who got me into this mess in the first place!'
+### U03797  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:C081_VS_C011_ENTRY_1P_01_KEYWORD
+JP: 'さんぷるー'
+EN: 'Sample'
+### U03798  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_00_00
+JP: '皐月様、純潔の着心地はいかがでしょうか'
+EN: "Lady Satsuki... I've finished the alterations to Junketsu.\nIt should fit perfect now."
+### U03799  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_00_01
+JP: 'ご指示頂いた調整は滞りなく完了しておりますが、\nいきなりの実戦投入となり申し訳ございません'
+EN: "I'm sorry it's getting to you so last minute, \nbut I wanted to make sure all the tweaks you asked for \nwere addressed. I hope you understand..."
+### U03800  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_00_02
+JP: '構わん。これといった問題はないだろう'
+EN: "Of course. I wouldn't have it any other way."

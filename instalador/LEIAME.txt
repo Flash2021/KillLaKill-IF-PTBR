@@ -1,0 +1,38 @@
+﻿KILL la KILL -IF - TRADUÇÃO PT-BR v1.0
+======================================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/KillLaKill-IF-PTBR
+
+Jogo original: KILL la KILL -IF, de A+ Games / Arc System Works (versão Steam).
+Traduzido a partir do texto japonês, com honoríficos e nomes na ordem japonesa.
+
+O QUE É TRADUZIDO
+- Modo história completo, falas de batalha, Ketsui Hyoumei Enzetsu e chat online.
+- Menus, opções, lista de comandos, tutoriais, galeria e glossário.
+- Imagens com texto: menus, HUD de batalha, telas de resultado, seleção de
+  personagem, patentes do ranking, títulos da história e tela de aviso.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "KILLlaKILL_IF.exe" (ou clique em Procurar e selecione o
+   executável na pasta do jogo) e clique em Avançar.
+3. Abra o jogo pela Steam e deixe o idioma do TEXTO em English:
+   a tradução ocupa o lugar do inglês. A voz pode ficar em japonês.
+
+O instalador confere se os arquivos do jogo são da versão esperada antes
+de mexer em qualquer coisa, e guarda uma cópia dos originais em
+"PTBR_Traducao\originais", dentro da pasta do jogo.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "KILL la KILL -IF - Tradução PT-BR".
+Os arquivos originais do jogo são restaurados.
+(Também funciona usar "Verificar integridade dos arquivos" na Steam.)
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, o jogo volta para o inglês: basta
+executar o instalador de novo. Se o instalador disser que os arquivos
+não são da versão esperada, o jogo recebeu uma atualização e a
+tradução precisa ser ajustada para a nova versão.

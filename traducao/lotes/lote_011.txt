@@ -1,0 +1,600 @@
+### U02201  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_023
+JP: '蟇郡 苛のテーマ 血威圧倒Remix（イントロ＆ループ）'
+EN: 'Ira Gamagoori Theme - Bloody Valor Overpowered Remix (Intro & Loop)'
+### U02202  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_024
+JP: '蟇郡 苛の勝利曲（イントロ＆ループ）'
+EN: 'Ira Gamagoori Victory Theme (Intro & Loop)'
+### U02203  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_025
+JP: '猿投山 渦のテーマ（イントロ＆ループ）'
+EN: 'Uzu Sanageyama Theme - Final Battle Remix (Intro & Loop)'
+### U02204  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_026
+JP: '猿投山 渦のテーマ 最終戦Remix（イントロ＆ループ）'
+EN: 'Uzu Sanageyama Theme - Final Battle Remix (Intro & Loop)'
+### U02205  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_027
+JP: '猿投山 渦のテーマ 血威圧倒Remix（イントロ＆ループ）'
+EN: 'Uzu Sanageyama Theme - Bloody Valor Overpowered Remix (Intro & Loop)'
+### U02206  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_028
+JP: '猿投山 渦の勝利曲（イントロ＆ループ）'
+EN: 'Uzu Sanageyama Victory Theme (Intro & Loop)'
+### U02207  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_029
+JP: '犬牟田 宝火のテーマ（イントロ＆ループ）'
+EN: 'Houka Inumuta Theme (Intro & Loop)'
+### U02208  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_030
+JP: '犬牟田 宝火のテーマ 最終戦Remix（イントロ＆ループ）'
+EN: 'Houka Inumuta Theme - Final Battle Remix (Intro & Loop)'
+### U02209  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_031
+JP: '犬牟田 宝火のテーマ 血威圧倒Remix（イントロ＆ループ）'
+EN: 'Houka Inumuta Theme - Bloody Valor Overpowered Remix (Intro & Loop)'
+### U02210  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_032
+JP: '犬牟田 宝火の勝利曲（イントロ＆ループ）'
+EN: 'Houka Inumuta Victory Theme (Intro & Loop)'
+### U02211  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_033
+JP: '蛇崩 乃音のテーマ（イントロ＆ループ）'
+EN: 'Nonon Jakuzure Theme (Intro & Loop)'
+### U02212  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_034
+JP: '蛇崩 乃音のテーマ 最終戦Remix（イントロ＆ループ）'
+EN: 'Nonon Jakuzure Theme - Final Battle Remix (Intro & Loop)'
+### U02213  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_035
+JP: '蛇崩 乃音のテーマ 血威圧倒Remix（イントロ＆ループ）'
+EN: 'Nonon Jakuzure Theme - Bloody Valor Overpowered Remix (Intro & Loop)'
+### U02214  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_036
+JP: '蛇崩 乃音の勝利曲（イントロ＆ループ）'
+EN: 'Nonon Jakuzure Victory Theme (Intro & Loop)'
+### U02215  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_037
+JP: '針目 縫のテーマ（イントロ＆ループ）'
+EN: 'Nui Harime Theme (Intro & Loop)'
+### U02216  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_038
+JP: '針目 縫のテーマ 最終戦Remix（イントロ＆ループ）'
+EN: 'Nui Harime Theme - Final Battle Remix (Intro & Loop)'
+### U02217  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_039
+JP: '針目 縫のテーマ 血威圧倒Remix（イントロ＆ループ）'
+EN: 'Nui Harime Theme - Bloody Valor Overpowered Remix  (Intro & Loop)'
+### U02218  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_040
+JP: '針目 縫の勝利曲（イントロ＆ループ）'
+EN: 'Nui Harime Victory Theme (Intro & Loop)'
+### U02219  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_041
+JP: '鬼龍院 羅暁のテーマ（イントロ＆ループ）'
+EN: 'Ragyo Kiryuin Theme (Intro & Loop)'
+### U02220  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_042
+JP: '鬼龍院 羅暁のテーマ 最終戦Remix（イントロ＆ループ）'
+EN: 'Ragyo Kiryuin Theme - Final Battle Remix (Intro & Loop)'
+### U02221  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_043
+JP: '鬼龍院 羅暁のテーマ 血威圧倒Remix（イントロ＆ループ）'
+EN: 'Ragyo Kiryuin Theme - Bloody Valor Overpowered Remix (Intro & Loop)'
+### U02222  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_044
+JP: '鬼龍院 羅暁の勝利曲（イントロ＆ループ）'
+EN: 'Ragyo Kiryuin Victory Theme (Intro & Loop)'
+### U02223  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_045
+JP: '満艦飾 マコのテーマ（イントロ＆ループ）'
+EN: 'Mako Mankanshoku Theme (Intro & Loop)'
+### U02224  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_046
+JP: '満艦飾 マコのテーマ 最終戦Remix（イントロ＆ループ）'
+EN: 'Mako Mankanshoku Theme - Final Battle Remix (Intro & Loop)'
+### U02225  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_047
+JP: '満艦飾 マコのテーマ 血威圧倒Remix（イントロ＆ループ）'
+EN: 'Mako Mankanshoku Theme - Bloody Valor Overpowered Remix (Intro & Loop)'
+### U02226  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_048
+JP: '満艦飾 マコの勝利曲（イントロ＆ループ）'
+EN: 'Mako Mankanshoku Victory Theme (Intro & Loop)'
+### U02227  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_049
+JP: 'ヌーディストビーチのテーマ（イントロ＆ループ）'
+EN: 'Nudist Beach Theme (Intro & Loop)'
+### U02228  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_050
+JP: 'ヌーディストビーチのテーマ 最終戦Remix（イントロ＆ループ）'
+EN: 'Nudist Beach Theme - Final Battle Remix (Intro & Loop)'
+### U02229  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_051
+JP: 'ヌーディストビーチのテーマ 血威圧倒Remix（イントロ＆ループ）'
+EN: 'Nudist Beach Theme - Bloody Valor Overpowered Remix (Intro & Loop)'
+### U02230  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_052
+JP: 'ヌーディストビーチの勝利曲（イントロ＆ループ）'
+EN: 'Nudist Beach Victory Theme (Intro & Loop)'
+### U02231  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_053
+JP: 'キルラキル ザ・ゲーム-異布-のテーマ'
+EN: 'KILL la KILL -IF- Theme'
+### U02232  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_054
+JP: 'エンドロールのテーマ'
+EN: 'Ending Credits Theme'
+### U02233  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_LIBRARY_DESC_000
+JP: 'ボイスライブラリー画面説明'
+EN: 'Voice library screen description'
+### U02234  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_000
+JP: '登場演出\u3000VS 鬼龍院 皐月'
+EN: 'Intro VS Satsuki Kiryuin'
+### U02235  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_001
+JP: '登場演出\u3000VS 鬼龍院 皐月 VerＡ'
+EN: 'Intro VS Satsuki Kiryuin Ver. A'
+### U02236  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_002
+JP: '登場演出\u3000VS 鬼龍院 皐月 VerＢ'
+EN: 'Intro VS Satsuki Kiryuin Ver. B'
+### U02237  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_003
+JP: '登場演出\u3000VS 鬼龍院 皐月 VerＣ'
+EN: 'Intro VS Satsuki Kiryuin Ver. C'
+### U02238  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_004
+JP: '登場演出\u3000VS 鬼龍院 皐月 VerＤ'
+EN: 'Intro VS Satsuki Kiryuin Ver. D'
+### U02239  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_005
+JP: '登場演出\u3000VS 鬼龍院 皐月 VerＥ'
+EN: 'Intro VS Satsuki Kiryuin Ver. E'
+### U02240  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_006
+JP: '登場演出\u3000VS 鬼龍院 皐月 VerＦ'
+EN: 'Intro VS Satsuki Kiryuin Ver. F'
+### U02241  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_007
+JP: '登場演出\u3000VS 鬼龍院 皐月 VerＧ'
+EN: 'Intro VS Satsuki Kiryuin Ver. G'
+### U02242  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_008
+JP: '登場演出\u3000VS 鬼龍院 皐月 VerＨ'
+EN: 'Intro VS Satsuki Kiryuin Ver. H'
+### U02243  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_010
+JP: '登場演出\u3000VS 纏 流子'
+EN: 'Intro VS Ryuko Matoi'
+### U02244  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_011
+JP: '登場演出\u3000VS 纏 流子 VerＡ'
+EN: 'Intro VS Ryuko Matoi Ver. A'
+### U02245  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_012
+JP: '登場演出\u3000VS 纏 流子 VerＢ'
+EN: 'Intro VS Ryuko Matoi Ver. B'
+### U02246  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_013
+JP: '登場演出\u3000VS 纏 流子 VerＣ'
+EN: 'Intro VS Ryuko Matoi Ver. C'
+### U02247  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_014
+JP: '登場演出\u3000VS 纏 流子 VerＤ'
+EN: 'Intro VS Ryuko Matoi Ver. D'
+### U02248  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_015
+JP: '登場演出\u3000VS 纏 流子 VerＥ'
+EN: 'Intro VS Ryuko Matoi Ver. E'
+### U02249  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_016
+JP: '登場演出\u3000VS 纏 流子 VerＦ'
+EN: 'Intro VS Ryuko Matoi Ver. F'
+### U02250  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_017
+JP: '登場演出\u3000VS 纏 流子 VerＧ'
+EN: 'Intro VS Ryuko Matoi Ver. G'
+### U02251  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_018
+JP: '登場演出\u3000VS 纏 流子 VerＨ'
+EN: 'Intro VS Ryuko Matoi Ver. H'
+### U02252  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_020
+JP: '登場演出\u3000VS 蟇郡 苛'
+EN: 'Intro VS Ira Gamagoori'
+### U02253  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_021
+JP: '登場演出\u3000VS 蟇郡 苛 VerＡ'
+EN: 'Intro VS Ira Gamagoori Ver. A'
+### U02254  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_022
+JP: '登場演出\u3000VS 蟇郡 苛 VerＢ'
+EN: 'Intro VS Ira Gamagoori Ver. B'
+### U02255  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_023
+JP: '登場演出\u3000VS 蟇郡 苛 VerＣ'
+EN: 'Intro VS Ira Gamagoori Ver. C'
+### U02256  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_024
+JP: '登場演出\u3000VS 蟇郡 苛 VerＤ'
+EN: 'Intro VS Ira Gamagoori Ver. D'
+### U02257  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_030
+JP: '登場演出\u3000VS 猿投山 渦'
+EN: 'Intro VS Uzu Sanageyama'
+### U02258  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_031
+JP: '登場演出\u3000VS 猿投山 渦 VerＡ'
+EN: 'Intro VS Uzu Sanageyama Ver. A'
+### U02259  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_032
+JP: '登場演出\u3000VS 猿投山 渦 VerＢ'
+EN: 'Intro VS Uzu Sanageyama Ver. B'
+### U02260  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_033
+JP: '登場演出\u3000VS 猿投山 渦 VerＣ'
+EN: 'Intro VS Uzu Sanageyama Ver. C'
+### U02261  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_034
+JP: '登場演出\u3000VS 猿投山 渦 VerＤ'
+EN: 'Intro VS Uzu Sanageyama Ver. D'
+### U02262  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_040
+JP: '登場演出\u3000VS 犬牟田 宝火'
+EN: 'Intro VS Houka Inumuta'
+### U02263  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_041
+JP: '登場演出\u3000VS 犬牟田 宝火 VerＡ'
+EN: 'Intro VS Houka Inumuta Ver. A'
+### U02264  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_042
+JP: '登場演出\u3000VS 犬牟田 宝火 VerＢ'
+EN: 'Intro VS Houka Inumuta Ver. B'
+### U02265  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_043
+JP: '登場演出\u3000VS 犬牟田 宝火 VerＣ'
+EN: 'Intro VS Houka Inumuta Ver. C'
+### U02266  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_044
+JP: '登場演出\u3000VS 犬牟田 宝火 VerＤ'
+EN: 'Intro VS Houka Inumuta Ver. D'
+### U02267  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_050
+JP: '登場演出\u3000VS 蛇崩 乃音'
+EN: 'Intro VS Nonon Jakuzure'
+### U02268  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_051
+JP: '登場演出\u3000VS 蛇崩 乃音 VerＡ'
+EN: 'Intro VS Nonon Jakuzure Ver. A'
+### U02269  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_052
+JP: '登場演出\u3000VS 蛇崩 乃音 VerＢ'
+EN: 'Intro VS Nonon Jakuzure Ver. B'
+### U02270  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_053
+JP: '登場演出\u3000VS 蛇崩 乃音 VerＣ'
+EN: 'Intro VS Nonon Jakuzure Ver. C'
+### U02271  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_054
+JP: '登場演出\u3000VS 蛇崩 乃音 VerＤ'
+EN: 'Intro VS Nonon Jakuzure Ver. D'
+### U02272  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_060
+JP: '登場演出\u3000VS 針目 縫'
+EN: 'Intro VS Nui Harime'
+### U02273  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_061
+JP: '登場演出\u3000VS 針目 縫 VerＡ'
+EN: 'Intro VS Nui Harime Ver. A'
+### U02274  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_062
+JP: '登場演出\u3000VS 針目 縫 VerＢ'
+EN: 'Intro VS Nui Harime Ver. B'
+### U02275  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_063
+JP: '登場演出\u3000VS 針目 縫 VerＣ'
+EN: 'Intro VS Nui Harime Ver. C'
+### U02276  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_064
+JP: '登場演出\u3000VS 針目 縫 VerＤ'
+EN: 'Intro VS Nui Harime Ver. D'
+### U02277  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_070
+JP: '登場演出\u3000VS 鬼龍院 羅暁'
+EN: 'Intro VS Ragyo Kiryuin'
+### U02278  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_071
+JP: '登場演出\u3000VS 鬼龍院 羅暁 VerＡ'
+EN: 'Intro VS Ragyo Kiryuin Ver. A'
+### U02279  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_072
+JP: '登場演出\u3000VS 鬼龍院 羅暁 VerＢ'
+EN: 'Intro VS Ragyo Kiryuin Ver. B'
+### U02280  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_073
+JP: '登場演出\u3000VS 鬼龍院 羅暁 VerＣ'
+EN: 'Intro VS Ragyo Kiryuin Ver. C'
+### U02281  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_074
+JP: '登場演出\u3000VS 鬼龍院 羅暁 VerＤ'
+EN: 'Intro VS Ragyo Kiryuin Ver. C'
+### U02282  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_080
+JP: '登場演出\u3000VS 満艦飾 マコ'
+EN: 'Intro VS Mako Mankanshoku'
+### U02283  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_081
+JP: '登場演出\u3000VS 満艦飾 マコ VerＡ'
+EN: 'Intro VS Mako Mankanshoku Ver. A'
+### U02284  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_082
+JP: '登場演出\u3000VS 満艦飾 マコ VerＢ'
+EN: 'Intro VS Mako Mankanshoku Ver. B'
+### U02285  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_083
+JP: '登場演出\u3000VS 満艦飾 マコ VerＣ'
+EN: 'Intro VS Mako Mankanshoku Ver. C'
+### U02286  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_084
+JP: '登場演出\u3000VS 満艦飾 マコ VerＤ'
+EN: 'Intro VS Mako Mankanshoku Ver. D'
+### U02287  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_090
+JP: '登場演出\u3000VS ヌーディストビーチ'
+EN: 'Intro VS Nudist Beach'
+### U02288  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_091
+JP: '登場演出\u3000VS ヌーディストビーチ VerＡ'
+EN: 'Intro VS Nudist Beach Ver. A'
+### U02289  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_092
+JP: '登場演出\u3000VS ヌーディストビーチ VerＢ'
+EN: 'Intro VS Nudist Beach Ver. B'
+### U02290  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_093
+JP: '登場演出\u3000VS ヌーディストビーチ VerＣ'
+EN: 'Intro VS Nudist Beach Ver. C'
+### U02291  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_094
+JP: '登場演出\u3000VS ヌーディストビーチ VerＤ'
+EN: 'Intro VS Nudist Beach Ver. D'
+### U02292  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_100
+JP: '血威表明縁絶 主張 愚弄 血威レベル0'
+EN: 'Bloody Valor Attack - Taunt - Valor Level 0'
+### U02293  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_101
+JP: '血威表明縁絶 主張 愚弄 血威レベル0 VerＡ'
+EN: 'Bloody Valor Attack - Taunt - Valor Level 0 Ver. A'
+### U02294  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_102
+JP: '血威表明縁絶 主張 愚弄 血威レベル0 VerＢ'
+EN: 'Bloody Valor Attack - Taunt - Valor Level 0 Ver. B'
+### U02295  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_103
+JP: '血威表明縁絶 主張 愚弄 血威レベル1'
+EN: 'Bloody Valor Attack - Taunt - Valor Level 1'
+### U02296  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_104
+JP: '血威表明縁絶 主張 愚弄 血威レベル1 VerＡ'
+EN: 'Bloody Valor Attack - Taunt - Valor Level 1 Ver. A'
+### U02297  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_105
+JP: '血威表明縁絶 主張 愚弄 血威レベル1 VerＢ'
+EN: 'Bloody Valor Attack - Taunt - Valor Level 1 Ver. B'
+### U02298  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_106
+JP: '血威表明縁絶 主張 愚弄 血威レベル2'
+EN: 'Bloody Valor Attack - Taunt - Valor Level 2'
+### U02299  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_107
+JP: '血威表明縁絶 主張 愚弄 血威レベル2 VerＡ'
+EN: 'Bloody Valor Attack - Taunt - Valor Level 2 Ver. A'
+### U02300  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_108
+JP: '血威表明縁絶 主張 愚弄 血威レベル2 VerＢ'
+EN: 'Bloody Valor Attack - Taunt - Valor Level 2 Ver. B'
+### U02301  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_109
+JP: '血威表明縁絶 主張 挑発 血威レベル0'
+EN: 'Bloody Valor Attack - Provoke - Valor Level 0'
+### U02302  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_110
+JP: '血威表明縁絶 主張 挑発 血威レベル0 VerＡ'
+EN: 'Bloody Valor Attack - Provoke - Valor Level 0 Ver. A'
+### U02303  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_111
+JP: '血威表明縁絶 主張 挑発 血威レベル0 VerＢ'
+EN: 'Bloody Valor Attack - Provoke - Valor Level 0 Ver. B'
+### U02304  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_112
+JP: '血威表明縁絶 主張 挑発 血威レベル1'
+EN: 'Bloody Valor Attack - Provoke - Valor Level 1'
+### U02305  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_113
+JP: '血威表明縁絶 主張 挑発 血威レベル1 VerＡ'
+EN: 'Bloody Valor Attack - Provoke - Valor Level 1 Ver. A'
+### U02306  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_114
+JP: '血威表明縁絶 主張 挑発 血威レベル1 VerＢ'
+EN: 'Bloody Valor Attack - Provoke - Valor Level 1 Ver. B'
+### U02307  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_115
+JP: '血威表明縁絶 主張 挑発 血威レベル2'
+EN: 'Bloody Valor Attack - Provoke - Valor Level 2'
+### U02308  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_116
+JP: '血威表明縁絶 主張 挑発 血威レベル2 VerＡ'
+EN: 'Bloody Valor Attack - Provoke - Valor Level 2 Ver. A'
+### U02309  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_117
+JP: '血威表明縁絶 主張 挑発 血威レベル2 VerＢ'
+EN: 'Bloody Valor Attack - Provoke - Valor Level 2 Ver. B'
+### U02310  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_118
+JP: '血威表明縁絶 主張 罵倒 血威レベル0'
+EN: 'Bloody Valor Attack - Mock - Valor Level 0'
+### U02311  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_119
+JP: '血威表明縁絶 主張 罵倒 血威レベル0 VerＡ'
+EN: 'Bloody Valor Attack - Mock - Valor Level 0 Ver. A'
+### U02312  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_120
+JP: '血威表明縁絶 主張 罵倒 血威レベル0 VerＢ'
+EN: 'Bloody Valor Attack - Mock - Valor Level 0 Ver. B'
+### U02313  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_121
+JP: '血威表明縁絶 主張 罵倒 血威レベル1'
+EN: 'Bloody Valor Attack - Mock - Valor Level 1'
+### U02314  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_122
+JP: '血威表明縁絶 主張 罵倒 血威レベル1 VerＡ'
+EN: 'Bloody Valor Attack - Mock - Valor Level 1 Ver. A'
+### U02315  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_123
+JP: '血威表明縁絶 主張 罵倒 血威レベル1 VerＢ'
+EN: 'Bloody Valor Attack - Mock - Valor Level 1 Ver. B'
+### U02316  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_124
+JP: '血威表明縁絶 主張 罵倒 血威レベル2'
+EN: 'Bloody Valor Attack - Mock - Valor Level 2'
+### U02317  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_125
+JP: '血威表明縁絶 主張 罵倒 血威レベル2 VerＡ'
+EN: 'Bloody Valor Attack - Mock - Valor Level 2 Ver. A'
+### U02318  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_126
+JP: '血威表明縁絶 主張 罵倒 血威レベル2 VerＢ'
+EN: 'Bloody Valor Attack - Mock - Valor Level 2 Ver. B'
+### U02319  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_127
+JP: 'ストーリーバトルＡ用 血威表明縁絶 主張 愚弄 血威レベル0'
+EN: 'Story Battle A: Bloody Valor Attack - Taunt - Valor Level 0'
+### U02320  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_128
+JP: 'ストーリーバトルＡ用 血威表明縁絶 主張 愚弄 血威レベル1'
+EN: 'Story Battle A: Bloody Valor Attack - Taunt - Valor Level 1'
+### U02321  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_129
+JP: 'ストーリーバトルＡ用 血威表明縁絶 主張 愚弄 血威レベル2'
+EN: 'Story Battle A: Bloody Valor Attack - Taunt - Valor Level 2'
+### U02322  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_130
+JP: 'ストーリーバトルＡ用 血威表明縁絶 主張 挑発 血威レベル0'
+EN: 'Story Battle A: Bloody Valor Attack - Provoke - Valor Level 0'
+### U02323  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_131
+JP: 'ストーリーバトルＡ用 血威表明縁絶 主張 挑発 血威レベル1'
+EN: 'Story Battle A: Bloody Valor Attack - Provoke - Valor Level 1'
+### U02324  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_132
+JP: 'ストーリーバトルＡ用 血威表明縁絶 主張 挑発 血威レベル2'
+EN: 'Story Battle A: Bloody Valor Attack - Provoke - Valor Level 2'
+### U02325  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_133
+JP: 'ストーリーバトルＡ用 血威表明縁絶 主張 罵倒 血威レベル0'
+EN: 'Story Battle A: Bloody Valor Attack - Mock - Valor Level 0'
+### U02326  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_134
+JP: 'ストーリーバトルＡ用 血威表明縁絶 主張 罵倒 血威レベル1'
+EN: 'Story Battle A: Bloody Valor Attack - Mock - Valor Level 1'
+### U02327  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_135
+JP: 'ストーリーバトルＡ用 血威表明縁絶 主張 罵倒 血威レベル2'
+EN: 'Story Battle A: Bloody Valor Attack - Mock - Valor Level 2'
+### U02328  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_136
+JP: 'ストーリーバトルＢ用 血威表明縁絶 主張 愚弄 血威レベル0'
+EN: 'Story Battle B: Bloody Valor Attack - Taunt - Valor Level 0'
+### U02329  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_137
+JP: 'ストーリーバトルＢ用 血威表明縁絶 主張 愚弄 血威レベル1'
+EN: 'Story Battle B: Bloody Valor Attack - Taunt - Valor Level 1'
+### U02330  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_138
+JP: 'ストーリーバトルＢ用 血威表明縁絶 主張 愚弄 血威レベル2'
+EN: 'Story Battle B: Bloody Valor Attack - Taunt - Valor Level 2'
+### U02331  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_139
+JP: 'ストーリーバトルＢ用 血威表明縁絶 主張 挑発 血威レベル0'
+EN: 'Story Battle B: Bloody Valor Attack - Provoke - Valor Level 0'
+### U02332  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_140
+JP: 'ストーリーバトルＢ用 血威表明縁絶 主張 挑発 血威レベル1'
+EN: 'Story Battle B: Bloody Valor Attack - Provoke - Valor Level 1'
+### U02333  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_141
+JP: 'ストーリーバトルＢ用 血威表明縁絶 主張 挑発 血威レベル2'
+EN: 'Story Battle B: Bloody Valor Attack - Provoke - Valor Level 2'
+### U02334  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_142
+JP: 'ストーリーバトルＢ用 血威表明縁絶 主張 罵倒 血威レベル0'
+EN: 'Story Battle B: Bloody Valor Attack - Mock - Valor Level 0'
+### U02335  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_143
+JP: 'ストーリーバトルＢ用 血威表明縁絶 主張 罵倒 血威レベル1'
+EN: 'Story Battle B: Bloody Valor Attack - Mock - Valor Level 1'
+### U02336  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_144
+JP: 'ストーリーバトルＢ用 血威表明縁絶 主張 罵倒 血威レベル2'
+EN: 'Story Battle B: Bloody Valor Attack - Mock - Valor Level 2'
+### U02337  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_145
+JP: 'ストーリーバトルＣ用 血威表明縁絶 主張 愚弄 血威レベル0'
+EN: 'Story Battle C: Bloody Valor Attack - Taunt - Valor Level 0'
+### U02338  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_146
+JP: 'ストーリーバトルＣ用 血威表明縁絶 主張 愚弄 血威レベル1'
+EN: 'Story Battle C: Bloody Valor Attack - Taunt - Valor Level 1'
+### U02339  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_147
+JP: 'ストーリーバトルＣ用 血威表明縁絶 主張 愚弄 血威レベル2'
+EN: 'Story Battle C: Bloody Valor Attack - Taunt - Valor Level 2'
+### U02340  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_148
+JP: 'ストーリーバトルＣ用 血威表明縁絶 主張 挑発 血威レベル0'
+EN: 'Story Battle C: Bloody Valor Attack - Provoke - Valor Level 0'
+### U02341  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_149
+JP: 'ストーリーバトルＣ用 血威表明縁絶 主張 挑発 血威レベル1'
+EN: 'Story Battle C: Bloody Valor Attack - Provoke - Valor Level 1'
+### U02342  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_150
+JP: 'ストーリーバトルＣ用 血威表明縁絶 主張 挑発 血威レベル2'
+EN: 'Story Battle C: Bloody Valor Attack - Provoke - Valor Level 2'
+### U02343  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_151
+JP: 'ストーリーバトルＣ用 血威表明縁絶 主張 罵倒 血威レベル0'
+EN: 'Story Battle C: Bloody Valor Attack - Mock - Valor Level 0'
+### U02344  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_152
+JP: 'ストーリーバトルＣ用 血威表明縁絶 主張 罵倒 血威レベル1'
+EN: 'Story Battle C: Bloody Valor Attack - Mock - Valor Level 1'
+### U02345  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_153
+JP: 'ストーリーバトルＣ用 血威表明縁絶 主張 罵倒 血威レベル2'
+EN: 'Story Battle C: Bloody Valor Attack - Mock - Valor Level 2'
+### U02346  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_154
+JP: 'ストーリーバトルＤ用 血威表明縁絶 主張 愚弄 血威レベル0'
+EN: 'Story Battle D: Bloody Valor Attack - Taunt - Valor Level 0'
+### U02347  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_155
+JP: 'ストーリーバトルＤ用 血威表明縁絶 主張 愚弄 血威レベル1'
+EN: 'Story Battle D: Bloody Valor Attack - Taunt - Valor Level 1'
+### U02348  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_156
+JP: 'ストーリーバトルＤ用 血威表明縁絶 主張 愚弄 血威レベル2'
+EN: 'Story Battle D: Bloody Valor Attack - Taunt - Valor Level 2'
+### U02349  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_157
+JP: 'ストーリーバトルＤ用 血威表明縁絶 主張 挑発 血威レベル0'
+EN: 'Story Battle D: Bloody Valor Attack - Provoke - Valor Level 0'
+### U02350  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_158
+JP: 'ストーリーバトルＤ用 血威表明縁絶 主張 挑発 血威レベル1'
+EN: 'Story Battle D: Bloody Valor Attack - Provoke - Valor Level 1'
+### U02351  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_159
+JP: 'ストーリーバトルＤ用 血威表明縁絶 主張 挑発 血威レベル2'
+EN: 'Story Battle D: Bloody Valor Attack - Provoke - Valor Level 2'
+### U02352  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_160
+JP: 'ストーリーバトルＤ用 血威表明縁絶 主張 罵倒 血威レベル0'
+EN: 'Story Battle D: Bloody Valor Attack - Mock - Valor Level 0'
+### U02353  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_161
+JP: 'ストーリーバトルＤ用 血威表明縁絶 主張 罵倒 血威レベル1'
+EN: 'Story Battle D: Bloody Valor Attack - Mock - Valor Level 1'
+### U02354  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_162
+JP: 'ストーリーバトルＤ用 血威表明縁絶 主張 罵倒 血威レベル2'
+EN: 'Story Battle D: Bloody Valor Attack - Mock - Valor Level 2'
+### U02355  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_200
+JP: '血威表明縁絶 反論 愚弄'
+EN: 'Bloody Valor - Defend - Taunt'
+### U02356  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_201
+JP: '血威表明縁絶 反論 愚弄 対 皐月'
+EN: 'Bloody Valor - Defend - Taunt VS Satsuki'
+### U02357  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_202
+JP: '血威表明縁絶 反論 愚弄 対 流子'
+EN: 'Bloody Valor - Defend - Taunt VS Ryuko'
+### U02358  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_203
+JP: '血威表明縁絶 反論 愚弄 対 皐月＆流子'
+EN: 'Bloody Valor - Defend - Taunt VS Satsuki & Ryuko'
+### U02359  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_204
+JP: '血威表明縁絶 反論 愚弄 対 四天王'
+EN: 'Bloody Valor - Defend - Taunt VS Elite Four'
+### U02360  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_205
+JP: '血威表明縁絶 反論 愚弄 対 縫'
+EN: 'Bloody Valor - Defend - Taunt VS Nui'
+### U02361  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_206
+JP: '血威表明縁絶 反論 愚弄 対 羅暁'
+EN: 'Bloody Valor - Defend - Taunt VS Ragyo'
+### U02362  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_207
+JP: '血威表明縁絶 反論 愚弄 対 マコ'
+EN: 'Bloody Valor - Defend - Taunt VS Mako'
+### U02363  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_208
+JP: '血威表明縁絶 反論 愚弄 対 ヌーディストビーチ'
+EN: 'Bloody Valor - Defend - Taunt VS Nudist Beach'
+### U02364  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_210
+JP: '血威表明縁絶 反論 挑発'
+EN: 'Bloody Valor - Defend - Provoke'
+### U02365  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_211
+JP: '血威表明縁絶 反論 挑発 対 皐月'
+EN: 'Bloody Valor - Defend - Provoke VS Satsuki'
+### U02366  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_212
+JP: '血威表明縁絶 反論 挑発 対 流子'
+EN: 'Bloody Valor - Defend - Provoke VS Ryuko'
+### U02367  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_213
+JP: '血威表明縁絶 反論 挑発 対 皐月＆流子'
+EN: 'Bloody Valor - Defend - Provoke VS Satsuki & Ryuko'
+### U02368  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_214
+JP: '血威表明縁絶 反論 挑発 対 四天王'
+EN: 'Bloody Valor - Defend - Provoke VS Elite Four'
+### U02369  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_215
+JP: '血威表明縁絶 反論 挑発 対 縫'
+EN: 'Bloody Valor - Defend - Provoke VS Nui'
+### U02370  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_216
+JP: '血威表明縁絶 反論 挑発 対 羅暁'
+EN: 'Bloody Valor - Defend - Provoke VS Ragyo'
+### U02371  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_217
+JP: '血威表明縁絶 反論 挑発 対 マコ'
+EN: 'Bloody Valor - Defend - Provoke VS Mako'
+### U02372  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_218
+JP: '血威表明縁絶 反論 挑発 対 ヌーディストビーチ'
+EN: 'Bloody Valor - Defend - Provoke VS Nudist Beach'
+### U02373  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_220
+JP: '血威表明縁絶 反論 罵倒'
+EN: 'Bloody Valor - Defend - Mock'
+### U02374  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_221
+JP: '血威表明縁絶 反論 罵倒 対 皐月'
+EN: 'Bloody Valor - Defend - Mock VS Satsuki'
+### U02375  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_222
+JP: '血威表明縁絶 反論 罵倒 対 流子'
+EN: 'Bloody Valor - Defend - Mock VS Ryuko'
+### U02376  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_223
+JP: '血威表明縁絶 反論 罵倒 対 皐月＆流子'
+EN: 'Bloody Valor - Defend - Mock VS Satsuki & Ryuko'
+### U02377  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_224
+JP: '血威表明縁絶 反論 罵倒 対 四天王'
+EN: 'Bloody Valor - Defend - Mock VS Elite Four'
+### U02378  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_225
+JP: '血威表明縁絶 反論 罵倒 対 縫'
+EN: 'Bloody Valor - Defend - Mock VS Nui'
+### U02379  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_226
+JP: '血威表明縁絶 反論 罵倒 対 羅暁'
+EN: 'Bloody Valor - Defend - Mock VS Ragyo'
+### U02380  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_227
+JP: '血威表明縁絶 反論 罵倒 対 マコ'
+EN: 'Bloody Valor - Defend - Mock VS Mako'
+### U02381  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_228
+JP: '血威表明縁絶 反論 罵倒 対 ヌーディストビーチ'
+EN: 'Bloody Valor - Defend - Mock VS Nudist Beach'
+### U02382  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_229
+JP: 'ストーリーバトル用 血威表明縁絶 反論 愚弄'
+EN: 'Story Battle Bloody Valor - Defend - Taunt'
+### U02383  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_230
+JP: 'ストーリーバトル用 血威表明縁絶 反論 挑発'
+EN: 'Story Battle Bloody Valor - Defend - Provoke'
+### U02384  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_231
+JP: 'ストーリーバトル用 血威表明縁絶 反論 罵倒'
+EN: 'Story Battle Bloody Valor - Defend - Mock'
+### U02385  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_300
+JP: '勝利演出\u3000VS 鬼龍院 皐月'
+EN: 'Win Quote VS Satsuki Kiryuin'
+### U02386  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_301
+JP: '勝利演出\u3000VS 鬼龍院 皐月 VerA'
+EN: 'Win Quote VS Satsuki Kiryuin Ver. A'
+### U02387  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_302
+JP: '勝利演出\u3000VS 鬼龍院 皐月 VerＢ'
+EN: 'Win Quote VS Satsuki Kiryuin Ver. B'
+### U02388  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_303
+JP: '勝利演出\u3000VS 鬼龍院 皐月 VerＣ'
+EN: 'Win Quote VS Satsuki Kiryuin Ver. C'
+### U02389  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_304
+JP: '勝利演出\u3000VS 鬼龍院 皐月 VerＤ'
+EN: 'Win Quote VS Satsuki Kiryuin Ver. D'
+### U02390  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_305
+JP: '勝利演出\u3000VS 鬼龍院 皐月 VerＥ'
+EN: 'Win Quote VS Satsuki Kiryuin Ver. E'
+### U02391  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_306
+JP: '勝利演出\u3000VS 鬼龍院 皐月 VerＦ'
+EN: 'Win Quote VS Satsuki Kiryuin Ver. F'
+### U02392  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_307
+JP: '勝利演出\u3000VS 鬼龍院 皐月 VerＧ'
+EN: 'Win Quote VS Satsuki Kiryuin Ver. G'
+### U02393  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_310
+JP: '勝利演出\u3000VS 纏 流子'
+EN: 'Win Quote VS Ryuko Matoi'
+### U02394  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_311
+JP: '勝利演出\u3000VS 纏 流子 VerA'
+EN: 'Win Quote VS Ryuko Matoi Ver. A'
+### U02395  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_312
+JP: '勝利演出\u3000VS 纏 流子 VerＢ'
+EN: 'Win Quote VS Ryuko Matoi Ver. B'
+### U02396  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_313
+JP: '勝利演出\u3000VS 纏 流子 VerＣ'
+EN: 'Win Quote VS Ryuko Matoi Ver. C'
+### U02397  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_314
+JP: '勝利演出\u3000VS 纏 流子 VerＤ'
+EN: 'Win Quote VS Ryuko Matoi Ver. D'
+### U02398  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_315
+JP: '勝利演出\u3000VS 纏 流子 VerＥ'
+EN: 'Win Quote VS Ryuko Matoi Ver. E'
+### U02399  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_316
+JP: '勝利演出\u3000VS 纏 流子 VerＦ'
+EN: 'Win Quote VS Ryuko Matoi Ver. F'
+### U02400  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_320
+JP: '勝利演出\u3000VS 蟇郡 苛'
+EN: 'Win Quote VS Ira Gamagoori'

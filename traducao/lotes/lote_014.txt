@@ -1,0 +1,600 @@
+### U02801  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_457_B
+JP: '鮮血、どうした？'
+EN: "What's wrong, Senketsu?"
+### U02802  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_457_C
+JP: 'どうも時間の流れが一定ではないようなのだ'
+EN: 'The flow of time here seems unstable.\nIs this place causing it to happen....?'
+### U02803  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_457_D
+JP: 'それも場所によって異なる？'
+EN: 'The flow of time here seems unstable.\nIs this place causing it to happen....?'
+### U02804  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_458_A
+JP: 'いや、トリガーとなる存在がいるのか'
+EN: 'Or... is something else triggering it....'
+### U02805  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_458_B
+JP: '私にはよくわかんねえけど……'
+EN: "I don't get what's goin' on."
+### U02806  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_459_A
+JP: 'それより、てめえら、余計なお節介しやがって！'
+EN: '...but you Elite dorks better stay outta my way, or else!'
+### U02807  [JYA/SAN/RYU/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_460_A
+JP: 'なによ、転校生\n強がりを言うんじゃないわよ'
+EN: "Uchhh. Please, new girl!\nDon't act so tough."
+### U02808  [JYA/SAN/RYU/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_460_B
+JP: '俺たちがいなかったら危ない場面が何回かあったぞ'
+EN: "Yeah, what's your problem. If we didn't show up when we did,\nyou couldn't of dodged any of that. Show some gratitude!"
+### U02809  [JYA/SAN/RYU/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_460_C
+JP: 'これで貸し借りはなしだ！'
+EN: "Yeah, what's your problem. If we didn't show up when we did,\nyou couldn't of dodged any of that. Show some gratitude!"
+### U02810  [JYA/SAN/RYU/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_460_D
+JP: '馬鹿言ってんじゃねえ！\n一人でも楽勝だっての'
+EN: 'Oh whatever! I coulda done it on my own!'
+### U02811  [JYA/SAN/RYU/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_460_E
+JP: 'はいはい'
+EN: 'Excuse me...'
+### U02812  [INU/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_461_A
+JP: '生産性のないお喋りはその辺にしない？'
+EN: '...could everyone just give it a rest already? '
+### U02813  [INU/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_461_B
+JP: 'のんびりしてる暇はないだろ'
+EN: "We don't have time for this kind of nonsense."
+### U02814  [INU/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_461_C
+JP: 'そうだ、皐月様はすでに先へ進んでおられる'
+EN: "He's right. We can't let Lady Satsuki do this on her own. "
+### U02815  [INU/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_461_D
+JP: '纏、我々は皐月様を追う'
+EN: "We're going after her, Matoi."
+### U02816  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_462_A
+JP: '勝手にすりゃいいだろ'
+EN: "I ain't stoppin' ya."
+### U02817  [GAM/JYA/SAN/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_463_A
+JP: '……よし、貴様ら、行くぞ！'
+EN: 'All right, people. Move out!'
+### U02818  [GAM/JYA/SAN/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_463_B
+JP: 'なんで蟇ちゃんが仕切ってんのよ'
+EN: "You think you're our leader now, or something?!"
+### U02819  [GAM/JYA/SAN/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_463_C
+JP: 'うおおお、皐月様、今参ります！'
+EN: "We're coming, Lady Satsuki!"
+### U02820  [GAM/JYA/SAN/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_463_D
+JP: 'やれやれ、もっと静かにできないのかな'
+EN: 'Oh, my God.\nDo they have to be so loud? '
+### U02821  [GAM/JYA/SAN/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_463_E
+JP: 'わざわざ敵に知らせる必要はないだろ'
+EN: 'Our enemies can hear us from a mile away.'
+### U02822  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_464_A (+1)
+JP: '流子'
+EN: 'Ryuko...'
+### U02823  [SEN/RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_465_A
+JP: '何故、彼らと一緒に進まない？'
+EN: "...why didn't you go with them?"
+### U02824  [SEN/RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_465_B
+JP: '私は皐月を助けるために、ここにいるわけじゃねえ\nそれに'
+EN: "Satsuki's got enough help. Besides..."
+### U02825  [SEN/RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_465_C
+JP: '流子ちゃん'
+EN: 'Oh, Ryukooooo!'
+### U02826  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_466_A
+JP: '終わった？'
+EN: 'You done?'
+### U02827  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_466_B
+JP: 'いや、まだだ'
+EN: 'Not yet.'
+### U02828  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_467_A
+JP: '父さんの仇を討たないとな'
+EN: 'I still gotta get revenge for my dad.'
+### U02829  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_468_A
+JP: 'え？'
+EN: 'Huh?'
+### U02830  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R15A_469_A (+1)
+JP: '流子、何を！？'
+EN: 'What are you doing, Ryuko?!'
+### U02831  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_471_A
+JP: '流子ちゃん、ひどいよ'
+EN: "Oh! You're such a meanie!"
+### U02832  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_472_A
+JP: 'いつまでもマコの真似してんじゃねえ\n針目縫！'
+EN: 'Oh, blow it out yer ass... Nui Harime!'
+### U02833  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_472_B
+JP: 'なーんだ、ばれてたんだ'
+EN: 'Awww! You totally found me out!'
+### U02834  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_472_C
+JP: 'どうしてわかったの？'
+EN: "How'd you know it was me?"
+### U02835  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_473_A
+JP: 'マコなら寝起きは口元によだれの跡があるはずだからな'
+EN: "Easy!\nAfter Mako wakes up, she's always got drool on her face."
+### U02836  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_473_B
+JP: 'なにそれ、くだらない'
+EN: 'Really? Gross.'
+### U02837  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_474_A
+JP: 'あーあ、流子ちゃんと遊ぶのも飽きてきちゃった'
+EN: "I'm so tired of playing with you."
+### U02838  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_475_A
+JP: '奇遇だな\n私もてめえの面を見るのは飽きたよ'
+EN: "Yeah and I'm tired of yer tricks. And I'm done fighting yer fakes, too.\nSo, come at me fair and square!"
+### U02839  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_475_B
+JP: 'いい加減、本体でかかってこい'
+EN: "Yeah and I'm tired of yer tricks. And I'm done fighting yer fakes, too.\nSo, come at me fair and square!"
+### U02840  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_476_A
+JP: '心配しなくても、ボクが正真正銘、本体だよ'
+EN: "Oh, don't you worry, Ryuko! This is the real me."
+### U02841  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_476_B
+JP: 'だから、これで最後だよ'
+EN: 'Cross my heart and hope to die!'
+### U02842  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_476_C
+JP: 'ま、終わるのは流子ちゃんだけどね'
+EN: 'Or, maybe I should say, cross my heart and hope you die!'
+### U02843  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_477_A
+JP: '言ってろ。いくぞ鮮血'
+EN: "Shut yer hole! Let's go, Senketsu!"
+### U02844  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_477_B
+JP: 'ああ'
+EN: 'Right.'
+### U02845  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R16A_477_C
+JP: '人衣一体、神衣鮮血！'
+EN: 'Life Fiber Synchronize, Kamui Senketsu!'
+### U02846  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_479_A
+JP: '最後にいいこと教えてあげる'
+EN: 'Let me tell you one last little secret. '
+### U02847  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_479_B
+JP: 'キミの父親から断ち斬りバサミを奪えとボクに命令したのは'
+EN: 'Guess who ordered me to take the Rending Scissors from your daddy!'
+### U02848  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_479_C
+JP: '皐月ちゃんだよ'
+EN: 'Give up? It was Satsuki!'
+### U02849  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_480_A
+JP: 'あいつのことだ、なにか理由があんだろ'
+EN: 'If she did, she musta had a good reason for it.'
+### U02850  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_482_A
+JP: 'むかつくむかつくむか……'
+EN: 'I hate you!'
+### U02851  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_483_A
+JP: '流子、これからどうする？'
+EN: 'Well, Ryuko...? What now.'
+### U02852  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_484_A
+JP: '親子喧嘩に興味はねえが'
+EN: "I hate family drama.\nBut I said I'd save Satsuki, sooo…"
+### U02853  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_484_B
+JP: '皐月を助けるって約束しちまったからな'
+EN: "I hate family drama.\nBut I said I'd save Satsuki, sooo…"
+### U02854  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_484_C
+JP: 'まったく、素直じゃないな'
+EN: "I had a feeling you'd say that."
+### U02855  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_485_A
+JP: 'おっと、その前に'
+EN: 'Gotta check on someone first.'
+### U02856  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_486_A
+JP: 'ぐー……ぐー……'
+EN: 'Zzz... Zzz...'
+### U02857  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_487_A
+JP: 'はは、気持ちよさそうに寝てんな'
+EN: "She's sleepin' like a baby."
+### U02858  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_490_A
+JP: 'ああ、ド派手な親子喧嘩してそうだ'
+EN: 'I hear it.\nSounds like one helluva family feud.'
+### U02859  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R17A_490_B
+JP: 'ちょっと急ぐぞ、鮮血！'
+EN: "Let's go, Senketsu!"
+### U02860  [SAT/RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_494_A
+JP: 'そんなに母に構って欲しいか、皐月'
+EN: "Do you crave your mother's attention that badly, Satsuki?"
+### U02861  [INU/JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_499_A
+JP: '神羅纐纈、データを取らせてもらいますよ'
+EN: 'I must have that data from Shinra -Kouketsu.'
+### U02862  [INU/JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_499_B
+JP: '羅暁おばさま、乃音もお忘れなく！'
+EN: 'Auntie Ragyo! I came to pay my respects!'
+### U02863  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_501_A
+JP: '縛めを解き、傲りを擲つ！'
+EN: 'Taste the power of my ego unleashed!\nUnshackled, without shame! '
+### U02864  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_501_B
+JP: '喰らえ、縛解傲擲！'
+EN: 'Behold! Bakukai-Gouteki!'
+### U02865  [GAM/RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_503_A
+JP: '聖なるものの前で騒がしい'
+EN: 'Enough of this ruckus.'
+### U02866  [GAM/RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_503_B
+JP: 'もう少し静かにできないのかね'
+EN: 'Do you not realize you are in the presence of a sacred being?'
+### U02867  [INU/JYA/TS_R18_SAN01_2]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_504_A
+JP: '参ったね'
+EN: "Well, that's not good."
+### U02868  [INU/JYA/TS_R18_SAN01_2]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_504_B
+JP: '今のでまったくダメージを受けてないっていうのか'
+EN: 'None of that seems to have done any damage.'
+### U02869  [INU/JYA/TS_R18_SAN01_2]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_504_C
+JP: 'ちょっとお猿さん、どうにかしなさいよ\nなんか必殺技とかないの'
+EN: "Hey! Do something, you monkey!\nDon't you have any secret attacks up your sleeve?!"
+### U02870  [INU/JYA/TS_R18_SAN01_2]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_504_D
+JP: '既に全力でやっている'
+EN: "I'm running outta options over here!"
+### U02871  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_504_E
+JP: 'だが、奥義開眼したこの目でも動きを捉えるのがやっとだ'
+EN: "Hell, even with Secret Unsealed, I can barely keep up with her!\nI'm running outta options over here!"
+### U02872  [GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_505_A
+JP: '貴様等、何を狼狽えている'
+EN: "Compose yourselves!\nShow Lady Satsuki what you're made of!"
+### U02873  [GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_505_B
+JP: '皐月様の前で醜態を晒すな'
+EN: "Compose yourselves!\nShow Lady Satsuki what you're made of!"
+### U02874  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_507_A
+JP: 'この命ある限り、'
+EN: 'As long as I live...'
+### U02875  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_508_A
+JP: '鬼龍院皐月は諦めん！'
+EN: "...I'll never succumb to you!"
+### U02876  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R18A_511_A
+JP: '苦戦しているようだな、鬼龍院皐月！'
+EN: "Looks like you're having a really shitty day, Satsuki!"
+### U02877  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_529_A
+JP: 'やはり、纏流子'
+EN: 'I knew it.\nYou were the singularity, Ryuko Matoi.'
+### U02878  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_529_B
+JP: 'お前が特異点だったか'
+EN: 'I knew it.\nYou were the singularity, Ryuko Matoi.'
+### U02879  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_530_A
+JP: '纏流子が特異点？'
+EN: 'She is the singularity?'
+### U02880  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_530_B
+JP: 'どういう意味だ'
+EN: 'What do you mean by that?'
+### U02881  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_531_A
+JP: '未だ自覚なしか'
+EN: "You still don't understand."
+### U02882  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_531_B
+JP: 'まるで道化だな、皐月'
+EN: "You're such a fool, Satsuki."
+### U02883  [RAG/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_532_A
+JP: 'この世界はお前の望んだ未来が、妄想が、'
+EN: 'This world is the manifestation of the future you desire.\nYour... delusion.'
+### U02884  [RAG/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_532_B
+JP: '現実となったものだよ'
+EN: 'This world is the manifestation of the future you desire.\nYour... delusion.'
+### U02885  [RAG/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_532_C
+JP: '何を、言っている？'
+EN: 'What are you saying?'
+### U02886  [TS_R19_RAG04_A]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_533_A
+JP: '生命戦維は事象にすら干渉する'
+EN: 'The Life Fibers can interfere with reality. '
+### U02887  [TS_R19_RAG04_A]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_533_B
+JP: '神衣純潔がお前の妄想を具現化し'
+EN: 'Junketsu took your dreams and made them tangible.\nThat is the distorted world we see now.'
+### U02888  [TS_R19_RAG04_A]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_533_C
+JP: '現実に現したものが今のこの歪な世界だ'
+EN: 'Junketsu took your dreams and made them tangible.\nThat is the distorted world we see now.'
+### U02889  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_534_A
+JP: 'それでも……'
+EN: "Since my Life Fibers are much more powerful than Junketsu's,\nI could've taken this planet over. "
+### U02890  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_534_B
+JP: '純潔より強い生命戦維を持つ私であれば'
+EN: "Since my Life Fibers are much more powerful than Junketsu's,\nI could've taken this planet over. "
+### U02891  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_534_C
+JP: 'この世界を丸ごと乗っ取ることはできる'
+EN: "Then, I could've enslaved humanity and begun the process of turning it…\ninto a Cocoon Sphere. "
+### U02892  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_534_D
+JP: 'それどころか\n前倒しして、繭星降誕を始めることもできた…'
+EN: "Then, I could've enslaved humanity and begun the process of turning it…\ninto a Cocoon Sphere. "
+### U02893  [RAG/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_535_A
+JP: '纏流子、イレギュラーな存在として'
+EN: "Yes. I could've.\nIf it wasn't for your existence, Ryuko Matoi."
+### U02894  [RAG/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_535_B
+JP: 'この世界をむしばむ貴様さえいなければな…'
+EN: "Yes. I could've.\nIf it wasn't for your existence, Ryuko Matoi."
+### U02895  [RAG/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_535_C
+JP: '何をわけのわからねーこと言ってやがる'
+EN: 'Yeah, yeah.\nAre you gonna die already, or what!'
+### U02896  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_536_A
+JP: 'だが、まあいい'
+EN: 'None of this matters. '
+### U02897  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_536_B
+JP: '所詮、皐月が生み出した歪な世界だ'
+EN: "This is nothing but a distorted world, born from Satsuki's mind."
+### U02898  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_536_C
+JP: 'せいぜい、足掻くがいい'
+EN: "You can resist to your heart's content."
+### U02899  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_536_D
+JP: 'その結末を見届けられないのが残念だ'
+EN: "It won't change a thing."
+### U02900  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_537_A
+JP: '…この世界が私の願望だと？'
+EN: 'This world is my dream...?!'
+### U02901  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_543_A
+JP: '鬼龍院皐月！'
+EN: 'Dammit, Satsuki!'
+### U02902  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_543_B
+JP: 'あいつ何をぼうっとしてやがる'
+EN: "Don't just stand there!"
+### U02903  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_561_A
+JP: '流子、あれを'
+EN: 'Ryuko. See that?'
+### U02904  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_561_B
+JP: 'ああ、何か出てきやがった'
+EN: 'Yeah. Something just came out.'
+### U02905  [JYA/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_568_A
+JP: '皐月様、しっかりして！'
+EN: "C'mon, Satsuki! Snap out of it!"
+### U02906  [JYA/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_568_B
+JP: '皐月様に糸一本触らせはしない！'
+EN: "I won't let you lay a fiber on Lady Satsuki!"
+### U02907  [RYU/TS_R19_SAN01_A/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_569_A
+JP: 'ちっ、肝心なところで役立たねえ'
+EN: "When we need her the most, she's out to lunch."
+### U02908  [RYU/TS_R19_SAN01_A/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_569_B
+JP: 'とにかく、あれを倒せば終わりなんだろ！'
+EN: "Guess it's up to us to take this thing down!"
+### U02909  [RYU/TS_R19_SAN01_A/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_569_C
+JP: '俺たち本能字四天王は'
+EN: "Honnouji's Elite Four are Lady Satsuki's sharpest sword and toughest shield!"
+### U02910  [RYU/TS_R19_SAN01_A/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_569_D
+JP: '皐月様の最強の矛にして最強の盾！'
+EN: "Honnouji's Elite Four are Lady Satsuki's sharpest sword and toughest shield!"
+### U02911  [RYU/TS_R19_SAN01_A/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_569_E
+JP: '皐月様は俺たちに任せて行け、纏流子！'
+EN: "Go, Matoi!\nWe'll take care of Lady Satsuki. "
+### U02912  [INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_570_A
+JP: '皐月様への攻撃が集中している今が逆に勝機だね'
+EN: "It's focusing its attacks on Lady Satsuki,\nso now's your best chance to strike."
+### U02913  [INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_570_B
+JP: 'これまでのデータから見ても'
+EN: 'Based on my data,\nyou should be strong enough to kill the Primordial Life Fiber.'
+### U02914  [INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_570_C
+JP: '纏流子の力があれば原初生命戦維に勝てるだろう'
+EN: 'Based on my data,\nyou should be strong enough to kill the Primordial Life Fiber.'
+### U02915  [JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_573_A
+JP: 'ふん、転校生にあいつは任せるわ'
+EN: 'Go on, new girl. Get it.'
+### U02916  [JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_574_A
+JP: '熱情的に激しく'
+EN: "Kick that thing's butt as appassionato and as agitato as you can!"
+### U02917  [JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_575_A
+JP: '魂をこめてやってしまいなさい！'
+EN: "Kick that thing's butt as appassionato and as agitato as you can!"
+### U02918  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_576_A
+JP: 'あいつら格好つけやがって……'
+EN: 'God. Whatta buncha losers.'
+### U02919  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_577_A
+JP: '行くか鮮血'
+EN: "Let's go, Senketsu."
+### U02920  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_578_A
+JP: '…なんだか嬉しそうだな流子'
+EN: "Someone's awfully cocky..."
+### U02921  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R19A_578_B
+JP: 'うっ、うるせぇ、行くぞ！'
+EN: "Sh- Shut up! C'mon!"
+### U02922  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_590_A
+JP: '流子、まずいぞ'
+EN: 'This is bad, Ryuko.'
+### U02923  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_590_B
+JP: 'こいつはこの世界だけでなく\n別の次元から生命戦維を取りこんでいるようだ'
+EN: "That thing isn't just absorbing Life Fibers from this world…\nit's absorbing them from other dimensions, too."
+### U02924  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_590_C
+JP: '別の次元？'
+EN: 'For real?!'
+### U02925  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_590_D
+JP: '今のこの世界とは異なる時間軸の世界'
+EN: "Yes. It's taking them from worlds on different timelines than ours."
+### U02926  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_591_A
+JP: 'それも過去や未来からもだ'
+EN: '...from both their pasts and futures.'
+### U02927  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_591_B
+JP: '過去や未来？'
+EN: "Aw, son of a--.\nIf that's true, then how the hell're we gonna kill it?"
+### U02928  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_591_C
+JP: 'そんなのありかよ'
+EN: "Aw, son of a--.\nIf that's true, then how the hell're we gonna kill it?"
+### U02929  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_591_D
+JP: 'どうすりゃ、こいつを倒せる？'
+EN: "Aw, son of a--.\nIf that's true, then how the hell're we gonna kill it?"
+### U02930  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_592_A
+JP: 'おそらく、生命戦維を取り込み続ける限り\n原初生命戦維は復活し続ける…'
+EN: 'As long as it has a supply of Life Fibers to absorb,\nthe Primordial Life Fiber will keep regenerating. '
+### U02931  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_592_B
+JP: '元を絶つしかない'
+EN: 'We have to get to its core and destroy it.'
+### U02932  [RYU/RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_593_A
+JP: '元って……'
+EN: 'Oh. Okay.'
+### U02933  [RYU/RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_593_C
+JP: '未だ自覚なしか。まるで道化だな、皐月'
+EN: "You still don't understand.\nYou're such a fool, Satsuki."
+### U02934  [RYU/RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_593_D
+JP: 'この世界はお前の望んだ未来が、妄想が、現実となったものだよ'
+EN: 'This world is the manifestation of the future you desire.\nYour... delusion.'
+### U02935  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_619_A
+JP: '流子、あそこにマコが！'
+EN: "Look! It's got Mako!"
+### U02936  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_622_A
+JP: 'マコ！'
+EN: 'Mako!'
+### U02937  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_623_A
+JP: '流子ちゃーん！'
+EN: 'Ryuko!'
+### U02938  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_628_A
+JP: 'マコ、大丈夫か？'
+EN: 'You okay, Mako?'
+### U02939  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_628_B
+JP: 'うん'
+EN: 'Yup!'
+### U02940  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_629_A
+JP: 'ちょっと怖かったけど\nワイヤーアクションってあんな感じなのかな？'
+EN: 'It was scary for a sec.\nI bet that how wire-fu feels like... WATAAAAH!'
+### U02941  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_629_B
+JP: 'アターッって'
+EN: 'It was scary for a sec.\nI bet that how wire-fu feels like... WATAAAAH!'
+### U02942  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_632_A
+JP: '今のは皐月か？'
+EN: 'That was Satsuki before.'
+### U02943  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_632_B
+JP: 'でも、純潔はさっきバラバラになってたよな？'
+EN: 'But I thought Junketsu got shredded.'
+### U02944  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_633_A
+JP: 'そうか、わかったぞ'
+EN: 'That proves it, then.'
+### U02945  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_633_B
+JP: 'やはり時間の流れがおかしいのだ'
+EN: 'The flow of time has been distorted.'
+### U02946  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_633_C
+JP: 'なんか前にも言ってたな、それ'
+EN: "Wait. Didn't you say that before...?"
+### U02947  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_634_A
+JP: 'トリガーは鬼龍院皐月だ'
+EN: 'I did and now I can confirm it. Satsuki Kiryuin is the trigger.\nThe flow of time is being compressed according to her will!'
+### U02948  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_634_B
+JP: 'どうやら鬼龍院皐月が望む形で時間の流れが圧縮されているようだ'
+EN: 'I did and now I can confirm it. Satsuki Kiryuin is the trigger.\nThe flow of time is being compressed according to her will!'
+### U02949  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_635_A
+JP: 'ええと、つまり、どういうことだ？'
+EN: "Yeeeeahhhh... no idea what you're saying."
+### U02950  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_636_A
+JP: '信じがたいが'
+EN: "It's hard to believe, but what Ragyo Kiryuin said was true.\nThis world is Satsuki's delusion."
+### U02951  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_636_B
+JP: '鬼龍院羅暁の言っていたのが真実ということだ'
+EN: "It's hard to believe, but what Ragyo Kiryuin said was true.\nThis world is Satsuki's delusion."
+### U02952  [RYU/TS_R21_MAK03_]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_637_A
+JP: '今のこの世界が皐月の妄想だって言うのか'
+EN: "You mean everything here... all this... it's her dream?! "
+### U02953  [RYU/TS_R21_MAK03_]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_637_B
+JP: '馬鹿馬鹿しい……'
+EN: "That's crazy!"
+### U02954  [RYU/TS_R21_MAK03_]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_637_C
+JP: '馬鹿馬鹿しくないよ'
+EN: "It's not crazy!"
+### U02955  [TS_R21_MAK04_]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_638_A
+JP: '私だってよく妄想するもん'
+EN: 'I have delusions all the time!'
+### U02956  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_639_A
+JP: '流子ちゃんが本能字学園に来るまで'
+EN: 'In fact…\nbefore you came to Honnouji Academy, the only friends I had were the ones in my head!'
+### U02957  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_640_A
+JP: '私には頭の中にしか'
+EN: 'In fact…\nbefore you came to Honnouji Academy, the only friends I had were the ones in my head!'
+### U02958  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_641_A
+JP: '友達が'
+EN: 'In fact…\nbefore you came to Honnouji Academy, the only friends I had were the ones in my head!'
+### U02959  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_642_A
+JP: 'いなかった'
+EN: 'In fact…\nbefore you came to Honnouji Academy, the only friends I had were the ones in my head!'
+### U02960  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_643_A
+JP: '皐月様だって、'
+EN: 'I bet Lady Satsuki just wanted some friends, too!'
+### U02961  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_644_A
+JP: '友達が'
+EN: 'I bet Lady Satsuki just wanted some friends, too!'
+### U02962  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_645_A
+JP: '欲しかったんだよ！'
+EN: 'I bet Lady Satsuki just wanted some friends, too!'
+### U02963  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_645_B
+JP: 'そして'
+EN: "And now, she's got a whooooole buncha naked friends!"
+### U02964  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_646_A
+JP: '裸の友達を'
+EN: "And now, she's got a whooooole buncha naked friends!"
+### U02965  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_647_A
+JP: '手に入れたんだ！'
+EN: "And now, she's got a whooooole buncha naked friends!"
+### U02966  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_652_A
+JP: '…なんにしても、あいつだけに任せておくわけにはいかねえ'
+EN: "Welp.\nEven if all this crazy shit's goin' on, I still gotta help her."
+### U02967  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_653_A
+JP: 'しかし、流子\nなんの策もなく追いかけても、今の原初生命戦維には勝てないぞ'
+EN: "But you see what's going on.\nThe Primordial Life Fiber is powerful. We can't just rush in without a plan. "
+### U02968  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_653_B
+JP: 'わーってる'
+EN: 'Yeah, I know!'
+### U02969  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_654_A
+JP: 'それは今から考えるさ'
+EN: "Let's head back down where there's less commotion and come up with one."
+### U02970  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R21A_654_B
+JP: 'とにかく、地上に向かうぞ'
+EN: "Let's head back down where there's less commotion and come up with one."
+### U02971  [SAT/AS_HAN_SAT_009/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_673_A
+JP: '鬼龍院皐月！'
+EN: 'Yo, Satsuki!'
+### U02972  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_674_A
+JP: 'おい、聞こえてねえのか！'
+EN: 'Hey! Can you hear me?!'
+### U02973  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_674_B
+JP: '意識を失っているな'
+EN: "She's unconscious.\nBut she continues to fight on pure instinct."
+### U02974  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_674_C
+JP: '本能で攻撃を続けているようだ'
+EN: "She's unconscious.\nBut she continues to fight on pure instinct."
+### U02975  [RYU/INU/GAM/SAN/JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_675_A
+JP: 'ったく、偉そうなことばかり言ってたくせに、これかよ'
+EN: "She ain't even awake? Man, that chick's unbelievable..."
+### U02976  [RYU/INU/GAM/SAN/JYA/INU/JYA/SAN/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_675_B (+1)
+JP: '皐月様！'
+EN: 'Lady Satsuki!'
+### U02977  [JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_678_A
+JP: 'どーなってんのよ、これ'
+EN: "What's going on, Inu?!\nIt's your job to explain stuff like this, so hop to it!"
+### U02978  [JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_678_B
+JP: 'こういうのを説明するのは犬くんの役目でしょ'
+EN: "What's going on, Inu?!\nIt's your job to explain stuff like this, so hop to it!"
+### U02979  [INU/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_679_A
+JP: 'データが不足している\nけれど、推測することならできる'
+EN: "I don't have enough data to be sure, but I do have a theory. "
+### U02980  [INU/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_679_B
+JP: 'ただし、鬼龍院羅暁の言葉が真実だったとすれば、だが'
+EN: "That said, it's only sound as long as what Ragyo said is true."
+### U02981  [INU/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_679_C
+JP: '前置きはいいから、さっさと言え'
+EN: "Then would you tell us already!\nLady Satsuki's in trouble!"
+### U02982  [INU/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_679_D
+JP: 'このままじゃ、皐月様が危ない'
+EN: "Then would you tell us already!\nLady Satsuki's in trouble!"
+### U02983  [INU/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_680_A
+JP: 'この世界が皐月様の妄想を具現化したものだったとすれば'
+EN: "If Lady Satsuki's delusions created this world,\nthen she can't be defeated by the Primordial Life Fiber."
+### U02984  [INU/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_680_B
+JP: '皐月様が原初生命戦維に負けることはない'
+EN: 'That would be self-destructive.'
+### U02985  [INU/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_680_C
+JP: 'だが、今もなお、原初生命戦維は健在だ'
+EN: "But if this is her dream, then why can't she just destroy it?"
+### U02986  [INU/GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_680_D
+JP: 'おそらく、原初生命戦維は異なる次元から生命戦維を吸収している'
+EN: "It's possible the Primordial Life Fiber is absorbing Life\nFibers from other dimensions."
+### U02987  [INU/JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_681_A
+JP: 'そのせいで、皐月様の──'
+EN: 'But when all Life Fibers past, present and future have been absorbed,\nthis world will reach critical mass.'
+### U02988  [INU/JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_681_B
+JP: 'この世界の許容量が限界に達したんだ'
+EN: 'But when all Life Fibers past, present and future have been absorbed,\nthis world will reach critical mass.'
+### U02989  [INU/JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_681_C
+JP: 'それでどうなるって言うのよ\n皐月様は大丈夫なの？'
+EN: "What'll happen then?! Will Lady Satsuki be okay?!"
+### U02990  [INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_682_A
+JP: 'このまま皐月様が目を覚まさなければ'
+EN: "If she doesn't wake up... No, scratch that.\nThe moment she eventually wakes up..."
+### U02991  [INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_682_B
+JP: 'いや、目を覚ましたところで…'
+EN: "If she doesn't wake up... No, scratch that.\nThe moment she eventually wakes up..."
+### U02992  [IOR]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_683_A
+JP: 'この世界は終息するだろう'
+EN: '...this world and everything in it will end.'
+### U02993  [IOR/GAM/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_684_A
+JP: '見ての通り、既に世界は崩壊を始めているようだ'
+EN: 'Look around. Her world is already starting to break down.'
+### U02994  [IOR/GAM/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_684_B
+JP: '馬鹿な\nそれでは皐月様の宿願はどうなる！'
+EN: "What about Lady Satsuki's ambitions for humanity?!\nAre you saying they will disappear with her dream, too?!"
+### U02995  [IOR/GAM/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_684_C
+JP: '道半ばにして倒れるというのか'
+EN: "What about Lady Satsuki's ambitions for humanity?!\nAre you saying they will disappear with her dream, too?!"
+### U02996  [IOR/GAM/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_684_D
+JP: 'この世界を具現化したのが皐月様だというならば'
+EN: "But if this is her dream, shouldn't everything just go back the way it was?!"
+### U02997  [IOR/GAM/SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_684_E
+JP: '世界は元に戻るだけじゃないのか？'
+EN: "But if this is her dream, shouldn't everything just go back the way it was?!"
+### U02998  [IOR/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_685_A
+JP: 'そればかりはわからない'
+EN: "I don't know. This is her delusion, after all.\nThere's a chance everything that's happening is how she wants it."
+### U02999  [IOR/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_685_B
+JP: 'あるいは、これもまた皐月様の妄想どおりなのかもしれない'
+EN: "I don't know. This is her delusion, after all.\nThere's a chance everything that's happening is how she wants it."
+### U03000  [IOR/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R22A_685_C
+JP: 'だとすれば、このまま世界の終焉を見届けるのも一つの選択だ'
+EN: 'Which means all we can do is sit back and watch this world destroy itself.'

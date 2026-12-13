@@ -1,0 +1,600 @@
+### U04801  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_ENTRY_1P_01_KEYWORD (+1)
+JP: '皐月様！この蟇郡苛、全力にてお相手致します！'
+EN: 'Here I am, Lady Satsuki! I shall give this fight my all!'
+### U04802  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_ENTRY_1P_02_KEYWORD (+1)
+JP: 'この蟇郡苛はあなたの生きた盾。だが、時には壁になることもある！'
+EN: "I am your living shield, m'Lady. However, I will become a wall if need be!"
+### U04803  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_ENTRY_2P_01_KEYWORD
+JP: '不肖この蟇郡苛、皐月様の全てを受け止めて見せましょう'
+EN: 'I accept your challenge, Lady Satsuki! And I thank you for this opportunity!'
+### U04804  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_ENTRY_2P_02_KEYWORD
+JP: 'この蟇郡苛は鬼龍院皐月様の生きた盾。だが時には壁となることもある！'
+EN: 'I am Ira Gamagoori, your living shield! And if need be, I will become a wall!'
+### U04805  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C022_ENTRY_2P_01_KEYWORD
+JP: '承知しました。この蟇郡苛、全身全霊でお相手致します！'
+EN: "Yes, m'lady. I, Ira Gamagoori, shall fight you with my body and soul!"
+### U04806  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C022_ENTRY_2P_02_KEYWORD
+JP: '皐月様のご命令とあれば、この蟇郡苛、命を賭してこの試練に臨みましょう！'
+EN: 'If Lady Satsuki commands it... I, Ira Gamagoori, will gladly put my life on the line! '
+### U04807  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C031_ENTRY_1P_01_KEYWORD
+JP: 'この蟇郡苛を騙るとは、覚悟はできているのであろうな？'
+EN: 'I am Ira Gamagoori! If you defy me, you better be prepared.'
+### U04808  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C031_ENTRY_1P_02_KEYWORD
+JP: '俺と同じ姿……貴様、何者だ！？'
+EN: 'Why do you look like me?! Who are you?! Answer me!'
+### U04809  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C031_ENTRY_2P_01_KEYWORD
+JP: 'それはこちらの台詞だ！貴様の正体、暴いてやろう！'
+EN: 'How dare you use my words against me! And who are you, anyway?!'
+### U04810  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C031_ENTRY_2P_02_KEYWORD
+JP: '自ら名乗らぬ無礼者に名乗る名など、この蟇郡苛にはありはせん！'
+EN: "If you won't introduce yourself, so be it! Your tombstone shall be blank!"
+### U04811  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C041_ENTRY_1P_01_KEYWORD
+JP: '猿投山、貴様の剣と俺の盾、どちらが頑強か勝負といこう'
+EN: "Let's see which is stronger, Sanageyama. Your sword, or my shield."
+### U04812  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C041_ENTRY_1P_02_KEYWORD
+JP: '俺は皐月様の絶対の盾。やすやす貫けると思わん事だ！'
+EN: "I am Lady Satsuki's strongest shield! Don't think you can break me that easily."
+### U04813  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C041_ENTRY_2P_01_KEYWORD
+JP: 'いいだろう。貴様の攻撃のことごとくを受け切り、勝利して見せよう'
+EN: "Sounds good. I'll take all your hits and in the end, I'll be the victor!"
+### U04814  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C041_ENTRY_2P_02_KEYWORD
+JP: '無論だ！たとえ貴様といえど、そう簡単に俺を貫けると思わん事だ'
+EN: "That shouldn't be too hard. I guarantee it won't be that easy to break me!"
+### U04815  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C051_ENTRY_1P_01_KEYWORD
+JP: '貴様の演奏がどれ程のものか、俺が計ってやろう！'
+EN: "All right, here I am. Now let's see how good your performance is! "
+### U04816  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C051_ENTRY_1P_02_KEYWORD
+JP: '四天王といえど本能字学園の生徒。この機会に今一度規律を叩き込むのも悪くあるまい'
+EN: 'You might be an Elite, but you are still a student here.\nTherefore, I have an obligation to discipline you!'
+### U04817  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C051_ENTRY_2P_01_KEYWORD
+JP: 'お前の演奏はしつこいからな……手短に済ませるとしよう'
+EN: 'I promise to make this quick. Your performances can be quite annoying.'
+### U04818  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C051_ENTRY_2P_02_KEYWORD
+JP: 'いいだろう。その勝負、受けて立とう！'
+EN: 'Sound good to me! I accept your challenge!'
+### U04819  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C061_ENTRY_1P_01_KEYWORD
+JP: '彼を知り己を知れば百戦殆うからず。お前のデータ戦術の威力、俺に体感させてくれ！'
+EN: 'They say to know another is to know oneself.\nNow... Show me the power of your data-based combat!'
+### U04820  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C061_ENTRY_1P_02_KEYWORD
+JP: 'データ収集ばかりで身体が鈍っているだろう。俺がみっちり鍛えてやる！'
+EN: "You must be getting tired after all that data collecting.\nI'll be sure to train you nice and HARD."
+### U04821  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C061_ENTRY_2P_01_KEYWORD
+JP: '犬牟田、貴様のデータ戦術が俺に通用するか試してみるが良い'
+EN: "Come on then, Inumuta. Let's see how well your combat data works against me."
+### U04822  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C061_ENTRY_2P_02_KEYWORD
+JP: 'そんな長広舌をふるうくらいだ。ならば手加減は無用だな'
+EN: "If you're that convinced of your skill, then I don't have to worry about hurting you! "
+### U04823  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C071_ENTRY_1P_01_KEYWORD (+1)
+JP: '厄介な方が表に出てきたな'
+EN: 'Uh-oh. Here comes trouble...'
+### U04824  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C071_ENTRY_1P_02_KEYWORD (+1)
+JP: '皐月様の母親、これは油断ならないな……'
+EN: "I better not underestimate Lady Satsuki's mother."
+### U04825  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C081_ENTRY_1P_01_KEYWORD (+1)
+JP: '皐月様の行く道を阻む者は、何人たりとも容赦せん！'
+EN: "I won't let anyone interfere with Lady Satsuki's goals!"
+### U04826  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C081_ENTRY_1P_02_KEYWORD
+JP: '皐月様の顔見知りといえど、邪魔立てするなら容赦はせん！'
+EN: "You may know Lady Satsuki personally. But stand in her way and I'll crush you!"
+### U04827  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C081_ENTRY_2P_02_KEYWORD
+JP: '貴様がどれほどの力を持っているかは知らんが、簡単に俺を打ち砕けると思わんことだ'
+EN: "I don't know what powers you have.\nBut if you think you can beat me that easy, you've got another thing coming!"
+### U04828  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C141_ENTRY_1P_01_KEYWORD
+JP: '皐月様の邪魔をする者は全て討ち倒す！お前とて例外は無いぞ！満艦飾！'
+EN: "I shall strike down all who dare to oppose Lady Satsuki's will!\nThat includes you, Mankanshoku!"
+### U04829  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C141_ENTRY_1P_02_KEYWORD
+JP: '止めておけ満艦飾。今回ばかりは無謀がすぎるぞ！'
+EN: "Don't do this, Mankanshoku! This is beyond reckless! You could get hurt!"
+### U04830  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C141_ENTRY_2P_01_KEYWORD
+JP: '待て満艦飾！お前は重大な勘違いをしている！'
+EN: "Wait, Mankanshoku! Y-You don't understand. This isn't a lifestyle choice!"
+### U04831  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C141_ENTRY_2P_02_KEYWORD
+JP: '違うぞ満艦飾！この姿は俺の覚悟の具現である！何も恥ずべきものではない！'
+EN: "You've got it all wrong, Mankanshoku!\nThis outfit is the manifestation of my resolve! It's nothing to be ashamed of!"
+### U04832  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_ENTRY_1P_01_KEYWORD
+JP: '反逆者が本能字学園に紛れていたとは……貴様！教師でありながらその風体は何だ！服を着ろ！'
+EN: "To think there was a rebel lurking in Honnouji Academy...\nYou, sir, are a traitor! And put some clothes on! You're a teacher, for God's sake!"
+### U04833  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_ENTRY_1P_02_KEYWORD
+JP: '我等の行く手を阻む者は、何人たりとも容赦せん！この蟇郡苛が粛清してくれる！'
+EN: "I'm warning you... stand in my way, and there will be no mercy!\nI, Ira Gamagoori, shall purge you!"
+### U04834  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_ENTRY_2P_01_KEYWORD
+JP: '貴様ら！その不可解な風体は何だ！俺が更生させてやる！'
+EN: 'My God, do you people have no shame?!\nI shall rehabilitate you!'
+### U04835  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_ENTRY_2P_02_KEYWORD
+JP: '俺は皐月様に忠誠を誓った。たとえ天地が返ろうと貴様らの軍門に下ることなどない！'
+EN: 'I have pledged allegiance to Lady Satsuki.\nEven if the world is turnedon its head, I shall never surrender to the likes of you!'
+### U04836  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_AIR_FAR_CHARGE_01_KEYWORD (+1)
+JP: 'はあっ、死縛の装！'
+EN: 'Hah, Scourge Regalia!'
+### U04837  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_01_KEYWORD
+JP: '粛清の時間だ！'
+EN: 'Time for a purge!'
+### U04838  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_02_KEYWORD
+JP: 'ふんっ！'
+EN: 'Hmph!'
+### U04839  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_03_KEYWORD
+JP: 'そぉら！'
+EN: 'There!'
+### U04840  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_04_KEYWORD
+JP: 'せい！'
+EN: 'Sei!'
+### U04841  [GAM/NUI]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_05_KEYWORD (+1)
+JP: 'ぬん！'
+EN: 'Nugh!'
+### U04842  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_06_KEYWORD
+JP: '貴様はそこで反省していろ！'
+EN: 'Taste your defeat!'
+### U04843  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_07_KEYWORD
+JP: '弁明は聞かん！'
+EN: 'Too late for excuses!'
+### U04844  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_08_KEYWORD
+JP: '言い訳は不要だ！'
+EN: 'No excuses!'
+### U04845  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_09_KEYWORD
+JP: '俺がいる限り'
+EN: "As long as I'm here..."
+### U04846  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_10_KEYWORD
+JP: '覚悟しろ！'
+EN: 'You will never be free!'
+### U04847  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_11_KEYWORD
+JP: '規律の乱れは'
+EN: 'I hate disorder...'
+### U04848  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_12_KEYWORD
+JP: '今すぐ'
+EN: 'It is time'
+### U04849  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_13_KEYWORD
+JP: '決して'
+EN: 'Come at me!'
+### U04850  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_14_KEYWORD
+JP: 'この場で'
+EN: "I'll take you down here and now!"
+### U04851  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_15_KEYWORD
+JP: '許さん！'
+EN: "I'll never forgive you!"
+### U04852  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_16_KEYWORD
+JP: '粛清だああああっ！'
+EN: 'I will purge yoooou!'
+### U04853  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_17_KEYWORD
+JP: '悔い改めよ！'
+EN: 'Repent!'
+### U04854  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_NEAR_18_KEYWORD
+JP: 'そこに立っていろ！'
+EN: 'Stay right there!'
+### U04855  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_FAR_01_KEYWORD
+JP: '無駄だ！'
+EN: "It's no use!"
+### U04856  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_FAR_02_KEYWORD
+JP: '貴様に責められずとも自分で責める！'
+EN: "If you won't attack, then I will!"
+### U04857  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_FAR_04_KEYWORD
+JP: 'いくぞ、縛の装！'
+EN: 'Lets go, Shackle Regalia!'
+### U04858  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_FAR_05_KEYWORD
+JP: '見よ、俺の覚悟の姿を！'
+EN: 'Behold my resolve!'
+### U04859  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_FAR_06_KEYWORD
+JP: 'あぁ、いいぞぉ！'
+EN: 'Ah, wonderful!'
+### U04860  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_FAR_07_KEYWORD
+JP: 'もっと……もっとだぁ！'
+EN: 'More... Moooore!'
+### U04861  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_FAR_08_KEYWORD (+1)
+JP: '溜まった力、くれてやろう！'
+EN: 'Feel my charged up power THROB!'
+### U04862  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_FAR_09_KEYWORD
+JP: 'ゆくぞ、死縛の装！'
+EN: 'Here I come! Scourge Regalia!'
+### U04863  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_FAR_10_KEYWORD
+JP: '覚悟せよ、死縛の装！'
+EN: 'Prepare yourself! Scourge Regalia!'
+### U04864  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_02_KEYWORD
+JP: 'では、ゆくぞ！'
+EN: 'Here I come!'
+### U04865  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_03_KEYWORD
+JP: 'とーう！'
+EN: 'Tooh!'
+### U04866  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_04_KEYWORD
+JP: 'フハハハハ！'
+EN: 'Buahahaha!'
+### U04867  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_05_KEYWORD
+JP: '喰らえ！'
+EN: 'Take it!'
+### U04868  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_06_KEYWORD
+JP: 'これが俺の覚悟の大きさだ！'
+EN: 'This is the size of my resolve!'
+### U04869  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_07_KEYWORD
+JP: 'これが俺の覚悟だ！'
+EN: 'This is my resolve!'
+### U04870  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_08_KEYWORD
+JP: '覚悟の重さ、体感するがいい！'
+EN: 'Feel the weight of my resolve!'
+### U04871  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_09_KEYWORD
+JP: 'たあ！'
+EN: 'Tah!'
+### U04872  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_10_KEYWORD
+JP: 'とーうっ！'
+EN: 'Toh!'
+### U04873  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_11_KEYWORD
+JP: 'どうだ！'
+EN: "How's that?!"
+### U04874  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_12_KEYWORD
+JP: '喰らうがいい！'
+EN: 'Eat this!'
+### U04875  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_13_KEYWORD
+JP: '小さい、小さいぞ！'
+EN: 'Weak! So weak!'
+### U04876  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_14_KEYWORD
+JP: '終わりだ！'
+EN: "You're finished!"
+### U04877  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_15_KEYWORD
+JP: 'どうだ、恐れいったか！'
+EN: 'Are you scared yet?!'
+### U04878  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SP_BREAK_16_KEYWORD
+JP: '荷が重かったようだな'
+EN: 'Looks like it was too heavy for you.'
+### U04879  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SSP_FAR_01_KEYWORD
+JP: '己は己で戒める！'
+EN: 'Admonish yourself!'
+### U04880  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SSP_FAR_02_KEYWORD
+JP: '秘技、自縄自爆！'
+EN: 'Higi Jijo-Jibaku!'
+### U04881  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SSP_FAR_03_KEYWORD
+JP: '喰らえ、死縛の装！'
+EN: 'Take this! Scourge Regalia!'
+### U04882  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SSP_FAR_04_KEYWORD
+JP: '粛清だ！'
+EN: 'Purge!'
+### U04883  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SSP_FAR_05_KEYWORD
+JP: '責められるまでもない！'
+EN: "There's no point!"
+### U04884  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SSP_FAR_06_KEYWORD
+JP: '鞭打たれるほど俺は強くなる！'
+EN: 'The more whips I take, the stronger I get!'
+### U04885  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SSP_FAR_07_KEYWORD
+JP: 'おおおおお！'
+EN: 'Oooohhh!'
+### U04886  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SSP_FAR_08_KEYWORD
+JP: 'フハハハハ！いいぞぉ！'
+EN: 'Buahahaha! Excellent!'
+### U04887  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SSP_FAR_09_KEYWORD
+JP: '力は満ちた、喰らうがいい！'
+EN: 'Fully charged, now take this!'
+### U04888  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_SSP_FAR_10_KEYWORD
+JP: '粛清の鞭、ありがたく受けるが良い！'
+EN: 'Be grateful for this purging!'
+### U04889  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION0_S_UPPER_KEYWORD (+13)
+JP: '公務であーる！'
+EN: 'HERE WE GO!'
+### U04890  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION0_S_MIDDLE_KEYWORD (+13)
+JP: '俺は本能字学園風紀部委員長、蟇郡苛！'
+EN: 'I am the Disciplinary Committee Chair, Ira Gamagoori!'
+### U04891  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION0_S_LOWER_KEYWORD (+8)
+JP: '貴様ごときに打ち砕けはせん！'
+EN: 'You will never beat me!'
+### U04892  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION0_P_UPPER_KEYWORD (+8)
+JP: '貴様の抵抗は無意味だ！'
+EN: 'Resistance is futile!'
+### U04893  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION0_P_MIDDLE_KEYWORD (+9)
+JP: '俺は本能字学園風紀部委員長にして鬼龍院皐月様の絶対の盾'
+EN: "I am the Academy's Disciplinary Committee Chair and Lady Satsuki's strongest shield."
+### U04894  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION0_P_LOWER_KEYWORD (+8)
+JP: '貴様ごときここで打ち砕く！'
+EN: "I'll crush you in the blink of an eye!"
+### U04895  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION0_G_UPPER_KEYWORD (+8)
+JP: 'お前の力を見せてみろ！'
+EN: 'Show me how strong you are!'
+### U04896  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION0_G_MIDDLE_KEYWORD (+13)
+JP: '俺は攻められれば攻められる程に鞭打たれ、強くなるのだ！'
+EN: 'The more you attack me, the stronger I become!'
+### U04897  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION0_G_LOWER_KEYWORD (+8)
+JP: '貴様の攻撃、そのまま返してやる！'
+EN: 'I will take your attacks and turn them against you!'
+### U04898  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION1_S_UPPER_KEYWORD (+9)
+JP: '力の差を知るが良い！'
+EN: 'Know the difference in our strength!'
+### U04899  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION1_S_MIDDLE_KEYWORD (+8)
+JP: 'この蟇郡苛の目の黒いうちは貴様に勝機はない！'
+EN: "As long as I live, you don't stand a chance against me!"
+### U04900  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION1_S_LOWER_KEYWORD (+9)
+JP: '分を弁え、俺の粛清を受けろ！'
+EN: 'Know your place and get ready to be purged!'
+### U04901  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION1_P_UPPER_KEYWORD (+9)
+JP: '下がれ、愚かなる者！'
+EN: 'Back off, you idiots!'
+### U04902  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION1_P_MIDDLE_KEYWORD (+9)
+JP: 'この程度の力では皐月様はおろか、到底俺にも及ばぬ！'
+EN: "Your puny strength won't make me budge, let alone Lady Satsuki!"
+### U04903  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION1_P_LOWER_KEYWORD (+8)
+JP: '貴様の無力を自覚せよ！'
+EN: 'You have zero power!'
+### U04904  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION1_G_UPPER_KEYWORD (+8)
+JP: '貴様は分を弁えよ！'
+EN: "I'll put you in your place!"
+### U04905  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION1_G_MIDDLE_KEYWORD (+8)
+JP: '貴様が俺を打ち破る可能性など万に一つもありはしない！'
+EN: "You can't beat me, so don't even try!"
+### U04906  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION1_G_LOWER_KEYWORD (+9)
+JP: '自らの無力を悔いるが良い！'
+EN: 'Shame on you for being so weak!'
+### U04907  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION2_S_UPPER_KEYWORD (+8)
+JP: '貴様は俺には勝てん！'
+EN: 'You will never beat me!'
+### U04908  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION2_S_MIDDLE_KEYWORD (+13)
+JP: '俺は本能字学園の規律の番人にして模範！'
+EN: "I'm the Academy's guardian and the ideal of order!"
+### U04909  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION2_S_LOWER_KEYWORD (+8)
+JP: '貴様如きに屈するなど断じてない！'
+EN: "I won't give up to pond scum like you!"
+### U04910  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION2_P_UPPER_KEYWORD (+8)
+JP: '貴様に勝機はない！'
+EN: "You won't win!"
+### U04911  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION2_P_MIDDLE_KEYWORD (+8)
+JP: '貴様の覚悟など、皐月様や俺の覚悟に比べれば塵芥同然だ！'
+EN: "Your will is garbage compared to Lady Satsuki's... and mine!"
+### U04912  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION2_P_LOWER_KEYWORD (+9)
+JP: '自惚れもそこまでだ！'
+EN: 'Your smugness ends here!'
+### U04913  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION2_G_UPPER_KEYWORD (+9)
+JP: '勝敗は既に決した！'
+EN: 'This fight is over!'
+### U04914  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION2_G_MIDDLE_KEYWORD (+8)
+JP: '貴様のような大義無き者がいくら挑んでこようとも全て無駄だ！'
+EN: "There's no point in challenging me, if you don't have a purpose!"
+### U04915  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_DECISION2_G_LOWER_KEYWORD (+13)
+JP: '我等の牙城は小揺るぎもせん！'
+EN: "This wall doesn't budge an inch!"
+### U04916  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION0_S_LOWER_KEYWORD (+3)
+JP: '貴方にも打ち砕けはしない！'
+EN: 'You will never beat me!'
+### U04917  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION0_P_UPPER_KEYWORD (+3)
+JP: '恐れながら申し上げます！'
+EN: "Pardon my manners, m'Lady!"
+### U04918  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION0_P_MIDDLE_KEYWORD (+3)
+JP: '俺は本能字学園の最強であり絶対の盾。誰にも破られはしない'
+EN: "I am Honnouji Academy's strongest shield. No one shall break through me!"
+### U04919  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION0_P_LOWER_KEYWORD (+3)
+JP: '貴方の刃にも屈しはしない！'
+EN: "Even your blade can't take me down!"
+### U04920  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION0_G_UPPER_KEYWORD (+3)
+JP: '貴方の力はこの程度ですか！'
+EN: 'I thought you were stronger!'
+### U04921  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION0_G_LOWER_KEYWORD (+1)
+JP: 'まだまだ！もっとですよ皐月様！'
+EN: "Don't stop, Lady Satsuki! More, more!"
+### U04922  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION1_S_UPPER_KEYWORD (+3)
+JP: '無礼御免！'
+EN: 'Excuse ME!'
+### U04923  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION1_S_MIDDLE_KEYWORD (+3)
+JP: '相手が誰であろうとも手を抜くことはない！'
+EN: "I won't pull my punches, even against you!"
+### U04924  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION1_S_LOWER_KEYWORD (+3)
+JP: '俺の粛清を受けてみろ！'
+EN: 'Now get purged!'
+### U04925  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION1_P_UPPER_KEYWORD (+3)
+JP: '今回は勝たせてもらう！'
+EN: 'I will beat you!'
+### U04926  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION1_P_MIDDLE_KEYWORD (+3)
+JP: 'この本能字学園四天王相手に手を抜いたりなど、あってはなりませんぞ！'
+EN: "Don't underestimate the Elite Four of Honnouji Academy!"
+### U04927  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION1_P_LOWER_KEYWORD (+3)
+JP: 'この程度の力で満足するとでも！？'
+EN: 'You should be way stronger than that!'
+### U04928  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION1_G_UPPER_KEYWORD (+4)
+JP: '分を弁えてもらう！'
+EN: "I'm just getting started!"
+### U04929  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION1_G_MIDDLE_KEYWORD (+3)
+JP: '貴方とて俺を打ち破る可能性は万に一つもありはしない！'
+EN: "You don't stand a chance at breaking me, m'Lady!"
+### U04930  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION1_G_LOWER_KEYWORD (+3)
+JP: '存分に力を奮わせてもらう！'
+EN: "I'm harder and stronger!"
+### U04931  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION2_S_UPPER_KEYWORD (+3)
+JP: 'それでは俺には勝てない！'
+EN: "That's not enough to beat me!"
+### U04932  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION2_S_LOWER_KEYWORD (+3)
+JP: 'この勝負、負けるわけにはいかない！'
+EN: "I can't lose this battle!"
+### U04933  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION2_P_UPPER_KEYWORD (+3)
+JP: '貴方とて勝機はない！'
+EN: "You won't beat me!"
+### U04934  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION2_P_MIDDLE_KEYWORD (+3)
+JP: '皐月様の覚悟を背負うひとりとして、負けられない時もある！'
+EN: 'As someone whose will matches yours, I shall not lose!'
+### U04935  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION2_P_LOWER_KEYWORD (+3)
+JP: '俺の覚悟をみよ！'
+EN: 'Behold my resolve!'
+### U04936  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION2_G_UPPER_KEYWORD (+3)
+JP: '勝敗は決したようです！'
+EN: "Seems like the fight's been settled!"
+### U04937  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_DECISION2_G_MIDDLE_KEYWORD (+3)
+JP: '貴方のような大義を持つ者が、この程度でいいとお思いですか！'
+EN: "For someone with your ambitions, this shouldn't have happened!"
+### U04938  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C071_DECISION0_G_LOWER_KEYWORD (+1)
+JP: 'まだまだ！もっとですよ羅暁様！'
+EN: 'Not yet, Lady Ragyo! More!'
+### U04939  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_DECISION0_S_LOWER_KEYWORD
+JP: '貴様らごときに打ち砕けはせん！'
+EN: 'You will never beat me!'
+### U04940  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_DECISION0_P_UPPER_KEYWORD
+JP: '貴様らの抵抗は無意味だ！'
+EN: "It's useless to resist!"
+### U04941  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_DECISION0_P_LOWER_KEYWORD
+JP: '貴様らごときここで打ち砕く！'
+EN: 'I will destroy you!'
+### U04942  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_DECISION0_G_UPPER_KEYWORD
+JP: 'お前たちの力を見せてみろ！'
+EN: 'Show me how strong you are!'
+### U04943  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_DECISION0_G_LOWER_KEYWORD
+JP: '貴様らの攻撃、そのまま返してやる！'
+EN: 'I will take your attacks and turn them against you!'
+### U04944  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_DECISION1_S_MIDDLE_KEYWORD
+JP: 'この蟇郡苛の目の黒いうちは貴様らに勝機はない！'
+EN: "As long as I live, you don't stand a chance against me!"
+### U04945  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_DECISION1_P_LOWER_KEYWORD
+JP: '貴様らの無力を自覚せよ！'
+EN: 'You have zero power!'
+### U04946  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_DECISION1_G_MIDDLE_KEYWORD
+JP: '貴様らとて俺を打ち破る可能性など万に一つもありはしない！'
+EN: "There's no chance you'll ever defeat me!"
+### U04947  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_DECISION2_S_UPPER_KEYWORD
+JP: 'それでは俺には勝てない！'
+EN: 'You will never beat me!'
+### U04948  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_DECISION2_S_LOWER_KEYWORD
+JP: '貴様ら如きに屈するなど断じてない！'
+EN: 'I will never fall to the likes of you!'
+### U04949  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_DECISION2_P_UPPER_KEYWORD
+JP: '貴様らに勝機はない！'
+EN: "You won't win!"
+### U04950  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_DECISION2_P_MIDDLE_KEYWORD
+JP: '貴様らの覚悟など、皐月様や俺の覚悟に比べれば塵芥同然だ！'
+EN: "Your will is garbage compared to Lady Satsuki's... and mine!"
+### U04951  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_DECISION2_G_MIDDLE_KEYWORD
+JP: '貴様らのような大義無き者がいくら挑んでこようとも全て無駄だ！'
+EN: "There's no point in challenging me, if you don't have a purpose!"
+### U04952  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_ARREST_S_KEYWORD (+6)
+JP: '要点がわからん！'
+EN: "I don't know what you want!"
+### U04953  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_ARREST_P_KEYWORD (+6)
+JP: 'それが何だ、聞く耳もたんわ！'
+EN: "So what? I don't care!"
+### U04954  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_ARREST_G_KEYWORD (+6)
+JP: '長い、簡潔に纏めろ！'
+EN: 'You talk too much! Keep it short!'
+### U04955  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_ARREST_S_KEYWORD (+2)
+JP: '要点を簡潔にして頂きたい！'
+EN: 'Please! Keep it brief!'
+### U04956  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_ARREST_P_KEYWORD (+2)
+JP: '少し静かにして頂きたい！'
+EN: 'Keep quiet! Please!'
+### U04957  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_ARREST_G_KEYWORD (+2)
+JP: '不明瞭です。簡潔に纏めて頂きたい！'
+EN: "I don't understand! Please! Keep it short!"
+### U04958  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C141_ARREST_S_KEYWORD
+JP: '力を得ようが所詮二つ星。俺には遠く及ばん！'
+EN: "You have more power, but you're still a Two-Star. You'll never beat me!"
+### U04959  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C141_ARREST_P_KEYWORD
+JP: '落ち着けっ！少しおとなしくしていろ！'
+EN: 'Calm down and be quiet for a moment!'
+### U04960  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C141_ARREST_G_KEYWORD
+JP: 'その意気は良し。俺を超えたいならば行動で示せ！'
+EN: "I like your spirit. If you want to get stronger than me, you'll have to earn it!"
+### U04961  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_ARREST_S_KEYWORD
+JP: '諦めろ！貴様らでは我等の大望を阻むことなど出来ぬ！'
+EN: "Give it up. You can't stop us from realizing our ambitions!"
+### U04962  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_ARREST_P_KEYWORD
+JP: '無駄だ、貴様ら如きに屈する俺ではない！'
+EN: "You're weak. I don't bow to the likes of you!"
+### U04963  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C151_ARREST_G_KEYWORD
+JP: '笑止！その程度の力で我等に挑んでくるとはな！'
+EN: 'How dare you challenge us with that... that... THING!'
+### U04964  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_R040_ARREST_S_KEYWORD
+JP: 'ぐ……ぬおおおお……'
+EN: 'Gh... Nrrrgghh…'
+### U04965  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_R040_ARREST_P_KEYWORD
+JP: 'ぬうん！'
+EN: 'Ngh!'
+### U04966  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_FINISHARTS_01_KEYWORD
+JP: '終わりにしよう！'
+EN: "Let's end this!"
+### U04967  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_FINISHARTS_02_KEYWORD
+JP: 'ここまで言っても規律を乱すか！'
+EN: 'You still wish to disrupt order?!'
+### U04968  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_FINISHARTS_03_KEYWORD
+JP: '貴様の自主性は見限った'
+EN: 'Your freedom is revoked!'
+### U04969  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_FINISHARTS_04_KEYWORD
+JP: 'とことん型にはめてやろう！'
+EN: 'I will mold you into shape!'
+### U04970  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_FINISHARTS_05_KEYWORD
+JP: 'その不道徳、失望したぞ！'
+EN: 'Your morals disappoint me!'
+### U04971  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_FINISHARTS_06_KEYWORD
+JP: 'つくづく失望した！'
+EN: 'You disappoint me to no end!'
+### U04972  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_FINISHARTS_07_KEYWORD
+JP: 'しかし俺は寛大だ'
+EN: 'I am merciful.'
+### U04973  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_FINISHARTS_08_KEYWORD
+JP: 'だが俺は見捨てたりはせん！'
+EN: 'I shall not abandon you!'
+### U04974  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_FINISHARTS_09_KEYWORD
+JP: '学園の風紀は俺が正す！'
+EN: 'I will restore discipline to this academy!'
+### U04975  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_FINISHARTS_10_KEYWORD
+JP: 'そして学園最強の盾！'
+EN: 'And I am its strongest shield!'
+### U04976  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_FINISHARTS_11_KEYWORD
+JP: 'この誅伐をもって不問にするとしよう！'
+EN: 'After this punishment, you are free to go!'
+### U04977  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_FINISHARTS_12_KEYWORD
+JP: 'この一撃でもって更生させてやろう！'
+EN: 'This single strike shall rehabilitate you!'
+### U04978  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_FINISHARTS_13_KEYWORD
+JP: 'この俺を砕ける者などない！'
+EN: 'No one can break me!'
+### U04979  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_DEFEAT_01_KEYWORD
+JP: 'くっ、一生の不覚……！'
+EN: 'Kgh, I failed...!'
+### U04980  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_DEFEAT_02_KEYWORD
+JP: 'なに！俺が時間を計り違えた！？'
+EN: 'What?! Did I misread the time?!'
+### U04981  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_VICTORY_01_KEYWORD (+1)
+JP: '皐月様の絶対の盾であるこの蟇郡苛、そうやすやすと砕けはせん！'
+EN: "You can't beat me so easily. I am Lady Satsuki's strongest shield, after all!"
+### U04982  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_VICTORY_02_KEYWORD (+1)
+JP: '貴様の軟弱な攻撃など、この蟇郡苛に通じはせん！'
+EN: 'Your weak attacks had no effect on me! Now, go back to training!'
+### U04983  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_VICTORY_03_KEYWORD (+1)
+JP: 'これに懲りたら、学生の本分を全うする事だ！'
+EN: "Now that you've learned your lesson, go fulfill your duties as a student!"
+### U04984  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_VICTORY_01_KEYWORD (+1)
+JP: 'ご覧いただけましたか皐月様、この蟇郡苛の覚悟を！'
+EN: 'How was my resolve, Lady Satsuki? Was it everything you were hoping for?'
+### U04985  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_VICTORY_02_KEYWORD (+1)
+JP: 'この非礼、いずれ別の形で償います故、ご容赦を……'
+EN: "Forgive my rudeness, m'Lady. I'll be sure to make up for it someday soon."
+### U04986  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C021_VICTORY_03_KEYWORD (+1)
+JP: '俺が勝った……いや、この勝利は花を持たせられたという事か……'
+EN: "I can't believe I won! No, wait. Maybe she let me win that time..."
+### U04987  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C031_VICTORY_01_KEYWORD
+JP: '愚かなり！姿形を真似れば俺を倒せるとでも思ったか！'
+EN: 'Are you crazy? You think you could beat me, just by copying my appearance?!'
+### U04988  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C031_VICTORY_02_KEYWORD
+JP: '姿形を真似ようと、この覚悟まで写し取ることはできん！'
+EN: "Sure, you might look exactly like me, but you don't have the same resolve!"
+### U04989  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C031_VICTORY_03_KEYWORD
+JP: 'この蟇郡苛、雑兵などに遅れはとらん！'
+EN: 'I will never lose to a second rate soldier!'
+### U04990  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C041_VICTORY_01_KEYWORD
+JP: 'この程度で倒れるとは、不甲斐ないぞ猿投山！'
+EN: 'You disappoint me, Sanageyama. How can you lose so easily?!'
+### U04991  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C041_VICTORY_02_KEYWORD
+JP: 'この蟇郡苛の盾に勝る矛なし、ということだな'
+EN: 'My shield is so insanely tough, no sword can pierce it!'
+### U04992  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C041_VICTORY_03_KEYWORD
+JP: '猿投山、この程度では皐月様の矛とは呼べんぞ。鍛錬し直すのだな！'
+EN: "And you call yourself Lady Satsuki's sharpest sword! Go back and train some more!"
+### U04993  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C051_VICTORY_01_KEYWORD
+JP: 'この程度で倒れるとは、不甲斐ないぞ蛇崩乃音！'
+EN: "I'm disappointed, Jakuzure. How can you lose so easily?!"
+### U04994  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C051_VICTORY_02_KEYWORD
+JP: '蛇崩、お前にしては随分とあっさりとした幕引きだったな'
+EN: "I didn't expect such an early curtain call from you, Jakuzure."
+### U04995  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C051_VICTORY_03_KEYWORD
+JP: '皐月様に一番親しいお前がこの様とは……不甲斐無いにも程があるぞ！'
+EN: "You're the closest to Lady Satsuki...\nWhen she finds out you lost, she'll be so disappointed!"
+### U04996  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C061_VICTORY_01_KEYWORD
+JP: 'この程度で倒れるとは、不甲斐ないぞ犬牟田！'
+EN: "I'm shocked, Inumuta. How could you lose so easily?!"
+### U04997  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C061_VICTORY_02_KEYWORD
+JP: '継続は力なり。日頃からの鍛錬が疎かになっていたようだな'
+EN: "I can tell you haven't been training. Persistence is strength!"
+### U04998  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C061_VICTORY_03_KEYWORD
+JP: 'どうした犬牟田！貴様のデータ戦術はこんなものか！'
+EN: 'Is that all your data based combat has to offer your opponents?!'
+### U04999  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C071_VICTORY_01_KEYWORD
+JP: '皐月様の道を阻む者はすべて打ち砕く！'
+EN: "I will crush anyone who stands in Lady Satsuki's way!"
+### U05000  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C071_VICTORY_02_KEYWORD
+JP: '流石は皐月様の母。強敵であった……'
+EN: "You were tough. As expected of Lady Satsuki's mother..."

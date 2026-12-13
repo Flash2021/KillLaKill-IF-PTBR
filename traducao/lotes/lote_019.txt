@@ -1,0 +1,600 @@
+### U03801  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_00_03
+JP: '僅かなほころびもなく着心地も快適そのものだ\n伊織、良くやった'
+EN: "It fits perfectly. And there's not a single open seam.\nWell done, Iori."
+### U03802  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_00_04
+JP: '身に余るお言葉ありがとうございます'
+EN: "You're too kind, m'Lady.\nThank you for your patience."
+### U03803  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_00_05
+JP: 'それでは、纏流子との戦闘で性能チェック及び\nデータ収集を行います'
+EN: "I'll check the compatibility of yourself and Junketsu,\nbased on the data you generate while fighting Ryuko Matoi."
+### U03804  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_00_06
+JP: '戦闘のルールや収集データについてはこちらから\n説明しますので、皐月様の準備が出来ましたら始めます'
+EN: "Along the way, I'll explain the control system and \nhow it pertains to combat and special moves. \nLet me know when you're ready to start, m'Lady."
+### U03805  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_00_07
+JP: 'こちらの準備は整っている\n今すぐ始めて構わんぞ、伊織'
+EN: "I'm ready to begin immediately, Iori.\nI'm anxious to try it out."
+### U03806  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_00_08
+JP: '承知致しました\nそれでは、性能チェックを開始します'
+EN: "I'm sure you are.\nVery well, let's begin the compatibility check."
+### U03807  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_01_00
+JP: 'まず始めに、戦闘の勝利条件についてです'
+EN: 'But first, I should explain\nhow wins are achieved during combat.'
+### U03808  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_01_01
+JP: '敵に攻撃を当てると画面上の体力ゲージが減少します\nその体力ゲージを空にすると勝利です'
+EN: 'Whenever you land a hit on your enemy, \ntheir "life gauge" at the top of the screen will decrease.\nAs soon as the gauge is completely empty, you win.'
+### U03809  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_01_02
+JP: 'あり得ないことですが、皐月様の体力ゲージが空になると\n敗北となりますのでご留意下さい'
+EN: "That said, if your Life Gauge empties, you lose. \nI know that's a stretch, but please keep that in mind."
+### U03810  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_01_03
+JP: '基本となるアクションの説明をさせて頂きます'
+EN: "Now, I'll go over your basic actions with you."
+### U03811  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_01_04
+JP: '基本アクションは\n移動、ジャンプ、ガード、ステップ、追尾ダッシュ\nの5つです'
+EN: 'There are five basic actions you should master... \nmoving, jumping, guarding, stepping, and the homing dash.'
+### U03812  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_01_05
+JP: '各アクションの操作方法は、画面に表示していますので\nそちらをご確認下さい'
+EN: "I've placed the controls for each of these actions on the screen.\nSo, please feel free to confirm them."
+### U03813  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_01_06
+JP: 'それではデータを取りますので操作をお願いします'
+EN: "When you're ready, try them out.\nI'll collect your data while you do that."
+### U03814  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_01_07
+JP: '移動、ジャンプ、ステップは敵に近づいたり、\n攻撃を回避する際にご利用下さい'
+EN: 'Moving, jumping, and stepping\nlet you get closer to your opponent.\nThey can also be used to dodge their attacks.'
+### U03815  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_01_08
+JP: '追尾ダッシュは敵との距離を一気に詰めることができます\nガードは敵の攻撃が避けられない時にご利用下さい'
+EN: "Homing dash lets you close in on your enemy instantly.\nThat said, if you get too close and you find you can't dodge\ntheir attack in time, use the guard action to block it."
+### U03816  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_01_09
+JP: '皐月様、ありがとうございます\n基本アクションのチェックが完了しました'
+EN: 'Thank you, Lady Satsuki.\nI finished checking your basic actions and \nyou seem to have the hang of them.'
+### U03817  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_02_00
+JP: '続きまして、近接攻撃の説明に移ります'
+EN: 'Next, allow me to explain how to perform close-range attacks.'
+### U03818  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_02_01
+JP: '近接攻撃は文字通り近くの敵を攻撃するアクションです'
+EN: 'Close-range attacks, as you can imagine,\nare used on your enemy when they are close by.'
+### U03819  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_02_02
+JP: '「上または下」に移動しながら近接攻撃を行うと、\n対空攻撃に変化します\n空中の敵に効果的な攻撃です'
+EN: 'If you use the close-range attack while simultaneously \nmoving up or down, it becomes an anti-air attack. \nThis is especially effective against enemies that are airborne.'
+### U03820  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_02_03
+JP: '「左または右」に移動しながら近接攻撃を行うと、\n範囲攻撃に変化します\n敵の左右移動を予測すると効果的にヒットします'
+EN: "If you activate a close-range attack while moving left or right,\nit becomes what's called a horizontal attack. \nIf your enemies are moving sideways,\nthis type of attack can be most effective. "
+### U03821  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_02_04
+JP: 'その他のアクションは画面をご確認いただき、\nチェックをお願いします'
+EN: 'When you have a moment, please take a look on \nthe screen at the other types of actions that are possible.'
+### U03822  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_02_05
+JP: 'お見事です、皐月様\n近接攻撃のデータが収集できました'
+EN: 'Fantastic, Lady Satsuki. \nI had no trouble capturing your data on close-range attacks.'
+### U03823  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_03_00
+JP: '近接攻撃に続きまして、遠距離攻撃の説明に移ります'
+EN: "Next, I'd like to explain long-range attacks \nand how to activate them."
+### U03824  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_03_01
+JP: '遠距離攻撃は、敵と距離をおいて戦いたい際にご利用下さい'
+EN: 'If you prefer to keep your distance from the enemy, \nlong-range attacks are your best bet.'
+### U03825  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_03_02
+JP: '遠距離攻撃は「連打や長押し」で攻撃が変化しますので\n確認をお願い致します'
+EN: 'Long-range attacks change, \ndepending on whether you tap the button repeatedly, \nor hold it down. Go on... give it a try.'
+### U03826  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_03_03
+JP: 'ありがとうございます、皐月様\n遠距離攻撃のデータが収集できました'
+EN: 'Thank you again, Lady Satsuki. \nI had no issues capturing your data on long-range attacks.'
+### U03827  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_04_00
+JP: '次に、ブレイク攻撃の説明に移ります'
+EN: 'If you\'re ready, \nI\'ll explain "Break Attacks" and how to activate them next.'
+### U03828  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_04_01
+JP: 'ブレイク攻撃はガードしている敵にも\nダメージを与えられる強力な攻撃で、\nさらに攻撃を当てると敵を吹き飛ばす事も可能です'
+EN: "A Break Attack is a strong offensive move that \ncan literally break through your enemy's guard. \nEven better, it can send them flying like a rag doll, \ngiving you more opportunities to attack."
+### U03829  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_04_02
+JP: 'また吹き飛ばした後、ジャンプやいずれかの攻撃を\n繰り出すことで追尾することもできます'
+EN: "Once you've got your enemy airborne, \nyou can jump after them and attack, \nor unleash a barrage of attacks while they're helpless."
+### U03830  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_04_03
+JP: '流石です、皐月様\nブレイク攻撃のデータが収集できました'
+EN: "Good job, Lady Satsuki. \nI've collected a great deal of data on your Break Attacks."
+### U03831  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_05_00
+JP: '次はこれまでの応用です'
+EN: "Let's apply what you've learned so far."
+### U03832  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_05_01
+JP: 'ジャンプや追尾ダッシュ中にいずれかの攻撃を行うと、\n通常と異なる攻撃に変化します'
+EN: 'If you perform any type of attack during a jump or \na homing dash, it will turn into a different attack.'
+### U03833  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_05_02
+JP: 'ジャンプと追尾ダッシュ、\nそれぞれの状態で攻撃の確認をお願い致します'
+EN: 'Please take a look at the options for attacks \nyou can use when jumping or in a homing dash.'
+### U03834  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_05_03
+JP: '問題ありません、皐月様\n各アクションのデータが収集できました'
+EN: "Very nice, Lady Satsuki. \nI've gathered fantastic data on each of your actions."
+### U03835  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_06_00
+JP: '次の説明をさせて頂きます'
+EN: "We're just about finished, m'Lady."
+### U03836  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_06_01
+JP: '体力ゲージの下にある黄色いゲージはSPゲージと言い、\n強力なアクションをするために必要になります'
+EN: 'If you look below the Life Gauge, you\'ll see a yellow bar.\nThat\'s the "SP Gauge" and it\'s required to\nperform powerful moves.'
+### U03837  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_06_02
+JP: 'SPゲージは敵を攻撃したり、敵の攻撃を受けたり、\nガードをすると貯まります'
+EN: 'The SP Gauge starts to fill up whenever you attack, \nyou get attacked, or you guard an attack.'
+### U03838  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_06_03
+JP: 'SPゲージが50％以上あると\n強力な必殺攻撃を繰り出すことが可能です'
+EN: 'As soon as the meter fills up to \nmore than fifty percent capacity, \nyou can activate a powerful "Special Attack".'
+### U03839  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_06_04
+JP: 'または血威表明縁絶を開始することができます'
+EN: 'Or, you can activate a special feature called Bloody Valor, if you wish.'
+### U03840  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_06_05
+JP: 'お見事です、皐月様\n各アクションのデータが収集できました'
+EN: "Excellent work, Lady Satsuki.\nI've collected a great deal of data on each of your actions."
+### U03841  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_07_00
+JP: '次が最後の説明です'
+EN: "We're just about finished, m'Lady."
+### U03842  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_07_01
+JP: '血威表明縁絶(けついひょうめいえんぜつ)について\n簡単に説明いたします'
+EN: 'Allow me to take a moment to explain Bloody Valor.'
+### U03843  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_07_02
+JP: 'SPゲージが50％以上あると、\n血威表明縁絶を開始することができます'
+EN: ''
+### U03844  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_07_03
+JP: '血威表明縁絶は発動側が主張、\n被発動側は反論となります'
+EN: 'The first one to initiate Bloody Valor is on the "attack".\nConversely, whoever\'s on the receiving end is on "defense".'
+### U03845  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_07_04
+JP: '主張と反論は三すくみの関係を持っており、\n血威表明が発動した際に、主張と反論で勝敗が決します'
+EN: 'Once Bloody Valor has been initiated, \nboth sides will engage in a rock-paper-scissors-like showdown.\nOr, more specifically, "Taunt-Mock-Provoke."'
+### U03846  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_07_05
+JP: 'そこで主張が勝つと、\n発動側の血威レベルが上昇し付加効果が得られます'
+EN: 'If the attacker "wins", their Valor Level will increase\nand their attacks will be granted additional properties.'
+### U03847  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_07_06
+JP: '皐月様ですと、血威レベル1で近接攻撃がパワーアップ\n血威レベル2では必殺近接攻撃がパワーアップします'
+EN: 'For example, m\'Lady... if you reach "Valor Level 1", \nyour close-range attack power will increase. \nIf you reach Level 2, your Special Attack power will increase.'
+### U03848  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_07_07
+JP: 'そして、血威レベル3になった際にSPゲージ100％消費で\n戦維喪失奥義(せんいそうしつおうぎ)が発動可能です'
+EN: 'And finally, if you reach "Valor Level 3," \nyou can use 100% of your SP gauge to perform \na "SEN-I-SOSHITSU Secret Art."'
+### U03849  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_07_08
+JP: '戦維喪失奥義は一撃必殺の攻撃です'
+EN: 'The "SEN-I-SOSHITSU Secret Art" is an instant kill attack.'
+### U03850  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_07_09
+JP: 'ちなみに血威表明縁絶ですが、\n発動時のバーストを敵に当てることで開始しますので\n避けられないようご注意下さい'
+EN: 'Also, when you hit your enemy with the activation burst, \nyou\'ll initiate an action called "Blazing Valor". \nWhatever you do, please make sure it connects.'
+### U03851  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_07_10
+JP: '皐月様、ご協力頂きありがとうございました'
+EN: "And that's it, Lady Satsuki.\nThank you for your cooperation."
+### U03852  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_08_00
+JP: '皐月様\n戦闘の途中ですがデータ収集が完了しました'
+EN: "I know you're still fighting, Lady Satsuki. \nBut I've finished collecting your data."
+### U03853  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_08_01
+JP: '只今より解析を開始しますので、\n皐月様は纏との戦闘に集中して下さい'
+EN: "I still need time to analyze it, \nso please focus on your fight with Matoi until I'm done."
+### U03854  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_09_00
+JP: '皐月様、データの解析が完了しました\n各種数値に異常はなく、問題ありません\n以上で性能チェックは終了です'
+EN: "I finished my analysis, Lady Satsuki. \nI'm happy to report that all values are normal and no issues \nwere detected. This concludes the compatibility check. "
+### U03855  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_09_01
+JP: '今後もあらゆるサポートはお任せください！\n皐月様の悲願達成に向け、\n我々裁縫部の総力を挙げて粉骨砕身尽力致します'
+EN: "Don't forget, Lady Satsuki... all the members of \nthe Sewing Club, along with myself of course, \nare here to help with whatever you need. \nYour grand ambitions are our grand ambitions!"
+### U03856  [-]  KlkResources/S701_MES/MES_TUTORIAL_DEMO:MES_TUTORIAL_10_00
+JP: '皐月様！ご無事ですか！？\nやはり急ぎの調整に問題があったか……\n至急再縫製をいたします'
+EN: "Lady Satsuki! Are you all right?!\nI should've taken more time with the alterations... \nI'll go fix it right away, m'Lady!"
+### U03857  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_COMMON_ENTRY_1P_01_KEYWORD
+JP: 'やるぞ！'
+EN: "Let's do this!"
+### U03858  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_COMMON_ENTRY_1P_02_KEYWORD
+JP: 'ああ！'
+EN: 'Right!'
+### U03859  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_COMMON_ENTRY_1P_03_KEYWORD (+1)
+JP: '熱くなりすぎるなよ'
+EN: "Careful you don't overheat!"
+### U03860  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_COMMON_ENTRY_1P_04_KEYWORD
+JP: '鮮血！'
+EN: 'Senketsu!'
+### U03861  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_COMMON_ENTRY_1P_05_KEYWORD (+1)
+JP: '任せておけ！'
+EN: 'Leave it to me!'
+### U03862  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_ENTRY_1P_01_KEYWORD (+1)
+JP: '私の真似とはいい度胸だ！その化けの皮、ひっ剥がしてやるよ！'
+EN: "You've got some nerve copyin' me! I'll peel that fake skin right off ya!"
+### U03863  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_ENTRY_1P_02_KEYWORD (+1)
+JP: '誰だろうと関係ねぇ！邪魔する奴はぶっ潰すだけだ！'
+EN: "Copy, or not, if you're in my way, I'll kick your ass!"
+### U03864  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_ENTRY_2P_01_KEYWORD (+1)
+JP: 'それはこっちの台詞だ！どっちが本物か、ハッキリさせようじゃねぇか！'
+EN: "You're the fake! And once I get my hands on you, I'm gonna prove it!"
+### U03865  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_ENTRY_2P_02_KEYWORD (+1)
+JP: '上等だ！その鼻っ柱、へし折ってやるよ！'
+EN: "Bring it on! I'm gonna break you!"
+### U03866  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C021_ENTRY_1P_01_KEYWORD (+1)
+JP: '覚悟しな！今日こそてめぇを叩きのめしてやるよ！'
+EN: "I hope you're ready! 'Cuz this time, you're going down!"
+### U03867  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C021_ENTRY_1P_02_KEYWORD (+1)
+JP: 'やってやるよ！お前の野望やら志やら御大層に並べてる能書き全部、私が叩き潰してやる！'
+EN: 'Let\'s do this, already! I\'ll smash your "ambitions" and your "purpose"\n... and kick your bony ass off that high horse of yours!'
+### U03868  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C021_ENTRY_2P_01_KEYWORD
+JP: '上等だ！どっからでもかかってきな！'
+EN: 'Bring it on! Come at me from all sides!'
+### U03869  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C021_ENTRY_2P_02_KEYWORD
+JP: 'その上から目線もそこまでだ。今、這いつくばらせてやるよ！'
+EN: "Time you got off your high horse. In fact, how's about I knock yer ass off!"
+### U03870  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C022_ENTRY_2P_01_KEYWORD
+JP: '志なんざ知ったことか！私は私の道を行くだけだ！'
+EN: 'Ambitions my ass! I do whatever the hell I want!'
+### U03871  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C022_ENTRY_2P_02_KEYWORD
+JP: '偉そうな口叩いてんじゃねぇ！てめぇも自分のために戦ってんだろ。なら私と何も変わらねぇよ！'
+EN: 'Oh, get off your high horse!\n"Great cause"... Ha! At the end of the day, you\'re fighting for yourself, just like I am!'
+### U03872  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C031_ENTRY_1P_01_KEYWORD
+JP: '邪魔するなら容赦しねぇ！てめぇの極制服、狩らせてもらうぜ！'
+EN: "If you stand in my way, I ain't holding back!\nI'll shred that Goku Uniform right off you!"
+### U03873  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C031_ENTRY_1P_02_KEYWORD
+JP: 'どきな蟇郡！私が戦いたいのは鬼龍院皐月だ、取り巻きなんかに用はねぇよ！'
+EN: "Out of my way, Gamagoori! I'm after your boss, Satsuki.\nI got no business with her goons!"
+### U03874  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C031_ENTRY_2P_01_KEYWORD
+JP: '上等だ。やれるもんならやってみな！'
+EN: "I'd like to see you try! Bring it on, tough guy! "
+### U03875  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C031_ENTRY_2P_02_KEYWORD
+JP: '運が悪いのはお前の方だ！私に負けて、醜態を晒すことになるんだからな！'
+EN: "Luck's got nothin' to do with it.\nI'm gonna beat you and make you look like an ass in front of everyone!"
+### U03876  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C041_ENTRY_1P_01_KEYWORD
+JP: '四天王だろうが知った事か！私の邪魔は誰にもさせねぇ！'
+EN: "The Elite Four can kiss my ass! I won't let anyone stand in my way!"
+### U03877  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C041_ENTRY_1P_02_KEYWORD
+JP: '勝負だ猿投山！決着を付けようぜ！'
+EN: "It's on, Sanageyama! Time to put an end to this!"
+### U03878  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C041_ENTRY_2P_01_KEYWORD
+JP: '売られた喧嘩は買うのが主義だ！いいぜ、いつでもかかってきな！'
+EN: "If you're sellin' a fight, I'm buyin'. Sure, I'll take you on anytime!"
+### U03879  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C041_ENTRY_2P_02_KEYWORD
+JP: '受けて立つぜ！鬼龍院皐月と戦うにはお前を倒さなきゃならないのなら、そうするまでだ！'
+EN: "All right, tough guy!\nYou're on! If I gotta kick your ass to fight her, then that's just what I'll do!"
+### U03880  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C051_ENTRY_1P_01_KEYWORD
+JP: 'てめぇの演奏に興味はねぇ！手っ取り早く退場させてやるよ！'
+EN: "I don't give a damn about your crappy beats!\nI'm kicking you off the stage!"
+### U03881  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C051_ENTRY_1P_02_KEYWORD
+JP: 'お前なんかに用はねぇ！さっさと鬼龍院皐月を出しな！'
+EN: "I don't got any business with you! Just gimmie Satsuki already, or else!"
+### U03882  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C051_ENTRY_2P_01_KEYWORD
+JP: '随分威勢がいいじゃねぇか！やれるもんならやってみやがれ！'
+EN: "Let's see you try it, you lil' pip-squeak!\nI'm gonna punch that smirk right off your face!"
+### U03883  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C051_ENTRY_2P_02_KEYWORD
+JP: 'いい気になるのも今のうちだ！最後に這いつくばるのは、てめぇの方だからな！'
+EN: "Yeah, keep talkin' shit.\nWhen I get through with you, you'll be kissin' the ground and beggin' for mercy!"
+### U03884  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C061_ENTRY_1P_01_KEYWORD
+JP: 'データを取ろうが意味ねぇよ！私と鮮血は一分一秒と進化してるからな！'
+EN: "Taking our data's pointless!\nSenketsu and I are evolving every second of every minute!"
+### U03885  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C061_ENTRY_1P_02_KEYWORD
+JP: 'データなんて取らせねぇ！お前なんか、瞬殺してやるぜ！'
+EN: "You ain't getting no data on me! I'm gonna pull yer plug!"
+### U03886  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C061_ENTRY_2P_01_KEYWORD
+JP: 'やってみなきゃわかんねぇよ！喧嘩は気合と根性だからな！'
+EN: "We'll see about that!\nWinning a fight's about who's stronger and who's got more guts!"
+### U03887  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C061_ENTRY_2P_02_KEYWORD
+JP: 'データを取る暇なんか与えねぇ！瞬殺してやるから覚悟しろ！'
+EN: "You won't have time to.\nI'm gonna kick your ass before you know it, dork."
+### U03888  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C071_ENTRY_1P_01_KEYWORD
+JP: 'お呼びじゃねぇよ！子供の喧嘩に親が出てくるもんじゃないぜ！'
+EN: "No one asked you here!\nParents aren't supposed to get involved with their kid's fights."
+### U03889  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C071_ENTRY_1P_02_KEYWORD
+JP: 'あんたが鬼龍院皐月の母親か、親子揃って上から目線でいけ好かねぇな！'
+EN: "So you're Kiryuin's mom, eh?\nYou both need to get knocked off those high horses of yours!"
+### U03890  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C071_ENTRY_2P_01_KEYWORD
+JP: '子が子なら親も親ってか？親子揃っていけ好かねぇ奴らだぜ！'
+EN: "You're just like your kid... a big mouth, blowing a lot of hot air. You're both full of it!"
+### U03891  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C071_ENTRY_2P_02_KEYWORD
+JP: 'てめぇ、父さんの事なにか知ってやがるな！？洗いざらい吐いてもらうぜ！'
+EN: "You know about my Dad?!\nI'm gonna start takin' you apart and I won't stop 'till you tell me everything!"
+### U03892  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C081_ENTRY_1P_01_KEYWORD
+JP: '針目縫！てめぇとの決着、ここで付けてやるぜ！'
+EN: 'Nui Harime! Get ready to settle things right here, right now!'
+### U03893  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C081_ENTRY_1P_02_KEYWORD
+JP: '年貢の納め時だ！大人しく観念するんだな！'
+EN: "I'll make you pay for what you did... in blood!"
+### U03894  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C081_ENTRY_2P_01_KEYWORD
+JP: '私はお前と遊んでる暇なんてねぇんだよ！'
+EN: "Are you crazy? I don't got time to play with you!"
+### U03895  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C081_ENTRY_2P_02_KEYWORD
+JP: 'もうお前の言葉に踊らされたりはしない。私は真実を知るためにお前と戦うだけだ！'
+EN: "You tryin' to get under my skin again? Well, watch out, cupcake. I'm onto ya now! "
+### U03896  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C141_ENTRY_1P_01_KEYWORD (+1)
+JP: '準備はいいか！勝負は勝負だ、手加減は無しで行くぜ！'
+EN: "You ready, or what! A fight's a fight, so don't hold back!"
+### U03897  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C141_ENTRY_1P_02_KEYWORD (+1)
+JP: '行くぞマコ！よくわからねぇが、相手になってやるぜ！'
+EN: "I don't know why I'm fighting you, but whatever! Let's go!"
+### U03898  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C151_ENTRY_1P_01_KEYWORD
+JP: 'いい機会だ！てめぇらの露出癖、私が矯正してやるよ！'
+EN: "Sweet! Now's my chance to take that thing apart and expose your nudist bullshit!"
+### U03899  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C151_ENTRY_1P_02_KEYWORD
+JP: 'ふざけた格好しやがって……その妙な乗り物ごと叩き切ってやるよ！'
+EN: "Quit fartin' around.\nI'll cut you down along with that weird-ass robot of yours!"
+### U03900  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C151_ENTRY_2P_01_KEYWORD
+JP: 'はぁ……その尻丸出しのデザイン、どうにかならなかったのか？'
+EN: 'Duuude! Do you really fight like that?\nYour asses are hanging out!'
+### U03901  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C151_ENTRY_2P_02_KEYWORD
+JP: 'うるせぇ変態野郎ども！それ以上脱いだら本気でぶっ飛ばすからな'
+EN: "If you friggin' pervs get any more naked, I'm gonna kick BOTH yer asses!"
+### U03902  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_NEAR_01_KEYWORD
+JP: '突っ込むぞ！鮮血！'
+EN: "We're going in, Senketsu!"
+### U03903  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_NEAR_02_KEYWORD
+JP: 'いっけえええ！'
+EN: 'Gooooo!'
+### U03904  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_NEAR_03_KEYWORD
+JP: 'こいつで…どうだ！'
+EN: 'How about this?!'
+### U03905  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_NEAR_04_KEYWORD
+JP: 'うおおりゃあっ！'
+EN: 'Uooorya!'
+### U03906  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_FAR_01_KEYWORD
+JP: 'いくぞ！\u3000おう！'
+EN: "Let's go!\u3000Yeah!"
+### U03907  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_FAR_02_KEYWORD
+JP: '片太刀バサミ武滾流猛怒！'
+EN: 'Scissor Blade: Decapitation Mode!'
+### U03908  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_FAR_03_KEYWORD
+JP: 'くたばりやがれええ！'
+EN: "You're going down!"
+### U03909  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_FAR_04_KEYWORD
+JP: '鮮血！\u3000承知した'
+EN: 'Senketsu!\u3000I gotcha!'
+### U03910  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_FAR_05_KEYWORD
+JP: 'いっくぜえええ！'
+EN: "Let's gooo!"
+### U03911  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_BREAK_01_KEYWORD
+JP: '少し無茶するぞ、鮮血！'
+EN: 'Senketsu! This is gonna hurt!'
+### U03912  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_BREAK_02_KEYWORD
+JP: '目は回すなよ'
+EN: "You're making me dizzy."
+### U03913  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_BREAK_03_KEYWORD
+JP: 'トドメだっ！'
+EN: 'Time to finish it!'
+### U03914  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_BREAK_04_KEYWORD
+JP: 'でえええいっ！'
+EN: 'Yeeeeeeaaaaa!'
+### U03915  [RYU/GAM]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SP_BREAK_05_KEYWORD (+2)
+JP: 'うおおおお！'
+EN: 'Uoooogh!'
+### U03916  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SSP_BREAK_01_KEYWORD (+1)
+JP: 'いくぞ！鮮血！'
+EN: "Let's go! Senketsu!"
+### U03917  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SSP_BREAK_02_KEYWORD
+JP: '無茶はするなよ！'
+EN: "Don't overdo it!"
+### U03918  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SSP_BREAK_03_KEYWORD
+JP: 'こいつは、オマケだ！'
+EN: "Here's a bonus one!"
+### U03919  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_SSP_BREAK_04_KEYWORD
+JP: '鉄拳粉砕！ってな！'
+EN: "Teh! Ken! Fun! Sai!  Don't lose your way!"
+### U03920  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION0_S_UPPER_KEYWORD (+27)
+JP: '気に入らねぇ！'
+EN: 'Screw you!'
+### U03921  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION0_S_MIDDLE_KEYWORD (+13)
+JP: 'ぶっ潰してやるよ、お前の御大層に並べてる野望やら能書きやら全部！'
+EN: "I'll crush it all. Your ambitions, your purpose..."
+### U03922  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION0_S_LOWER_KEYWORD (+27)
+JP: '何もかもな！'
+EN: "I'll destroy all of it!"
+### U03923  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION0_P_UPPER_KEYWORD (+27)
+JP: '鬱陶しいにも程があるぞ！'
+EN: "God, you're so annoying!"
+### U03924  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION0_P_MIDDLE_KEYWORD (+27)
+JP: 'どいつもこいつも好き勝手言いたい放題言いやがって！'
+EN: "All of you keep goin' on and on about nothing!"
+### U03925  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION0_P_LOWER_KEYWORD (+27)
+JP: 'うるせぇんだよ！'
+EN: 'Shut up already!'
+### U03926  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION0_G_UPPER_KEYWORD (+27)
+JP: 'どうした、この程度か！'
+EN: "What's wrong? Is that all you got?!"
+### U03927  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION0_G_MIDDLE_KEYWORD (+27)
+JP: 'でかい口叩いた割には随分あっけないじゃねぇか！'
+EN: "You're all talk and no action! Put up or shut up!"
+### U03928  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION0_G_LOWER_KEYWORD (+27)
+JP: '出直してきやがれ！'
+EN: "C'mon, let's go! You and me!"
+### U03929  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION1_S_UPPER_KEYWORD (+27)
+JP: '観念するんだな！'
+EN: 'Better run while you can!'
+### U03930  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION1_S_MIDDLE_KEYWORD (+24)
+JP: 'お前と違って私はひとりじゃない、私と鮮血のふたりで戦ってるんだ！'
+EN: "I ain't alone like you! I got Senketsu and we'll kick your ass together!"
+### U03931  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION1_S_LOWER_KEYWORD (+25)
+JP: 'お前なんかに負けねぇよ！'
+EN: "I ain't never gonna lose to you!"
+### U03932  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION1_P_UPPER_KEYWORD (+27)
+JP: '勝手言ってんじゃねぇ！'
+EN: 'Oh, shut yer hole!'
+### U03933  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION1_P_MIDDLE_KEYWORD (+12)
+JP: '私は誰にも従わねぇ！誰が何て言おうと構いはしない、私は私の道を行く！'
+EN: "I don't follow orders! I don't care what anyone says, I walk my own path!"
+### U03934  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION1_P_LOWER_KEYWORD (+27)
+JP: '邪魔はさせねぇ！'
+EN: 'Get outta my way!'
+### U03935  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION1_G_UPPER_KEYWORD (+27)
+JP: 'さっさと諦めな！'
+EN: 'Give it up already!'
+### U03936  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION1_G_MIDDLE_KEYWORD (+25)
+JP: '今の私と鮮血に、お前の力なんて遠く及ばねぇよ！'
+EN: "Me and Senketsu are way stronger! You don't stand a chance against us!"
+### U03937  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION1_G_LOWER_KEYWORD (+27)
+JP: 'とっとと尻尾巻いて帰りな！'
+EN: 'Give up and get outta my way!'
+### U03938  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION2_S_UPPER_KEYWORD (+27)
+JP: 'お前じゃ話にならねぇよ！'
+EN: 'You got no chance at beating me!'
+### U03939  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION2_S_MIDDLE_KEYWORD (+27)
+JP: '私と鮮血は今よりもっと強くならなきゃいけねぇんだ！'
+EN: 'Senketsu and me are even stronger! So watch yer ass!'
+### U03940  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION2_S_LOWER_KEYWORD (+27)
+JP: '足止め食ってるヒマはねぇ！'
+EN: "Don't even think you can stop us!"
+### U03941  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION2_P_UPPER_KEYWORD (+27)
+JP: '邪魔すんじゃねぇ！'
+EN: 'Get outta my way!'
+### U03942  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION2_P_MIDDLE_KEYWORD (+26)
+JP: '私は父さんが何で殺されたのか知らなきゃならないんだ！'
+EN: 'I need to know why my father was killed!'
+### U03943  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION2_P_LOWER_KEYWORD (+25)
+JP: 'お前に付き合ってるヒマはねぇ！'
+EN: "I don't got time to mess around with you!"
+### U03944  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION2_G_UPPER_KEYWORD (+27)
+JP: 'もう終わりにしようぜ！'
+EN: "Let's end this now!"
+### U03945  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION2_G_MIDDLE_KEYWORD (+27)
+JP: '私に戦いを挑んだのがお前の運の尽きだったみてぇだな！'
+EN: 'This fight was over the second you opened that big, fat, stupid mouth of yours!'
+### U03946  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C011_DECISION2_G_LOWER_KEYWORD (+27)
+JP: '雑魚はすっこんでな！'
+EN: 'Back off, you ass wipe!'
+### U03947  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C151_DECISION1_S_MIDDLE_KEYWORD
+JP: '私はひとりじゃない、私と鮮血のふたりで戦ってるんだ！'
+EN: "I'm not alone. If you wanna fight me, you gotta fight me and Senketsu!"
+### U03948  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C151_DECISION1_S_LOWER_KEYWORD
+JP: 'お前らなんかに負けねぇよ！'
+EN: "I won't lose to you dorks!"
+### U03949  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C151_DECISION1_P_MIDDLE_KEYWORD
+JP: '私は誰にも従わねぇ！誰が何て言おうと構いはしない、私は私の道を行く！'
+EN: "I don't care what anyone says! I don't follow orders! I do whatever the hell I want! "
+### U03950  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C151_DECISION1_G_MIDDLE_KEYWORD (+1)
+JP: '今の私と鮮血に、お前らの力なんて遠く及ばねぇよ！'
+EN: "Me and Senketsu are way stronger! You don't stand a chance against us!"
+### U03951  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C151_DECISION2_P_MIDDLE_KEYWORD
+JP: '私は父さんが何で殺されたのか知らなきゃならないんだ！'
+EN: "My dad was straight up murdered! And I'm gonna find out why!"
+### U03952  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_C151_DECISION2_P_LOWER_KEYWORD (+1)
+JP: 'お前らに付き合ってるヒマはねぇ！'
+EN: "I don't got time to mess around with you!"
+### U03953  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION0_S_UPPER_KEYWORD (+1)
+JP: '私はお前を許さねぇ！'
+EN: "I'm gonna make you pay!"
+### U03954  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION0_S_MIDDLE_KEYWORD (+1)
+JP: 'お前らの勝手な理屈なんざ知らねぇし、聞く気もねぇ！'
+EN: "I don't give a rat's ass what you say anymore!"
+### U03955  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION0_S_LOWER_KEYWORD (+1)
+JP: '父さんの敵、取らせてもらう！'
+EN: "You killed my dad and now I'll kill you!"
+### U03956  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION0_P_UPPER_KEYWORD (+1)
+JP: 'お前の減らず口を聞く気はねぇ！'
+EN: "Stop talkin', 'cuz I'm done listening!"
+### U03957  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION0_P_MIDDLE_KEYWORD
+JP: 'てめぇをぶっ倒して、父さんを殺した理由を聞かせてもらう！'
+EN: "I'm gonna beat yer damn head in and force you to tell my why you killed my dad!"
+### U03958  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION0_P_LOWER_KEYWORD (+1)
+JP: '覚悟しろ、針目縫！'
+EN: 'Get ready to die, Nui!'
+### U03959  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION0_G_UPPER_KEYWORD (+1)
+JP: '舐めんじゃねぇ！'
+EN: "Don't screw with me!"
+### U03960  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION0_G_MIDDLE_KEYWORD (+1)
+JP: '私と鮮血の２人なら貴様如きに遅れは取らねぇよ！'
+EN: 'With Senketsu on my side, we can take anything you dish out! '
+### U03961  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION0_G_LOWER_KEYWORD (+1)
+JP: 'いつまでも余裕ぶっこいてられると思うなよ！'
+EN: "Quit acting like it's no big deal, you lil psycho!"
+### U03962  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION1_S_UPPER_KEYWORD (+1)
+JP: '遅すぎて欠伸が出ちまいそうだ！'
+EN: "You're so slow I'm getting bored."
+### U03963  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION1_S_MIDDLE_KEYWORD (+1)
+JP: 'お前の動きはそんな亀みたいに遅かったか？'
+EN: "I'd have more fun fighting a turtle than you."
+### U03964  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION1_S_LOWER_KEYWORD (+1)
+JP: 'もっと本気を出してもいいんだぜ！'
+EN: "Oh, c'mon! You can do better than that!"
+### U03965  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION1_P_UPPER_KEYWORD (+1)
+JP: 'ふざけるのも大概にしろ！'
+EN: "Time to stop fartin' around!"
+### U03966  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION1_P_MIDDLE_KEYWORD (+1)
+JP: 'お前の薄っぺらい言葉からは、何も響いてこねぇんだよ！'
+EN: "You keep flappin' yer mouth, but I ain't hearing what I wanna know!"
+### U03967  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION1_P_LOWER_KEYWORD (+1)
+JP: '上っ面だけの戯れ言なんか、聞く気はねぇ！'
+EN: "Shut up! I'm sick of listening to yer B.S.!"
+### U03968  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION1_G_UPPER_KEYWORD (+1)
+JP: 'どうしたどうした、随分辛そうだな！'
+EN: "What's wrong? You getting tired, or something?"
+### U03969  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION1_G_MIDDLE_KEYWORD (+1)
+JP: 'てめぇのヘラヘラした面、引きつって見えるぜ！'
+EN: "Aww, your face is all busted up. How 'bout I straighten it out for ya?"
+### U03970  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION1_G_LOWER_KEYWORD (+1)
+JP: '違うってんなら、なんとか言ってみな！'
+EN: "What's wrong? Cat got yer tongue?"
+### U03971  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION2_S_UPPER_KEYWORD (+1)
+JP: '鬱陶しいんだよ！'
+EN: 'You piss me off!'
+### U03972  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION2_S_MIDDLE_KEYWORD (+1)
+JP: 'お前のムダ話に付き合ってやれるほど、私の気は長くねぇ！'
+EN: "What's with you? Every time you open yer mouth, a load of crap falls out!"
+### U03973  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION2_S_LOWER_KEYWORD (+1)
+JP: '弁解は叩きのめした後、聞いてやる！'
+EN: 'You can talk after I beat the piss outta you.'
+### U03974  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION2_P_UPPER_KEYWORD (+1)
+JP: 'お前の戯れ言は、もううんざりだ！'
+EN: "Getting bored of your yappin'!"
+### U03975  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION2_P_MIDDLE_KEYWORD (+1)
+JP: 'てめぇのやったことは、きっちり落とし前をつけてもらう！'
+EN: "I'm gonna bust yer teeth out and make you pay for what you did! "
+### U03976  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION2_P_LOWER_KEYWORD (+1)
+JP: '父さんを殺した罪、償ってもらう！'
+EN: "You killed my dad and now... I'm gonna kill you!"
+### U03977  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION2_G_UPPER_KEYWORD (+1)
+JP: 'どうやら此処までみたいだな！'
+EN: "You're not lookin' so hot now!"
+### U03978  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION2_G_MIDDLE_KEYWORD
+JP: 'お前がいくら強かろうが1人だ。2人で戦ってる私達には勝てねぇよ！'
+EN: "It doesn't matter how strong you are, you're all by your lonesome.\nYou can't beat me and Senketsu!"
+### U03979  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R030_DECISION2_G_LOWER_KEYWORD (+1)
+JP: '観念するんだな、針目縫！'
+EN: "You're done! Give it up already! "
+### U03980  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION0_S_UPPER_KEYWORD
+JP: '相手が誰だろうが関係ねぇ！'
+EN: "I don't give a damn who you are!"
+### U03981  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION0_S_MIDDLE_KEYWORD
+JP: 'どんな理由があろうとも、喧嘩を売られたからには引き下がれねぇな！'
+EN: "If you're lookin' for a fight, you're gonna get one. I won't chicken out!"
+### U03982  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION0_S_LOWER_KEYWORD
+JP: '向かってくるやつは全員叩き潰す！'
+EN: "If you're stupid enough to get in my way, I'll put you down!"
+### U03983  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION0_P_UPPER_KEYWORD
+JP: '細かいことなんて知るか！'
+EN: 'Details, sch-metails. Whatever!'
+### U03984  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION0_P_MIDDLE_KEYWORD
+JP: '寝ぼけてるっていうんなら、ぶん殴って叩き起こすだけだ！'
+EN: "I don't care if you're out of it. I'll just wail on you 'till you perk up!"
+### U03985  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION0_P_LOWER_KEYWORD
+JP: 'ついでに溜まった鬱憤、晴らさせてもらうぜ！'
+EN: "While I'm at it, I think I'll work out summa this pent-up rage!"
+### U03986  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION0_G_UPPER_KEYWORD
+JP: 'はっ、まんまと操られるなんてなぁ！'
+EN: 'Ha! Look who got their ass controlled! '
+### U03987  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION0_G_MIDDLE_KEYWORD
+JP: '偉そうに講釈たれて粋がってた割りに情けねぇ奴だな！'
+EN: "You were all lookin' down on me and lecturing me a while ago."
+### U03988  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION0_G_LOWER_KEYWORD
+JP: 'さっさと起きて反省しな！'
+EN: 'Time for you to wake up and realize what an asshole you were.'
+### U03989  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION1_S_UPPER_KEYWORD
+JP: 'こんなもんじゃねぇだろ！'
+EN: "That can't be all you got!"
+### U03990  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION1_S_MIDDLE_KEYWORD
+JP: '本能字学園生徒会はこんな弱っちい奴らの集まりだったか！？'
+EN: "What happened to you?!\nI don't remember Honnouji's Student Council bein' so weak! "
+### U03991  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION1_S_LOWER_KEYWORD
+JP: '今のお前らじゃ勝ち目はねぇよ！'
+EN: "Y'all don't stand a chance against me now!"
+### U03992  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION1_P_UPPER_KEYWORD
+JP: 'くだらねぇ手、使いやがって！'
+EN: "Yer cheap tricks ain't gonna work on me!"
+### U03993  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION1_P_MIDDLE_KEYWORD
+JP: '私はこいつらに恨みはあれど恩はねぇ、どうなろうと知ったことか！'
+EN: "I don't care what happens to these assholes.\nI got problems of my own. I don't owe 'em nothing!"
+### U03994  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION1_P_LOWER_KEYWORD
+JP: '思う存分やらせてもらうぜ！'
+EN: "I'm going all out. Like always!"
+### U03995  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION1_G_UPPER_KEYWORD
+JP: 'ああ、邪魔くせぇ！'
+EN: 'Agh! Beat it!'
+### U03996  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION1_G_MIDDLE_KEYWORD
+JP: 'てめぇらのおもりをしてるこっちの身になりやがれ！'
+EN: "I'm sick and tired of bein' your babysitter!"
+### U03997  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION1_G_LOWER_KEYWORD
+JP: 'ぐずってねぇで、早く正気に戻りな！'
+EN: "Quit dickin' around and get back to normal already!"
+### U03998  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION2_S_UPPER_KEYWORD
+JP: 'おいおい、どうした！'
+EN: "The hell's up with you?!"
+### U03999  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION2_S_MIDDLE_KEYWORD
+JP: '随分無理してるみたいじゃねぇか、動きがトロくなってるぜ！'
+EN: "You're so slow! What's wrong? You getting tired?"
+### U04000  [RYU]  KlkResources/S701_MES/MES_011_RYU_ACT:C011_VS_R040_DECISION2_S_LOWER_KEYWORD
+JP: 'すぐ楽にしてやるよ！'
+EN: "I'll make sure you take a nice long nap!"

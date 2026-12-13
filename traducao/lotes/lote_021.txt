@@ -1,0 +1,600 @@
+### U04201  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_FAR_04_KEYWORD
+JP: 'おう、任せておけ！'
+EN: 'Yeah, leave it to me!'
+### U04202  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_FAR_05_KEYWORD
+JP: '弩血盛武滾流猛怒！'
+EN: 'Dual-Blade Decapitation Mode!'
+### U04203  [RYU/SAT/JYA]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_FAR_06_KEYWORD (+3)
+JP: 'はあああ！'
+EN: 'Haaah!'
+### U04204  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_FAR_07_KEYWORD
+JP: 'うらぁ！'
+EN: 'Uragh!'
+### U04205  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_FAR_08_KEYWORD
+JP: 'せいっ！'
+EN: 'Yah!'
+### U04206  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_FAR_09_KEYWORD
+JP: 'せえい！'
+EN: 'Yaaah!'
+### U04207  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_FAR_10_KEYWORD
+JP: 'うりゃあっ！'
+EN: 'Urya!'
+### U04208  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_FAR_11_KEYWORD
+JP: 'うりゃあああ！'
+EN: 'Uryaaagh!'
+### U04209  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_FAR_12_KEYWORD
+JP: '仕掛けるぞ！\u3000了解！'
+EN: "We're setting 'em up!\u3000Roger!"
+### U04210  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_FAR_13_KEYWORD
+JP: 'いけるか！？\u3000任せておけ！'
+EN: 'You ready for this?!\u3000Leave it to me!'
+### U04211  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_FAR_14_KEYWORD
+JP: 'これでも喰らえ！'
+EN: 'Take this!'
+### U04212  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_FAR_15_KEYWORD
+JP: 'まだまだあああ！'
+EN: "I'm not done yet!"
+### U04213  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_BREAK_01_KEYWORD
+JP: 'やってやらぁ！'
+EN: 'I got this!'
+### U04214  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_BREAK_02_KEYWORD
+JP: 'アレをやるぞ、鮮血！'
+EN: "Let's do the thing, Senketsu!"
+### U04215  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_BREAK_03_KEYWORD
+JP: 'アレか、了解した'
+EN: "Alright, let's do it."
+### U04216  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_BREAK_05_KEYWORD
+JP: 'おおおおおっ！'
+EN: 'Oooooh!'
+### U04217  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_BREAK_06_KEYWORD
+JP: '喰らいやがれえええっ！'
+EN: 'Taaake thiiiis!'
+### U04218  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_BREAK_07_KEYWORD
+JP: 'せえいっ！'
+EN: 'Yaaaah!'
+### U04219  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_BREAK_08_KEYWORD
+JP: 'そこだあああっ！'
+EN: 'Thereeeee!!!'
+### U04220  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SP_BREAK_09_KEYWORD
+JP: 'いけるか！？\u3000任せろ！'
+EN: 'You got this?!\u3000Leave it to me!'
+### U04221  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_01_KEYWORD
+JP: 'いっくぞおおおっ！'
+EN: 'Here we gooo!'
+### U04222  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_02_KEYWORD
+JP: 'いくぞおお！'
+EN: "Let's gooo!"
+### U04223  [RYU/INU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_03_KEYWORD (+1)
+JP: 'やああああ！'
+EN: 'Yaaah!'
+### U04224  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_04_KEYWORD
+JP: '喰らいやがれええ！'
+EN: "Have s'more!"
+### U04225  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_05_KEYWORD
+JP: 'やってやろうぜ、鮮血！'
+EN: "Let's do this, Senketsu!"
+### U04226  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_06_KEYWORD
+JP: 'ああ、盛大にいこう！'
+EN: "Yeah, let's make it count!"
+### U04227  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_07_KEYWORD
+JP: '任せろ！'
+EN: 'Leave it to me!'
+### U04228  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_08_KEYWORD (+1)
+JP: '流子！'
+EN: 'Ryuko!'
+### U04229  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_09_KEYWORD
+JP: '終わりだあああっ！'
+EN: "You're finished!"
+### U04230  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_10_KEYWORD
+JP: 'トドメだあああっ！'
+EN: "It's ooooveeeer!"
+### U04231  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_11_KEYWORD
+JP: '逃げても無駄だ！'
+EN: 'No point running!'
+### U04232  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_12_KEYWORD (+1)
+JP: '逃げられると思うなよ！'
+EN: "Can't get away from this one!"
+### U04233  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_13_KEYWORD
+JP: 'アレをやるぞ！'
+EN: "Let's do the thing!"
+### U04234  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_14_KEYWORD
+JP: 'スピードを上げるぞ！'
+EN: "Let's speed things up!"
+### U04235  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_15_KEYWORD
+JP: '了解した、思いっきりやるぞ！'
+EN: 'Roger that, full throttle!'
+### U04236  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_SSP_BREAK_16_KEYWORD
+JP: 'やってやるよ！'
+EN: "I'm doin' this!"
+### U04237  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C011_DECISION0_S_MIDDLE_KEYWORD (+13)
+JP: 'ぶっ潰してやるよ、お前の御大層に並べてる野望やら能書きやら全部！'
+EN: 'I\'ll crush everything!\nYour "great" ambitions, your perverted sense of self-worth, or whatever!'
+### U04238  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C011_DECISION1_S_MIDDLE_KEYWORD
+JP: 'お前と違って私はひとりじゃない、私と鮮血のふたりで戦ってるんだ！'
+EN: "I ain't alone like you!\nI got Senketsu and we'll kick your ass together!"
+### U04239  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C011_DECISION1_P_MIDDLE_KEYWORD (+13)
+JP: '私は誰にも従わねぇ！誰が何て言おうと構いはしない、私は私の道を行く！'
+EN: "I don't follow orders!\nI don't care what anyone says, I walk my own path!"
+### U04240  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C151_DECISION1_S_MIDDLE_KEYWORD
+JP: '私はひとりじゃない、私と鮮血のふたりで戦ってるんだ！'
+EN: "I ain't alone like you! I got Senketsu and we'll kick your ass together!"
+### U04241  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C151_DECISION1_S_LOWER_KEYWORD
+JP: 'お前らなんかに負けねぇよ！'
+EN: "I ain't never gonna lose to you!"
+### U04242  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R070_DECISION0_P_MIDDLE_KEYWORD
+JP: 'てめぇをぶっ倒して、父さんを殺した理由を聞かせてもらう！'
+EN: "I'm gonna beat you down and make you spit out why you killed Dad!"
+### U04243  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R070_DECISION2_G_MIDDLE_KEYWORD
+JP: 'お前がいくら強かろうが1人だ。2人で戦ってる私達には勝てねぇよ！'
+EN: "No matter how strong you are, you're alone.\nYou can't defeat the two of us!"
+### U04244  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION0_S_UPPER_KEYWORD
+JP: '決着をつけようぜ！'
+EN: "Let's settle this!"
+### U04245  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION0_S_MIDDLE_KEYWORD
+JP: 'てめぇを倒せば全部終わるんだろ？なら、やる事は変わらねぇ！'
+EN: "All I got to do to end this, is beat you? I'm down with that."
+### U04246  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION0_S_LOWER_KEYWORD
+JP: 'さっさとカタを付けてやる！'
+EN: "I'll finish you off nice and quick!"
+### U04247  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION0_P_UPPER_KEYWORD
+JP: 'ったく、面倒事に巻き込みやがって！'
+EN: "Can't believe I got mixed up in this 'cuz of you."
+### U04248  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION0_P_MIDDLE_KEYWORD
+JP: 'お前らの事情は知らねぇが、お前を倒せば丸く収まるんだろ？'
+EN: "I don't know what's up with you, but everything's over if I put you down, right?"
+### U04249  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION0_P_LOWER_KEYWORD
+JP: '手っ取り早く片付けさせてもらうぜ！'
+EN: "I'm gonna end this right now!"
+### U04250  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION0_G_UPPER_KEYWORD
+JP: '虎の威を借る狐ってわけか？'
+EN: "You're all bark and no bite."
+### U04251  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION0_G_MIDDLE_KEYWORD
+JP: 'デカけりゃ怖気づくなんて思ったら大間違いだぜ！'
+EN: "If you thought I'd be scared 'cuz you're bigger than me, think again!"
+### U04252  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION0_G_LOWER_KEYWORD
+JP: 'がっかりさせてくれるなよ！'
+EN: "Let's see how bad-ass you are!"
+### U04253  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION1_S_UPPER_KEYWORD
+JP: 'しつこい奴だな！'
+EN: "Damn, you're stubborn!"
+### U04254  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION1_S_MIDDLE_KEYWORD
+JP: '図体でかいだけのウスノロなんて私の敵じゃねぇよ！'
+EN: "I ain't scared of no old blob! Get ready to get stomped!"
+### U04255  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION1_S_LOWER_KEYWORD
+JP: 'いい加減、負けを認めるんだな！'
+EN: "You can't beat me. Give it up already! "
+### U04256  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION1_P_UPPER_KEYWORD
+JP: 'はっ、大したことねぇな！'
+EN: "Hah! That wasn't a big deal!"
+### U04257  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION1_P_MIDDLE_KEYWORD
+JP: 'お前の無駄にでかい図体は見掛け倒しか？'
+EN: "Size don't matter if ya don't know how to use it!"
+### U04258  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION1_P_LOWER_KEYWORD
+JP: '拍子抜けだな！'
+EN: 'What a letdown!'
+### U04259  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION1_G_UPPER_KEYWORD
+JP: '情けねぇな！'
+EN: 'What a pathetic monster!'
+### U04260  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION1_G_MIDDLE_KEYWORD
+JP: '仰々しいナリしてる癖に、蓋を開けてみればこの様か！'
+EN: "You were acting all tough before. But it looks like you're just another wimp!"
+### U04261  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION1_G_LOWER_KEYWORD
+JP: '張子の虎ってのはこの事だな！'
+EN: "You ain't near as strong as you think, blob!"
+### U04262  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION2_S_UPPER_KEYWORD
+JP: 'ここまでだぜ！'
+EN: 'This is the end!'
+### U04263  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION2_S_MIDDLE_KEYWORD
+JP: '残念だったな。お前の大層高慢な野望とやらも全部終わりだ！'
+EN: "You're done, your dumb plans for takin' over the world are done.\nYou're a loser all around!"
+### U04264  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION2_S_LOWER_KEYWORD
+JP: '大人しく観念しやがれ！'
+EN: "I'm gonna shut yer ass up for good!"
+### U04265  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION2_P_UPPER_KEYWORD
+JP: '往生際が悪いな！'
+EN: "You don't know when to give up!"
+### U04266  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION2_P_MIDDLE_KEYWORD
+JP: '栄枯盛衰は世の理ってな。年貢の納め時だ！'
+EN: "Our world is governed by a series of ups and downs.\nIt's time for you pay up!"
+### U04267  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION2_P_LOWER_KEYWORD
+JP: 'そろそろ終わりにしてやるよ！'
+EN: "I think it's time to end this."
+### U04268  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION2_G_UPPER_KEYWORD
+JP: 'お前らの高慢な企みなんて知るか！'
+EN: "I don't give a damn who you are, or what you want!"
+### U04269  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION2_G_MIDDLE_KEYWORD
+JP: 'てめぇに恨みはねぇが、私の大切なものを壊すってんなら話は別だ！'
+EN: "I got nothing against you,\nbut if you're gonna destroy what's important to me, then that's a different story!"
+### U04270  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_R080_DECISION2_G_LOWER_KEYWORD
+JP: 'さあ、覚悟は出来てるんだろうな！'
+EN: "I hope you're ready for it. 'Cuz I sure as hell am."
+### U04271  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_FINISHARTS_01_KEYWORD
+JP: '覚悟しな！'
+EN: 'Get ready!'
+### U04272  [RYU/SAN]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_FINISHARTS_02_KEYWORD (+1)
+JP: '終わりだ！'
+EN: "You're done!"
+### U04273  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_FINISHARTS_03_KEYWORD
+JP: 'この野郎！'
+EN: "Friggin' bastard!"
+### U04274  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_FINISHARTS_04_KEYWORD
+JP: 'おらぁ！'
+EN: 'Oraagh!'
+### U04275  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_FINISHARTS_05_KEYWORD
+JP: 'こいつで決めてやらぁ！'
+EN: 'This is it!'
+### U04276  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_FINISHARTS_06_KEYWORD
+JP: '決めるぞ鮮血！'
+EN: "Let's wrap this up, Senketsu!"
+### U04277  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_FINISHARTS_07_KEYWORD
+JP: '了解！'
+EN: 'Roger that!'
+### U04278  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_FINISHARTS_08_KEYWORD
+JP: 'これで、終わりだあああ！'
+EN: 'This is the end!'
+### U04279  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_FINISHARTS_09_KEYWORD
+JP: 'こいつで、真っ二つだあああ！'
+EN: "I'm gonna slice your ass in half!"
+### U04280  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_FINISHARTS_10_KEYWORD
+JP: 'いくぞっ！'
+EN: 'Lets go!\u3000Right!'
+### U04281  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_FINISHARTS_11_KEYWORD
+JP: 'この程度で負けやしねぇよ！'
+EN: "I won't lose like this!"
+### U04282  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_FINISHARTS_12_KEYWORD
+JP: 'この勝負、私達の勝ちだ！'
+EN: 'We won this time! See you around!'
+### U04283  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_FINISHARTS_13_KEYWORD (+1)
+JP: '終わりにしようぜ！'
+EN: "Let's end this now!"
+### U04284  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_DEFEAT_01_KEYWORD
+JP: 'まだだ、まだ私は終われない……'
+EN: "It's not over. I'm not done yet..."
+### U04285  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_DEFEAT_02_KEYWORD
+JP: 'やろぉ……'
+EN: 'Damn...'
+### U04286  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_DEFEAT_03_KEYWORD
+JP: 'ちっ、腑に落ちねぇ終わりだぜ'
+EN: 'Tch, that was unsatisfying.'
+### U04287  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_DEFEAT_04_KEYWORD
+JP: '時間切れ？んなのありか！？'
+EN: "Time's up? For real?!"
+### U04288  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C011_VICTORY_01_KEYWORD_01 (+1)
+JP: '偽物なんかに私達は負けねぇよ！'
+EN: "We ain't gonna lose to no fake us!"
+### U04289  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C011_VICTORY_01_KEYWORD_02 (+1)
+JP: 'しかし、こいつらは何だったのか……'
+EN: 'I wonder where she came from, though...'
+### U04290  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C011_VICTORY_02_KEYWORD_02 (+1)
+JP: '疑問は残ったが、一件落着だな'
+EN: 'We won, but I have so many questions.'
+### U04291  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C011_VICTORY_03_KEYWORD_01 (+1)
+JP: '私達の勝ちだ、大人しく観念しな！'
+EN: "We win, you lose and that's that."
+### U04292  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C011_VICTORY_03_KEYWORD_02 (+1)
+JP: 'うーむ……これはいわゆるドッペルゲンガーと言うやつなのか？'
+EN: 'Hmm... Is this what they call a "doppelganger"?'
+### U04293  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C021_VICTORY_01_KEYWORD_02 (+1)
+JP: '意外と余裕だったな'
+EN: 'That was easier than I expected.'
+### U04294  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C021_VICTORY_02_KEYWORD_02 (+1)
+JP: 'ああ、私達の勝利だ！'
+EN: 'Yes! We won!'
+### U04295  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C021_VICTORY_03_KEYWORD_01
+JP: '私達の勝ちだぜ、鬼龍院皐月！'
+EN: 'I win, Satsuki Kiryuin!'
+### U04296  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C021_VICTORY_03_KEYWORD_02 (+1)
+JP: 'これで一矢報いたな、流子！'
+EN: "That's one for us... Ryuko!"
+### U04297  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C022_VICTORY_03_KEYWORD_01
+JP: '偉そうな口叩いてた割に、大したことなかったな'
+EN: "Considering how much you ran your mouth, you weren't such a big deal!"
+### U04298  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C031_VICTORY_01_KEYWORD_01
+JP: '大口を叩いてたわりに大したことはなかったな！'
+EN: 'After all your big talk, you lost like a chump.'
+### U04299  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C031_VICTORY_01_KEYWORD_02
+JP: 'だが、次はどうなるか判らん。調子には乗るなよ'
+EN: "Don't get ahead of yourself.\nJust because you won this time doesn't mean it'll be the same when you next meet."
+### U04300  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C031_VICTORY_02_KEYWORD_01
+JP: '拍子抜けだぜ、随分あっけなかったな鮮血！'
+EN: 'Beating you was about the easiest thing ever! Right, Senketsu?'
+### U04301  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C031_VICTORY_02_KEYWORD_02
+JP: '以前よりも私達は格段に強くなっているということだ'
+EN: "It means we're stronger now. Much stronger than before."
+### U04302  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C031_VICTORY_03_KEYWORD_01
+JP: 'どうした蟇郡！私達の勝ちだぜ！'
+EN: "What's the matter Gamagoori? Can't stand you lost to us?"
+### U04303  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C031_VICTORY_03_KEYWORD_02
+JP: 'うむ。今回は一段と調子が良かったな'
+EN: "Hmm! I'm feeling better than usual today!"
+### U04304  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C041_VICTORY_01_KEYWORD_01
+JP: '猿投山！この勝負、私達の勝ちだ！'
+EN: 'We won this time, Sanageyama! See you around!'
+### U04305  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C041_VICTORY_01_KEYWORD_02
+JP: '行き当たりばったりだったが何とかなったな。それだけ流子が強くなったという事か'
+EN: 'Considering how all over the place we were, things went well.\nWe have you getting stronger to thank for that.'
+### U04306  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C041_VICTORY_02_KEYWORD_01
+JP: 'お前が私の動きを読むなら、それより早く動けばいいだけだ！'
+EN: "So what if you can read my moves. I moved so fast, you couldn't see me comin!"
+### U04307  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C041_VICTORY_02_KEYWORD_02
+JP: '随分強引だったが、なんとかなるものだ'
+EN: 'We had to rely on brute force, but we still pulled through.'
+### U04308  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C041_VICTORY_03_KEYWORD_02
+JP: '随分無茶をした気がするが、結果オーライだな。流子'
+EN: "We went a little overboard there, but... I suppose all's well that ends well."
+### U04309  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C051_VICTORY_01_KEYWORD_01
+JP: 'てめぇの演奏は聴き飽きた。さっさと退場しな！'
+EN: 'I got tired of all your noise. Get off the stage already!'
+### U04310  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C051_VICTORY_01_KEYWORD_02
+JP: 'むぅ、まだあの音が響いている気がするぞ……'
+EN: "Ugh. I can't get that sound out of my head."
+### U04311  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C051_VICTORY_02_KEYWORD_01
+JP: '蛇崩、お前の負けだ！そろそろステージを降りてもらうぜ！'
+EN: 'You lose, Jakuzure! Pack up yer shit and get off the stage! Dork.'
+### U04312  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C051_VICTORY_02_KEYWORD_02
+JP: 'あれを聴くのは今回限りにしたいものだな……'
+EN: "I don't ever want to hear those noises again..."
+### U04313  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C051_VICTORY_03_KEYWORD_01
+JP: '呆気ねぇ……ご自慢の演奏はもう終わりか！'
+EN: 'Is that it for your performance? What, you forget the notes, or something?'
+### U04314  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C051_VICTORY_03_KEYWORD_02
+JP: 'やめろ流子！アンコールなどされたら敵わんぞ……'
+EN: "Don't do it, Ryuko. If she performs an encore, we're doomed..."
+### U04315  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C061_VICTORY_01_KEYWORD_01
+JP: 'ご自慢のデータも私達の力には通用しなかったみたいだな！'
+EN: "Oh well, geekster.\nYou talked up your data, but it didn't work on us!"
+### U04316  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C061_VICTORY_01_KEYWORD_02
+JP: '流子の成長値が計算を上回った結果だな'
+EN: 'Your growth factor surpassed his calculations.'
+### U04317  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C061_VICTORY_02_KEYWORD_01
+JP: 'どうだ、無茶を通せばデータなんかに負けることはねぇよ！'
+EN: "How's that? All I gotta do is just go crazy, and then your data's useless!"
+### U04318  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C061_VICTORY_02_KEYWORD_02
+JP: '……文字通り、無茶苦茶だったがな'
+EN: 'Indeed. Going crazy seemed to do the trick.'
+### U04319  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C061_VICTORY_03_KEYWORD_01
+JP: '犬牟田、これでわかったろ！私達のデータをとっても意味がないって！'
+EN: "Take all the data you want, but it ain't gonna help you beat us!\nThanks for playing, dork!"
+### U04320  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C061_VICTORY_03_KEYWORD_02
+JP: '今回も一段と無茶をしたな、流子'
+EN: 'This time, you went extra crazy, Ryuko.'
+### U04321  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C071_VICTORY_01_KEYWORD_01
+JP: 'ざまぁねぇな。調子に乗って出しゃばるからこうなるんだよ！'
+EN: "That's what you get for bein' an idiot. Too bad! So sad!"
+### U04322  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C071_VICTORY_01_KEYWORD_02
+JP: 'しかし皐月といい、鬼龍院家の人間は怪物揃いだな……'
+EN: 'The Kiryuin family really is  made up of a bunch of monsters.\nNever mind Satsuki.'
+### U04323  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C071_VICTORY_02_KEYWORD_01
+JP: '羅暁といい皐月といい、揃いも揃って気に入らねぇ奴らだぜ'
+EN: "I swear to God... both you and yer daughter drive me up the friggin' wall."
+### U04324  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C071_VICTORY_02_KEYWORD_02
+JP: 'あの性格は最早遺伝だな'
+EN: 'Perhaps their strong personalities are hereditary.'
+### U04325  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C071_VICTORY_03_KEYWORD_02
+JP: 'あの皐月の母親がこの程度とは思えんが……考え過ぎだといいが'
+EN: "I hope I'm wrong, but something tells me that's not all Satsuki's mother has to offer. "
+### U04326  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C081_VICTORY_01_KEYWORD_01
+JP: '針目縫、てめぇの負けだ！観念するんだな！'
+EN: "You lose, Nui. Give up, or I'll end you for good!"
+### U04327  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C081_VICTORY_01_KEYWORD_02
+JP: '強敵だったが、どうにか倒せたな'
+EN: 'She was tough to beat, but we managed to.'
+### U04328  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C081_VICTORY_02_KEYWORD_01
+JP: 'どうした針目縫！いつもの減らず口は叩かねぇのか？'
+EN: "What's wrong, Nui Harime?!\nWhat happened to that mouth of yours?"
+### U04329  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C081_VICTORY_02_KEYWORD_02
+JP: '危ないところだったが、上手くいって良かったぞ'
+EN: 'That was a close call, but we pulled it off anyway.'
+### U04330  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C081_VICTORY_03_KEYWORD_01
+JP: 'いい気味だ。私達を舐めてかかったのが仇になったな！'
+EN: "Serves you right for underestimating us. You lil' psycho!"
+### U04331  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C081_VICTORY_03_KEYWORD_02
+JP: 'ああ、私達の作戦勝ちだな'
+EN: 'Yes. Our strategy was perfect.'
+### U04332  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C141_VICTORY_01_KEYWORD_01
+JP: '勝負は勝負だ。恨むなよマコ！'
+EN: "A fight's a fight, Mako. No hard feelings, okay?"
+### U04333  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C141_VICTORY_01_KEYWORD_02
+JP: '極制服を着ていたとはいえ、凄まじい力だったな……'
+EN: 'With a Goku Uniform, her power was extraordinary.'
+### U04334  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C141_VICTORY_02_KEYWORD_02
+JP: '大丈夫だろう、満艦飾家の生命力は本能町イチだ'
+EN: "She'll be fine.\nThe Mankanshoku's are the toughest family in Honnou Town.."
+### U04335  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C141_VICTORY_03_KEYWORD_01
+JP: 'マコ……今日はこんくらいにしとこうぜ'
+EN: "Mako, let's call it a day."
+### U04336  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C141_VICTORY_03_KEYWORD_02
+JP: 'そうしよう。私も少し疲れた'
+EN: "Agreed. I'm completely exhausted."
+### U04337  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C151_VICTORY_01_KEYWORD_01
+JP: 'そんな弱点丸出しの乗り物で戦うから悪いんだよ！'
+EN: "It's your own damn fault for using a vehicle full of weak spots!"
+### U04338  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C151_VICTORY_01_KEYWORD_02
+JP: '確かに色々と突っ込みどころが多い兵器だったな'
+EN: 'I had to prevent myself from commenting on that bizarre weapon.'
+### U04339  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C151_VICTORY_02_KEYWORD_01
+JP: 'あんなふざけた格好で私達に勝てるかよ！'
+EN: 'Did you really think you could beat us with that dumb looking thing?!'
+### U04340  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C151_VICTORY_02_KEYWORD_02
+JP: '……美木杉は割と本気だったようだがな'
+EN: 'Mikisugi certainly seemed to think so.'
+### U04341  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C151_VICTORY_03_KEYWORD_01
+JP: 'お前らが何度来ても、鮮血は絶対に渡さねぇよ！'
+EN: "No matter how many times you attack us, I'm not handing Senketsu over!"
+### U04342  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_VS_C151_VICTORY_03_KEYWORD_02
+JP: '私は流子の一張羅だからな'
+EN: 'I fit Ryuko like a glove, after all.'
+### U04343  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_KACHINUKI_START_03_KEYWORD_01
+JP: '要は全部ぶっ飛ばしゃいいんだろ。何も変わりはしねぇ！'
+EN: "All I gotta do is kick everyone's ass, right? No big deal!"
+### U04344  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_COVERS_FINISH_EXCELLENT_01_KEYWORD
+JP: 'こんな程度じゃ腹ごなしにもならねぇぜ！'
+EN: "I won't even get a good warm up, fighting these things!"
+### U04345  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_COVERS_FINISH_GOOD_02_KEYWORD
+JP: '物足りねぇが、今回はこれで良しとするか'
+EN: "I was hoping for more, but eh... I guess I'm good."
+### U04346  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_COVERS_FINISH_GOOD_03_KEYWORD
+JP: 'よっしゃ！結構片付いたんじゃねぇか？'
+EN: "Sweet! We mowed a whole bunch of 'em down!"
+### U04347  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_COVERS_FINISH_PASS_01_KEYWORD
+JP: 'ちっ、全然暴れ足りねぇなぁ'
+EN: "Grr! I wanna kick s'more ass!"
+### U04348  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_COVERS_FINISH_PASS_02_KEYWORD
+JP: 'くそっ、調子が出ねぇなぁ'
+EN: "Craap. My head's not in it."
+### U04349  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_COVERS_FINISH_PASS_03_KEYWORD
+JP: 'おっかしいなぁ……もうちょい倒せると思ったんだが'
+EN: "That's weird. I thought I could beat way more than that."
+### U04350  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_COVERS_FINISH_BAD_01_KEYWORD
+JP: 'こんな奴らに私が……'
+EN: "How'd these jackasses get one up on me...?"
+### U04351  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_COVERS_FINISH_BAD_02_KEYWORD
+JP: 'くっ、油断した……'
+EN: "Kgh, I underestimated 'em."
+### U04352  [RYU]  KlkResources/S701_MES/MES_012_RYU_ACT:C012_COVERS_FINISH_BAD_03_KEYWORD
+JP: 'ダメだ、キリがねぇ……どんだけ居やがるんだよ……'
+EN: "They just keep friggin' coming! How many are there?!"
+### U04353  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_NEAR_01_KEYWORD
+JP: '本気で行くぞ、鮮血！'
+EN: "We're goin' all out, Senketsu!"
+### U04354  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_NEAR_02_KEYWORD
+JP: '鮮血、スピードを上げるぞ！'
+EN: 'Senketsu, time to speed things up!'
+### U04355  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_NEAR_03_KEYWORD
+JP: 'おう、とばすぞ！'
+EN: "Right, let's step on it!"
+### U04356  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_NEAR_04_KEYWORD
+JP: '了解した。思いっきりやるぞ！'
+EN: 'Roger that, full throttle!'
+### U04357  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_NEAR_05_KEYWORD
+JP: 'そらそらあっ！'
+EN: "C'mon, c'mon, c'mon!"
+### U04358  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_NEAR_06_KEYWORD
+JP: 'うらうらうらぁ！'
+EN: 'Oooaaaagh!'
+### U04359  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_NEAR_07_KEYWORD
+JP: 'くたばれ！'
+EN: 'Stay down!'
+### U04360  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_NEAR_08_KEYWORD
+JP: 'これでトドメっ！'
+EN: 'All right... time to finish this!'
+### U04361  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_NEAR_09_KEYWORD
+JP: '本気で行くぞ！'
+EN: "Let's go all out!"
+### U04362  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_NEAR_10_KEYWORD (+1)
+JP: '観念しやがれ！'
+EN: 'Give it up already!'
+### U04363  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_BREAK_01_KEYWORD
+JP: '飛ぶぞ鮮血！'
+EN: "Let's fly, Senketsu!"
+### U04364  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_BREAK_02_KEYWORD
+JP: 'やれるか鮮血！'
+EN: 'Can you do it, Senketsu?!'
+### U04365  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_BREAK_03_KEYWORD
+JP: '舌を噛むなよ！'
+EN: "Don't bite your tongue!"
+### U04366  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_BREAK_04_KEYWORD
+JP: '心得た！'
+EN: "I'm ready!"
+### U04367  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_BREAK_05_KEYWORD
+JP: 'いっけえええっ！'
+EN: 'Goooo!'
+### U04368  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_BREAK_06_KEYWORD
+JP: 'うらああああっ！'
+EN: 'Oooaaagh!'
+### U04369  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_BREAK_07_KEYWORD
+JP: 'これでどうだあああっ！'
+EN: 'Get a load of summa this!'
+### U04370  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_BREAK_09_KEYWORD
+JP: 'おらああっ！'
+EN: 'Oraagh!'
+### U04371  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_FAR_01_KEYWORD
+JP: 'キツイのかますぞ、鮮血！'
+EN: "Senketsu, let's bust their shit!"
+### U04372  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_FAR_02_KEYWORD
+JP: 'でかいのお見舞いしてやるぜ！'
+EN: 'Here comes the pain!'
+### U04373  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_FAR_03_KEYWORD
+JP: 'おう、本気でいこう！'
+EN: 'Right! Time to get serious!'
+### U04374  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_FAR_04_KEYWORD
+JP: '了解した。気合を入れよう！'
+EN: "You got it. Let's go all in!"
+### U04375  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_SP_FAR_08_KEYWORD
+JP: '決めるぞ！'
+EN: "Let's finish this!"
+### U04376  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_FINISHARTS_02_KEYWORD
+JP: '流子、お前の血の滾りを感じるぞ！'
+EN: 'Ryuko! I can feel your blood surging!'
+### U04377  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_FINISHARTS_03_KEYWORD
+JP: '色んなもん背負っちまったからな、負けるわけにはいかねぇよ！'
+EN: "We got a lot riding on this. We can't lose this one!"
+### U04378  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_FINISHARTS_04_KEYWORD
+JP: 'ならば私も、流子の決意に応えよう！'
+EN: "Then I'll make sure to go all out! Just like you!"
+### U04379  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_FINISHARTS_05_KEYWORD
+JP: 'いくぜ、戦維喪失！'
+EN: 'Here we go, SEN-I-SOSHITSU!'
+### U04380  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_DEFEAT_01_KEYWORD
+JP: 'ちくしょう、こんなところで……！'
+EN: 'Damn, not like this...!'
+### U04381  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_DEFEAT_02_KEYWORD
+JP: 'ちっくしょおおお……'
+EN: 'Damnit...'
+### U04382  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION0_S_UPPER_KEYWORD
+JP: 'これが鮮血更衣……'
+EN: 'This is...Senketsu Kisaragi...'
+### U04383  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION0_S_MIDDLE_KEYWORD
+JP: 'なんだかいつもより暖かくて着心地がいい気がするぜ'
+EN: 'It feels way warmer and more comfier than usual.'
+### U04384  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION0_S_LOWER_KEYWORD
+JP: 'これなら負ける気がしねぇ！'
+EN: 'I feel unbeatable!'
+### U04385  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION0_P_UPPER_KEYWORD
+JP: '情けねぇな！'
+EN: "How friggin' sad!"
+### U04386  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION0_P_MIDDLE_KEYWORD
+JP: '散々偉そうなこと言ってたくせに、今はてめぇが神衣に着られてんじゃねぇか！'
+EN: "After all that big talk of yours…\nnow you're the one being worn by your Kamui!"
+### U04387  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION0_P_LOWER_KEYWORD
+JP: '合わねぇ服はさっさと脱ぎな！'
+EN: "If it don't fit you, take it off!"
+### U04388  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION0_G_UPPER_KEYWORD
+JP: 'つまらねぇ妄想だな'
+EN: 'Your delusions or whatever suck.'
+### U04389  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION0_G_MIDDLE_KEYWORD
+JP: 'お前は生命戦維を倒すことしか頭にねぇのかよ'
+EN: 'Is destroying the Life Fibers all you ever cared about?'
+### U04390  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION0_G_LOWER_KEYWORD
+JP: '少しは楽しい未来でも考えてみろよ！'
+EN: "Why can't you dream a future that's happy instead, you dumbass."
+### U04391  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION1_S_UPPER_KEYWORD
+JP: 'この姿でも互角かよ'
+EN: 'She can still put up a good fight!'
+### U04392  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION1_S_MIDDLE_KEYWORD
+JP: '意識がなくても鬼龍院皐月は鬼龍院皐月ってわけか'
+EN: "I guess Satsuki's a bad-ass, whether she's awake or not."
+### U04393  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION1_S_LOWER_KEYWORD
+JP: 'だったら、もっと無茶をするまでだ！'
+EN: 'Welp! Guess I gotta go even more crazy!'
+### U04394  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION1_P_UPPER_KEYWORD
+JP: '呆れるぜ、鬼龍院皐月'
+EN: "What the hell's with you, Satsuki?"
+### U04395  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION1_P_MIDDLE_KEYWORD
+JP: '意識がないとはいえ、てめぇの部下を攻撃するとはな'
+EN: "Don't fight your friends!\nBein' unconscious, or hypnotized or whatever's no excuse! "
+### U04396  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION1_P_LOWER_KEYWORD
+JP: 'そんなに宿願のほうが大事かよ'
+EN: 'Is your ambition that important to you?'
+### U04397  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION1_G_UPPER_KEYWORD
+JP: 'くだらねぇな'
+EN: 'Whatta buncha crap.'
+### U04398  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION1_G_MIDDLE_KEYWORD
+JP: '頭の中で叶えただけの宿願なんて、なんの意味もねぇよ！'
+EN: "If your ambitions only come true in your dreams, they don't mean shit!"
+### U04399  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION1_G_LOWER_KEYWORD
+JP: '目を覚まして、現実で叶えやがれ！'
+EN: "Wake the hell up already and make 'em true for real!"
+### U04400  [RYU]  KlkResources/S701_MES/MES_013_RYU_ACT:C013_VS_R100_DECISION2_S_UPPER_KEYWORD
+JP: 'お前の妄想にも少しは感謝しねぇとな'
+EN: "I hate to say this, but I'm kinda diggin' your delusions."

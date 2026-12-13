@@ -1,0 +1,600 @@
+### U01401  [-]  message/MES_COMMON:ROOM_TYPE_SEL_DESC_00
+JP: 'オンライン対戦のトップ画面です。'
+EN: 'Your gateway to online combat.'
+### U01402  [-]  message/MES_COMMON:ROOM_SEARCH_ITEM_CONFIRM
+JP: 'ルーム検索開始'
+EN: 'Begin the Search'
+### U01403  [-]  message/MES_COMMON:ROOM_SEARCH_ITEM_PLAYER_SKILL
+JP: '相手の腕前'
+EN: 'Enemy Skill Level'
+### U01404  [-]  message/MES_COMMON:ROOM_SEARCH_ITEM_ROOM_ID
+JP: '検索ID'
+EN: 'Search ID'
+### U01405  [-]  message/MES_COMMON:ROOM_SEARCH_WAITING_TEXT
+JP: 'ルーム検索中'
+EN: 'Searching for a room...'
+### U01406  [-]  message/MES_COMMON:ROOM_SEARCH_DESC_00
+JP: '検索するルームの設定を行ってください。'
+EN: 'Configure your room search criteria.'
+### U01407  [-]  message/MES_COMMON:ROOM_SEARCH_CHANGE_ITEM_CONFIRM
+JP: '条件を変更してルームを再検索'
+EN: 'Change your criteria and search again.'
+### U01408  [-]  message/MES_COMMON:ROOM_SEARCH_SET_ROOM_ID
+JP: 'お探しのルームID(4ケタ)を入力してください。'
+EN: 'Please enter the room ID (4 digits).'
+### U01409  [-]  message/MES_COMMON:ROOM_CREATE_ITEM_CONFIRM
+JP: 'ルーム作成'
+EN: 'Create a Room'
+### U01410  [-]  message/MES_COMMON:ROOM_CREATE_ITEM_PLAYER_SKILL
+JP: '募集腕前'
+EN: 'Recommended Skill Level'
+### U01411  [-]  message/MES_COMMON:ROOM_CREATE_WAITING_TEXT
+JP: 'ルーム作成中'
+EN: 'Creating room.'
+### U01412  [-]  message/MES_COMMON:ROOM_CREATE_DESC_00
+JP: '作成するルームの設定を行ってください。'
+EN: 'Configure your room settings.'
+### U01413  [-]  message/MES_COMMON:ROOM_LIST_SEARCHING_ROOM
+JP: 'ルーム再検索中'
+EN: 'Retrying search...'
+### U01414  [-]  message/MES_COMMON:ROOM_LIST_RESEARCH_REQUEST
+JP: '最後の検索でルームが見つかりませんでした。\n時間を空けるか、条件を変えて再検索を行ってください。'
+EN: 'Unable to find a room that fits your criteria. \nPlease try again later, or change your criteria and search again.'
+### U01415  [-]  message/MES_COMMON:ROOM_LIST_CHECK_JOIN_ROOM
+JP: '選択したルームに入室しますか？'
+EN: 'Enter the selected room?'
+### U01416  [-]  message/MES_COMMON:ROOM_LIST_JOINNING_ROOM
+JP: 'ルーム入室中'
+EN: 'Entering room.'
+### U01417  [-]  message/MES_COMMON:ROOM_LIST_INPUT_PASSWORD
+JP: 'パスワードを入力してください。'
+EN: 'Please enter the password.'
+### U01418  [-]  message/MES_COMMON:ROOM_LIST_DESC_00
+JP: '参加したいルームを選択してください。'
+EN: 'Select a room to enter.'
+### U01419  [-]  message/MES_COMMON:RANK_MATCH_ITEM_CONFIRM
+JP: 'マッチング開始'
+EN: 'Begin Matchmaking'
+### U01420  [-]  message/MES_COMMON:RANK_MATCH_ITEM_RANK (+1)
+JP: '段位'
+EN: 'Rank'
+### U01421  [-]  message/MES_COMMON:RANK_MATCH_ITEM_REPLAY
+JP: 'リプレイを自動アップ'
+EN: 'Auto Upload Replay'
+### U01422  [-]  message/MES_COMMON:RANK_MATCH_ITEM_REPLAY_NOTES
+JP: '（※ランキング上位時）'
+EN: '(*When highly ranked)'
+### U01423  [-]  message/MES_COMMON:RANK_MATCH_WAITING_TEXT
+JP: 'マッチング中'
+EN: 'Matching you with a foe...'
+### U01424  [-]  message/MES_COMMON:RANK_MATCH_ITEM_RANK_00
+JP: '同格'
+EN: 'Same Rank'
+### U01425  [-]  message/MES_COMMON:RANK_MATCH_ITEM_RANK_01
+JP: '格上'
+EN: 'Higher Rank'
+### U01426  [-]  message/MES_COMMON:RANK_MATCH_ITEM_REPLAY_00
+JP: 'しない'
+EN: 'No'
+### U01427  [-]  message/MES_COMMON:RANK_MATCH_ITEM_REPLAY_01
+JP: 'する'
+EN: 'Yes'
+### U01428  [-]  message/MES_COMMON:ROOM_JOIN_MEMBER (+1)
+JP: '【%ls】が入室しました。'
+EN: '[%ls] has entered the room.'
+### U01429  [-]  message/MES_COMMON:ROOM_CHECK_EXIT_ROOM
+JP: 'ルームから退出しますか？'
+EN: 'Leave the room?'
+### U01430  [-]  message/MES_COMMON:ROOM_EXIT_ROOM_HOST
+JP: 'ゲストがルームから退出しました。'
+EN: 'A guest has left the room.'
+### U01431  [-]  message/MES_COMMON:ROOM_EXIT_ROOM_GUEST
+JP: 'ルームから退出しています。'
+EN: 'Leaving room.'
+### U01432  [-]  message/MES_COMMON:ROOM_CHECK_BREAKUP_ROOM
+JP: 'ルームを解散しますか？'
+EN: 'Disband the room?'
+### U01433  [-]  message/MES_COMMON:ROOM_BREAKUP_ROOM_HOST
+JP: 'ルームを解散しています。'
+EN: 'Disbanding the room.'
+### U01434  [-]  message/MES_COMMON:ROOM_CHECK_KICK_OUT
+JP: 'ゲストをルームから退出させますか？'
+EN: 'Kick this guest from the room?'
+### U01435  [-]  message/MES_COMMON:ROOM_KICKING_OUT
+JP: 'ゲストを退出させています。'
+EN: 'Kicking guest...'
+### U01436  [-]  message/MES_COMMON:ROOM_COMPLETE_KICK_OUT
+JP: 'ゲストをルームから退出させました。'
+EN: 'The guest has been kicked.'
+### U01437  [-]  message/MES_COMMON:ROOM_SETTING_CHANGE_START
+JP: '設定を変更してルームに戻る'
+EN: 'Change settings and return to room.'
+### U01438  [-]  message/MES_COMMON:ROOM_SETTING_CHANGING
+JP: '設定を変更中'
+EN: 'Changing settings...'
+### U01439  [-]  message/MES_COMMON:ROOM_SETTING_CANCELING (+1)
+JP: 'ルームに戻ります'
+EN: 'Returning to room.'
+### U01440  [-]  message/MES_COMMON:ROOM_CHARACTER_CHANGING
+JP: 'キャラクターを変更中'
+EN: 'Changing character...'
+### U01441  [-]  message/MES_COMMON:ROOM_UPDATE_SEQUENCE
+JP: '情報更新中'
+EN: 'Updating information...'
+### U01442  [-]  message/MES_COMMON:ONLINE_SQ_RECRUIT
+JP: '対戦相手を募集しています'
+EN: 'Recruiting challengers.'
+### U01443  [-]  message/MES_COMMON:ONLINE_SQ_SELECT_CHARACTER
+JP: 'キャラクター変更中'
+EN: 'Changing character...'
+### U01444  [-]  message/MES_COMMON:ONLINE_SQ_ROOM_SETTING
+JP: '対戦設定変更中'
+EN: 'Changing battle settings...'
+### U01445  [-]  message/MES_COMMON:ONLINE_SQ_SELECT_HANDICAP
+JP: 'ハンデ変更中'
+EN: 'Changing handicap...'
+### U01446  [-]  message/MES_COMMON:ONLINE_SQ_READY
+JP: '準備完了！'
+EN: 'Ready!'
+### U01447  [-]  message/MES_COMMON:ONLINE_SQ_GAME_START
+JP: 'ゲームを開始します'
+EN: 'Starting game.'
+### U01448  [-]  message/MES_COMMON:ONLINE_SQ_IN_BATTLE
+JP: '対戦中'
+EN: 'Now battling...'
+### U01449  [-]  message/MES_COMMON:ONLINE_SQ_IN_RESULT
+JP: 'リザルト確認中'
+EN: 'Confirming result...'
+### U01450  [-]  message/MES_COMMON:ONLINE_SQ_RETURN_ROOM
+JP: 'ルームに復帰中'
+EN: 'Returning to room.'
+### U01451  [-]  message/MES_COMMON:ONLINE_ROOM_ID_GENERATE
+JP: '検索IDが発行されました。\nこのルームのIDは【%hs】です。\n誘いたい人に検索IDを教えて\n検索してもらいましょう。'
+EN: "A search ID has been issued. This room's ID is [%hs]. \nLet your friends know to search it, so they can join you."
+### U01452  [-]  message/MES_COMMON:RANKING_SQ_RECRUIT
+JP: '対戦相手を探しています'
+EN: 'Searching for an opponent.'
+### U01453  [-]  message/MES_COMMON:RANKING_CHECK_EXIT_ROOM
+JP: 'ランクマッチのマッチングを終了しますか？'
+EN: 'Stop searching for a ranked match?'
+### U01454  [-]  message/MES_COMMON:RANKING_EXIT_ROOM
+JP: 'マッチングを終了しています。'
+EN: 'Ending matchmaking...'
+### U01455  [-]  message/MES_COMMON:RANKING_RESTART_MATCHMAKE
+JP: 'マッチングを再開します。'
+EN: 'Resuming matchmaking.'
+### U01456  [-]  message/MES_COMMON:RANKING_RECORD_DATA
+JP: '対戦結果をアップロードしています。'
+EN: 'Uploading match results.'
+### U01457  [-]  message/MES_COMMON:RANKING_BACK_TO_LOBBY
+JP: 'ロビーへ戻ります。'
+EN: 'Returning to lobby.'
+### U01458  [-]  message/MES_COMMON:NO_OPTION_NOTICE_RANKMATCH
+JP: 'マッチング処理中はオプションの設定を変更することはできません。'
+EN: 'Options cannot be changed while the match making is in progress.'
+### U01459  [-]  message/MES_COMMON:AUTO_MATCH_CHECK_START_BATTLE
+JP: '対戦相手が見つかりました。\n対戦を開始しますか？\n残り%d秒'
+EN: 'Opponent found.\nYou ready to fight?\n%d seconds remaining.'
+### U01460  [-]  message/MES_COMMON:AUTO_MATCH_WAIT_REPLY
+JP: '対戦相手の操作を待っています。'
+EN: "Waiting for opponent's response."
+### U01461  [-]  message/MES_COMMON:AUTO_MATCH_GAME_CANCELED
+JP: '対戦相手が対戦をキャンセルしました。'
+EN: 'Your opponent canceled the battle.'
+### U01462  [-]  message/MES_COMMON:AUTO_MATCH_GAME_CANCEL_SELF
+JP: 'マッチングをキャンセルしています。'
+EN: 'Canceling the search...'
+### U01463  [-]  message/MES_COMMON:AUTO_MATCH_GAME_CANCELED_SELF
+JP: 'マッチングをキャンセルしました。'
+EN: 'Matchmaking canceled.'
+### U01464  [-]  message/MES_COMMON:AUTO_MATCH_NO_REPLYED
+JP: '対戦相手からの反応がありませんでした。'
+EN: "Your opponent didn't respond."
+### U01465  [-]  message/MES_COMMON:AUTO_MATCH_NO_REPLY_SELF
+JP: '一定時間操作がなかったためマッチングをキャンセルしています。'
+EN: 'Time limit exceeded. Canceling the match.'
+### U01466  [-]  message/MES_COMMON:AUTO_MATCH_NO_REPLYED_SELF
+JP: '一定時間操作がなかったためマッチングをキャンセルしました。'
+EN: 'Matchmaking was canceled because you exceeded the time limit.'
+### U01467  [-]  message/MES_COMMON:AUTO_MATCH_GAME_START
+JP: '対戦を開始します。'
+EN: 'Starting match.'
+### U01468  [-]  message/MES_COMMON:MUSOU_SEL_DESC_00
+JP: 'カバーズを1分間でどれだけ倒せるかを競います。'
+EN: 'Defeat as many COVERS as you can in one minute.'
+### U01469  [-]  message/MES_COMMON:MUSOU_SEL_DESC_01
+JP: 'カバーズ100体をどれだけ早く倒せるかを競います。'
+EN: 'Defeat 100 COVERS as fast as possible!'
+### U01470  [-]  message/MES_COMMON:MUSOU_SEL_DESC_02
+JP: '体力が尽きるまでに、カバーズをどれだけ倒せるかを競います。'
+EN: "Fight until you can't fight any longer and defeat as many COVERS as you can."
+### U01471  [-]  message/MES_COMMON:04_TEXT_GUIDE_X_EV (+3)
+JP: '//'
+EN: '//'
+### U01472  [-]  message/MES_COMMON:04_TEXT_GUIDE_TRI_EV
+JP: '○'
+EN: '×'
+### U01473  [-]  message/MES_COMMON:04_TEXT_GUIDE_OP_EV
+JP: '決定'
+EN: 'Select'
+### U01474  [-]  message/MES_COMMON:ACT_DUMMY_END_SPECIAL
+JP: '演出は製品版でお楽しみ下さい'
+EN: 'You Win\n(Ending cutscenes will be available in the final version.)'
+### U01475  [-]  message/MES_COMMON:BT_021_STU_ATTACK_052
+JP: 'これが私と貴様の力の差だ！'
+EN: 'This is the difference between us!'
+### U01476  [-]  message/MES_COMMON:BT_011_RYU_ATTACK_041
+JP: '必殺、戦維喪失！'
+EN: "Finishing move, Sen'i Soshitsu (Fiber Lost)!"
+### U01477  [-]  message/MES_COMMON:BT_031_GAM_ATTACK_133
+JP: 'とことん型にはめてやろう！'
+EN: 'I will mold you back into shape!'
+### U01478  [-]  message/MES_COMMON:BT_041_SAN_ATTACK_122
+JP: '呆気ない幕引きだったな!'
+EN: 'What a pathetic end.'
+### U01479  [JYA]  message/MES_COMMON:VOI_051_JYA_ATTACK_124 (+1)
+JP: 'さあ、フィナーレよ！'
+EN: 'This is the finale!'
+### U01480  [INU]  message/MES_COMMON:VOI_061_INU_ATTACK_130 (+1)
+JP: 'これで終わりだよ！'
+EN: "It's over now!"
+### U01481  [-]  message/MES_COMMON:VOI_014_RYU_ATTACK_087
+JP: 'こいつで、真っ二つだあああ！'
+EN: "I'll slice you in two!"
+### U01482  [SAT]  message/MES_COMMON:VOI_024_SAT_ATTACK_101 (+1)
+JP: '無様に這いつくばるがいい！'
+EN: 'On your knees!'
+### U01483  [-]  message/MES_COMMON:NO_VOICE_WARNING
+JP: '現在、音声収録前のため、\nキャラクターボイスが再生されません。\n製品版では、キャラクターボイスが再生されます。'
+EN: 'Please note that some character voices have not been implemented yet.\nAll content herein are in-development and not indicative of the final product.'
+### U01484  [-]  message/MES_COMMON:NOTIFY_UNLOCK_00_00
+JP: 'ストーリーモード【流子編】が開放されました。'
+EN: 'Story mode "Ryuko Chapter" has been unlocked.'
+### U01485  [-]  message/MES_COMMON:NOTIFY_UNLOCK_00_01
+JP: '対戦モード【フリー対戦】が開放されました。'
+EN: 'Battle mode "Free Battle" has been unlocked.'
+### U01486  [-]  message/MES_COMMON:NOTIFY_UNLOCK_00_02
+JP: '対戦モード【プレイヤーマッチ】が開放されました。'
+EN: 'Battle mode "Player Match" has been unlocked.'
+### U01487  [-]  message/MES_COMMON:NOTIFY_UNLOCK_00_03
+JP: '対戦モード【ランクマッチ】が開放されました。'
+EN: 'Battle mode "Ranked Match" has been unlocked.'
+### U01488  [-]  message/MES_COMMON:NOTIFY_UNLOCK_00_04
+JP: 'プラクティスモード【チュートリアル】が開放されました。'
+EN: 'Practice mode "Tutorial" has been unlocked.'
+### U01489  [-]  message/MES_COMMON:NOTIFY_UNLOCK_00_05
+JP: 'プラクティスモード【トレーニング】が開放されました。'
+EN: 'Practice mode "Training" has been unlocked.'
+### U01490  [-]  message/MES_COMMON:NOTIFY_UNLOCK_00_06
+JP: 'プラクティスモード【勝ち抜きチャレンジ】が開放されました。'
+EN: 'Practice mode "Survival Challenge" has been unlocked.'
+### U01491  [-]  message/MES_COMMON:NOTIFY_UNLOCK_00_07
+JP: 'プラクティスモード【カバーズチャレンジ】が開放されました。'
+EN: 'Practice mode "COVERS Challenge" has been unlocked.'
+### U01492  [-]  message/MES_COMMON:NOTIFY_UNLOCK_00_08
+JP: 'ギャラリーモードが開放されました。'
+EN: 'Gallery Mode has been unlocked.'
+### U01493  [-]  message/MES_COMMON:NOTIFY_UNLOCK_00_09
+JP: '【鬼龍院羅暁】がフリー対戦の使用キャラクターに追加されました。'
+EN: '"Ragyo Kiryuin" has been unlocked as a playable character in Free Battle.'
+### U01494  [-]  message/MES_COMMON:NOTIFY_UNLOCK_00_10
+JP: '【針目縫】がフリー対戦の使用キャラクターに追加されました。'
+EN: '"Nui Harime" has been unlocked as a playable character in Free Battle.'
+### U01495  [-]  message/MES_COMMON:NOTIFY_UNLOCK_00_11
+JP: '【鬼龍院皐月（二刀流）】がフリー対戦の使用キャラクターに追加されました。'
+EN: '"Satsuki Kiryuin (Dual Wield)" has been unlocked as a playable character in Free Battle.'
+### U01496  [-]  message/MES_COMMON:NOTIFY_UNLOCK_00_12
+JP: '【纏流子（二刀流)】がフリー対戦の使用キャラクターに追加されました。'
+EN: '"Ryuko Matoi (Dual Wield)" has been unlocked as a playable character in Free Battle.'
+### U01497  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_00
+JP: 'アニメ【皐月編一話】が開放されました。'
+EN: 'The anime, "Satsuki Chapter - Episode 1," has been unlocked.'
+### U01498  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_01
+JP: 'アニメ【皐月編二話】が開放されました。'
+EN: 'The anime, "Satsuki Chapter - Episode 2," has been unlocked.'
+### U01499  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_02
+JP: 'アニメ【皐月編三話】が開放されました。'
+EN: 'The anime, "Satsuki Chapter - Episode 3," has been unlocked.'
+### U01500  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_03
+JP: 'アニメ【皐月編四話】が開放されました。'
+EN: 'The anime, "Satsuki Chapter - Episode 4," has been unlocked.'
+### U01501  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_04
+JP: 'アニメ【皐月編五話】が開放されました。'
+EN: 'The anime, "Satsuki Chapter - Episode 5," has been unlocked.'
+### U01502  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_05
+JP: 'アニメ【皐月編六話】が開放されました。'
+EN: 'The anime, "Satsuki Chapter - Episode 6," has been unlocked.'
+### U01503  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_06
+JP: 'アニメ【皐月編七話】が開放されました。'
+EN: 'The anime, "Satsuki Chapter - Episode 7," has been unlocked.'
+### U01504  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_07
+JP: 'アニメ【皐月編八話】が開放されました。'
+EN: 'The anime, "Satsuki Chapter - Episode 8," has been unlocked.'
+### U01505  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_08
+JP: 'アニメ【皐月編九話】が開放されました。'
+EN: 'The anime, "Satsuki Chapter - Episode 9," has been unlocked.'
+### U01506  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_09
+JP: 'アニメ【皐月編十話】が開放されました。'
+EN: 'The anime, "Satsuki Chapter - Episode 10," has been unlocked.'
+### U01507  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_10
+JP: 'アニメ【流子編一話】が開放されました。'
+EN: 'The anime, "Ryuko Chapter - Episode 1," has been unlocked.'
+### U01508  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_11
+JP: 'アニメ【流子編二話】が開放されました。'
+EN: 'The anime, "Ryuko Chapter - Episode 2," has been unlocked.'
+### U01509  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_12
+JP: 'アニメ【流子編三話】が開放されました。'
+EN: 'The anime, "Ryuko Chapter - Episode 3," has been unlocked.'
+### U01510  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_13
+JP: 'アニメ【流子編四話】が開放されました。'
+EN: 'The anime, "Ryuko Chapter - Episode 4," has been unlocked.'
+### U01511  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_14
+JP: 'アニメ【流子編五話】が開放されました。'
+EN: 'The anime, "Ryuko Chapter - Episode 5," has been unlocked.'
+### U01512  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_15
+JP: 'アニメ【流子編六話】が開放されました。'
+EN: 'The anime, "Ryuko Chapter - Episode 6," has been unlocked.'
+### U01513  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_16
+JP: 'アニメ【流子編七話】が開放されました。'
+EN: 'The anime, "Ryuko Chapter - Episode 7," has been unlocked.'
+### U01514  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_17
+JP: 'アニメ【流子編八話】が開放されました。'
+EN: 'The anime, "Ryuko Chapter - Episode 8," has been unlocked.'
+### U01515  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_18
+JP: 'アニメ【流子編九話】が開放されました。'
+EN: 'The anime, "Ryuko Chapter - Episode 9," has been unlocked.'
+### U01516  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_19
+JP: 'アニメ【流子編十話】が開放されました。'
+EN: 'The anime, "Ryuko Chapter - Episode 10," has been unlocked.'
+### U01517  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_20
+JP: 'アニメ【オープニング】が開放されました。'
+EN: 'The anime, "Opening," has been unlocked'
+### U01518  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_21
+JP: 'アニメ【エンディング】が開放されました。'
+EN: 'The anime, "Ending," has been unlocked.'
+### U01519  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_22
+JP: 'アニメ【次回予告 皐月編】が開放されました。'
+EN: 'Anime [Next Episode Preview - Satsuki] has been unlocked.'
+### U01520  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_23
+JP: 'アニメ【次回予告 流子編】が開放されました。'
+EN: 'Anime [Next Episode Preview - Ryuko] has been unlocked.'
+### U01521  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_24
+JP: 'アニメ【製品トレーラー】が開放されました。'
+EN: 'The anime, "Product Trailer," has been unlocked.'
+### U01522  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_25
+JP: 'アニメ【初回ＴＶＣＭ】が開放されました。'
+EN: 'The anime, "First TV Commercial" has been unlocked.'
+### U01523  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_26
+JP: 'アニメ【プロモーションビデオ】が開放されました。'
+EN: 'The anime, "Promotional Video," has been unlocked.'
+### U01524  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_30
+JP: 'ボイスライブラリー【鬼龍院 皐月】が開放されました。'
+EN: 'The voice library, "Satsuki Kiryuin," has been unlocked.'
+### U01525  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_31
+JP: 'ボイスライブラリー【纏 流子＆鮮血】が開放されました。'
+EN: 'The voice library, "Ryuko Matoi & Senketsu," has been unlocked.'
+### U01526  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_32
+JP: 'ボイスライブラリー【蟇郡 苛】が開放されました。'
+EN: 'The voice library, "Ira Gamagoori," has been unlocked.'
+### U01527  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_33
+JP: 'ボイスライブラリー【猿投山 渦】が開放されました。'
+EN: 'The voice library, "Uzu Sanageyama," has been unlocked.'
+### U01528  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_34
+JP: 'ボイスライブラリー【蛇崩 乃音】が開放されました。'
+EN: 'The voice library, "Nonon Jakuzure," has been unlocked.'
+### U01529  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_35
+JP: 'ボイスライブラリー【犬牟田 宝火】が開放されました。'
+EN: 'The voice library, "Houka Inumuta," has been unlocked.'
+### U01530  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_36
+JP: 'ボイスライブラリー【針目 縫】が開放されました。'
+EN: 'The voice library, "Nui Harime," has been unlocked.'
+### U01531  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_37
+JP: 'ボイスライブラリー【鬼龍院 羅暁】が開放されました。'
+EN: 'The voice library, "Ragyo Kiryuin," has been unlocked.'
+### U01532  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_38
+JP: 'ボイスライブラリー【伊織 糸郎】が開放されました。'
+EN: 'The voice library, "Shiro Iori," has been unlocked.'
+### U01533  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_39
+JP: 'ボイスライブラリー【満艦飾 マコ】が開放されました。'
+EN: 'The voice library, "Mako Mankanshoku," has been unlocked.'
+### U01534  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_40
+JP: 'ボイスライブラリー【ヌーディストビーチ】が開放されました。'
+EN: 'The voice library, "Nudist Beach," has been unlocked.'
+### U01535  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_60
+JP: 'デジタルフィギュア【皐月（人衣圧倒）】が開放されました。'
+EN: 'The digital figure, "Satsuki (Life Fiber Override)," has been unlocked.'
+### U01536  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_61
+JP: 'デジタルフィギュア【皐月（人衣圧倒\u3000二刀流）】が開放されました。'
+EN: 'The digital figure, "Satsuki (Life Fiber Override, Dual Wield)," has been unlocked.'
+### U01537  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_62
+JP: 'デジタルフィギュア【皐月（神髄）】が開放されました。'
+EN: 'The digital figure, "Satsuki (Shinzui)," has been unlocked.'
+### U01538  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_63
+JP: 'デジタルフィギュア【流子（人衣一体）】が開放されました。'
+EN: 'The digital figure, "Ryuko (Life Fiber Synchronize)," has been unlocked.'
+### U01539  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_64
+JP: 'デジタルフィギュア【流子（人衣一体\u3000二刀流）】が開放されました。'
+EN: 'The digital figure, "Ryuko (Life Fiber Synchronize, Dual Wield)," has been unlocked.'
+### U01540  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_65
+JP: 'デジタルフィギュア【流子（更衣）】が開放されました。'
+EN: 'The digital figure, "Ryuko (Kisaragi)," has been unlocked.'
+### U01541  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_66
+JP: 'デジタルフィギュア【蟇郡（縛り＆死縛の装）】が開放されました。'
+EN: 'The digital figure, "Gamagoori (Shackle & Scourge Regalia)," has been unlocked.'
+### U01542  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_67
+JP: 'デジタルフィギュア【猿投山（剣の装・改）】が開放されました。'
+EN: 'The digital figure, "Sanageyama (Blade Regalia MKII)," has been unlocked.'
+### U01543  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_68
+JP: 'デジタルフィギュア【犬牟田（探の装）】が開放されました。'
+EN: 'The digital figure, "Inumuta (Probe Regalia)," has been unlocked.'
+### U01544  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_69
+JP: 'デジタルフィギュア【蛇崩（奏の装・ダ・カーポ）】が開放されました。'
+EN: 'The digital figure, "Jakuzure (Symphony Regalia Da Capo)," has been unlocked.'
+### U01545  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_70
+JP: 'デジタルフィギュア【縫（片太刀バサミ）】が開放されました。'
+EN: 'The digital figure, "Nui (Scissor Blade)," has been unlocked.'
+### U01546  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_71
+JP: 'デジタルフィギュア【縫（分身）】が開放されました。'
+EN: 'The digital figure, "Nui (Clone)," has been unlocked.'
+### U01547  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_72
+JP: 'デジタルフィギュア【縫（戦維腕）】が開放されました。'
+EN: 'The digital figure, "Nui (Life Fiber Arms)," has been unlocked.'
+### U01548  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_73
+JP: 'デジタルフィギュア【羅暁（ドレス）】が開放されました。'
+EN: 'The digital figure, "Ragyo (Dress)," has been unlocked.'
+### U01549  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_74
+JP: 'デジタルフィギュア【羅暁（神羅纐纈）】が開放されました。'
+EN: 'The digital figure, "Ragyo (Shinra-Kouketsu)," has been unlocked.'
+### U01550  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_75
+JP: 'デジタルフィギュア【一つ星生徒】が開放されました。'
+EN: 'The digital figure, "One-Star Student," has been unlocked.'
+### U01551  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_76
+JP: 'デジタルフィギュア【カバーズ】が開放されました。'
+EN: 'The digital figure, "COVERS," has been unlocked.'
+### U01552  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_77
+JP: 'デジタルフィギュア【強化カバーズ】が開放されました。'
+EN: 'The digital figure, "Enhanced COVERS," has been unlocked.'
+### U01553  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_78
+JP: 'デジタルフィギュア【マコ（喧嘩部極制服）】が開放されました。'
+EN: 'The digital figure, "Mako (Fight Club Goku Uniform)," has been unlocked.'
+### U01554  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_79
+JP: 'デジタルフィギュア【ヌーディストビーチ】が開放されました。'
+EN: 'The digital figure, "Nudist Beach," has been unlocked.'
+### U01555  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_100
+JP: 'デジタルフィギュア背景【本能字学園】が開放されました。'
+EN: 'The digital figure background, "Honnouji Academy," has been unlocked.'
+### U01556  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_101
+JP: 'デジタルフィギュア背景【闘兵場】が開放されました。'
+EN: 'The digital figure background, "Polling Grounds," has been unlocked.'
+### U01557  [-]  message/MES_COMMON:NOTIFY_UNLOCK_01_102
+JP: 'デジタルフィギュア背景【本能町空地】が開放されました。'
+EN: 'The digital figure background, "Honnou-cho Open Field," has been unlocked.'
+### U01558  [-]  message/MES_COMMON:GAME_TITLE
+JP: 'キルラキル\u3000ザ・ゲーム\u3000異布'
+EN: 'Kill la Kill -IF-'
+### U01559  [-]  message/MES_COMMON:CHARA_NAME_000
+JP: 'なし'
+EN: 'None'
+### U01560  [-]  message/MES_COMMON:C01_1_00
+JP: '纏流子 片太刀バサミ'
+EN: 'Ryuko Matoi'
+### U01561  [-]  message/MES_COMMON:C01_2_00
+JP: '纏流子 二刀流'
+EN: 'Ryuko Matoi, DUAL WIELD'
+### U01562  [-]  message/MES_COMMON:C02_1_00
+JP: '鬼龍院皐月 縛斬'
+EN: 'Satsuki Kiryuin'
+### U01563  [-]  message/MES_COMMON:C02_2_00
+JP: '鬼龍院皐月 二刀流'
+EN: 'Satsuki Kiryuin, DUAL WIELD'
+### U01564  [-]  message/MES_COMMON:C03_1_00
+JP: '蟇郡苛'
+EN: 'Ira Gamagoori'
+### U01565  [-]  message/MES_COMMON:C04_1_00
+JP: '猿投山渦'
+EN: 'Uzu Sanageyama'
+### U01566  [-]  message/MES_COMMON:C05_1_00
+JP: '蛇崩乃音'
+EN: 'Nonon Jakuzure'
+### U01567  [-]  message/MES_COMMON:C06_1_00
+JP: '犬牟田宝火'
+EN: 'Houka Inumuta'
+### U01568  [-]  message/MES_COMMON:C07_1_00
+JP: '鬼龍院羅暁'
+EN: 'Ragyo Kiryuin'
+### U01569  [-]  message/MES_COMMON:C08_1_00
+JP: '針目縫'
+EN: 'Nui Harime'
+### U01570  [-]  message/MES_COMMON:C14_1_00
+JP: '満艦飾マコ'
+EN: 'Mako Mankanshoku'
+### U01571  [-]  message/MES_COMMON:C15_1_00 (+2)
+JP: 'ヌーディストビーチ'
+EN: 'Nudist Beach'
+### U01572  [-]  message/MES_COMMON:PERCENT
+JP: '％'
+EN: '％'
+### U01573  [-]  message/MES_COMMON:SECOND
+JP: '秒'
+EN: 'Sec'
+### U01574  [-]  message/MES_COMMON:USER_NAME_OFFLINE_1P
+JP: 'PLAYER1'
+EN: 'PLAYER1'
+### U01575  [-]  message/MES_COMMON:USER_NAME_OFFLINE_2P
+JP: 'PLAYER2'
+EN: 'PLAYER2'
+### U01576  [-]  message/MES_COMMON:USER_NAME_OFFLINE_COM
+JP: 'CPU'
+EN: 'COM'
+### U01577  [-]  message/MES_COMMON:LIST_PAGE_FORMAT
+JP: '%d / %d'
+EN: '%d / %d'
+### U01578  [-]  message/MES_COMMON:STAR_00 (+2)
+JP: '無星'
+EN: 'No-Star'
+### U01579  [-]  message/MES_COMMON:STAR_01
+JP: '一つ星'
+EN: 'One-Star'
+### U01580  [-]  message/MES_COMMON:STAR_02
+JP: '二つ星'
+EN: 'Two-Star'
+### U01581  [-]  message/MES_COMMON:STAR_03
+JP: '三つ星'
+EN: 'Three-Star'
+### U01582  [-]  message/MES_COMMON:KETSUI_BUFF_S
+JP: 'SPゲージ上昇'
+EN: 'SP Gauge Recovery'
+### U01583  [-]  message/MES_COMMON:KETSUI_BUFF_P
+JP: '与ダメージ'
+EN: 'Damage'
+### U01584  [-]  message/MES_COMMON:KETSUI_BUFF_G
+JP: '体力回復'
+EN: 'Life Recovery'
+### U01585  [-]  message/MES_COMMON:LOADING
+JP: 'LOADING'
+EN: 'LOADING'
+### U01586  [-]  message/MES_COMMON:LOADING_SAFIX_1
+JP: ' .'
+EN: ' .'
+### U01587  [-]  message/MES_COMMON:LOADING_SAFIX_2
+JP: ' . .'
+EN: ' . .'
+### U01588  [-]  message/MES_COMMON:LOADING_SAFIX_3
+JP: ' . . .'
+EN: ' . . .'
+### U01589  [-]  message/MES_COMMON:COLOR_DEFAULT
+JP: '基本カラー'
+EN: 'Basic Color'
+### U01590  [-]  message/MES_COMMON:COLOR_1
+JP: 'アナザーカラー'
+EN: 'Alternate Color'
+### U01591  [-]  message/MES_COMMON:COLOR_2
+JP: 'ARCコラボカラー'
+EN: 'ARC Collab Color'
+### U01592  [-]  message/MES_COMMON:COLOR_3
+JP: '特典カラー'
+EN: 'Special Color'
+### U01593  [-]  message/MES_COMMON:STAGE_DESC_NARROW
+JP: '細長い'
+EN: 'Narrow'
+### U01594  [-]  message/MES_COMMON:STAGE_DESC_SQUARE
+JP: '真四角'
+EN: 'Square'
+### U01595  [-]  message/MES_COMMON:STAGE_DESC_WIDE
+JP: '広い'
+EN: 'Wide'
+### U01596  [-]  message/MES_COMMON:STAGE_DESC_ROUND
+JP: '円形'
+EN: 'Round'
+### U01597  [-]  message/MES_COMMON:STAGE_DESC_UNKNOWN
+JP: '？'
+EN: '?'
+### U01598  [-]  message/MES_COMMON:TIME_ENDLESS
+JP: '無制限'
+EN: 'Endless'
+### U01599  [-]  message/MES_COMMON:CHALLENGE_TITLE_COVERS
+JP: 'カバーズチャレンジ'
+EN: 'COVERS Challenge'
+### U01600  [-]  message/MES_COMMON:CHALLENGE_TITLE_KATINUKI
+JP: '勝ち抜きチャレンジ'
+EN: 'Survival Challenge'

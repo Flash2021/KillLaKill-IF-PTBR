@@ -1,0 +1,600 @@
+### U04601  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C011_VICTORY_02_KEYWORD (+1)
+JP: '所詮、神衣に着られているだけの女......この程度か'
+EN: "You're just a girl being worn by her Kamui. This is as far as you go."
+### U04602  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C011_VICTORY_03_KEYWORD (+3)
+JP: '当然の結果だ。自身の無力を恥じるがいい'
+EN: 'This outcome was obvious.\nYou should be ashamed of your weakness.'
+### U04603  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C011_VICTORY_04_KEYWORD
+JP: '神衣の力を手にしていながらその程度とは、失望したぞ纏！'
+EN: "Is that all you have after obtaining the Kamui's power?\nYou disappoint me, Matoi!"
+### U04604  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C021_VICTORY_01_KEYWORD (+1)
+JP: 'この結果は必然だ。この私に刃向かった者の末路は決まっている'
+EN: 'This was inevitable. Fate is predetermined for those who stand against me.'
+### U04605  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C021_VICTORY_02_KEYWORD (+1)
+JP: '当然だ。この鬼龍院皐月がまがい物に劣る事などありはしない'
+EN: 'Hmph. A counterfeit does not stand a chance against the real thing!'
+### U04606  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C021_VICTORY_03_KEYWORD (+1)
+JP: 'くだらん。無為な時間を過ごした'
+EN: 'Worthless. An utter waste of my time.'
+### U04607  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C031_VICTORY_01_KEYWORD (+1)
+JP: '覚悟も溺れれば驕りとなる。いい教訓になっただろう'
+EN: 'Become obsessed with resolve and it will turn into arrogance.'
+### U04608  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C031_VICTORY_02_KEYWORD (+1)
+JP: '自分の涙は自分で拭え、まだ跪くには早いぞ蟇郡'
+EN: "Wipe your tears, Gamagoori. It's too early to kneel in defeat."
+### U04609  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C031_VICTORY_03_KEYWORD
+JP: 'この私に刃向かったのだ、命があるだけ有り難いと思え'
+EN: 'You dared to stand against me. Be grateful that I let you live.'
+### U04610  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C041_VICTORY_01_KEYWORD
+JP: 'もう終わりか？遠慮は無用だぞ、猿投山'
+EN: 'Finished already, Sanageyama? No need to hold back.'
+### U04611  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C041_VICTORY_02_KEYWORD
+JP: 'どうした猿投山？この程度で私に勝つなど夢のまた夢だぞ'
+EN: "Even in your dreams, you'll never be able to defeat me at your current level."
+### U04612  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C041_VICTORY_03_KEYWORD (+1)
+JP: 'この程度では私を超える事などできんぞ、猿投山'
+EN: "At this rate, you'll never surpass me, Sanageyama."
+### U04613  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C051_VICTORY_01_KEYWORD (+1)
+JP: 'どうした乃音。お前の力はこんなものではないはずだろう'
+EN: "What's the matter, Nonon? This can't possibly be your best."
+### U04614  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C051_VICTORY_02_KEYWORD (+1)
+JP: 'どうした乃音、この程度では私を満足させる事はできんぞ'
+EN: "What's wrong, Nonon. Your performances aren't usually this boring."
+### U04615  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C051_VICTORY_03_KEYWORD (+1)
+JP: '意気込みは充分だったが、結果が伴わなければ話にならんぞ'
+EN: 'I admire your enthusiasm. But without results, it is meaningless.'
+### U04616  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C061_VICTORY_01_KEYWORD
+JP: 'どうやら私の力は、お前の計算を上回っていたようだな'
+EN: 'Well, well... It seems my power exceeded your calculations. '
+### U04617  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C061_VICTORY_02_KEYWORD (+1)
+JP: '過ちは誰にでもある。データの更新をしておくのだな'
+EN: 'Everyone makes mistakes. Be sure to update your data.'
+### U04618  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C061_VICTORY_03_KEYWORD (+1)
+JP: '戦術を練り直して来るんだな。いつでも相手になってやる'
+EN: 'Rethink your strategy and I shall take you on again, any time.'
+### U04619  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C071_VICTORY_01_KEYWORD (+1)
+JP: '当然の報いだ。貴様の罪、地獄で償うがいい'
+EN: 'An inevitable result.  Atone for your sins in hell.'
+### U04620  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C071_VICTORY_02_KEYWORD (+1)
+JP: '鬼龍院羅暁。貴様の罪、その生命を以て報いるがいい'
+EN: 'Ragyo Kiryuin... I will make you atone for your sins by taking your life.'
+### U04621  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C071_VICTORY_03_KEYWORD
+JP: '終わったか。これで最後とは随分呆気ないものだ'
+EN: "It's over? For a finale, that was most unsatisfying."
+### U04622  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C081_VICTORY_01_KEYWORD
+JP: '死にたくなければ、二度と私の邪魔をしないことだ'
+EN: "If you don't want to die, never oppose me again."
+### U04623  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C081_VICTORY_02_KEYWORD
+JP: '何人たりとも私の道を阻む事はできはしない'
+EN: 'My path will not be blocked by anyone. Even you.'
+### U04624  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C081_VICTORY_03_KEYWORD (+1)
+JP: '当然の結果だ。貴様如きに遅れを取っていては、宿願を果たすなど夢のまた夢だ'
+EN: "If I lost to you here, I'd never realize my ambitions.\nThey would remain a dream forever. "
+### U04625  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C141_VICTORY_01_KEYWORD (+1)
+JP: '満艦飾、貴様の健闘は評価しよう。だが、未熟な事に変わりはない'
+EN: "You put up a good fight, Mankanshoku.\nI'll give you that. But you still lack experience. "
+### U04626  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C141_VICTORY_02_KEYWORD (+1)
+JP: '満艦飾、お前の勇気は讃えよう。しかし、無謀が過ぎたようだな'
+EN: "I praise your bravery, Mankanshoku.\nHowever... I think you've bitten off more than you can chew."
+### U04627  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C141_VICTORY_03_KEYWORD
+JP: '理解できたか満艦飾。これが力の差というものだ'
+EN: 'Now do you understand, Mankanshoku? There is a chasm between our strength.'
+### U04628  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C151_VICTORY_01_KEYWORD (+1)
+JP: 'ここまでのようだな、裸の愚者よ'
+EN: 'Looks like this is the end, you naked fools.'
+### U04629  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C151_VICTORY_02_KEYWORD (+1)
+JP: '虎穴に裸一貫で挑む勇気は讃えよう。しかし、無謀が過ぎたようだな'
+EN: "I praise your bravery for entering the tiger's den empty-handed.\nBut in the end, you became its dinner."
+### U04630  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_VS_C151_VICTORY_03_KEYWORD (+1)
+JP: '貴様ら烏合の衆に鬼龍院皐月が遅れを取るなどあり得んことだ'
+EN: 'I would never allow fools like you to have an advantage over me.'
+### U04631  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_KACHINUKI_START_01_KEYWORD (+1)
+JP: '誰が相手だろうと、斬り伏せるのみ！'
+EN: 'I will cut down anyone who opposes me!'
+### U04632  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_KACHINUKI_START_02_KEYWORD (+1)
+JP: '何人たりとも我が覇道、阻むことはできん！'
+EN: 'No amount of enemies shall stop my wrath!'
+### U04633  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_KACHINUKI_START_03_KEYWORD (+1)
+JP: '誰が相手でも同じこと。私に刃向かう者の末路は一つだ！'
+EN: 'Your fate was determined the moment you chose to challenge my blade!'
+### U04634  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_KACHINUKI_FINISH_EXCELLENT_01_KEYWORD (+1)
+JP: 'この程度、造作も無いことだ'
+EN: 'That was nothing. Less than nothing, in fact.'
+### U04635  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_KACHINUKI_FINISH_EXCELLENT_02_KEYWORD (+1)
+JP: 'やるからには相応の成果を出す。当然のことだ'
+EN: "If I'm to do something, I'll do it right. It's that simple."
+### U04636  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_KACHINUKI_FINISH_GREAT_01_KEYWORD (+1)
+JP: 'ふむ、上々の成果だ'
+EN: 'Hm! Those are fine results.'
+### U04637  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_KACHINUKI_FINISH_GREAT_02_KEYWORD (+1)
+JP: '肩慣らしには良い余興だったな'
+EN: 'That was adequate, for a warm-up.'
+### U04638  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_KACHINUKI_FINISH_GOOD_01_KEYWORD (+1)
+JP: 'まだだ！この程度で満足はせん！'
+EN: 'I am not even close to being satisfied!'
+### U04639  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_KACHINUKI_FINISH_GOOD_02_KEYWORD (+1)
+JP: '次はもう少し健闘してみせよう'
+EN: 'I will put up a better fight next time.'
+### U04640  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_KACHINUKI_FINISH_PASS_01_KEYWORD (+1)
+JP: '及第点と言ったところか'
+EN: "I'll give you a passing grade."
+### U04641  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_KACHINUKI_FINISH_PASS_02_KEYWORD (+1)
+JP: '私もまだ修行が足りんな'
+EN: 'I need more training after that.'
+### U04642  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_KACHINUKI_FINISH_BAD_01_KEYWORD
+JP: '情けない、何たる様だ......'
+EN: 'How pathetic. So unlike me!'
+### U04643  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_KACHINUKI_FINISH_BAD_02_KEYWORD (+1)
+JP: 'この鬼龍院皐月、命ある限り諦めはせん！'
+EN: 'As long as I live... I, Satsuki Kiryuin, will not give in!'
+### U04644  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_START_01_KEYWORD
+JP: '来い、布切れ共！纏めて相手をしてやる'
+EN: 'Come at me, you damn dishrags!\nI shall take you all on at once!'
+### U04645  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_START_02_KEYWORD (+1)
+JP: '貴様らの相手など、私ひとりで十分だ！'
+EN: 'I shall happily take you all on by myself!'
+### U04646  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_START_03_KEYWORD (+1)
+JP: 'かかって来るがいい。残らず端切れに変えてくれる！'
+EN: "Come at me. I'll cut you all into strips!"
+### U04647  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_EXCELLENT_01_KEYWORD (+1)
+JP: '当然だ！布切れが束になろうが、この鬼龍院皐月に勝るはずなどない！'
+EN: "Go right ahead! Mass together, as much you want!\nYou still won't defeat me!"
+### U04648  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_EXCELLENT_02_KEYWORD (+1)
+JP: 'この鬼龍院皐月が有象無象に遅れをとるなど、断じてありえん！'
+EN: 'I, Satsuki Kiryuin, shall never fall to a bunch of worn out scraps like you! '
+### U04649  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_GREAT_01_KEYWORD (+1)
+JP: 'この程度の手合に、遅れなど取りはせん！'
+EN: "I won't be beaten by opponents of such low caliber!"
+### U04650  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_GREAT_02_KEYWORD (+1)
+JP: 'ふん、貴様らなど端から眼中にない！'
+EN: 'Hmph! Your existence is not worth my attention!'
+### U04651  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_GREAT_03_KEYWORD (+1)
+JP: '孤立無援の戦いであろうと、この鬼龍院皐月、怯みはせん！'
+EN: 'I may be alone in this fight, but I shall never falter to the likes of you! '
+### U04652  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_GOOD_01_KEYWORD (+1)
+JP: '目標には達した。今回は良しとしよう'
+EN: "This is fine for now. I've achieved my goal."
+### U04653  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_GOOD_02_KEYWORD (+1)
+JP: '充分だ。今回はこの程度にしておこう'
+EN: "I've had enough. Let's call it a day."
+### U04654  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_GOOD_03_KEYWORD
+JP: 'まあいいだろう。次こそは根絶やしにしてやる。覚悟しておけ！'
+EN: "You'd better prepare yourself. Because next time, I will exterminate you."
+### U04655  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_PASS_01_KEYWORD (+1)
+JP: 'この程度の手合に手こずるとは、私もまだまだだな。'
+EN: "I'm struggling against these weaklings, I have a long way to go."
+### U04656  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_PASS_02_KEYWORD
+JP: 'この程度ではまだ足りん......私も力不足だな'
+EN: "This won't cut it. I must train harder."
+### U04657  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_PASS_03_KEYWORD
+JP: '取り巻きに手こずっているようでは、宿願の成就には程遠いか......'
+EN: "If I'm struggling against my followers, I'll never realize my ambitions..."
+### U04658  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_BAD_01_KEYWORD
+JP: '馬鹿な！この私が布切れ如きに......'
+EN: 'Impossible! How could I lose to scraps of cloth?'
+### U04659  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_BAD_02_KEYWORD
+JP: 'くっ、自身の限界を見誤るとは......'
+EN: 'Kgh! I never thought I would misjudge my skills...'
+### U04660  [SAT]  KlkResources/S701_MES/MES_021_SAT_ACT:C021_COVERS_FINISH_BAD_03_KEYWORD
+JP: '情けない......この程度で限界とはな'
+EN: "That was pitiful! Is this all I'm capable of?"
+### U04661  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C011_ENTRY_1P_01_KEYWORD
+JP: '纏流子！貴様のような志低き者に、この鬼龍院皐月を止められはしない！'
+EN: 'Listen well, Ryuko Matoi!\nSomeone like yourself, one of low ambitions, can never stop me!'
+### U04662  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C011_ENTRY_1P_02_KEYWORD
+JP: '貴様のような私怨で戦うものに、我が大義を阻ませはしない！'
+EN: "I won't let your foolish personal grudge get in the way of my great cause!"
+### U04663  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C011_ENTRY_2P_01_KEYWORD
+JP: '面白い、貴様にそれができるかな？かかってくるがいい、纏流子！'
+EN: "Huh! We'll see about that. Come at me, Ryuko Matoi!"
+### U04664  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C011_ENTRY_2P_02_KEYWORD
+JP: 'あいかわらず口だけは達者だな！その減らず口、叩けぬようしてやろう！'
+EN: "As usual, you are quite the talker.\nI'll make sure you never speak to me like that again!"
+### U04665  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C012_ENTRY_1P_01_KEYWORD
+JP: '断ち斬りバサミを取り戻そうが所詮付け焼き刃、貴様の刃は私には届かん！'
+EN: 'Your Rending Scissors are just a fancy prop.\nYour blade shall never reach me!'
+### U04666  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C012_ENTRY_1P_02_KEYWORD
+JP: '誰であろうと、この鬼龍院皐月の前に立ちはだかる者は切り捨てるのみ！覚悟しろ、纏流子！'
+EN: 'Those who dare oppose me shall be cut down, no matter who they are!\nPrepare yourself, Ryuko Matoi!'
+### U04667  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C012_ENTRY_2P_02_KEYWORD
+JP: '良かろう……貴様の力、私に見せてみろ'
+EN: 'All right. Come at me!'
+### U04668  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C021_ENTRY_1P_01_KEYWORD (+1)
+JP: '何者だ！？この私を騙るとは余程命知らずのようだな！'
+EN: 'Who are you?!\nOnly a reckless fool would dare impersonate me!'
+### U04669  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C021_ENTRY_1P_02_KEYWORD (+1)
+JP: '私を真似たその姿、少しばかり戯れ事が過ぎるな……貴様、何者だ？'
+EN: 'What nonsense!\nYour mimicry of me is beyond ridiculous. Who are you?'
+### U04670  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C021_ENTRY_2P_01_KEYWORD
+JP: 'この私に覚悟を問うとはいい度胸だ。身の程を思い知らせてやろう！'
+EN: 'How audacious of you to question my resolve.\nI shall put you in your place!'
+### U04671  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C021_ENTRY_2P_02_KEYWORD
+JP: '貴様が鬼龍院を名乗るならば、腕ずくで私を屈服させてみるがいい！'
+EN: 'If you wish to call yourself a Kiryuin... then you must force me to surrender!'
+### U04672  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C022_ENTRY_2P_01_KEYWORD
+JP: 'それはこちらの台詞だ。この鬼龍院皐月を騙った罪は重いぞ'
+EN: 'If you think you will continue this mockery with your head intact, you are mistaken!'
+### U04673  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C022_ENTRY_2P_02_KEYWORD
+JP: '貴様のような俗物に名乗る名など、持ち合わせてはいない！'
+EN: 'A worthless knock-off like you is not worthy of my name!'
+### U04674  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C031_ENTRY_1P_01_KEYWORD
+JP: '蟇郡。貴様の覚悟、今一度私に見せてみろ！'
+EN: 'I am ready, Gamagoori. Now... show me your resolve!'
+### U04675  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C031_ENTRY_1P_02_KEYWORD
+JP: '覚悟無き者は無用だ！蟇郡、貴様の覚悟を私に示してみせろ！'
+EN: 'Those who lack resolve are useless! Show me your resolve, Gamagoori. Now!'
+### U04676  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C031_ENTRY_2P_01_KEYWORD
+JP: '良かろう！貴様の全力、この鬼龍院皐月が受け止めてみせよう！'
+EN: 'Very well! I accept your challenge and welcome the opportunity!'
+### U04677  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C031_ENTRY_2P_02_KEYWORD
+JP: '非礼を承知で挑んでくるか……ならば手心を加える必要は無いな！'
+EN: 'Since you are bold enough to be impudent... I will not pull my punches!'
+### U04678  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C041_ENTRY_1P_01_KEYWORD
+JP: '貴様の持つ心眼通といえど、私の剣戟は易々と見切れはしないぞ！'
+EN: "Even with your Shingantsu, you won't see my blade until it is too late!"
+### U04679  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C041_ENTRY_1P_02_KEYWORD
+JP: '貴様の剣技、この鬼龍院皐月に届きうるか試してみるがいい！'
+EN: 'Come at me Sanageyama!\nSee if your swordsmanship is worthy of Satsuki Kiryuin!'
+### U04680  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C041_ENTRY_2P_01_KEYWORD
+JP: '勝利とは自身の手で引き寄せるもの……貴様の全力を以て勝ち取ってみせろ！'
+EN: "You must take victory with your hands.\nUse everything you've got to grab hold of a win!"
+### U04681  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C041_ENTRY_2P_02_KEYWORD
+JP: 'ならば貴様の全力を以て、私の本気を引き出してみせろ！'
+EN: "You'll have to make me get serious first. Now, give me your all!"
+### U04682  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C051_ENTRY_1P_01_KEYWORD
+JP: 'ゆくぞ乃音！貴様の力、存分に奮うがいい！'
+EN: "Let's go, Nonon! Don't hold back. Show me everything you got!"
+### U04683  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C051_ENTRY_1P_02_KEYWORD
+JP: '本気で行かせてもらうぞ、乃音。のんびりと演奏する暇など無いと思え！'
+EN: "You won't have time to play any serene compositions today.\nI'm going all out!"
+### U04684  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C051_ENTRY_2P_01_KEYWORD
+JP: '余程自信があるようだが、半端な力では痛い目を見るぞ！'
+EN: 'You radiate confidence. Perhaps, too much. Now, come at me!'
+### U04685  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C051_ENTRY_2P_02_KEYWORD
+JP: 'わかっている。私を失望させるなよ、蛇崩乃音！'
+EN: "I do, Nonon. You've grown in leaps and bounds.\nSo, don't disappoint me!"
+### U04686  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C061_ENTRY_1P_01_KEYWORD
+JP: 'これまでに貴様が集めたデータ、思う存分利用するがいい！貴様の全力を私に見せてみろ！'
+EN: "Show me the extent of your skills!\nUse all the data you've acquired so far! I promise it won't help you!"
+### U04687  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C061_ENTRY_1P_02_KEYWORD
+JP: '犬牟田。この私を相手にしながらデータなど取れるとは思っていまいな！'
+EN: "Pay attention, Inumuta.\nIf you're going to fight me properly, you won't have time to collect data."
+### U04688  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C061_ENTRY_2P_01_KEYWORD
+JP: 'ならば全力で相手をしよう。その方がより実践的なデータが取れるだろう！'
+EN: 'Then I will fight you with everything I have, so that you may get the best data possible!'
+### U04689  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C061_ENTRY_2P_02_KEYWORD
+JP: '許可しよう！お前の力を見せてもらうぞ！'
+EN: "I'll allow it! Let's see what you're made of!"
+### U04690  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C071_ENTRY_1P_01_KEYWORD
+JP: '鬼龍院羅暁！此処が貴様の墓場と知れ！'
+EN: 'Hear me, Ragyo! This... shall be your grave!'
+### U04691  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C071_ENTRY_1P_02_KEYWORD
+JP: 'これまでの所業を許しはせん。鬼龍院羅暁、貴様の命は此処で貰う！'
+EN: "I will never forgive you for what you've done, Ragyo Kiryuin.\nI will take your life, right here and now!"
+### U04692  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C071_ENTRY_2P_01_KEYWORD
+JP: '今の縛斬ならば貴様の生命戦維を完全に断ち斬れる。今度こそ、その首を頂く！'
+EN: "This version of Bakuzan can sever your Life Fibers completely.\nThis time, I'll have your head!"
+### U04693  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C071_ENTRY_2P_02_KEYWORD
+JP: '笑止！人の心などとうに残っていないものが何を言うか！'
+EN: 'Silence! Someone as heartless as you has no right to say anything!'
+### U04694  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C081_ENTRY_1P_01_KEYWORD
+JP: '針目縫、貴様は此処で仕留める！逃しはせんぞ！'
+EN: "Nui Harime. You're not getting away. This is where you end!"
+### U04695  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C081_ENTRY_1P_02_KEYWORD
+JP: 'この縛斬は生命戦維を断ち斬る……貴様を八つ裂きにしてくれる！'
+EN: "Bakuzan severs Life Fibers. Therefore, I'll relieve you of your limbs!"
+### U04696  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C081_ENTRY_2P_01_KEYWORD
+JP: '心にもないことをペラペラと！その口、開けぬようにしてやろう！'
+EN: "Lies! I'll make sure you never open that ugly mouth of yours again!"
+### U04697  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C081_ENTRY_2P_02_KEYWORD
+JP: '誰も理解しようとしない貴様がよく言う！直ぐにその口黙らせてやろう！'
+EN: "Says the person who has never tried to understand anyone!\nI'll shut you up permanently!"
+### U04698  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C141_ENTRY_1P_01_KEYWORD
+JP: '満艦飾！貴様の力は認めよう。だが、生半可な覚悟で私の相手は務まらんぞ！'
+EN: "Mankanshoku! Your powers are noteworthy,\nI'll give you that. But your shallow resolve won't help you against me!"
+### U04699  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C141_ENTRY_1P_02_KEYWORD (+1)
+JP: '賽は投げられた……満艦飾！もう後には引けんぞ！'
+EN: "Your fate is sealed, Mankanshoku! There's no turning back now!"
+### U04700  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C141_ENTRY_2P_01_KEYWORD
+JP: '満艦飾！貴様の力は認めよう。だが、生半可な覚悟で私には勝てんぞ！'
+EN: "Mankanshoku! Your new powers are impressive.\nBut your weak resolve won't help you beat me!"
+### U04701  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C151_ENTRY_1P_01_KEYWORD
+JP: '不利を承知で挑んで来た事は褒めてやる。玉となって砕くとも瓦となって全からじと言ったところか'
+EN: 'I praise you for challenging me, regardless of your utter disadvantage.\nBetter to die fighting than to live a worthless life! '
+### U04702  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C151_ENTRY_1P_02_KEYWORD
+JP: '多少心得があるようだが、所詮三流！我らの大義は止められはしない！'
+EN: "You have some skill, but it's third-rate at best! You'll never stop my grand cause!"
+### U04703  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C151_ENTRY_2P_02_KEYWORD
+JP: 'ほう……やれるものならやってみるがいい、裸の愚者よ'
+EN: "Ha! All right, you naked fool. Let's see you try."
+### U04704  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_NEAR_01_KEYWORD
+JP: '力の差を思い知れ！'
+EN: 'Know your place... pig!'
+### U04705  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_NEAR_02_KEYWORD
+JP: '刀の錆にしてくれる！'
+EN: 'You are rust on my blade!'
+### U04706  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_NEAR_03_KEYWORD
+JP: 'ぬん！'
+EN: 'Ngh!'
+### U04707  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_NEAR_04_KEYWORD
+JP: 'だあああ！'
+EN: 'Daah!'
+### U04708  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_NEAR_05_KEYWORD
+JP: 'せゃ！'
+EN: 'Sey!'
+### U04709  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_NEAR_06_KEYWORD
+JP: 'そりゃあ！'
+EN: 'Yargh!'
+### U04710  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_NEAR_08_KEYWORD
+JP: 'ひれ伏すがいい！'
+EN: "Here is where you'll fall!"
+### U04711  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_NEAR_09_KEYWORD
+JP: '征くぞ！'
+EN: 'Here I come!'
+### U04712  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_BREAK_01_KEYWORD
+JP: 'ゆけえっ！'
+EN: 'Die!'
+### U04713  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_BREAK_02_KEYWORD
+JP: '間合いを取ったつもりか！'
+EN: 'Think you can cut me off?!'
+### U04714  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_BREAK_03_KEYWORD
+JP: 'そこだあああ！'
+EN: 'Right there!!'
+### U04715  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_BREAK_04_KEYWORD
+JP: 'せえいっ！'
+EN: 'Seei!'
+### U04716  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_BREAK_05_KEYWORD
+JP: '屈服するがいい！'
+EN: 'You will yield!'
+### U04717  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_BREAK_06_KEYWORD (+1)
+JP: '引導を渡してくれる！'
+EN: "Here's your requiem!"
+### U04718  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_FAR_01_KEYWORD
+JP: '間合いなど取らせん！'
+EN: "I've trapped you!"
+### U04719  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_FAR_02_KEYWORD
+JP: '私から逃げられはせんぞ！'
+EN: "You can't escape me!"
+### U04720  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_FAR_03_KEYWORD
+JP: 'そらあっ！'
+EN: 'Uragh!'
+### U04721  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_FAR_04_KEYWORD
+JP: 'いくぞ！'
+EN: 'Here I go!'
+### U04722  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_FAR_05_KEYWORD
+JP: 'せやあっ！'
+EN: 'Seya!'
+### U04723  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_FAR_06_KEYWORD
+JP: 'だああっ！'
+EN: 'Daah!'
+### U04724  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_FAR_07_KEYWORD
+JP: '畳みかける！'
+EN: 'Going in!'
+### U04725  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_FAR_08_KEYWORD
+JP: '避けられんよ！'
+EN: 'No avoiding this!'
+### U04726  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_FAR_09_KEYWORD (+1)
+JP: 'やあああ！'
+EN: 'Yaaah!'
+### U04727  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_FAR_11_KEYWORD
+JP: '耐えきれまい！'
+EN: "You can't survive this!"
+### U04728  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SP_FAR_12_KEYWORD
+JP: '受けるがいい！'
+EN: 'Take this!'
+### U04729  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SSP_NEAR_01_KEYWORD
+JP: '参る！'
+EN: 'Here I go!'
+### U04730  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SSP_NEAR_02_KEYWORD
+JP: '覚悟しろ！'
+EN: 'Prepare yourself!'
+### U04731  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SSP_NEAR_03_KEYWORD
+JP: 'ぬぅんっ！'
+EN: 'Nugh!'
+### U04732  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SSP_NEAR_04_KEYWORD
+JP: 'だあ！'
+EN: 'Dagh!'
+### U04733  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SSP_NEAR_05_KEYWORD
+JP: 'せやあ！'
+EN: 'Seya!'
+### U04734  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SSP_NEAR_06_KEYWORD
+JP: 'とりゃあっ！'
+EN: 'Torya!'
+### U04735  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SSP_NEAR_07_KEYWORD
+JP: 'はああっ！'
+EN: 'Haagh!'
+### U04736  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SSP_NEAR_08_KEYWORD
+JP: 'やああ！'
+EN: 'Yaagh!'
+### U04737  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SSP_NEAR_09_KEYWORD
+JP: 'くたばれえええっ！'
+EN: 'Go doooooown!'
+### U04738  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SSP_NEAR_10_KEYWORD (+1)
+JP: '貰ったああっ！'
+EN: 'I have you now!'
+### U04739  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SSP_NEAR_11_KEYWORD
+JP: '隙だらけだ！'
+EN: "You're wide open!"
+### U04740  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SSP_NEAR_14_KEYWORD
+JP: '細切れにしてやろう！'
+EN: "I'll tear you apart!"
+### U04741  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_SSP_NEAR_15_KEYWORD
+JP: '塵芥となるがいい！'
+EN: 'Become dust!'
+### U04742  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C031_DECISION2_P_MIDDLE_KEYWORD (+3)
+JP: 'この鬼龍院皐月と対等に戦おうなど百年早い！'
+EN: "Come back in a hundred years!\nMaybe then, you'll give me a fight worth having!"
+### U04743  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C151_ARREST_S_KEYWORD
+JP: '裸の愚者が……貴様らなど相手にならん！'
+EN: 'Amusing! You naked fools are no match for me!'
+### U04744  [SAT/RAG]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_FINISHARTS_01_KEYWORD (+2)
+JP: 'これで終わりだ！'
+EN: "You're finished, now!"
+### U04745  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_FINISHARTS_02_KEYWORD
+JP: '引導を渡してやろう！'
+EN: "Here's your requiem!"
+### U04746  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_FINISHARTS_04_KEYWORD
+JP: '己の無力さを噛みしめるがいい！'
+EN: 'Reflect on your weakness!'
+### U04747  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_FINISHARTS_05_KEYWORD (+1)
+JP: '覚悟はできていような！'
+EN: "I hope you're ready!"
+### U04748  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_FINISHARTS_06_KEYWORD
+JP: '我が刃の切れ味'
+EN: 'Feel the edge of my blade.'
+### U04749  [SAT/SAN]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_FINISHARTS_08_KEYWORD (+1)
+JP: '終わりにしよう'
+EN: "Let's end this."
+### U04750  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_DEFEAT_01_KEYWORD
+JP: '命拾いしたな……だが、次はないぞ'
+EN: "You got lucky... Next time, you're dead."
+### U04751  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_DEFEAT_02_KEYWORD
+JP: 'ふん、つまらん幕引きだな'
+EN: 'Hmph, what a boring finale.'
+### U04752  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C011_VICTORY_02_KEYWORD (+1)
+JP: '所詮、神衣に着られているだけの女……この程度か'
+EN: "You're just a girl being worn by her Kamui.\nThis is as far as you go."
+### U04753  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C021_VICTORY_01_KEYWORD (+1)
+JP: '鬼龍院皐月を謀ったのだ、当然の報いだ'
+EN: 'You challenged me. Were you expecting a different result?'
+### U04754  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C021_VICTORY_02_KEYWORD
+JP: 'この私を模した様だが、見た目だけで随分と脆かったな'
+EN: 'Outside of stealing my appearance, you are far too fragile.'
+### U04755  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C021_VICTORY_03_KEYWORD (+1)
+JP: '所詮は外見だけの木偶。この私には到底及ばん'
+EN: "You're just a puppet. You can't hope to stand a chance against me."
+### U04756  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C022_VICTORY_02_KEYWORD
+JP: 'この私を模した様だが、随分と脆かったな'
+EN: "You may look like me, but you're far too weak to be me."
+### U04757  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C031_VICTORY_03_KEYWORD
+JP: '力が伴わなければ、覚悟があろうと意味はなさんぞ'
+EN: 'It’s meaningless to have resolve without the strength to back it up.'
+### U04758  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C041_VICTORY_01_KEYWORD
+JP: '随分腕を上げたようだが、私にはまだ届かんようだな'
+EN: 'You improved quite a bit.\nBut you have a long way to go before you match me.'
+### U04759  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C041_VICTORY_02_KEYWORD
+JP: 'いくら心眼を持っていようと、身体が反応できなければ意味はないぞ'
+EN: "Your Shingan may see everything.\nBut if the rest of you can't keep up, it's meaningless."
+### U04760  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C061_VICTORY_01_KEYWORD
+JP: '私の実力を低く見積もりすぎていたようだな'
+EN: 'It seems as though you underestimated my strength.'
+### U04761  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C071_VICTORY_01_KEYWORD
+JP: '驕れる者久しからず、ただ春の夜の夢の如し'
+EN: 'Glory is a dream during a spring evening. It does not last forever. '
+### U04762  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C081_VICTORY_01_KEYWORD
+JP: '貴様の命運は尽きた。無駄な足掻きは止めておけ'
+EN: 'Stop your futile resistance. This is the end for you. '
+### U04763  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C081_VICTORY_02_KEYWORD
+JP: '見苦しいぞ針目縫。潔く散るがいい'
+EN: "How unsightly, Nui. Die with some grace, won't you."
+### U04764  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_VS_C141_VICTORY_03_KEYWORD
+JP: '理解できたか満艦飾。これが力の差というものだ'
+EN: 'Now do you understand, Mankanshoku?\nThere is a chasm between our strength.'
+### U04765  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_KACHINUKI_FINISH_BAD_01_KEYWORD
+JP: '情けない、何たる様だ……'
+EN: 'How pathetic. So unlike me!'
+### U04766  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_COVERS_START_01_KEYWORD
+JP: '来い、布切れ共！纏めて相手をしてやる'
+EN: 'Come at me, you damn dishrags! I shall take you all on at once!'
+### U04767  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_COVERS_FINISH_GOOD_03_KEYWORD
+JP: 'まあいいだろう。次こそは根絶やしにしてやる。覚悟しておけ！'
+EN: "You'd better prepare yourself.\nBecause next time, I will exterminate you."
+### U04768  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_COVERS_FINISH_PASS_02_KEYWORD
+JP: 'この程度ではまだ足りん……私も力不足だな'
+EN: "This won't cut it. I must train harder."
+### U04769  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_COVERS_FINISH_PASS_03_KEYWORD
+JP: '取り巻きに手こずっているようでは、宿願の成就には程遠いか……'
+EN: "If I'm struggling against my followers, I'll never realize my ambitions..."
+### U04770  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_COVERS_FINISH_BAD_01_KEYWORD
+JP: '馬鹿な！この私が布切れ如きに……'
+EN: 'Impossible! How could I lose to scraps of cloth?'
+### U04771  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_COVERS_FINISH_BAD_02_KEYWORD
+JP: 'くっ、自身の限界を見誤るとは……'
+EN: 'Kgh! I never thought I would misjudge my skills...'
+### U04772  [SAT]  KlkResources/S701_MES/MES_022_SAT_ACT:C022_COVERS_FINISH_BAD_03_KEYWORD
+JP: '情けない……この程度で限界とはな'
+EN: "That was pitiful! Is this all I'm capable of?"
+### U04773  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_VS_R100_ARREST_S_KEYWORD
+JP: '喰らえええっ！'
+EN: 'Take thiiiissss!'
+### U04774  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_VS_R100_ARREST_P_KEYWORD (+1)
+JP: 'くたばれ！'
+EN: 'Fall!'
+### U04775  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_SP_NEAR_02_KEYWORD
+JP: '斬り刻んでやろう！'
+EN: "I'll carve it into you."
+### U04776  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_SP_NEAR_03_KEYWORD
+JP: '加減は不要だな！'
+EN: 'No need for mercy!'
+### U04777  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_SP_NEAR_06_KEYWORD
+JP: '果てるがいい！'
+EN: "You're done!"
+### U04778  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_SP_BREAK_01_KEYWORD
+JP: 'そこだああっ！'
+EN: 'Right there!'
+### U04779  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_SP_BREAK_02_KEYWORD
+JP: 'ぜええいっ！'
+EN: 'Zeeei!'
+### U04780  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_SP_BREAK_03_KEYWORD
+JP: '喰らえ！'
+EN: 'Have at you!'
+### U04781  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_SP_BREAK_05_KEYWORD
+JP: '来ないならこちらから行くぞ！'
+EN: "If you won't attack, I shall!"
+### U04782  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_SP_FAR_01_KEYWORD
+JP: '一度で足りぬなら、何度でも浴びせるまで！'
+EN: "There's plenty more where that came from!"
+### U04783  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_SP_FAR_02_KEYWORD
+JP: '我が剣閃は瀑布の如し！'
+EN: 'I strike in cascades!'
+### U04784  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_SP_FAR_03_KEYWORD
+JP: '喰らえええっ！'
+EN: 'Eat thiiis!'
+### U04785  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_SP_FAR_04_KEYWORD
+JP: '受けてみよ！'
+EN: 'Guard this!'
+### U04786  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_FINISHARTS_02_KEYWORD
+JP: '今こそ我らが大望成就の時！'
+EN: 'The time has come to realize my ambitions!'
+### U04787  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_FINISHARTS_03_KEYWORD
+JP: '人類と生命戦維の因襲'
+EN: 'The ties between humans and Life Fibers...'
+### U04788  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_FINISHARTS_04_KEYWORD
+JP: '此処で断ち斬る！'
+EN: '...Shall be severed!'
+### U04789  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_FINISHARTS_05_KEYWORD
+JP: 'この好機、逃しはせん！'
+EN: "I'm not letting this chance slide!"
+### U04790  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_FINISHARTS_06_KEYWORD
+JP: '来ないならじっとしていろ、楽にしてやる！'
+EN: "Stay right there. I'll put you to rest!"
+### U04791  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_DEFEAT_01_KEYWORD
+JP: '馬鹿な、まだ届かんというのか……！'
+EN: "Ridiculous! It's still not enough?!"
+### U04792  [SAT]  KlkResources/S701_MES/MES_023_SAT_ACT:C023_DEFEAT_02_KEYWORD
+JP: 'このまま終わるわけにいかん……！'
+EN: 'It cannot end like this...!'
+### U04793  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_ENTRY_1P_01_KEYWORD
+JP: '纏流子！貴様はこの蟇郡苛が、ここで打ち砕く！'
+EN: 'Ryuko Matoi! I, Ira Gamagoori, shall crush you!'
+### U04794  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_ENTRY_1P_02_KEYWORD
+JP: 'この俺が相手とは……運が無かったな、纏！'
+EN: "Your luck's just run out! You have to face me next!"
+### U04795  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_ENTRY_2P_01_KEYWORD
+JP: 'よかろう……その言葉、俺への挑戦と受け取った！'
+EN: "Very well. Let's see if you have what it takes to back your threats up!"
+### U04796  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C011_ENTRY_2P_02_KEYWORD
+JP: '皐月様と戦いたければ、この蟇郡苛を倒すことだ！'
+EN: 'If you want to fight Lady Satsuki, then you must go through me first!'
+### U04797  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C012_ENTRY_1P_01_KEYWORD
+JP: '武器を増やそうと同じだ！貴様の攻撃を全て受けきり、その倍を返してやろう！'
+EN: "No matter how many weapons you have,\nI'll take all your punishment and release it back onto you, two-fold!"
+### U04798  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C012_ENTRY_1P_02_KEYWORD
+JP: '纏！貴様がどんな手を使おうと、真っ向から受けきり弾き返すだけだ！'
+EN: "It doesn't matter what tricks you have up your sleeves.\nI will smash right through them!"
+### U04799  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C012_ENTRY_2P_01_KEYWORD
+JP: 'ハサミが二本に増えた程度で勝った気になるとは。その慢心俺が戒めてやろう！'
+EN: "Just because you have those scissors, doesn't mean you're guaranteed to win.\nIt's time I took you down a peg!"
+### U04800  [GAM]  KlkResources/S701_MES/MES_031_GAM_ACT:C031_VS_C012_ENTRY_2P_02_KEYWORD
+JP: '貴様だけが強くなったわけではない。今の蟇郡苛を以前のように易々と下せると思わん事だ！'
+EN: "You're not the only one that's gotten stronger.\nDon't think for a second you can beat me as easily as you did before!"

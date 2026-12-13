@@ -1,0 +1,600 @@
+### U05401  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C051_ARREST_P_KEYWORD
+JP: 'アンタ不快よ、失せなさい！'
+EN: 'Aww, is something wrong?\nYou fizzled out way too fast there.'
+### U05402  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C051_ARREST_G_KEYWORD
+JP: '調子に乗んじゃないわよ！'
+EN: "Go back to the gym!\nYou're not strong enough to protect Lady Satsuki! "
+### U05403  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C071_ARREST_S_KEYWORD
+JP: '油断してると足元をすくわれますわよ！'
+EN: "If you underestimate me, you'll be sorry!"
+### U05404  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C071_ARREST_P_KEYWORD
+JP: 'どうしました？この程度じゃ前座にもなりませんよ！'
+EN: "What’s the matter?\nThat's hardly what I'd call a good opener!"
+### U05405  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C071_ARREST_G_KEYWORD
+JP: '随分余裕がないみたいですね。優雅さにかけていますわよ！'
+EN: "Uh-oh, someone's losing their cool!\nNot very graceful!"
+### U05406  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C141_ARREST_S_KEYWORD
+JP: '劣等生のクセに、調子に乗ってんじゃないわよ！'
+EN: "What're you getting worked up for, you No-Star loser!"
+### U05407  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C141_ARREST_P_KEYWORD
+JP: '無理よ、アンタに私は止められやしない！'
+EN: "You can't stop me, slacken-stein!\nDon't even try!"
+### U05408  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C141_ARREST_G_KEYWORD
+JP: 'お黙りなさい！わけのわかんないこと言ってんじゃないわよ！'
+EN: "Oh, shut up!\nI have no idea what you're talking about!"
+### U05409  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_ARREST_S_KEYWORD
+JP: '無理よ、アンタなんかに私達は倒されやしないわ！'
+EN: "Dream on!\nWe'll never get beaten by goofballs like you!"
+### U05410  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_ARREST_P_KEYWORD
+JP: '無様ね！今のアンタ、とても滑稽よ！'
+EN: "I can't stop laughing at you!\nHow pathetic! "
+### U05411  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_ARREST_G_KEYWORD
+JP: 'その程度で私達に刃向かおうなんて、100年早いわよ！'
+EN: "If you think you have the strength to stop us, you're dumber than you look!"
+### U05412  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_S030_ARREST_P_KEYWORD
+JP: 'ぐ……皐月ちゃん……'
+EN: 'Gh... Satsuki...'
+### U05413  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_R040_ARREST_P_KEYWORD
+JP: 'ふんっ'
+EN: 'Hmph!'
+### U05414  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_FINISHARTS_02_KEYWORD
+JP: '心して聴きなさい！'
+EN: 'Listen with your heart!'
+### U05415  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_FINISHARTS_03_KEYWORD
+JP: '閉幕よ！'
+EN: 'Time to bring down the curtain!'
+### U05416  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_FINISHARTS_04_KEYWORD
+JP: '演奏会はもうお終い。さっさと退場なさい！'
+EN: 'The performance is over. Now get out of here!'
+### U05417  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_FINISHARTS_05_KEYWORD
+JP: 'あなたにレクイエムを贈るわ！'
+EN: "I'll send you a requiem!"
+### U05418  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_FINISHARTS_06_KEYWORD
+JP: 'この舞台は私のもの！'
+EN: 'This is my stage!'
+### U05419  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_FINISHARTS_07_KEYWORD
+JP: '奏の装、全力掃射！'
+EN: 'Symphony Regalia, full blast!'
+### U05420  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_FINISHARTS_08_KEYWORD
+JP: 'たっぷり堪能なさい！'
+EN: 'Savor it all!'
+### U05421  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_FINISHARTS_09_KEYWORD
+JP: '盛大にトドメを刺してあげる！'
+EN: 'I saved the best for last!'
+### U05422  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_DEFEAT_01_KEYWORD
+JP: 'こんなこと……！'
+EN: 'Impossible...!'
+### U05423  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_DEFEAT_02_KEYWORD
+JP: 'そんな、嘘でしょ！？'
+EN: "No, you're joking!"
+### U05424  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_DEFEAT_03_KEYWORD
+JP: 'くっそおおお！'
+EN: 'Damniiiit!'
+### U05425  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_DEFEAT_04_KEYWORD
+JP: 'なんか釈然としないわね'
+EN: 'How unsatisfying.'
+### U05426  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_DEFEAT_05_KEYWORD
+JP: 'くっ、こんな終わり方……！'
+EN: 'How could it end like this...!'
+### U05427  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_DEFEAT_06_KEYWORD
+JP: 'ったく、やってらんないわ！'
+EN: "Ugh, I've had enough!"
+### U05428  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_VICTORY_01_KEYWORD (+1)
+JP: '転校生、アンタの命運もここまでだったみたいね！'
+EN: "Welp, new girl... looks like it's the end for you!"
+### U05429  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_VICTORY_02_KEYWORD (+1)
+JP: 'あなたの悲鳴、いい音色だったわよ'
+EN: 'I loved the sounds of your screaming. Bravissimo!'
+### U05430  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_VICTORY_03_KEYWORD (+1)
+JP: 'あら転校生、意外に手応え無かったじゃない'
+EN: "Honestly...? You weren't nearly as tough as I thought\nyou'd be."
+### U05431  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_VICTORY_01_KEYWORD (+1)
+JP: '今回の勝負は私の勝ちみたいね、皐月ちゃん'
+EN: 'Welp! Looks like I won this time, Satsuki.'
+### U05432  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_VICTORY_02_KEYWORD (+1)
+JP: '私の演奏はどうだった、皐月ちゃん？'
+EN: 'How did you like my performance? Did it rock you?'
+### U05433  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_VICTORY_03_KEYWORD (+1)
+JP: 'どう？私も結構成長したでしょ、皐月ちゃん！'
+EN: "I improved a whole bunch. Don't you agreeeee?"
+### U05434  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C031_VICTORY_01_KEYWORD
+JP: 'そんなハリボテで皐月様の盾を名乗ろうなんて、片腹痛いわね'
+EN: "It's funny you call yourself Satsuki's shield...\nwhat with that blubbery bod of yours!"
+### U05435  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C031_VICTORY_02_KEYWORD
+JP: 'どうだった蟇ちゃん、私の演奏はお気に召したかしら？'
+EN: 'Did you enjoy my performance, Gama? Did it rock your world?'
+### U05436  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C031_VICTORY_03_KEYWORD
+JP: '皐月様と並び立つには、蟇ちゃんじゃまだ力不足ね'
+EN: "I'm afraid you're just not good enough to stand beside Satsuki."
+### U05437  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C041_VICTORY_01_KEYWORD
+JP: 'そこで黙ってなさい山猿さん。演奏中の私語はマナー違反よ'
+EN: "Sit there and stay quiet, you backwoods monkey. \nIt's rude to talk during a performance."
+### U05438  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C041_VICTORY_02_KEYWORD
+JP: '私の演奏の価値、少しは理解できたかしら？'
+EN: 'After all that, I hope you understand the value of my performance.'
+### U05439  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C041_VICTORY_03_KEYWORD
+JP: '私の演奏を侮辱したんだもの、当然の報いよ！'
+EN: "Too bad! That's what you get for dissing my performance!"
+### U05440  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C051_VICTORY_01_KEYWORD
+JP: '外見は似せてもこの程度じゃ話にならないわね'
+EN: "You might look like me, but you'll never come close to topping me!"
+### U05441  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C051_VICTORY_02_KEYWORD
+JP: 'いくら似せようと所詮まがい物、本物には敵わないってことね'
+EN: "You're nothing compared to the real deal. In the end, you're just a fake. "
+### U05442  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C051_VICTORY_03_KEYWORD
+JP: '譜面をなぞっただけの偽物に私が負けるワケないじゃない'
+EN: 'An impostor who can only read the notes can never beat me.'
+### U05443  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C061_VICTORY_01_KEYWORD
+JP: '私の芸術は、犬くんお得意のデータじゃ測れなかったみたいね'
+EN: "That'll teach you, Inu. The greatness of my art can't be measured."
+### U05444  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C061_VICTORY_02_KEYWORD
+JP: '犬くんに私の演奏は、刺激が強すぎたみたいね'
+EN: 'Seems like my music was a little too intense for you, uber-nerd.'
+### U05445  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C061_VICTORY_03_KEYWORD
+JP: '頭の固い眼鏡くんに私の芸術は理解できなかったみたいね'
+EN: "I guess in the end, that big ol' techie brain of yours couldn't appreciate my performance."
+### U05446  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C071_VICTORY_01_KEYWORD
+JP: '私の勝ちですね、羅暁おばさま'
+EN: 'I win this battle, Auntie Ragyo.'
+### U05447  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C071_VICTORY_02_KEYWORD
+JP: 'いくら羅暁おばさまといえど、今の乃音には敵わなかったようですね！'
+EN: 'I guess I got so strong, no one can beat me. Not even you, Auntie Ragyo.'
+### U05448  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C071_VICTORY_03_KEYWORD
+JP: 'どうでしたか羅暁おばさま。乃音も腕を上げたと思いません？'
+EN: "How was I? I've improved a lot since you last saw me, don't you think?"
+### U05449  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C081_VICTORY_01_KEYWORD
+JP: 'いい気味ね、私達の邪魔をするからこうなるのよ'
+EN: "Nice try. But that's what happens when you get in our way."
+### U05450  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C081_VICTORY_02_KEYWORD
+JP: '皐月様も心配性ね。こんな奴、警戒するまでもないわ'
+EN: "Lady Satsuki's such a worry wart. There was no need to freak out about this kid."
+### U05451  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C081_VICTORY_03_KEYWORD
+JP: '私を差し置いて皐月ちゃんに近付こうなんて、百億万年早いのよ'
+EN: 'Thought you could get close to Satsuki without dealing with me first?\nNot in a trillion years.'
+### U05452  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C141_VICTORY_01_KEYWORD
+JP: '劣等生のくせに得意がるからこうなるのよ'
+EN: "That's what happens when failures like you get too proud."
+### U05453  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C141_VICTORY_02_KEYWORD
+JP: '当然ね。劣等生如きが私に勝てるわけないでしょ！'
+EN: 'I mean... a loser like you could never stand a chance against me! Obviously!'
+### U05454  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C141_VICTORY_03_KEYWORD
+JP: '劣等生なんか、私の敵じゃないわ！出直してらっしゃい！'
+EN: 'A doofus like you is no match for me! Next time, try a little harder!'
+### U05455  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_VICTORY_01_KEYWORD
+JP: '服を着て、とっとと失せなさい！'
+EN: 'Would you guys put some clothes on already.'
+### U05456  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_VICTORY_02_KEYWORD
+JP: '裸の猿が奏でるメロディーなんて聴きたくないわ。失せなさい！'
+EN: " Go away! I don't want to listen to a couple of naked jerks sing."
+### U05457  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_VICTORY_03_KEYWORD
+JP: 'この程度じゃ二つ星の相手もならないわね。出直してきなさい！'
+EN: "I doubt you'd even beat a Two-Star in that. Come back when you're\nready to fight."
+### U05458  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_KACHINUKI_START_01_KEYWORD
+JP: '誰が相手でも関係ないわ。軽快に、一方的に倒してあげる！'
+EN: "It doesn't matter who my opponent is.\nThis battle is gonna be handled gracefully and one-sidedly!"
+### U05459  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_KACHINUKI_START_02_KEYWORD
+JP: '何処の誰か知らないけど、簡単に私を倒せるなんて思わないことね！'
+EN: "I don't know where you came from, but FYI... it won't be easy to beat me."
+### U05460  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_KACHINUKI_START_03_KEYWORD
+JP: '誰だろうと容赦はしない！さあ、かかってらっしゃい！'
+EN: "No matter who you are, I won't hold back! So c'mon! Let's fight!!"
+### U05461  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_KACHINUKI_FINISH_EXCELLENT_01_KEYWORD
+JP: '私にかかればこんなものね'
+EN: 'Welp... That was easy.'
+### U05462  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_KACHINUKI_FINISH_EXCELLENT_02_KEYWORD
+JP: '予定調和ってところね、この結果は必然よ'
+EN: 'Uh-huh. Yup. I expected as much.'
+### U05463  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_KACHINUKI_FINISH_GREAT_01_KEYWORD
+JP: '当然の結果よ！'
+EN: 'The result is obvious!'
+### U05464  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_KACHINUKI_FINISH_GREAT_02_KEYWORD
+JP: 'ま、悪くはないわね'
+EN: "That wasn't half bad."
+### U05465  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_KACHINUKI_FINISH_GOOD_01_KEYWORD
+JP: 'まあまあってところね'
+EN: 'That was alright.'
+### U05466  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_KACHINUKI_FINISH_GOOD_02_KEYWORD
+JP: '及第点ってところね。不服だけど'
+EN: "It was disappointing, but... I'll give you a pass."
+### U05467  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_KACHINUKI_FINISH_PASS_01_KEYWORD
+JP: 'まだよ、次はもっと上を目指すわ！'
+EN: "Not yet. Next time I'll do even better!"
+### U05468  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_KACHINUKI_FINISH_PASS_02_KEYWORD
+JP: '今日はこのくらいにしとくわ'
+EN: "That'll do for today."
+### U05469  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_KACHINUKI_FINISH_BAD_01_KEYWORD
+JP: 'くっ、覚えときなさいよ！'
+EN: "Grrr! I won't forget this!"
+### U05470  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_KACHINUKI_FINISH_BAD_02_KEYWORD
+JP: '次はただじゃおかないから！'
+EN: "Next time, you won't get away with this!"
+### U05471  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_START_01_KEYWORD
+JP: 'かかってきなさい布切れ共、纏めて相手してあげるわ！'
+EN: "Bring it on you scraps. I'll take you on all at once!"
+### U05472  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_START_02_KEYWORD
+JP: 'アンタたちなんて私一人で十分、すぐに片付けてあげる！'
+EN: "I don't need any help with you! I'll mop the floor with you all!"
+### U05473  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_START_03_KEYWORD
+JP: '布っキレが何枚集まろうが同じことよ。軽く一掃してあげる！'
+EN: "It doesn't matter if you guys gang up! I'll just toss you in the trash!"
+### U05474  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_EXCELLENT_01_KEYWORD
+JP: '当然ね！私にかかればこの程度わけないわ！'
+EN: 'Hahaha! This is no big deal for me!'
+### U05475  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_EXCELLENT_02_KEYWORD
+JP: 'これで不良在庫は一掃したかしら？'
+EN: 'Have I purged all the crappy leisure suits yet?'
+### U05476  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_GREAT_01_KEYWORD
+JP: '量産品の安物なんて、私の敵じゃないわ！'
+EN: 'None of you fast-fashion cheapos can handle me!'
+### U05477  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_GREAT_02_KEYWORD
+JP: '綺麗に片付けてあげたわよ、感謝なさい'
+EN: 'I took care of things. So be grateful, dammit.'
+### U05478  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_GREAT_03_KEYWORD
+JP: '馬鹿ね、布切れ如きが私に刃向かうからこうなるのよ！'
+EN: "You dummies. That's what you get for ganging up on me!"
+### U05479  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_GOOD_01_KEYWORD
+JP: 'ま、こんなところでしょ'
+EN: 'Well, that should do the trick.'
+### U05480  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_GOOD_02_KEYWORD
+JP: 'うん、悪くないんじゃない'
+EN: "Yeah, that wasn't bad."
+### U05481  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_GOOD_03_KEYWORD
+JP: 'まぁまぁって感じね。次はこの程度じゃ済まさないわよ！'
+EN: "That was okay. But next time, you won't get away with it!"
+### U05482  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_PASS_01_KEYWORD
+JP: 'ふん、ちょっと調子が出なかっただけよ！'
+EN: "Hmph! I just wasn't feeling it today!"
+### U05483  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_PASS_02_KEYWORD
+JP: 'ちっ、こんな奴らに苦戦するなんて……'
+EN: "Tch, I can't believe I'm having trouble with these things."
+### U05484  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_PASS_03_KEYWORD
+JP: 'うーん、イマイチいい音出なかったわね……'
+EN: "Dang it. The notes didn't come out right that time."
+### U05485  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_BAD_01_KEYWORD
+JP: 'くそっ！こんな奴らに……'
+EN: 'Dammit! You jerkwads...'
+### U05486  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_BAD_02_KEYWORD
+JP: 'くっ、これじゃ皐月ちゃんに顔向けできない……'
+EN: 'Kgh, what am I gonna say to Satsuki now...?'
+### U05487  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_COVERS_FINISH_BAD_03_KEYWORD
+JP: 'ちっ、布切れの分際で生意気！覚えておきなさい！'
+EN: 'Tch, you rotten scraps! You better watch your backs!'
+### U05488  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_ENTRY_1P_01_KEYWORD
+JP: '君のデータは解析済みだ。君の勝利は万に一つもないよ'
+EN: "I've already analyzed your data. \nYour chances of winning are next to zero!"
+### U05489  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_ENTRY_1P_02_KEYWORD
+JP: 'ちょうど神衣のデータが欲しかったところだ。さぁ、君の力を見せてくれ！'
+EN: 'Show me your power, but just so you know... \nI wanted to get some data on your Kamui, specifically.'
+### U05490  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_ENTRY_2P_01_KEYWORD
+JP: 'じゃあ脳筋の君でも分かるようにデータの恐ろしさを体験させてあげよう'
+EN: "You're free to think what you want.\nBut I'll show you how terrifying data can be."
+### U05491  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_ENTRY_2P_02_KEYWORD
+JP: 'その意気だ纏流子！君の全力を見せてくれ'
+EN: "That's it, Matoi! Let me see all of your powers."
+### U05492  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C012_ENTRY_1P_01_KEYWORD
+JP: '２本の片太刀バサミを使った戦闘データ、取らせてもらうよ'
+EN: "Sweet. I'm going to collect data on your dual Scissor Blades."
+### U05493  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C012_ENTRY_1P_02_KEYWORD
+JP: '断ち斬りバサミは確かに強力だが、振り回すのには体力がいる。君の身体はいつまで保つかな？'
+EN: 'Your Rending Scissors are powerful, but you need lots of strength to wield them.\nI wonder how long your body will hold up?'
+### U05494  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C012_ENTRY_2P_01_KEYWORD
+JP: '前と同じ根性論か、何度も同じ手が通用すると思わないことだね'
+EN: "Same as always won't cut it against me.\nOnce I have your data, I'll know all your moves."
+### U05495  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C012_ENTRY_2P_02_KEYWORD
+JP: '君の成長速度は計算済みさ。俺に抜かりはないよ'
+EN: 'I already factored in your growth rate.\nThere will be no miscalculations.'
+### U05496  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C021_ENTRY_1P_01_KEYWORD (+1)
+JP: '皐月様のデータ、取らせてもらいますよ'
+EN: "Lady Satsuki... if you don't mind, I'd like your data."
+### U05497  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C021_ENTRY_1P_02_KEYWORD (+1)
+JP: '俺のデータが皐月様に通用するか、試させてもらいますよ'
+EN: "Allow me to test my data against you, m'Lady. I'll be gentle."
+### U05498  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C021_ENTRY_2P_01_KEYWORD
+JP: '怖い目ですねえ。お手柔らかにお願いしますよ'
+EN: "I'm terrified, m'Lady. Please... go easy on me."
+### U05499  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C021_ENTRY_2P_02_KEYWORD
+JP: '俺も貴方を相手にどの程度通用するか、データが欲しかったところです'
+EN: "I just wanted to get some data on how I'd do against you. No offense, m'Lady."
+### U05500  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C022_ENTRY_2P_01_KEYWORD
+JP: '皐月様にそう言われちゃ、応えないわけには行きませんね！'
+EN: "If Lady Satsuki commands it, I guess I can't back down!"
+### U05501  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C022_ENTRY_2P_02_KEYWORD
+JP: '不可能と言い切られるほど、全てのデータを見せたつもりはありませんよ'
+EN: "You don't know that for sure! I haven't revealed all of my data yet."
+### U05502  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C031_ENTRY_1P_01_KEYWORD
+JP: '蟇郡。君のデータ、取らせてもらうよ'
+EN: "Your data's mine, Gamagoori. Thank you in advance."
+### U05503  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C031_ENTRY_1P_02_KEYWORD
+JP: '君の頑強さは目を見張るが、脆弱な箇所を突けば攻略は可能だ'
+EN: "You're remarkably tough. But if I hit your weak spot, I believe I can beat you."
+### U05504  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C031_ENTRY_2P_01_KEYWORD
+JP: '丁度いい。俺も君のデータが欲しかったところだ'
+EN: 'I was just thinking about how nice it would be to get your data.'
+### U05505  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C031_ENTRY_2P_02_KEYWORD
+JP: '鍛える、鍛えるって、これだから脳まで筋肉になった体育会系は嫌いなんだよ'
+EN: "Uch, it's always training with you.\nYou train so much your brain has turned into a muscle."
+### U05506  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C041_ENTRY_1P_01_KEYWORD
+JP: '猿投山。君のデータ、取らせてもらうよ'
+EN: 'Your data is mine, Sanageyama. In case you were wondering.'
+### U05507  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C041_ENTRY_1P_02_KEYWORD
+JP: '君の感覚は超人の域だが、人である限りは付け入る隙は必ずある'
+EN: "Your senses may be superhuman, but it shouldn't take me too long to hack your defenses!"
+### U05508  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C041_ENTRY_2P_01_KEYWORD
+JP: '君の成長速度も織り込み済みさ。俺の計算にミスはないよ'
+EN: "Well, I've already calculated your growth rate.\nAnd my calculations are flawless."
+### U05509  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C041_ENTRY_2P_02_KEYWORD
+JP: '簡単だとは思っていないよ。困難だとも思ってはないけどね'
+EN: "I didn't think you'd be easy.\nThen again, I didn't think you'd be too difficult, either."
+### U05510  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C051_ENTRY_1P_01_KEYWORD
+JP: '蛇崩。君のデータ、取らせてもらうよ'
+EN: "Jakuzure... I'm going to steal all your data."
+### U05511  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C051_ENTRY_1P_02_KEYWORD
+JP: '親しき仲にもデータ有りだ。いや、それほど親しくはないか'
+EN: "The closer the friends, the better the data.\nOn second thought, we're not that close."
+### U05512  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C051_ENTRY_2P_01_KEYWORD
+JP: '君の演奏はノイズキャンセラーの試しにうってつけだからね'
+EN: "Actually, it's a great chance to test my noise cancelling tech."
+### U05513  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C051_ENTRY_2P_02_KEYWORD
+JP: 'それには同意するけど、君の演奏は願い下げかな'
+EN: "I don't hate the idea, but I'd rather not listen to you play right now."
+### U05514  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C061_ENTRY_1P_01_KEYWORD
+JP: 'まさか、ドッペルゲンガーのデータを取る機会があるとはね'
+EN: "I never thought I'd get to extract data from my doppelganger."
+### U05515  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C061_ENTRY_1P_02_KEYWORD
+JP: '自分の弱点は自分が一番理解している。何も問題はない'
+EN: 'I know my weaknesses better than anyone else. This should be easy.'
+### U05516  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C061_ENTRY_2P_01_KEYWORD
+JP: '姿形から行動までそっくりとは興味深いね'
+EN: 'This is going to be interesting. He looks and behaves just like me.'
+### U05517  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C061_ENTRY_2P_02_KEYWORD
+JP: 'それは俺も同じことだ。計算通りに行くなんて思わないでもらいたいね'
+EN: "The same goes for me.\nDon't think everything will go according to your calculations."
+### U05518  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C071_ENTRY_1P_01_KEYWORD
+JP: '直接、理事長のデータを取れる機会が来るとは、ツイてるね'
+EN: "I never thought I'd get the chance to get data directly from the Director herself."
+### U05519  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C071_ENTRY_1P_02_KEYWORD (+1)
+JP: '理事長に手合わせしてもらえるとは、光栄ですよ'
+EN: "I'm honored to do battle with you, Madam Director."
+### U05520  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C071_ENTRY_2P_01_KEYWORD
+JP: '遠慮はいりませんよ理事長。貴方の力を見せてください'
+EN: 'No need to hold back, Madam Director.\nPlease... show me how strong you are.'
+### U05521  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C081_ENTRY_1P_01_KEYWORD
+JP: '怖い怖い。生身で極制服に渡り合えるなんて、化け物じみてるね'
+EN: "I don't know how you can face someone wearing a Goku Uniform if you're not wearing one.\nUnless you're a monster...."
+### U05522  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C081_ENTRY_1P_02_KEYWORD
+JP: '皐月様が警戒する人間……いいデータが取れそうだ'
+EN: "She's the one Lady Satsuki's worried about.\nI can't wait to see the data I get from her."
+### U05523  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C081_ENTRY_2P_01_KEYWORD
+JP: '皐月様が警戒する存在か。君のデータは取らせてもらうよ'
+EN: "So you're the one Lady Satsuki warned us about.\nI must have your data."
+### U05524  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C081_ENTRY_2P_02_KEYWORD
+JP: '戦いは勝てばいい。美学なんて非効率なものは持ち合わせてないんだよ'
+EN: "I don't believe in ethical combat. Winning's all that matters in a fight. "
+### U05525  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C141_ENTRY_1P_01_KEYWORD
+JP: '君の極制服との親和性の高さ、実に興味深い。詳しくデータを取らせてもらうよ'
+EN: "I'm intrigued by your compatibility with the Goku Uniform.\nI'd like a closer look at your data and add it to my collection."
+### U05526  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C141_ENTRY_1P_02_KEYWORD
+JP: '満艦飾、君の生命力には目を見張るものがある。そのデータ詳しく取らせてくれ'
+EN: 'Your resilience is fascinating, Mankanshoku.\nStand still and let me have a closer look at your data.'
+### U05527  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C141_ENTRY_2P_01_KEYWORD
+JP: 'やれやれ、勘違いもはなはだしいね。俺が取りたいのは戦闘データであって、君個人には興味ないよ'
+EN: "You couldn't be more wrong about me. All I want is your combat data.\nI haven't the slightest interest in you as a person."
+### U05528  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C141_ENTRY_2P_02_KEYWORD
+JP: '……面倒臭い事になりそうだし、実力で口を封じさせてもらうよ'
+EN: 'Okay, this is getting out of hand. Time to silence this bobblehead.'
+### U05529  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C151_ENTRY_1P_01_KEYWORD
+JP: 'その弱点丸出しの欠陥兵器で戦おうなんて、正気かい？'
+EN: 'Seriously? You guys want to fight me... in that ridiculous thing?'
+### U05530  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C151_ENTRY_1P_02_KEYWORD
+JP: 'その装備のデータ……は、取らなくていいかな'
+EN: "On second thought, that thing's too bizarre. I'll pass."
+### U05531  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C151_ENTRY_2P_01_KEYWORD
+JP: '心配しなくていい。必要のないデータを取るつもりはないよ'
+EN: "Actually, I wasn't even interested in it. It's... goofy."
+### U05532  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C151_ENTRY_2P_02_KEYWORD
+JP: '何が正しいかは強者が決めること。御託は俺に勝ってから言うんだね！'
+EN: "Historically, the strongest have always decided what's right and wrong.\nBeat me and then you can lecture me."
+### U05533  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_NEAR_01_KEYWORD
+JP: '甘いっ！'
+EN: 'How naïve.'
+### U05534  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_NEAR_02_KEYWORD
+JP: 'はっはー！'
+EN: 'Hah hah!'
+### U05535  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_NEAR_03_KEYWORD
+JP: 'どうした！'
+EN: "What's wrong?!"
+### U05536  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_NEAR_04_KEYWORD
+JP: 'どうしたどうした！'
+EN: "Aw, what's the matter?!"
+### U05537  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_NEAR_05_KEYWORD
+JP: '手も足も出ないようだね！'
+EN: "I see you're out of options!"
+### U05538  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_NEAR_06_KEYWORD
+JP: 'こんなものじゃないはずだ！'
+EN: 'You can do better than that!'
+### U05539  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_NEAR_07_KEYWORD
+JP: 'これじゃ期待外れなんだが！'
+EN: "Well, that's disappointing!"
+### U05540  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_NEAR_08_KEYWORD
+JP: 'もっと抵抗してくれてもいいんだよ！'
+EN: 'You can fight back, you know!'
+### U05541  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_NEAR_09_KEYWORD
+JP: 'もっと君の力を見せてくれ！'
+EN: "Show me more of what you've got!"
+### U05542  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_BREAK_01_KEYWORD
+JP: 'さあ、いくよ！'
+EN: "Now, let's go!"
+### U05543  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_BREAK_02_KEYWORD
+JP: '先ずは小手調べだ！'
+EN: "Let's warm up, first!"
+### U05544  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_BREAK_03_KEYWORD
+JP: 'さあ、受けて立とう！'
+EN: "I'll take you on!"
+### U05545  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_BREAK_04_KEYWORD
+JP: 'おや、どこを見ているんだい？'
+EN: 'Hey, what are you looking at?'
+### U05546  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_BREAK_05_KEYWORD
+JP: '残念、俺は後ろだよ！'
+EN: "Sorry, I'm behind you!"
+### U05547  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_BREAK_06_KEYWORD
+JP: 'それは分身だ。残念だったね'
+EN: "Sorry, that's my double."
+### U05548  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_BREAK_07_KEYWORD
+JP: '君のデータは頂いていく！'
+EN: "I'm taking your data!"
+### U05549  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_BREAK_08_KEYWORD
+JP: '君のデータ、じっくり調べさせてもらうよ！'
+EN: "I'm going to thoroughly analyze your data!"
+### U05550  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_BREAK_09_KEYWORD
+JP: '君のデータは貰っていくよ'
+EN: "I'll be taking this data."
+### U05551  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_BREAK_10_KEYWORD
+JP: 'どうしたんだい、早くかかってきなよ'
+EN: "What's the matter? Come at me!"
+### U05552  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_BREAK_11_KEYWORD
+JP: '君の力を早く見せてくれ！'
+EN: 'Hurry! Show me your power!'
+### U05553  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_BREAK_12_KEYWORD
+JP: 'これじゃデータが取れないじゃないか'
+EN: "I can't get any data like this."
+### U05554  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_FAR_01_KEYWORD
+JP: '解析を始めよう'
+EN: "Let's begin the analysis."
+### U05555  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_FAR_02_KEYWORD
+JP: '君のデータ取らせてもらう'
+EN: "I'll have your data."
+### U05556  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_FAR_03_KEYWORD
+JP: '解析開始だ'
+EN: 'Beginning analysis.'
+### U05557  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_FAR_04_KEYWORD
+JP: '君のデータは把握したよ'
+EN: 'I have all of your data.'
+### U05558  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_FAR_05_KEYWORD
+JP: 'まあ、この程度で十分か'
+EN: 'Well, this should be enough.'
+### U05559  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SP_FAR_06_KEYWORD
+JP: 'このくらいで勘弁してあげるよ'
+EN: "I'll cut you some slack."
+### U05560  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SSP_BREAK_01_KEYWORD
+JP: '解析開始'
+EN: 'Begin analysis!'
+### U05561  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SSP_BREAK_02_KEYWORD
+JP: '少し調べさせてもらうよ'
+EN: "Lets see what you're made of."
+### U05562  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SSP_BREAK_03_KEYWORD
+JP: 'さて、データ収集といこうか！'
+EN: "Let's start the data extraction!"
+### U05563  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SSP_BREAK_04_KEYWORD
+JP: 'おっと、危ない！'
+EN: 'Oh, that was close!'
+### U05564  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SSP_BREAK_05_KEYWORD
+JP: '無駄な抵抗は止めた方がいい'
+EN: 'Resistance is futile.'
+### U05565  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SSP_BREAK_06_KEYWORD
+JP: 'この反応もデータに加えておこう'
+EN: 'This is good data.'
+### U05566  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SSP_BREAK_07_KEYWORD
+JP: 'じゃ、続きをさせてもらうよ！'
+EN: 'Well, shall I continue?'
+### U05567  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SSP_BREAK_08_KEYWORD
+JP: '大人しくデータ収集に協力してくれ！'
+EN: "You're going to help me collect data!"
+### U05568  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SSP_BREAK_09_KEYWORD
+JP: 'フハハハ！いいデータが集まった。感謝するよ！'
+EN: 'Buahaha! I have some great data. Much obliged!'
+### U05569  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SSP_BREAK_10_KEYWORD
+JP: 'よいしょ！'
+EN: 'Here you go!'
+### U05570  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_SSP_BREAK_12_KEYWORD
+JP: 'そぉれ！'
+EN: 'There!'
+### U05571  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION0_S_UPPER_KEYWORD (+13)
+JP: 'データ収集を始めよう'
+EN: 'Beginning data collection.'
+### U05572  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION0_S_MIDDLE_KEYWORD (+13)
+JP: '俺が力を引き出しそれを測る。実に合理的だ！'
+EN: "I'll make you use your power and then measure it in real time!"
+### U05573  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION0_S_LOWER_KEYWORD (+9)
+JP: 'さあ、もっと力を見せてくれ！'
+EN: 'Now... show me more of your power!'
+### U05574  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION0_P_UPPER_KEYWORD (+9)
+JP: 'さあ、有用性を示してみせろ！'
+EN: "When you're ready, show me what you have!"
+### U05575  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION0_P_MIDDLE_KEYWORD (+8)
+JP: '俺の目的は勝利ではなくデータだ。だが君にその価値はあるかな？'
+EN: "I don't want to win, I want your data.\nThe question is, will it be worth it?"
+### U05576  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION0_P_LOWER_KEYWORD (+9)
+JP: 'さあ、品定めといこうか！'
+EN: "Okay... let's see what you're made of!"
+### U05577  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION0_G_UPPER_KEYWORD (+8)
+JP: '君の抵抗は全て無意味だ'
+EN: "It's meaningless to resist me."
+### U05578  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION0_G_MIDDLE_KEYWORD (+9)
+JP: '俺を相手にした時点で、そちらの勝率はほぼゼロに近い！'
+EN: 'The moment you challenged me, your chances of beating me dropped to zero.'
+### U05579  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION0_G_LOWER_KEYWORD (+9)
+JP: 'まぁ、精々楽しませてくれたまえ！'
+EN: 'You better show me some good data!'
+### U05580  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION1_S_UPPER_KEYWORD (+9)
+JP: '動きが鈍くなってるよ！'
+EN: "Uh-oh. You're slowing down!"
+### U05581  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION1_S_MIDDLE_KEYWORD (+9)
+JP: '頑張ってるみたいだが、ここまでの戦闘で随分無理をしているようだ'
+EN: 'By my calculations, you seem to be overexerting yourself.'
+### U05582  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION1_S_LOWER_KEYWORD (+9)
+JP: 'もう休んでくれても構わないよ！'
+EN: "I don't mind you taking a little breather!"
+### U05583  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION1_P_UPPER_KEYWORD (+8)
+JP: '君の力はそんなものかい？'
+EN: "Is that all you've got?"
+### U05584  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION1_P_MIDDLE_KEYWORD (+9)
+JP: 'この程度の攻撃じゃ、俺には到底及ばないと思うがね！'
+EN: "At this rate, it will be quite some time before you're strong enough to face me."
+### U05585  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION1_P_LOWER_KEYWORD (+9)
+JP: 'さあ、俺を倒して見せてくれ！'
+EN: "Come on! Let's see you beat me!"
+### U05586  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION1_G_UPPER_KEYWORD (+8)
+JP: '君の力はこんなものだったのか！？'
+EN: 'So, that is really all you have?'
+### U05587  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION1_G_MIDDLE_KEYWORD (+8)
+JP: '俺の予測によると、君の力はもう少しある筈なんだけどな'
+EN: 'According to my calculations, you should be way better than this.'
+### U05588  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION1_G_LOWER_KEYWORD (+9)
+JP: '俺の期待を裏切らないでくれよ！'
+EN: "Don't disappoint me now!"
+### U05589  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION2_S_UPPER_KEYWORD (+9)
+JP: 'データの解析が終了した'
+EN: 'Data analysis complete. '
+### U05590  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION2_S_MIDDLE_KEYWORD (+13)
+JP: 'これからどんな行動、戦略をもってしても、もう遅い！'
+EN: "No matter what you do or what strategy you take, you're done."
+### U05591  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION2_S_LOWER_KEYWORD (+13)
+JP: '俺には絶対勝てない！'
+EN: 'You will never defeat me!'
+### U05592  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION2_P_UPPER_KEYWORD (+9)
+JP: 'どうやら時間の無駄だったみたいだね'
+EN: 'Oh, well. I guess it was a waste of time.'
+### U05593  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION2_P_MIDDLE_KEYWORD (+13)
+JP: 'こんな当たり前のデータしか取れないとは期待外れにも程がある！'
+EN: "It's a shame I can only get this teeny amount of data from you!"
+### U05594  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION2_P_LOWER_KEYWORD (+8)
+JP: '君には失望したよ！'
+EN: "I'm disappointed!"
+### U05595  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION2_G_UPPER_KEYWORD (+9)
+JP: '策が尽きたようだね'
+EN: "Looks like you're out of luck."
+### U05596  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION2_G_MIDDLE_KEYWORD (+8)
+JP: '今更君が何をしようが、俺の掌の上で踊っているに過ぎない'
+EN: "It doesn't matter what you do, you'll end up dancing in the palm of my hand!"
+### U05597  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C011_DECISION2_G_LOWER_KEYWORD (+9)
+JP: '精々足掻いて見せてくれ！'
+EN: "Let's see you struggle now!"
+### U05598  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C021_DECISION0_S_LOWER_KEYWORD (+3)
+JP: 'さあ、もっと力を見せて下さい！'
+EN: 'Now... show me more of your power!'
+### U05599  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C021_DECISION0_P_UPPER_KEYWORD (+3)
+JP: '俺の有用性をご覧にいれましょう！'
+EN: "I'll show you how useful I can be!"
+### U05600  [INU]  KlkResources/S701_MES/MES_061_INU_ACT:C061_VS_C021_DECISION0_P_MIDDLE_KEYWORD (+2)
+JP: '俺の目的は勝利ではなくデータ。この勝負も有効に活用させてもらいますよ'
+EN: "I don't care about winning, I want data.\nThis fight will serve that purpose nicely."

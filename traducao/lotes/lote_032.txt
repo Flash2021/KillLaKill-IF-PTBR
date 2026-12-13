@@ -1,0 +1,540 @@
+### U06401  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_FAR_04_KEYWORD
+JP: 'どうした、こんなものか！'
+EN: 'Is that all you got?!'
+### U06402  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_FAR_05_KEYWORD
+JP: 'どりゃあああ'
+EN: 'Doryaaaagh!'
+### U06403  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_FAR_06_KEYWORD
+JP: '死の雨をふらせてやる'
+EN: 'Let death rain down on you!'
+### U06404  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_FAR_07_KEYWORD
+JP: '行くぞ！\u3000そうだね'
+EN: 'Here I go!\u3000Agreed.'
+### U06405  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_FAR_08_KEYWORD
+JP: '行くよ！\u3000あぁ'
+EN: "Let's go!\u3000Yeah."
+### U06406  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_FAR_09_KEYWORD
+JP: '僕は罪な男さ'
+EN: "I'm such a bad boy!"
+### U06407  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_FAR_10_KEYWORD
+JP: 'ハッハッハ、どうだい！'
+EN: 'Hahaha, how about that!'
+### U06408  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_BREAK_01_KEYWORD
+JP: 'とくと味わうがいい'
+EN: 'Say ahhhh!'
+### U06409  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_BREAK_02_KEYWORD
+JP: '貴様に逃げ道はない'
+EN: 'You got nowhere to run.'
+### U06410  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_BREAK_03_KEYWORD
+JP: 'これで終わりだ'
+EN: 'This is over.'
+### U06411  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_BREAK_04_KEYWORD
+JP: 'さぁ、始めようか！'
+EN: "Let's get started!"
+### U06412  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_SP_BREAK_05_KEYWORD
+JP: '派手に行くぞ'
+EN: "Let's make it flashy!"
+### U06413  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION0_S_UPPER_KEYWORD (+12)
+JP: 'すまんが、君の好きにはさせないよ'
+EN: "Sorry, but today's not your lucky day!"
+### U06414  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION0_S_MIDDLE_KEYWORD (+13)
+JP: '言ったはずだ、俺は邪魔が嫌いだと！'
+EN: 'I told you before, stay out of my way!'
+### U06415  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION0_S_LOWER_KEYWORD (+13)
+JP: '邪魔をする奴はすべて脱がす！'
+EN: "I'll strip all who stand in my way!"
+### U06416  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION0_P_UPPER_KEYWORD (+13)
+JP: '言ったはずだよ、邪魔はいけないとね'
+EN: "Didn't I tell you to stay out of my way before?"
+### U06417  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION0_P_MIDDLE_KEYWORD (+13)
+JP: '俺の行く道を阻むのであれば、誰であろうと容赦はしない'
+EN: "I don't care who you are, if you get in my way... you'll get no mercy."
+### U06418  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION0_P_LOWER_KEYWORD (+13)
+JP: '僕たち/俺たちは、人類最後の1枚だ！'
+EN: 'WE! Are the last hope for humanity!'
+### U06419  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION0_G_UPPER_KEYWORD (+13)
+JP: '僕たちは人類を守る裸の戦士だ！'
+EN: 'We are the buck-naked protectors of humanity!'
+### U06420  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION0_G_MIDDLE_KEYWORD (+13)
+JP: '人類の未来のために服を脱ぎ、服を脱がす。それが我々ヌーディストビーチ！'
+EN: 'We strip ourselves and others for the sake of humankind.\nWe are... Nudist Beach!'
+### U06421  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION0_G_LOWER_KEYWORD (+13)
+JP: 'このアルティメット・ダブル・ネイキッド・D・T・Rで排除する！'
+EN: "We'll stop you cold with our Ultimate Double Naked DTR!"
+### U06422  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION1_S_UPPER_KEYWORD (+13)
+JP: '二ついいことを教えてあげよう'
+EN: 'There are two things you need to know...'
+### U06423  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION1_S_MIDDLE_KEYWORD (+13)
+JP: '一つ、俺の邪魔をする者は敵だ。二つ、俺は敵に容赦しない'
+EN: "One! If you get in our way, you're our enemy.\nTwo! Our enemies get no mercy!"
+### U06424  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION1_S_LOWER_KEYWORD (+13)
+JP: '是が非でも倒させてもらう！'
+EN: "You're going down HARD!"
+### U06425  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION1_P_UPPER_KEYWORD (+13)
+JP: '戦いのランウェイを立ち止まるわけにはいかない！'
+EN: "I'll strut my stuff on the runway of battle!"
+### U06426  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION1_P_MIDDLE_KEYWORD (+13)
+JP: '貴様が生命戦維からどれだけ力を得ようが、所詮素人だ'
+EN: "It don't matter how much power you get from the Life Fibers.\nYou're still gonna get purged!"
+### U06427  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION1_P_LOWER_KEYWORD (+13)
+JP: '一気に決めさせてもらうぞ！'
+EN: 'Time to settle this once and for all!'
+### U06428  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION1_G_UPPER_KEYWORD (+13)
+JP: '人間の裸は美しい！'
+EN: 'Bare naked humans are beautiful!'
+### U06429  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION1_G_MIDDLE_KEYWORD (+13)
+JP: 'その程度では生命戦維から人類を解放する事など到底できん！'
+EN: "We're gonna liberate the human race from the scourge of the Life Fibers!"
+### U06430  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION1_G_LOWER_KEYWORD (+12)
+JP: '君は/貴様は、僕ら/俺たちには勝てない！'
+EN: "You can try, but you won't defeat us!"
+### U06431  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION2_S_UPPER_KEYWORD (+13)
+JP: 'いささか動きが鈍っているんじゃないか？'
+EN: 'Are my eyes playing tricks on me, or are you getting slower?'
+### U06432  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION2_S_MIDDLE_KEYWORD (+13)
+JP: '他の力を借りていながら只の人間に追い詰められるとはな'
+EN: 'Pathetic. You got all those powers and here you are...\ntrapped like a rat.'
+### U06433  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION2_S_LOWER_KEYWORD (+13)
+JP: '警告はした。次は命がないと思え！'
+EN: "We warned you! If we see you again, you'll be sorry!"
+### U06434  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION2_P_UPPER_KEYWORD (+13)
+JP: 'いくら僕が美しいとはいえ気を取られすぎだよ'
+EN: "I know what you're problem is. My beauty's too distracting."
+### U06435  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION2_P_MIDDLE_KEYWORD (+12)
+JP: 'ヌーディストの魂が感じられぬ貴様など俺たちの敵ではない'
+EN: "We got the spirit of the nudist in us! That's why you'll never win!"
+### U06436  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION2_P_LOWER_KEYWORD (+13)
+JP: '一気に脱ぎきらせてもらう！'
+EN: "We'll strip you completely!"
+### U06437  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION2_G_UPPER_KEYWORD (+13)
+JP: '悪いが身ぐるみ剥がせてもらうよ！'
+EN: "I'm stripping you down. All the way down!"
+### U06438  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION2_G_MIDDLE_KEYWORD (+12)
+JP: '貴様が勝てる可能性は針の穴もない。この勝負は既に決している！'
+EN: 'Your chances of winning are less than zero.\nThis match... is over.'
+### U06439  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_DECISION2_G_LOWER_KEYWORD (+13)
+JP: '容赦はしない。それが裸のヌーディスト魂だ！'
+EN: "No mercy for clothes! That's a nudist's battle cry!"
+### U06440  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_DECISION0_S_UPPER_KEYWORD
+JP: 'すまんが、君たちの好きにはさせないよ'
+EN: "I know you want this, but you can't have it."
+### U06441  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_DECISION1_G_LOWER_KEYWORD
+JP: '君たちは/貴様らは、僕ら/俺たち/には勝てない！'
+EN: "No matter how hard you try, you'll never defeat us!"
+### U06442  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_DECISION2_P_MIDDLE_KEYWORD
+JP: 'ヌーディストの魂が感じられぬ貴様らなど俺たちの敵ではない'
+EN: "We got the spirit of the nudist in us!\nThat's why you'll never win!"
+### U06443  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_DECISION2_G_MIDDLE_KEYWORD
+JP: '貴様らが勝てる可能性は針の穴もない。この勝負は既に決している！'
+EN: 'Your chances of winning are less than zero.\nThis match... is over.'
+### U06444  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_ARREST_S_KEYWORD (+4)
+JP: '裸の僕に見惚れ過ぎだよ！'
+EN: "You're falling way too hard for my nakedness!"
+### U06445  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_ARREST_P_KEYWORD (+4)
+JP: '下らん。戯言に付き合う気はない！'
+EN: "You're pathetic. I don't have time for your chit-chat!"
+### U06446  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_ARREST_G_KEYWORD (+4)
+JP: 'おっと、脱衣の邪魔はさせないよ'
+EN: "Uh-uh! I won't let you stop me from stripping!"
+### U06447  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_ARREST_S_KEYWORD (+1)
+JP: '素人が図に乗るな！'
+EN: "You haven't beaten us yet!"
+### U06448  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_ARREST_P_KEYWORD (+1)
+JP: 'その程度じゃ、僕を脱がす事もできないよ！'
+EN: "I don't strip just for anyone! Only the special anyone's!"
+### U06449  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_ARREST_G_KEYWORD (+1)
+JP: '御託はいい。力ずくでかかってこい！'
+EN: "Talk's cheap. Let's see how strong you are!"
+### U06450  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C051_ARREST_S_KEYWORD
+JP: 'まったく、脇が甘い！'
+EN: "Uh-oh! Someone's got weak defenses...!"
+### U06451  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C051_ARREST_P_KEYWORD (+1)
+JP: '下らん戯言に付き合う気はない！'
+EN: "I don't wanna listen to your garbage tunes!"
+### U06452  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C051_ARREST_G_KEYWORD (+1)
+JP: '君が望むのなら仕方ない、少し脱がせてもらおう！'
+EN: "If that's what you want, I have no choice.\nTime to bare it all!"
+### U06453  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C061_ARREST_S_KEYWORD
+JP: 'おっと、脇が甘いよ！'
+EN: "Uh-oh! Someone's got weak defenses...!"
+### U06454  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_ARREST_S_KEYWORD (+1)
+JP: 'その妄言は聞き飽きたよ'
+EN: "Enough talk. Let's ROCK!"
+### U06455  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_ARREST_P_KEYWORD
+JP: '油断してると足をすくわれるよ'
+EN: "If you let your guard down, you'll be sorry!"
+### U06456  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_ARREST_G_KEYWORD (+1)
+JP: '化物が…図に乗るなよ！'
+EN: "You haven't beaten us yet, you monster!"
+### U06457  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C081_ARREST_P_KEYWORD
+JP: '遅い！油断は禁物だよ！'
+EN: 'SLOWPOKE! You let your guard down.'
+### U06458  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_ARREST_S_KEYWORD
+JP: '羨望の眼差しというのも悪くないな！'
+EN: "I know, you wish you were me. I don't blame you."
+### U06459  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_ARREST_P_KEYWORD
+JP: '言ったはずだ、俺は邪魔が嫌いだ！'
+EN: "I told you before, get in my way and you're goin' down!"
+### U06460  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_ARREST_G_KEYWORD
+JP: '甘い！基礎からやり直すんだな！'
+EN: 'Go back to boot camp, you poser!'
+### U06461  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_FINISHARTS_01_KEYWORD
+JP: '僕たちの覚悟、受け取ってもらおう'
+EN: "We'll show you just how serious we are!"
+### U06462  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_FINISHARTS_02_KEYWORD
+JP: 'これがヌーディストの本気だ！'
+EN: "This is the Nudists' real power!"
+### U06463  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_FINISHARTS_03_KEYWORD
+JP: 'ワッツアップピーポー！'
+EN: 'Whassup people!'
+### U06464  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_FINISHARTS_04_KEYWORD
+JP: 'これで貴様も終わりだ'
+EN: "You're finished now."
+### U06465  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_FINISHARTS_05_KEYWORD
+JP: 'これが俺たちの切り札だ！'
+EN: 'This is our trump card!'
+### U06466  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_FINISHARTS_06_KEYWORD
+JP: '俺たちは人類のために最後まで戦う'
+EN: 'We will fight to the death for humanity.'
+### U06467  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_FINISHARTS_07_KEYWORD
+JP: '輝け！全裸の人権宣言！'
+EN: 'The Declaration of the rights of all nudists sparkles brightly!'
+### U06468  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_FINISHARTS_08_KEYWORD
+JP: 'ヌーディスト！オン！ザ！ビーチ！'
+EN: 'Nudist! On! The! BEEEAACH!'
+### U06469  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_FINISHARTS_09_KEYWORD
+JP: '生まれたままの姿を見よ！'
+EN: 'Behold our true nature!'
+### U06470  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_FINISHARTS_10_KEYWORD
+JP: '俺たちは、変態などではない！'
+EN: "We're not perverts!"
+### U06471  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_FINISHARTS_11_KEYWORD
+JP: '徹底的に貴様の服を脱がす！'
+EN: "We'll strip you down clean!"
+### U06472  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_FINISHARTS_12_KEYWORD
+JP: 'たまには裸になってみろ！'
+EN: 'Try being naked for once!'
+### U06473  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_FINISHARTS_13_KEYWORD
+JP: 'ヌードはいいぞ！'
+EN: 'Being naked is the best!'
+### U06474  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_DEFEAT_01_KEYWORD
+JP: '僕としたことが脱ぎ切れなかったか'
+EN: ''
+### U06475  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_DEFEAT_02_KEYWORD
+JP: '無念……'
+EN: ''
+### U06476  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_DEFEAT_03_KEYWORD
+JP: 'やれやれ帰ったら反省会だね'
+EN: ''
+### U06477  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_DEFEAT_04_KEYWORD
+JP: 'たまには酒でも入れるか'
+EN: ''
+### U06478  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_DEFEAT_05_KEYWORD
+JP: '修行が足りなかったか……'
+EN: ''
+### U06479  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_DEFEAT_06_KEYWORD
+JP: 'ま、こういう時もあるよね'
+EN: ''
+### U06480  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_DEFEAT_07_KEYWORD
+JP: 'あれ、時間切れか'
+EN: ''
+### U06481  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_DEFEAT_08_KEYWORD
+JP: '弾数が足りなかったようだな'
+EN: ''
+### U06482  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_DEFEAT_09_KEYWORD
+JP: 'しまった。ゆっくり脱ぎすぎたか'
+EN: ''
+### U06483  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_DEFEAT_10_KEYWORD
+JP: '次こそは容赦しない'
+EN: ''
+### U06484  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_DEFEAT_11_KEYWORD
+JP: 'チッ、俺としたことが'
+EN: ''
+### U06485  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_DEFEAT_12_KEYWORD
+JP: '残念な結果になってしまったね'
+EN: ''
+### U06486  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_VICTORY_01_KEYWORD_01 (+1)
+JP: '言ったはずだぞ纏。綻びが出た服は脱がさなければならないとな'
+EN: 'No use fighting, Matoi. Clothes with broken seams have to come off. '
+### U06487  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_VICTORY_01_KEYWORD_02 (+4)
+JP: 'ふっ……やはり僕の美しさは女子高生には刺激が強かったかな'
+EN: 'Hm! I guess my beauty was just a little too intense for her.'
+### U06488  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_VICTORY_02_KEYWORD_01 (+3)
+JP: '只の人間にもやりようは幾らでもある。生命戦維に頼る貴様らに負けはしない'
+EN: "We'll take down everyone that relies on Life Fibers for power.\nWe're plain old humans, but we fight legit. "
+### U06489  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_VICTORY_02_KEYWORD_02 (+1)
+JP: '僕に勝てないようじゃ、まだまだ神衣を着こなせているとは言えないな'
+EN: "If you're losing to me, it's because you haven't mastered wearing your Kamui yet."
+### U06490  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_VICTORY_03_KEYWORD_01 (+3)
+JP: '神衣の力は封じた。大人しく服を脱げ'
+EN: "We neutralized your Kamui's power. Now strip."
+### U06491  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C011_VICTORY_03_KEYWORD_02 (+1)
+JP: '強くなったね流子くん。だが、僕に勝てないようじゃ鬼龍院には到底及ばないな'
+EN: "You've gotten stronger, Ryuko.\nBut if you can't beat me, there's no way you'll stand a chance against Satsuki Kiryuin."
+### U06492  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C021_VICTORY_01_KEYWORD_01 (+1)
+JP: '鬼龍院皐月、貴様の野望もこれまでだ'
+EN: 'Satsuki Kiryuin... Kiss all your plans bye-bye.'
+### U06493  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C021_VICTORY_02_KEYWORD_01 (+1)
+JP: 'ふん、生命戦維に頼る貴様らに負けはしない'
+EN: "Hmph! I won't be beat by no Life Fiber puppet."
+### U06494  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C021_VICTORY_02_KEYWORD_02 (+1)
+JP: 'すまないね。君に恨みはないが、これも人類解放の為だ'
+EN: 'Sorry. I have nothing against you, but this is for the liberation of humanity.'
+### U06495  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C021_VICTORY_03_KEYWORD_02 (+1)
+JP: 'なんとか勝てたってところかな……'
+EN: "I don't know how we did it, but we won."
+### U06496  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_VICTORY_01_KEYWORD_01
+JP: '極制服で強化しようが同じ人間だ、倒せないはずがない'
+EN: "That Goku Uniform makes you strong, but you're still human. That's why I beat you."
+### U06497  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_VICTORY_01_KEYWORD_02 (+3)
+JP: 'とはいえ、さすがは四天王。強敵だったよ'
+EN: "That's an Elite for you... One tough cookie."
+### U06498  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_VICTORY_02_KEYWORD_01 (+3)
+JP: '只の人間にもやりようは幾らでもある。極制服に力を借りずとも貴様を倒す'
+EN: "Even though we're just plain old humans, we can handle ourselves.\nI didn't need a Goku Uniform to beat you. "
+### U06499  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_VICTORY_02_KEYWORD_02
+JP: '僕らは生命戦維に立ち向かう仲間を欲している。気が変わったら連絡をくれ'
+EN: "If you change your mind, we're always looking for allies in our war against the Life Fibers."
+### U06500  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_VICTORY_03_KEYWORD_01 (+3)
+JP: '生命戦維は全て排除する……無論、貴様らの極制服もだ'
+EN: "We're gonna exterminate all the Life Fibers.\nThat means your Goku Uniform, too."
+### U06501  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C031_VICTORY_03_KEYWORD_02 (+1)
+JP: '今回は敵対したが、我々の敵は人間ではなく生命戦維だ。いつか共に戦えると期待しているよ'
+EN: "We fought today, but you're not our enemy. The Life Fibers are.\nI hope one day, we can fight them together."
+### U06502  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C041_VICTORY_01_KEYWORD_01 (+2)
+JP: '極制服で強化しようが同じ人間だ、倒せないはずがない'
+EN: "That Goku Uniform makes you strong, but you're still human.\nThat's why I beat you."
+### U06503  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C041_VICTORY_02_KEYWORD_02
+JP: '一芸に頼るものは一芸に滅ぶ……か'
+EN: 'As they say... live by the sword, die by the sword.'
+### U06504  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C041_VICTORY_03_KEYWORD_02
+JP: '僕たちは自然と一体となったヌーディスト。君の眼といえど捉えきれなかったみたいだね'
+EN: "Us nudists have become so in tune with nature, we're like air.\nYou couldn't even see us coming!"
+### U06505  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C051_VICTORY_02_KEYWORD_02
+JP: '今回の勝利は僕の美しさが君の音楽を上回った、という事でいいかな？'
+EN: 'I guess the majesty of my gorgeousness was greater than your musical prowess.\nAm I right... or am I right?'
+### U06506  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C061_VICTORY_02_KEYWORD_02
+JP: 'アルティメット・ダブル・ネイキッド・D・T・Rが極制服に対抗し得ると証明できた。技術部も喜ぶだろう'
+EN: "We proved the Ultimate Double Naked DTR can stand up to a Goku Uniform.\nThe tech team's gonna flip when they hear."
+### U06507  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C061_VICTORY_03_KEYWORD_02
+JP: 'データを取られるというのは、いつもと違う視線を感じるものだね……中々新鮮だったよ'
+EN: "Having my data taken was just about the most unusual thing I've ever experienced.\nIt's kind of refreshing, actually."
+### U06508  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_VICTORY_01_KEYWORD_01
+JP: '貴様の命運もここで尽きたようだな'
+EN: "Looks like it's the end of the road for you, lady."
+### U06509  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_VICTORY_01_KEYWORD_02
+JP: '鬼龍院羅暁は捕縛した。我々ヌーディストビーチの勝利だ！'
+EN: 'Ragyo Kiryuin has been captured. Three cheers for Nudist Beach!'
+### U06510  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_VICTORY_02_KEYWORD_02
+JP: 'あぁ、これで人類解放に一歩近づいたようだ'
+EN: "Yup, it looks like we're one step closer to the liberation of humanity."
+### U06511  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_VICTORY_03_KEYWORD_01
+JP: '貴様ら生命戦維は人間を侮った。その驕りがこの結果だ'
+EN: 'You Life Fibers belittled us humans. Hence this result.'
+### U06512  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C071_VICTORY_03_KEYWORD_02
+JP: '我々の勝利だ。ああ、心の乳首に風を感じる。これが自由の風だ'
+EN: "We won. Ahhhh, I can feel a breeze on the nipples of my heart! It's the breeze of FREEDOM!"
+### U06513  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C081_VICTORY_01_KEYWORD_01
+JP: '貴様ら生命戦維は人間を侮った。その驕りがこの結果だ'
+EN: "You Life Fibers underestimate humans. That's why you lost. That's why you'll always lose."
+### U06514  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C081_VICTORY_01_KEYWORD_02
+JP: 'ふぅ、やはり人間の域を超えてるものと戦うのは一苦労だ……'
+EN: "Phew! After a while, fighting all these lil' creepies really wears a body down."
+### U06515  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C081_VICTORY_02_KEYWORD_02
+JP: 'あぁ、これで人類解放に一歩近づいたようだ'
+EN: "We're one step closer to liberating all of humanity."
+### U06516  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C081_VICTORY_03_KEYWORD_01
+JP: '人類は進化する。貴様の思惑通りにはさせん'
+EN: "You Life Fibers underestimate humans. That's why you lost. That's why you'll always lose."
+### U06517  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C081_VICTORY_03_KEYWORD_02
+JP: 'グランクチュリエを倒せた事は大きな前進だな'
+EN: "If you ask me, beating the Grand Couturier means we're making progress!"
+### U06518  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C141_VICTORY_01_KEYWORD_01
+JP: '敵の武器を知るのは戦闘の基本だ。極制服といえど対策すれば大きな脅威ではない'
+EN: "Knowing the weapons your enemy's packin is basic combat strategy.\nGoku Uniforms are nothing if you're prepared for 'em."
+### U06519  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C141_VICTORY_02_KEYWORD_01
+JP: 'まったく、滅茶苦茶な戦いをするやつだな……'
+EN: "Oh my God. You're fighting style's a hot mess."
+### U06520  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C141_VICTORY_02_KEYWORD_02
+JP: 'こちらは教師らしいところを見せられて満足だよ'
+EN: "As your teacher, I'm glad I could demonstrate my skills on you."
+### U06521  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C141_VICTORY_03_KEYWORD_01
+JP: '以前と同じだ。目を覚ませば針の効能で疲労回復疾病……まあ、聞こえてないか'
+EN: "When you wake up, you'll feel refreshed and energized. Same as before.\nAnnnd you're out like a light, so I'm just talkin' to myself."
+### U06522  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C141_VICTORY_03_KEYWORD_02
+JP: 'まだまだ大人の魅力には対抗できないようだね'
+EN: "You still can't handle my charms. Not yet at least."
+### U06523  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_VICTORY_01_KEYWORD_01
+JP: '敵は倒す。それが自分自身であろうとな'
+EN: 'I will defeat my enemy... even if my enemy is me.'
+### U06524  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_VICTORY_01_KEYWORD_02
+JP: 'ふぅ……どうやら本物の美しさには敵わなかったようだね'
+EN: "It's impossible for you to be as gorgeous as the real deal."
+### U06525  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_VICTORY_02_KEYWORD_01
+JP: '正体が何であれ、俺を邪魔する敵は倒す。それだけだ'
+EN: "If you're in my way, you're goin' down. Even if you're me."
+### U06526  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_VICTORY_02_KEYWORD_02
+JP: '敵の正体は解らずじまいだが、倒せたから良しとしよう'
+EN: 'Well, we won. But we never found out the true identity of whoever that was.'
+### U06527  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_VICTORY_03_KEYWORD_01
+JP: 'この結果は見えていた。武器も戦術も同じとなると、対策は容易だ'
+EN: "I saw this comin' a mile away.\nIt's easy to figure out a plan when your enemy's you and uses the same gear."
+### U06528  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_VS_C151_VICTORY_03_KEYWORD_02
+JP: 'ドッペルゲンガーというやつか。自分とそっくりな敵が現れるとは思いもしなかったよ'
+EN: "I never thought I'd fight someone who looked as hot as me.\nI guess he's what's called a doppelganger."
+### U06529  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_START_01_KEYWORD_01
+JP: '鬼が出るか、蛇が出るか……'
+EN: 'This fight could go either way...'
+### U06530  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_START_01_KEYWORD_02
+JP: '誰であろうと関係ない。敵はすべて倒す！'
+EN: "It don't matter. Let's get in there and kill 'em all!"
+### U06531  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_START_02_KEYWORD_01
+JP: '予想外の敵が現れる可能性もある。脱ぎ惜しみはなしだ！'
+EN: "We have some unexpected company. Let's strut our stuff!"
+### U06532  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_START_02_KEYWORD_02
+JP: '俺の邪魔をする奴は、誰であろうと容赦しない！'
+EN: 'Anyone that stands in our way gets no mercy!'
+### U06533  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_START_03_KEYWORD_01
+JP: '準備はできた、いつでも来い！'
+EN: "I'm ready, you bastards. Come at me!"
+### U06534  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_START_03_KEYWORD_02
+JP: '長い戦いになりそうだ。気を引き締めていこう'
+EN: "This looks like it's going to take awhile. Stay sharp!"
+### U06535  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_EXCELLENT_01_KEYWORD_01
+JP: 'ふっ、上出来だな'
+EN: 'Huh! Not bad.'
+### U06536  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_EXCELLENT_01_KEYWORD_02
+JP: '見たかい？これが肉体に磨きをかけた成果さ'
+EN: "You see that? Training, baby! It's all in the training."
+### U06537  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_EXCELLENT_02_KEYWORD_01
+JP: '作戦通りに上手く行ったようだな'
+EN: 'It looks like everything went according to plan.'
+### U06538  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_EXCELLENT_02_KEYWORD_02
+JP: 'あぁ、すべてを脱ぎ捨てた僕に出来ないことはない'
+EN: "Now that I've totally stripped, there's nothing I can't do!"
+### U06539  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_GREAT_01_KEYWORD_01
+JP: '訓練の成果が出たようだ'
+EN: 'All that training paid off.'
+### U06540  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_GREAT_01_KEYWORD_02
+JP: '悪くない戦果だ。むしろ上出来なくらいだ！'
+EN: 'Mmm! Not bad! Not bad at all!'
+### U06541  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_GREAT_02_KEYWORD_01
+JP: '悪くはないな'
+EN: 'Yeah, pretty good.'
+### U06542  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_GREAT_02_KEYWORD_02
+JP: 'あぁ、頑張ればなんとかなるもんだね'
+EN: 'If we try hard enough, everything works out.'
+### U06543  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_GOOD_01_KEYWORD_01
+JP: 'まだだ！僕の肉体はもっと輝けるはずだ！'
+EN: "Not yet! My body hasn't even begun to sparkle!"
+### U06544  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_GOOD_01_KEYWORD_02
+JP: 'まあ、こんなところだろう'
+EN: "Welp. I guess that'll do."
+### U06545  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_GOOD_02_KEYWORD_01
+JP: 'まあまあだな'
+EN: 'It was okay.'
+### U06546  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_GOOD_02_KEYWORD_02
+JP: '次はさらに頑張るとしよう'
+EN: 'Next time, we have to try harder.'
+### U06547  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_PASS_01_KEYWORD_01
+JP: '手放しで喜べるほどでもないな'
+EN: 'Yeah. That pretty much sucked.'
+### U06548  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_PASS_01_KEYWORD_02
+JP: 'もっと肉体に磨きをかけて出直すとしよう'
+EN: "Let's come back after we've honed our bodies more."
+### U06549  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_PASS_02_KEYWORD_01
+JP: '首の皮一枚、繋がったか'
+EN: 'We made it by a chest hair.'
+### U06550  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_PASS_02_KEYWORD_02
+JP: '及第点だな。次は頑張るとしよう'
+EN: "We barely made it. Let's try harder next time. "
+### U06551  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_BAD_01_KEYWORD_01
+JP: '芳しくない結果だ。次はちゃんと対策を練らないとな'
+EN: 'God, that blew. Next time we do this, we need a better plan.'
+### U06552  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_BAD_01_KEYWORD_02
+JP: '訓練のやり直しだね'
+EN: 'Oh, well. Back to training for us.'
+### U06553  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_BAD_02_KEYWORD_01
+JP: 'くそっ、なんて様だ……'
+EN: 'Son of a--! This bites!'
+### U06554  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_KACHINUKI_FINISH_BAD_02_KEYWORD_02
+JP: '散々な結果だったよ。基礎からやり直しかな'
+EN: "Oooohh, poop. I guess it's back to the old nudie drawing board."
+### U06555  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_START_01_KEYWORD_01
+JP: 'うひゃー、見渡す限り敵だらけ。四面楚歌って感じだね'
+EN: "Hoooo boy! There's so many of 'em.\nIt's like all the clothes of the world are ganging up on us."
+### U06556  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_START_01_KEYWORD_02
+JP: 'ふっ、敵だらけとは都合がいいな。何処に撃っても弾が当たる'
+EN: "Huh! This couldn'ta worked out any better.\nThis way, I don't have to worry about missing."
+### U06557  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_START_02_KEYWORD_01
+JP: '絶望的な状況だが、引く訳にはいかない！全力で迎え撃つ！'
+EN: "The odds are against us, but we can't back down now. Let's ROCK!"
+### U06558  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_START_02_KEYWORD_02
+JP: 'かかってこい、纏めて相手をしてやる'
+EN: "We'll take all you bastard suits on at once! BRING IT!"
+### U06559  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_START_03_KEYWORD_01
+JP: '多勢に無勢とはこの事だね……'
+EN: 'Outnumbered and outmatched. Groovy.'
+### U06560  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_START_03_KEYWORD_02
+JP: 'ふん、所詮できそこないの量産品。ひとつ残らず狩り尽くしてやる！'
+EN: "Hmph! They're just mass-produced crap.\nI'm gonna enjoy lining 'em up and killing 'em all!"
+### U06561  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_EXCELLENT_01_KEYWORD_01
+JP: '僕たち裸のヌーディストが、服にとらわれる道理はない！'
+EN: 'We nudists shall never yield to the threat of clothes!'
+### U06562  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_EXCELLENT_01_KEYWORD_02
+JP: '貴様らのような雑魚、何匹来ようが同じだ'
+EN: "Your numbers won't make a difference!"
+### U06563  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_EXCELLENT_02_KEYWORD_01
+JP: 'ふぅ、これで服からの解放に一歩近づいたな'
+EN: "Whew, we're one step closer to liberation from clothes."
+### U06564  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_EXCELLENT_02_KEYWORD_02
+JP: '二ついいことを教えてやろう。一つ、戦いは数だけじゃない。\n二つ、兵力差は戦略で埋められる。覚えておくんだな'
+EN: "I'll tell you two things. First: a fight isn't all about numbers.\nSecond: strategy overcomes short-handedness. Remember that."
+### U06565  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_GREAT_01_KEYWORD_01
+JP: '今回は僕たちの作戦勝ちだ！'
+EN: 'Our strategy worked!'
+### U06566  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_GREAT_01_KEYWORD_02
+JP: '貴様ら布切れなど、俺たちだけで十分だ'
+EN: "We don't need anyone else to deal with these pieces of crap."
+### U06567  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_GREAT_02_KEYWORD_01
+JP: 'よし、このDTRならばCOVERSに互角以上に戦えるな'
+EN: 'Alright, our DTR should fair more than adequately against COVERS.'
+### U06568  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_GREAT_02_KEYWORD_02
+JP: '訓練の成果が出たな'
+EN: 'Our training paid off.'
+### U06569  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_GOOD_01_KEYWORD_01
+JP: '上出来だ！次も気を抜かずに行こう'
+EN: "Excellent work! Let's stay focused for the next round!"
+### U06570  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_GOOD_01_KEYWORD_02
+JP: 'まぁ悪くないな'
+EN: 'Hmph, not bad at all.'
+### U06571  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_GOOD_02_KEYWORD_01
+JP: '今回はこれで良しとしよう'
+EN: "I'll give you a pass on this one."
+### U06572  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_GOOD_02_KEYWORD_02
+JP: 'あぁ、作戦通り上手く行ったようだ。これで一安心ってところかな'
+EN: 'Yeah, everything went just as planned. We can take it easy for a bit.'
+### U06573  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_PASS_01_KEYWORD_01
+JP: '最低限の目標は達成した。これで引くとしよう'
+EN: "We've achieved our objective. Let's pull back for now."
+### U06574  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_PASS_01_KEYWORD_02
+JP: 'そうだな。今回はここまでにしておこう'
+EN: "Yeah, let's call it a day."
+### U06575  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_PASS_02_KEYWORD_01
+JP: '最低限の目標は達成した。今回はここまでだな'
+EN: "We've achieved our objective. Good enough."
+### U06576  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_PASS_02_KEYWORD_02
+JP: 'あぁ。完璧とは言えないが、悪くない成果だ'
+EN: 'Yeah. Not perfect, but certainly not bad.'
+### U06577  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_BAD_01_KEYWORD_01
+JP: 'くそっ、ここが潮時か'
+EN: "Damn, I guess now's the time."
+### U06578  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_BAD_01_KEYWORD_02
+JP: 'ヌーディストに服の押し売りは勘弁して貰いたいね……'
+EN: "Please don't try to sell clothes to nudists..."
+### U06579  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_BAD_02_KEYWORD_01
+JP: 'これだけの相手は流石に無理があったか'
+EN: 'We were foolish to think we could take on so many opponents in the first place.'
+### U06580  [DTR]  KlkResources/S701_MES/MES_151_DTR_ACT:C151_COVERS_FINISH_BAD_02_KEYWORD_02
+JP: 'アルティメット・ダブル・ネイキッド・D・T・Rが保たないな……撤退する！'
+EN: "The Ultimate Double Naked DTR won't hold up... Let's fall back!"

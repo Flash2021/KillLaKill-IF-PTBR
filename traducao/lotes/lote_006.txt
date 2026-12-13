@@ -1,0 +1,600 @@
+### U01201  [-]  message/MES_COMMON:KEYDESC_SKIP
+JP: 'スキップ'
+EN: 'Skip'
+### U01202  [-]  message/MES_COMMON:KEYDESC_DELETE (+1)
+JP: '削除'
+EN: 'Delete'
+### U01203  [-]  message/MES_COMMON:KEYDESC_TO_CHAPTER_SEL
+JP: 'チャプター選択へ'
+EN: 'Chapter Select'
+### U01204  [-]  message/MES_COMMON:KEYDESC_BACK_MAINMENU
+JP: 'メインメニューへ戻る'
+EN: 'Return to\nMain Menu'
+### U01205  [-]  message/MES_COMMON:KEYDESC_TO_PART_SEL
+JP: 'パート選択へ'
+EN: 'To Part Selection'
+### U01206  [-]  message/MES_COMMON:KEYDESC_BACK_CHAPTER_SEL
+JP: 'チャプター選択へ戻る'
+EN: 'Return to\nChapter Select'
+### U01207  [-]  message/MES_COMMON:KEYDESC_CHARA_DECISION
+JP: 'キャラクター決定'
+EN: 'Choose Character'
+### U01208  [-]  message/MES_COMMON:KEYDESC_CHG_RANK_CHARA
+JP: '個別ランキング表示'
+EN: 'Display\nCharacter Ranking'
+### U01209  [-]  message/MES_COMMON:KEYDESC_CHG_RANK_TOTAL
+JP: '総合ランキング表示'
+EN: 'Display\nOverall Ranking'
+### U01210  [-]  message/MES_COMMON:KEYDESC_START_GAME
+JP: 'ゲーム開始'
+EN: 'Start Game'
+### U01211  [-]  message/MES_COMMON:KEYDESC_START_TRAINING
+JP: 'トレーニング開始'
+EN: 'Start Training'
+### U01212  [-]  message/MES_COMMON:KEYDESC_TO_CHARACTER_SEL
+JP: 'キャラクター選択へ'
+EN: 'To Character Select'
+### U01213  [-]  message/MES_COMMON:KEYDESC_BREAK_UP_ROOM
+JP: 'ルームを解散'
+EN: 'Disband Room'
+### U01214  [-]  message/MES_COMMON:KEYDESC_EXIT_ROOM
+JP: 'ルームから退室'
+EN: 'Exit Room'
+### U01215  [-]  message/MES_COMMON:KEYDESC_OPEN_CHAT
+JP: 'チャット一覧ON/OFF'
+EN: 'Toggle\nChat Window'
+### U01216  [-]  message/MES_COMMON:KEYDESC_ENTER_ROOM
+JP: '入室する'
+EN: 'Enter Room'
+### U01217  [-]  message/MES_COMMON:KEYDESC_RESEARCH_ROOM
+JP: '再検索'
+EN: 'Search Again'
+### U01218  [-]  message/MES_COMMON:KEYDESC_TERMINATE_MATCHING
+JP: 'マッチング終了'
+EN: 'End Matchmaking'
+### U01219  [-]  message/MES_COMMON:KEYDESC_CHANGE_COLOR
+JP: 'カラー変更'
+EN: 'Change Color'
+### U01220  [-]  message/MES_COMMON:KEYDESC_NORMAL_CAMERA
+JP: '通常カメラ'
+EN: 'Normal Camera'
+### U01221  [-]  message/MES_COMMON:KEYDESC_FREE_CAMERA
+JP: 'フリーカメラ'
+EN: 'Free Camera'
+### U01222  [-]  message/MES_COMMON:KEYDESC_HIDE_UI
+JP: 'ＵＩ非表示'
+EN: 'Hide UI'
+### U01223  [-]  message/MES_COMMON:KEYDESC_FRAME
+JP: 'コマ送り'
+EN: 'Frame by frame'
+### U01224  [-]  message/MES_COMMON:KEYDESC_LR_ROLL
+JP: '左右回転'
+EN: 'Rotate\nHorizontally'
+### U01225  [-]  message/MES_COMMON:KEYDESC_UD_ROLL
+JP: '上下回転'
+EN: 'Rotate\nVertically'
+### U01226  [-]  message/MES_COMMON:KEYDESC_UD_MOVE
+JP: '上下移動'
+EN: 'Pan\nVertically'
+### U01227  [-]  message/MES_COMMON:KEYDESC_HELP
+JP: 'ヘルプ'
+EN: 'Help'
+### U01228  [-]  message/MES_COMMON:KEYDESC_CAMERA_MODE
+JP: 'カメラモードへ切替'
+EN: 'Switch to\nCamera Mode'
+### U01229  [-]  message/MES_COMMON:KEYDESC_FIGURE_CHANGE
+JP: 'フィギュア切替'
+EN: 'Change Figure'
+### U01230  [-]  message/MES_COMMON:KEYDESC_HIDE_GUIDE
+JP: 'ガイド非表示'
+EN: 'Hide Guide'
+### U01231  [-]  message/MES_COMMON:KEYDESC_REN_PLAY
+JP: '連続再生'
+EN: 'Play\nConsecutively'
+### U01232  [-]  message/MES_COMMON:KEYDESC_FILTER
+JP: 'フィルター設定'
+EN: 'Filter Settings'
+### U01233  [-]  message/MES_COMMON:KEYDESC_ROLL
+JP: '回転'
+EN: 'Rotate'
+### U01234  [-]  message/MES_COMMON:KEYDESC_FIGURE_MODE
+JP: 'フィギュアモードへ切替'
+EN: 'Switch to\nFigure Mode'
+### U01235  [-]  message/MES_COMMON:KEYDESC_STOP
+JP: '停止'
+EN: 'Stop'
+### U01236  [-]  message/MES_COMMON:KEYDESC_UNLOCK
+JP: 'アンロック'
+EN: 'Unlock'
+### U01237  [-]  message/MES_COMMON:KEYCFG_ACTION_00
+JP: '必殺攻撃'
+EN: 'Special Attack'
+### U01238  [-]  message/MES_COMMON:KEYCFG_ACTION_01
+JP: 'ガード・ダッシュ'
+EN: 'Guard Dash'
+### U01239  [-]  message/MES_COMMON:KEYCFG_ACTION_02 (+1)
+JP: '遠距離攻撃'
+EN: 'Long Range Attack'
+### U01240  [-]  message/MES_COMMON:KEYCFG_ACTION_03 (+1)
+JP: '近接攻撃'
+EN: 'Close Range Attack'
+### U01241  [-]  message/MES_COMMON:VOICE_LANGUAGE_CHANGE
+JP: 'ボイス言語の切り替え中'
+EN: 'Changing voice language...'
+### U01242  [-]  message/MES_COMMON:VOICE_LANGUAGE_00
+JP: '日本語'
+EN: 'Japanese'
+### U01243  [-]  message/MES_COMMON:VOICE_LANGUAGE_01
+JP: '英語'
+EN: 'English'
+### U01244  [-]  message/MES_COMMON:SAVE_ICON_DESCRIPTION
+JP: 'このアイコンが表示されている間はセーブデータを保存しています。\nアプリケーションを終了したり、電源を切らないでください。'
+EN: 'Data is being saved while this icon is displayed. \nPlease do not close the application or turn the power off \nwhen this icon is on the screen.'
+### U01245  [-]  message/MES_COMMON:QUIT_MESSAGE
+JP: 'ゲームを終了しますか？\n(保存していない内容は失われます。)'
+EN: 'End the game?\n(You will lose all unsaved content.)'
+### U01246  [-]  message/MES_COMMON:DATA_TYPE_00
+JP: 'システムデータ'
+EN: 'System Data'
+### U01247  [-]  message/MES_COMMON:DATA_TYPE_01
+JP: 'プレイデータ'
+EN: 'Play Data'
+### U01248  [-]  message/MES_COMMON:DATA_TYPE_02
+JP: 'フィギュアデータ'
+EN: 'Figure Data'
+### U01249  [-]  message/MES_COMMON:DATA_TYPE_03
+JP: 'リプレイデータ'
+EN: 'Replay Data'
+### U01250  [-]  message/MES_COMMON:DATA_TYPE_04
+JP: '開発データ'
+EN: 'Dev Data'
+### U01251  [-]  message/MES_COMMON:DATA_TYPE_05
+JP: 'DLCデータ'
+EN: 'DLC Data'
+### U01252  [-]  message/MES_COMMON:BOOTMENU_POPUP_00_00
+JP: '%lsを読み込み中'
+EN: 'Loading %ls'
+### U01253  [-]  message/MES_COMMON:BOOTMENU_POPUP_00_01
+JP: '%lsを作成中'
+EN: 'Creating %ls'
+### U01254  [-]  message/MES_COMMON:BOOTMENU_POPUP_01_00
+JP: '%lsが壊れています。\n以前のデータを削除し新規に作成しますか？'
+EN: '%ls is corrupted. \nWould you like to delete it and create new data?'
+### U01255  [-]  message/MES_COMMON:BOOTMENU_POPUP_01_01
+JP: '%lsが存在しません。\n新規に作成しますか？'
+EN: '%ls does not exist.\nWould you like to create a new one?'
+### U01256  [-]  message/MES_COMMON:BOOTMENU_POPUP_01_02
+JP: 'HDD容量が足りないため、%lsが作成できません。\nHDDの容量を減らして再度試してください。'
+EN: 'There is not enough to space on the hard drive to create %ls.\nPlease make room on the hard drive and try again.'
+### U01257  [-]  message/MES_COMMON:BOOTMENU_POPUP_02_00
+JP: 'DLCチェック中'
+EN: 'Checking DLC.'
+### U01258  [-]  message/MES_COMMON:MAINMENU_DESC_00_00
+JP: '物語とバトルを楽しむモードです。'
+EN: 'Battle your way through the story.'
+### U01259  [-]  message/MES_COMMON:MAINMENU_DESC_01_00
+JP: '色々な対戦で遊ぶモードです。'
+EN: 'Fight in an assortment of battle modes.'
+### U01260  [-]  message/MES_COMMON:MAINMENU_DESC_02_00
+JP: 'ルールや操作を覚えたり、操作の練習をするためのモードです。'
+EN: 'Learn the ropes and practice your skills.'
+### U01261  [-]  message/MES_COMMON:MAINMENU_DESC_03_00
+JP: 'ゲームの色々な素材を視聴できるモードです。'
+EN: "Check out the game's assets."
+### U01262  [-]  message/MES_COMMON:MAINMENU_DESC_01_01 (+2)
+JP: '★アンロック条件★\u3000ストーリーモード【第一話】をクリアする。'
+EN: '★Unlock Criteria★ Clear "Episode 1" in Story Mode.'
+### U01263  [-]  message/MES_COMMON:MAINMENU_NOTICE_00_00
+JP: '%d GPを獲得しました。'
+EN: 'You obtained %d GP.'
+### U01264  [-]  message/MES_COMMON:STORYMENU_DESC_00_00 (+1)
+JP: '皐月編「こころ乱して運命かえて」がプレイできます。'
+EN: 'You can play the Satsuki chapter, "Torn Spirits, Changing Fates."'
+### U01265  [-]  message/MES_COMMON:STORYMENU_DESC_01_00
+JP: '流子編「帰らざる日のために」がプレイできます。'
+EN: 'You can play the Ryuko chapter, "For Days Long Gone."'
+### U01266  [-]  message/MES_COMMON:STORYMENU_DESC_01_01
+JP: '★アンロック条件★ ストーリーモードで鬼龍院皐月を使用して、第十話をクリアする。'
+EN: '★Unlock Criteria★ Clear Episode 10 of Story Mode using Satsuki Kiryuin.'
+### U01267  [-]  message/MES_COMMON:STORY_RYUKO_LOCK_OVERVIEW
+JP: 'このキャラクターはロックされています。\nアンロック条件を達成すると遊べるようになります。'
+EN: 'This character is locked. You can play once you meet the unlock criteria.'
+### U01268  [-]  message/MES_COMMON:STORY_RYUKO_LOCK_TERM
+JP: '★アンロック条件★'
+EN: '★Unlock Criteria★'
+### U01269  [-]  message/MES_COMMON:STORY_RYUKO_LOCK_DETAIL
+JP: 'ストーリーモードで鬼龍院皐月を使用して、\n第十話をクリアする。'
+EN: 'Clear Episode 10 of the story mode using Satsuki Kiryuin.'
+### U01270  [-]  message/MES_COMMON:CHAPTER_MENU_DESC_00
+JP: 'チャプターを選択してください。'
+EN: 'Please select an episode.'
+### U01271  [-]  message/MES_COMMON:DESC_CHP00_00
+JP: '本能字学園壊惨総戦挙開催！\n本能字四天王を倒し勝ち残った【纏流子】！\n皐月対流子の塔首頂上決戦が今まさに始まる！'
+EN: 'The Honnouji Academy Naturals Election has begun! \nRyuko Matoi has defeated the Honnouji Academy \nElite Four and prepares to face off against \nSatsuki in the King Of The Hill Final Battle!'
+### U01272  [-]  message/MES_COMMON:DESC_CHP00_01
+JP: '壊惨総戦挙を終え、三都制圧襲学旅行で全国学園支配を\n完了した皐月。大文化体育祭を開催しここで【羅暁】に\n反旗を翻す！'
+EN: 'After the Naturals Election, Satsuki embarked \non the Tri-City Schools Raid Trip. \nHer mission completed, she steels herself for \nher rebellion against Ragyo at the Cultural \n& Sports Grand Festival!'
+### U01273  [-]  message/MES_COMMON:DESC_CHP00_02
+JP: '四天王を解放後、再び現れた纏流子。\n流子は縫が父の仇である事を知り暴走状態に！\n皐月【流子】【縫】の三つ巴の戦いが始まる！'
+EN: 'Ryuko Matoi appears again after releasing the \nElite Four, but when she finds out that Nui was \nthe one who really killed her father, she goes \nberserk! A three-way battle between Satsuki, \nRyuko, and Nui begins!'
+### U01274  [-]  message/MES_COMMON:DESC_CHP00_03
+JP: '討ち取ったはずの羅暁だったが、全身が生命戦維の\n【羅暁】は驚異の回復力で再び皐月の前に立ちはだかる！'
+EN: 'Ragyo uses the Life Fibers sewn into her body \nto revive herself and face off with Satsuki \nonce again!'
+### U01275  [-]  message/MES_COMMON:DESC_CHP00_04
+JP: '四天王の力を借り羅暁を退けるが、羅暁は三度立ち上がり\n糸宮殿を本能字学園の地下に移転させ、\n無数の【ＣＯＶＥＲＳ】が傷ついた皐月を襲う！'
+EN: 'Satsuki manages to defeat Ragyo with the help \nof the Elite Four, but Ragyo revives a third time \nand transfers the Thread Palace to the basement of \nHonnouji Academy. There, numerous COVERS begin to \nassault the weakened Satsuki!'
+### U01276  [-]  message/MES_COMMON:DESC_CHP00_05
+JP: '四天王と共にCOVERSを殲滅した皐月だったが、\n羅暁には別の目的が！'
+EN: "Satsuki eliminates the COVERS with the Elite Four, \nbut Ragyo's true objectives lie elsewhere!"
+### U01277  [-]  message/MES_COMMON:DESC_CHP00_06
+JP: 'COVERSと交戦中に縫が神羅纐纈を仕立て上げ、羅暁は\nその場を去る。呆然とする皐月たちの前に再び縫が出現！'
+EN: 'While Satsuki was busy fighting off COVERS, \nNui completed the Shinra-Kouketsu, \nprompting Ragyo to make her exit. Satsuki, \ndumbfounded, must now face off with Nui once more! '
+### U01278  [-]  message/MES_COMMON:DESC_CHP00_07
+JP: '縫を退けて生命戦維の弱点も知ることができた皐月たちは\n最終決戦に向けて糸宮殿を目指す！'
+EN: "Satsuki fends off Nui, learning the Life Fibers' \nweakness in the process. Now, she heads to the \nThread Palace for the final showdown!"
+### U01279  [-]  message/MES_COMMON:DESC_CHP00_08
+JP: '決戦の準備を整えた皐月は羅暁を追うが、\n再び【縫】と【COVERS】が立ちはだかる。'
+EN: 'Satsuki, ready for the final battle, pursues Ragyo, \nbut Nui and COVERS block her path.'
+### U01280  [-]  message/MES_COMMON:DESC_CHP00_09
+JP: '羅暁を撃破するも、生命戦維を吸収して変形した\n原初生命戦維は糸宮殿から飛び出す！皐月は純潔の\n最終形態、純潔神髄を着て【原初生命戦維】を追う！'
+EN: "Although Ragyo is defeated, the Original Life Fiber \nuses other Life Fibers to transform and escape the \nThread Palace! Satsuki dons Junketsu's \nfinal form--Junketsu Shinzui--and takes off after it."
+### U01281  [-]  message/MES_COMMON:DESC_CHP01_00
+JP: '本能字学園壊惨総戦挙開催！決戦闘兵に勝ち残ったのは\n本能字四天王と纏流子だった！鬼龍院皐月と戦い父の仇の\n情報を得るため、【四天王】と対峙する！'
+EN: "The Honnouji Academy Naturals Election has begun \nand the surviving finalists are the Honnouji Academy \nElite Four and Ryuko Matoi! Ryuko faces the Elite Four \nin order to fight Satsuki Kiryuin and discover the \ntruth about her father's death!"
+### U01282  [-]  message/MES_COMMON:DESC_CHP01_01
+JP: '四天王を撃破した流子だったが皐月の力は強大で敗走を\n余儀なくされる。皐月を倒す方法を思索中に、針目縫が\n現れ【戦闘強化型COVERS】との戦いを焚き付ける。'
+EN: "Ryuko defeats the Elite Four, but Satsuki's immense \npower forces her to retreat. \nWhile Ryuko contemplates a strategy to defeat Satsuki, \nNui Harime appears and summons the Combat \nEnhanced COVERS!"
+### U01283  [-]  message/MES_COMMON:DESC_CHP01_02
+JP: '大文化体育祭の会場に到着した流子は、皐月と縫が対峙\nする現場で、父の仇の真実を知る。'
+EN: "After reaching the Cultural & Sports Grand Festival \narena, Ryuko finds out the truth about her father's \ndeath during Satsuki and Nui's battle."
+### U01284  [-]  message/MES_COMMON:DESC_CHP01_03
+JP: '縫が父の仇である事を知り流子は暴走するが、皐月に\n鮮血を切り刻まれて敗北する。なんとか逃げ出した\n流子たちだったが、執拗に【縫】が忍び寄る！'
+EN: "Ryuko goes berserk after finding out that Nui is her \nfather's true killer, but is defeated once Satsuki \nshreds Senketsu to pieces. \nRyuko and her friends manage to run away, \nbut Nui sneaks after them!"
+### U01285  [-]  message/MES_COMMON:DESC_CHP01_04
+JP: '伊織から「皐月を助けて欲しい」と頼まれる。\n羅暁に精神仮縫いで操られた【皐月】と【四天王】を\n解放するために流子が立ち上がる！'
+EN: "After Iori's request, Ryuko steps up to the plate to free \nSatsuki and the Elite Four from Ragyo's Mind Stitching!"
+### U01286  [-]  message/MES_COMMON:DESC_CHP01_05
+JP: '縫を退けて皐月の本当の目的を知った流子だったが、\n別行動で父の仇である縫を追って糸宮殿に向かう。\nそこには【縫】と【無数のCOVERS】が待ち受ける！'
+EN: "Ryuko defeats Nui and discovers Satsuki's true \nobjectives, but chooses to go after Nui on her own \nto avenge her father. However, Nui and an army of \nCOVERS are waiting for her!"
+### U01287  [-]  message/MES_COMMON:DESC_CHP01_06
+JP: '縫を倒した流子は糸宮殿の奥で羅暁と戦っている\n皐月たちのもとへ。\n皐月と四天王と協力して【羅暁】に立ち向かう！'
+EN: 'After defeating Nui, Ryuko heads to the Thread Palace \nto find Satsuki fighting against Ragyo. \nShe joins forces with Satsuki and the Elite Four to \neliminate Ragyo once and for all!'
+### U01288  [-]  message/MES_COMMON:DESC_CHP01_07
+JP: '原初生命戦維を倒して、様々な事象からこの世界が\n皐月の妄想であることを確信する！'
+EN: "Destroying the Original Life Fiber reveals that this \nworld was a product of Satsuki's delusions!"
+### U01289  [-]  message/MES_COMMON:DESC_CHP01_08
+JP: '皐月を助けるには純潔神髄を脱がす他なく、鮮血更衣\nを纏う流子は【皐月】を救うために最後の戦いに挑む！'
+EN: 'The only way to save Satsuki is to strip Junketsu Shinzui \noff of her. Ryuko dons Senketsu Kisaragi for the final \nbattle to wake Satsuki from her dream!'
+### U01290  [-]  message/MES_COMMON:DESC_CHP01_09
+JP: '鮮血更衣で純潔神髄を打ち破ることに成功するが、\n皐月を倒したことにより皐月の妄想であるこの世界は\nどうなってしまうのか？'
+EN: "With the help of Senketsu Kisaragi, Ryuko manages to \ndestroy Junketsu Shinzui, but what will happen to \nSatsuki's world of delusions now that she's been \ndefeated?"
+### U01291  [-]  message/MES_COMMON:BATTLE_MENU_DESC_00_00
+JP: 'キャラクター、ステージ、ハンディキャップを自由に選択して、\nCPU or 近くにいるプレイヤーを相手に対戦します。'
+EN: 'Choose your character, stage and set handicaps freely to fight \nagainst a COM opponent or another player near you.'
+### U01292  [-]  message/MES_COMMON:BATTLE_MENU_DESC_01_00
+JP: 'インターネット通信を使用して、全世界のプレイヤーと対戦します。\nルームを作成または、ルームを検索して対戦相手を探します。'
+EN: 'Fight against players from all over the world via an internet connection. \nYou can create a room or search for an existing room to look for opponents.'
+### U01293  [-]  message/MES_COMMON:BATTLE_MENU_DESC_01_01
+JP: '★アンロック条件★\nストーリーモードで【第六話】をクリアする。'
+EN: '★Unlock Criteria★\nClear "Episode 6" of the Story Mode.'
+### U01294  [-]  message/MES_COMMON:BATTLE_MENU_DESC_02_00
+JP: 'インターネット通信を使用して、全世界のプレイヤーと対戦します。\n勝敗に応じて真剣点が増減します。真剣点が近いプレイヤーと\n自動でマッチングします。キャラクター以外は選択できません。'
+EN: 'Fight against players from all over the world via an internet connection. \nYou can earn Thread Count by winning matches. You will automatically \nbe matched with players who have a similar Thread Count as you. \nYou cannot select anything but your character.'
+### U01295  [-]  message/MES_COMMON:BATTLE_MENU_DESC_02_01
+JP: '★アンロック条件★\nストーリーモードで【第十話】をクリアする。'
+EN: '★Unlock Criteria★\nClear "Episode 10" of the Story Mode.'
+### U01296  [-]  message/MES_COMMON:BATTLE_MENU_POPUP_LOCK
+JP: 'この対戦形式はロックされています。\nアンロック条件を達成すると遊べるようになります。'
+EN: 'The battle mode is locked. You can play after clearing the unlock criteria.'
+### U01297  [-]  message/MES_COMMON:BATTLE_MENU_POPUP_OFFLINE
+JP: 'この対戦形式はインターネット通信を利用します。\n現在の通信状態では利用できません。通信状態をご確認下さい。'
+EN: 'This battle mode utilizes internet connection. \nYou are currently offline. Please check your internet connection status.'
+### U01298  [-]  message/MES_COMMON:2PSEL_TEXT_WAIT_2P_CONNECT
+JP: '【VS PLAYER】で遊ぶには、ワイヤレスコントローラー(DUALSHOCKⓇ4)が2つ必要です。\n2P側が使用するワイヤレスコントローラー(DUALSHOCKⓇ4)を接続して下さい。'
+EN: 'You will need two DUALSHOCK®4 wireless controllers in order to play VS PLAYER. \nPlease connect the DUALSHOCK®4 wireless controller to be assigned to the second player.'
+### U01299  [-]  message/MES_COMMON:2PSEL_TEXT_WAIT_2P_CONNECT_PC
+JP: '【VS PLAYER】で遊ぶには、コントローラーが2つ必要です。\n2P側が使用するコントローラーを接続して下さい。'
+EN: 'You will need two controllers to play VS PLAYER.\nPlease connect the controller for Player 2.'
+### U01300  [-]  message/MES_COMMON:2P_SELECT_DESC_00
+JP: '対戦相手を選択してください。'
+EN: 'Please select your opponent.'
+### U01301  [-]  message/MES_COMMON:CHAR_SEL_DESC_00 (+1)
+JP: '使用するキャラクターを選択してください。'
+EN: 'Please select your character.'
+### U01302  [-]  message/MES_COMMON:CHAR_SEL_DESC_01
+JP: 'CPUのキャラクターを選択してください。'
+EN: "Please select the COM's character."
+### U01303  [-]  message/MES_COMMON:BTL_STG_DESC_00
+JP: 'ステージなどの詳細項目を設定します。'
+EN: 'Configure detailed settings, such as stage settings.'
+### U01304  [-]  message/MES_COMMON:STAGE_STG_DESC_00
+JP: 'ステージを設定します。'
+EN: 'Configure stage settings.'
+### U01305  [-]  message/MES_COMMON:BTL_STG_ITEMNAME_STAGE (+1)
+JP: 'ステージ'
+EN: 'Stage'
+### U01306  [-]  message/MES_COMMON:BTL_STG_ITEMNAME_STAGE_SIZE
+JP: 'ステージ特徴'
+EN: 'Stage Format'
+### U01307  [-]  message/MES_COMMON:BTL_STG_ITEMNAME_TIME (+1)
+JP: '制限時間'
+EN: 'Time Limit'
+### U01308  [-]  message/MES_COMMON:BTL_STG_ITEMNAME_BGM (+1)
+JP: 'BGM'
+EN: 'BGM'
+### U01309  [-]  message/MES_COMMON:BTL_STG_ITEMNAME_HANDI_1P
+JP: '1Pハンデ'
+EN: '1P Handicap'
+### U01310  [-]  message/MES_COMMON:BTL_STG_ITEMNAME_HANDI_2P
+JP: '2Pハンデ'
+EN: '2P Handicap'
+### U01311  [-]  message/MES_COMMON:BTL_STG_ITEMNAME_DIF
+JP: 'CPU難易度'
+EN: 'COM Difficulty'
+### U01312  [-]  message/MES_COMMON:BATTLE_STAGE_NAME_01
+JP: '本能字学園'
+EN: 'Naturals Election Stadium'
+### U01313  [-]  message/MES_COMMON:BATTLE_STAGE_NAME_02
+JP: '闘兵場'
+EN: 'Polling Grounds'
+### U01314  [-]  message/MES_COMMON:BATTLE_STAGE_NAME_03
+JP: '羅暁スタジアム 花道'
+EN: 'Ragyo Stadium Runway'
+### U01315  [-]  message/MES_COMMON:BATTLE_STAGE_NAME_04
+JP: '羅暁スタジアム グラウンド'
+EN: 'Ragyo Stadium Grounds'
+### U01316  [-]  message/MES_COMMON:BATTLE_STAGE_NAME_05
+JP: '本能町 空き地'
+EN: 'Honnou-cho Open Field'
+### U01317  [-]  message/MES_COMMON:BATTLE_STAGE_NAME_06
+JP: '糸宮殿'
+EN: 'Thread Palace'
+### U01318  [-]  message/MES_COMMON:BATTLE_STAGE_NAME_RANDOM
+JP: 'ランダム'
+EN: 'Random'
+### U01319  [-]  message/MES_COMMON:LEVEL_CHANGE_GUIDE_AD
+JP: '難易度変更'
+EN: 'Change Difficulty'
+### U01320  [-]  message/MES_COMMON:LEVEL_CHANGE_GUIDE_APP_RE
+JP: '変更してリトライ'
+EN: 'Adjust and Retry'
+### U01321  [-]  message/MES_COMMON:ACT_REPLAY_SAVE
+JP: '戦闘リプレイを保存中'
+EN: 'Saving battle replay...'
+### U01322  [-]  message/MES_COMMON:ACT_REPLAY_END_CHECK
+JP: 'リプレイを終了してリプレイリストに戻りますか？'
+EN: 'End replay and return to replay list?'
+### U01323  [-]  message/MES_COMMON:PRACTICE_MENU_DESC_00_00
+JP: 'バトルの基本操作を習得できます。'
+EN: 'Learn the basic battle controls.'
+### U01324  [-]  message/MES_COMMON:PRACTICE_MENU_DESC_01_00
+JP: '各種設定を変更しながら自由に練習できます。'
+EN: 'Configure various settings and practice the way you want to.'
+### U01325  [-]  message/MES_COMMON:PRACTICE_MENU_DESC_02_00
+JP: '連続して出現するCPUの敵キャラクターを相手に\n何連勝できるかを競います。'
+EN: 'Fight against COM opponents consecutively and shoot for a new win record.'
+### U01326  [-]  message/MES_COMMON:PRACTICE_MENU_DESC_02_01
+JP: '★アンロック条件★\nストーリーモードで【第五話】をクリアする。'
+EN: '★Unlock Criteria★\nClear "Episode 5" of the Story Mode.'
+### U01327  [-]  message/MES_COMMON:PRACTICE_MENU_DESC_03_00
+JP: '大群のCOVERSを相手に戦闘訓練を行います。'
+EN: 'Hone your technique by fighting an onslaught of COVERS.'
+### U01328  [-]  message/MES_COMMON:PRACTICE_MENU_DESC_03_01
+JP: '★アンロック条件★\nストーリーモードで【第九話】をクリアする。'
+EN: '★Unlock Criteria★\nClear "Episode 9" of the Story Mode.'
+### U01329  [-]  message/MES_COMMON:PRACTICE_MENU_POPUP_LOCK
+JP: 'このプラクティスはロックされています。\nアンロック条件を達成すると遊べるようになります。'
+EN: 'This practice mode is locked.\nYou can play it after clearing the unlock criteria.'
+### U01330  [-]  message/MES_COMMON:TRAINING_MENU_NAME_00
+JP: 'ポジションリセット'
+EN: 'Reset Positions'
+### U01331  [-]  message/MES_COMMON:TRAINING_MENU_NAME_01 (+1)
+JP: 'コマンドリスト'
+EN: 'Command List'
+### U01332  [-]  message/MES_COMMON:TRAINING_MENU_NAME_03
+JP: '設定初期化'
+EN: 'Initialize settings'
+### U01333  [-]  message/MES_COMMON:TRAINING_MENU_NAME_04
+JP: '使用キャラ体力'
+EN: 'Player Max Health'
+### U01334  [-]  message/MES_COMMON:TRAINING_MENU_NAME_05
+JP: '相手キャラ体力'
+EN: 'Enemy Max Health'
+### U01335  [-]  message/MES_COMMON:TRAINING_MENU_NAME_06
+JP: '体力自動更新'
+EN: 'Health Recovery'
+### U01336  [-]  message/MES_COMMON:TRAINING_MENU_NAME_07
+JP: '使用キャラSPゲージ'
+EN: 'Player Max SP Gauge'
+### U01337  [-]  message/MES_COMMON:TRAINING_MENU_NAME_08
+JP: '相手キャラSPゲージ'
+EN: 'Enemy Max SP gauge'
+### U01338  [-]  message/MES_COMMON:TRAINING_MENU_NAME_09
+JP: 'SPゲージ自動更新'
+EN: 'Fill SP Gauge'
+### U01339  [-]  message/MES_COMMON:TRAINING_MENU_NAME_10
+JP: '使用キャラ血威レベル'
+EN: 'Player Valor Level'
+### U01340  [-]  message/MES_COMMON:TRAINING_MENU_NAME_11
+JP: '相手キャラ血威レベル'
+EN: 'Enemy Valor Level'
+### U01341  [-]  message/MES_COMMON:TRAINING_MENU_NAME_12
+JP: '血威レベル自動更新'
+EN: 'Update Valor level '
+### U01342  [-]  message/MES_COMMON:TRAINING_MENU_NAME_13
+JP: '相手キャラ挙動'
+EN: 'Enemy Action'
+### U01343  [-]  message/MES_COMMON:TRAINING_MENU_NAME_14
+JP: '使用キャラハンデ'
+EN: 'Player Handicap'
+### U01344  [-]  message/MES_COMMON:TRAINING_MENU_NAME_15
+JP: '相手キャラハンデ'
+EN: 'Enemy Handicap'
+### U01345  [-]  message/MES_COMMON:TRAINING_MENU_NAME_16 (+1)
+JP: '繰り返し行動'
+EN: 'Action Loop'
+### U01346  [-]  message/MES_COMMON:TRAINING_MENU_NAME_17
+JP: '繰り返し行動間隔（最短）'
+EN: 'Loop Interval (Shortest)'
+### U01347  [-]  message/MES_COMMON:TRAINING_MENU_NAME_18
+JP: '繰り返し行動間隔（最長）'
+EN: 'Loop Interval (Longest)'
+### U01348  [-]  message/MES_COMMON:TRAINING_MENU_NAME_19
+JP: '相手キャラAI難易度'
+EN: 'Enemy AI Difficulty'
+### U01349  [-]  message/MES_COMMON:TRAINING_MENU_NAME_20
+JP: '蟇郡ゲージ'
+EN: 'Max Gamagoori Gauge'
+### U01350  [-]  message/MES_COMMON:TRAINING_MENU_NAME_21
+JP: '蟇郡ゲージ自動更新'
+EN: 'Fill Gamagoori Gauge'
+### U01351  [-]  message/MES_COMMON:TRAINING_MENU_NAME_22
+JP: '犬牟田ゲージ'
+EN: 'Max Inumuta Gauge'
+### U01352  [-]  message/MES_COMMON:TRAINING_MENU_NAME_23
+JP: '犬牟田ゲージ自動更新'
+EN: 'Fill Inumuta Gauge'
+### U01353  [-]  message/MES_COMMON:TRAINING_MENU_NAME_24
+JP: 'マコテンション'
+EN: 'Tension'
+### U01354  [-]  message/MES_COMMON:TRAINING_MENU_NAME_25
+JP: 'マコテンション固定レベル'
+EN: 'Tension Lv'
+### U01355  [-]  message/MES_COMMON:TRAINING_MENU_NAME_26
+JP: 'ダメージ表示'
+EN: 'Display Damage'
+### U01356  [-]  message/MES_COMMON:TRAINING_MENU_NAME_27
+JP: 'UI非表示'
+EN: 'Hide UI'
+### U01357  [-]  message/MES_COMMON:TRAINING_MENU_NAME_28
+JP: 'トレーニング終了'
+EN: 'Exit Training'
+### U01358  [-]  message/MES_COMMON:TRAINING_MENU_NAME_29
+JP: 'トレーニングに戻る'
+EN: 'Return to Training'
+### U01359  [-]  message/MES_COMMON:TRAINING_HP_RECOVER_00
+JP: '自動更新しない'
+EN: 'Off'
+### U01360  [-]  message/MES_COMMON:TRAINING_HP_RECOVER_01
+JP: '自動更新する'
+EN: 'On'
+### U01361  [-]  message/MES_COMMON:TRAINING_RECOVER_00
+JP: '自動更新しない'
+EN: 'Normal'
+### U01362  [-]  message/MES_COMMON:TRAINING_RECOVER_01
+JP: '自動更新する'
+EN: 'Autofill'
+### U01363  [-]  message/MES_COMMON:TRAINING_ENEMY_AI_01
+JP: '通常AI'
+EN: 'Normal AI'
+### U01364  [-]  message/MES_COMMON:TRAINING_ENEMY_AI_02
+JP: 'コントローラー'
+EN: 'Controller'
+### U01365  [-]  message/MES_COMMON:TRAINING_LOOP_TYPE_00
+JP: 'なにもしない'
+EN: 'Do Nothing'
+### U01366  [-]  message/MES_COMMON:TRAINING_LOOP_TYPE_02
+JP: '接近'
+EN: 'Approach'
+### U01367  [-]  message/MES_COMMON:TRAINING_LOOP_TYPE_03
+JP: '離れる'
+EN: 'Retreat'
+### U01368  [-]  message/MES_COMMON:TRAINING_LOOP_TYPE_06
+JP: '右サイドステップ'
+EN: 'Sidestep Right'
+### U01369  [-]  message/MES_COMMON:TRAINING_LOOP_TYPE_07
+JP: '左サイドステップ'
+EN: 'Sidestep Left'
+### U01370  [-]  message/MES_COMMON:TRAINING_LOOP_TYPE_08
+JP: 'ランダムステップ'
+EN: 'Step (Random)'
+### U01371  [-]  message/MES_COMMON:TRAINING_LOOP_TYPE_15
+JP: 'ランダム攻撃'
+EN: 'Random Attack'
+### U01372  [-]  message/MES_COMMON:TRAINING_LOOP_TYPE_16
+JP: '血威バースト'
+EN: 'Valor Burst'
+### U01373  [-]  message/MES_COMMON:TRAINING_SHOW_DMG_00
+JP: '非表示'
+EN: 'Hide'
+### U01374  [-]  message/MES_COMMON:TRAINING_SHOW_DMG_01
+JP: '表示'
+EN: 'Show'
+### U01375  [-]  message/MES_COMMON:TRAINING_MAKO_FIX_00
+JP: '通常'
+EN: 'Normal'
+### U01376  [-]  message/MES_COMMON:TRAINING_MAKO_FIX_01
+JP: '固定'
+EN: 'Fixed'
+### U01377  [-]  message/MES_COMMON:TRAINING_MAKO_TENSION_00
+JP: 'Lv1'
+EN: 'Lv1'
+### U01378  [-]  message/MES_COMMON:TRAINING_MAKO_TENSION_01
+JP: 'Lv2'
+EN: 'Lv2'
+### U01379  [-]  message/MES_COMMON:TRAINING_MAKO_TENSION_02
+JP: 'Lv3'
+EN: 'Lv3'
+### U01380  [-]  message/MES_COMMON:TRAINING_MAKO_TENSION_03
+JP: 'Lv4'
+EN: 'Lv4'
+### U01381  [-]  message/MES_COMMON:PAUSE_ITEM_TO_BATTLE
+JP: 'バトルに戻る'
+EN: 'Return to Battle'
+### U01382  [-]  message/MES_COMMON:PAUSE_ITEM_CTRL_DESC
+JP: '操作説明'
+EN: 'Controls'
+### U01383  [-]  message/MES_COMMON:PAUSE_ITEM_TO_CHAR_SEL
+JP: 'キャラクター選択に戻る'
+EN: 'Return to Character Select'
+### U01384  [-]  message/MES_COMMON:PAUSE_ITEM_TO_TITLE
+JP: 'タイトルに戻る'
+EN: 'Return to Title'
+### U01385  [-]  message/MES_COMMON:PAUSE_ITEM_RETRY
+JP: 'リトライ'
+EN: 'Retry'
+### U01386  [-]  message/MES_COMMON:PAUSE_ITEM_RETRY_DIF
+JP: '難易度変更してリトライ'
+EN: 'Change Difficulty and Retry'
+### U01387  [-]  message/MES_COMMON:PAUSE_ITEM_END_GAME
+JP: '終了'
+EN: 'Finish'
+### U01388  [-]  message/MES_COMMON:PAUSE_ITEM_TO_ROOM
+JP: 'ルームに戻る'
+EN: 'Return to Room'
+### U01389  [-]  message/MES_COMMON:PAUSE_ITEM_CAPTURE
+JP: 'バトルを記録する'
+EN: 'Save Battle'
+### U01390  [-]  message/MES_COMMON:PAUSE_ITEM_TO_LOBBY
+JP: 'ロビーに戻る'
+EN: 'Return to Lobby'
+### U01391  [-]  message/MES_COMMON:PAUSE_ITEM_CAPTURE_SERVER
+JP: 'バトルをアップする'
+EN: 'Upload Battle'
+### U01392  [-]  message/MES_COMMON:PAUSE_ITEM_REPLAY
+JP: 'もう一度再生'
+EN: 'Replay Again'
+### U01393  [-]  message/MES_COMMON:PAUSE_ITEM_TO_REPLAY_SEL
+JP: 'リプレイ一覧に戻る'
+EN: 'Return to Replay List'
+### U01394  [-]  message/MES_COMMON:PAUSE_ITEM_TO_CHAPTER_SEL
+JP: 'チャプター選択に戻る'
+EN: 'Return to Chapter Select'
+### U01395  [-]  message/MES_COMMON:PAUSE_ITEM_TO_MAINMENU
+JP: 'メインメニューに戻る'
+EN: 'Return to Main Menu'
+### U01396  [-]  message/MES_COMMON:KATINUKI_HP_RECOVER_DESC
+JP: '体力回復'
+EN: 'Health recovery'
+### U01397  [-]  message/MES_COMMON:KATINUKI_HP_RECOVER_PER
+JP: '＋%d％'
+EN: '＋%d％'
+### U01398  [-]  message/MES_COMMON:ONLINE_BTL_BEFORE_BATTLE
+JP: 'ネットワーク同期中・・・'
+EN: 'Synchronizing...'
+### U01399  [-]  message/MES_COMMON:ROOM_TYPE_SEL_ITEM_SEARCH
+JP: '今あるルームを検索する'
+EN: 'Search for a Room'
+### U01400  [-]  message/MES_COMMON:ROOM_TYPE_SEL_ITEM_CREATE
+JP: '自分でルームを作成する'
+EN: 'Create a Room'

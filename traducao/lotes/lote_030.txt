@@ -1,0 +1,600 @@
+### U06001  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_BREAK_04_KEYWORD
+JP: 'それ、逃げ回りなさい！'
+EN: 'Duck, duck, goose!'
+### U06002  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_BREAK_05_KEYWORD
+JP: 'ありがたく受け取ってよね'
+EN: 'You should be grateful for that!'
+### U06003  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_BREAK_06_KEYWORD
+JP: 'どう、嬉しいでしょ？'
+EN: 'You like that?'
+### U06004  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SSP_FAR_01_KEYWORD (+1)
+JP: 'やっちゃいなさい！'
+EN: 'Go nuts!'
+### U06005  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SSP_FAR_02_KEYWORD
+JP: 'もっと面白くしてあげる！'
+EN: "Let's make this more fun!"
+### U06006  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SSP_FAR_03_KEYWORD
+JP: 'もっと賑やかにいこうか'
+EN: "Let's turn up the heat!"
+### U06007  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SSP_FAR_04_KEYWORD (+1)
+JP: 'モン ミニョン プレタポルテ！'
+EN: 'Mon mignon prêt-à-porter!'
+### U06008  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SSP_FAR_05_KEYWORD
+JP: 'もう少し遊び心を覚えるんだね！'
+EN: 'You gotta learn to enjoy yourself more!'
+### U06009  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SSP_FAR_06_KEYWORD
+JP: 'これでもっと楽しくなるよ！'
+EN: "This'll make it more fun!"
+### U06010  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION0_S_UPPER_KEYWORD (+10)
+JP: '早くキミの力を見せて！'
+EN: "C'mon, then! Let's see what you got!"
+### U06011  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION0_S_MIDDLE_KEYWORD (+10)
+JP: 'ボクはキミより強い。だから存分に力を振るってもいいんだよ！'
+EN: "Don't you worry, I'm waaaay stronger than you.\nSo don't hold back, luv!"
+### U06012  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION0_S_LOWER_KEYWORD (+11)
+JP: 'さあ、一緒に遊びましょ！'
+EN: "C'mon, c'mon! Let's play! "
+### U06013  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION0_P_UPPER_KEYWORD (+25)
+JP: '早くボクを楽しませてよ！'
+EN: "Let’s have some fun already! C'mon!"
+### U06014  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION0_P_MIDDLE_KEYWORD (+11)
+JP: '出し惜しみなんてしないで、全力でかかっておいで！'
+EN: "Gimmie all you got and don't pull any punches, got it?"
+### U06015  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION0_P_LOWER_KEYWORD (+11)
+JP: 'じゃないとすぐに死んじゃうよ！'
+EN: "I mean, you're gonna die, either way!"
+### U06016  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION0_G_UPPER_KEYWORD (+10)
+JP: 'キミの力はこんなものじゃないよね？'
+EN: "I don't think you're giving me your all."
+### U06017  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION0_G_MIDDLE_KEYWORD (+11)
+JP: '遊びも全力でしないとね！じゃなきゃ人生楽しくないよ？'
+EN: "When you play, you gotta play hard. Otherwise life's no fun!"
+### U06018  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION1_S_UPPER_KEYWORD (+11)
+JP: '出過ぎたマネは止めたほうがいいよ！'
+EN: "I wouldn't do that if I were you!"
+### U06019  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION1_S_MIDDLE_KEYWORD (+13)
+JP: 'この舞台はグランクチュリエによる優雅なファッションショー！'
+EN: "This stage is for the Grand Couturier's elegant fashion show!"
+### U06020  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION1_S_LOWER_KEYWORD (+10)
+JP: 'キミは前座なんだから！'
+EN: 'You have front row seats!'
+### U06021  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION1_P_UPPER_KEYWORD (+11)
+JP: 'いい加減力の差に気づきなよ！'
+EN: "Can't you see the difference in our strength?!"
+### U06022  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION1_P_MIDDLE_KEYWORD (+13)
+JP: 'ボクは生命戦維に選ばれた上位種。タダの人間とは違う！'
+EN: "I'm no ordinary human, silly!\nI'm a superior being, chosen by the Life Fibers."
+### U06023  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION1_P_LOWER_KEYWORD (+11)
+JP: 'ボクには絶対勝てない！'
+EN: "You can't hope to beat me!"
+### U06024  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION1_G_UPPER_KEYWORD (+13)
+JP: 'ホント人間ってどいつもこいつもくだらない！'
+EN: 'When you think about it, humans are all worthless!'
+### U06025  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION1_G_MIDDLE_KEYWORD (+13)
+JP: '人間っていっつもそう。わけのわかんないことばっかりする！'
+EN: 'Uch, these humans! Such worthless beings!'
+### U06026  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION1_G_LOWER_KEYWORD (+11)
+JP: 'だったら、わけのわからないまま死んじゃえ！'
+EN: 'They should all just hurry up and die already!'
+### U06027  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION2_S_UPPER_KEYWORD (+11)
+JP: '調子に乗ってると痛い目見るよ！'
+EN: "If you get too cocky, you're gonna get hurt!"
+### U06028  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION2_S_MIDDLE_KEYWORD (+10)
+JP: '主役はボク。キミは主役を飾るただのゴミ'
+EN: "I'm the main act, you sillies.\nAnd you're just trash that makes me look good!"
+### U06029  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION2_S_LOWER_KEYWORD (+11)
+JP: 'ゴミはゴミらしくゴミ箱に入っちゃえ！'
+EN: 'And where does trash go? In the dumpster!'
+### U06030  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION2_P_UPPER_KEYWORD (+13)
+JP: 'あー、醜い醜い醜い！'
+EN: 'Ugh, ugly, ugly, ugly!'
+### U06031  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION2_P_MIDDLE_KEYWORD
+JP: '弱っちい癖に性懲りもなく楯突いてきて！'
+EN: "What's your problem?\nYou're weak and you still challenge me?"
+### U06032  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION2_P_LOWER_KEYWORD (+13)
+JP: 'だから人間はキライなのよ！'
+EN: 'See? This is why I hate humans!'
+### U06033  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION2_G_UPPER_KEYWORD (+11)
+JP: 'どーお？これがボク達と人間の差よ！'
+EN: 'Silly! Now you know the difference between you and me! '
+### U06034  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION2_G_MIDDLE_KEYWORD (+11)
+JP: 'これが生命戦維、大いなる意思に背いた愚者の末路よ！'
+EN: "That's what happens to dummies who defy the glorious will of the Life Fibers!"
+### U06035  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_DECISION2_G_LOWER_KEYWORD (+11)
+JP: '思いっきり後悔しちゃいな！'
+EN: 'I hope you regret it!'
+### U06036  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C012_DECISION2_P_MIDDLE_KEYWORD (+12)
+JP: '弱っちい癖に性懲りもなく楯突いてきて！'
+EN: "What's your problem? You're weak and you still challenge me?"
+### U06037  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION0_S_UPPER_KEYWORD (+1)
+JP: 'さあ、羅暁様の力を見せて下さい！'
+EN: 'Show me your powers, Lady Ragyo! Pretty please!'
+### U06038  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION0_S_MIDDLE_KEYWORD (+1)
+JP: 'ボクもちょっとは出来るって所、存分にご覧にいれますわ！'
+EN: "I'll show you how strong I am!\nI think you'll be pleasantly surprised!"
+### U06039  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION0_S_LOWER_KEYWORD (+1)
+JP: '一緒に遊んで下さいな！'
+EN: "C'mon, c'mon! Play with me!"
+### U06040  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION0_P_UPPER_KEYWORD (+1)
+JP: 'ね、ボクと楽しみましょう！'
+EN: 'Come play with me! Pleeeeease!'
+### U06041  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION0_P_MIDDLE_KEYWORD (+1)
+JP: '出し惜しみなんてしないで、全力できて下さいね！'
+EN: "You don't have to pull your punches. Gimmie all you got!"
+### U06042  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION0_P_LOWER_KEYWORD (+1)
+JP: 'じゃないとボクが勝っちゃいますよ！'
+EN: "If you don't, I'm gonna win!"
+### U06043  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION0_G_UPPER_KEYWORD (+1)
+JP: '羅暁様の力はこんなものじゃないよね？'
+EN: 'Awww, Lady Ragyo. Is that all you got?'
+### U06044  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION0_G_MIDDLE_KEYWORD (+1)
+JP: '遊びも全力でしないとね！じゃなきゃ人生楽しくありませんわ'
+EN: "When you play, you gotta play hard. Otherwise life's no fun!"
+### U06045  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION1_S_UPPER_KEYWORD (+1)
+JP: '羅暁様、出過ぎたマネですわ'
+EN: "Uh uh uh! I wouldn't do that, Lady Ragyo."
+### U06046  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION1_S_LOWER_KEYWORD (+1)
+JP: '羅暁様の出番はまだ先ですわ！'
+EN: "Awww, Lady Ragyo! It's not your turn yet."
+### U06047  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION1_P_UPPER_KEYWORD (+1)
+JP: 'ボクも結構できる子でしょ？'
+EN: 'What do you think? Not bad, right!'
+### U06048  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION1_P_LOWER_KEYWORD (+1)
+JP: 'この機会にご覧に入れますわ！'
+EN: "Okie-dokie! I'll show it to you now!"
+### U06049  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION1_G_LOWER_KEYWORD (+1)
+JP: '羅暁様も、そう思いますよね！'
+EN: "Don't you agree, Lady Ragyo?"
+### U06050  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION2_S_UPPER_KEYWORD (+1)
+JP: 'ボクが調子に乗ってもいいかしら！'
+EN: "For once, I'd like to take the spotlight!"
+### U06051  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION2_S_MIDDLE_KEYWORD (+1)
+JP: 'たまにはボクが主役のステージがあってもいいんじゃない？'
+EN: 'Like, maybe this time, I can take the main stage.'
+### U06052  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION2_S_LOWER_KEYWORD (+1)
+JP: '羅暁様に端役は難しいかしら！'
+EN: "Lady Ragyo, you don't even deserve a cameo!"
+### U06053  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION2_G_UPPER_KEYWORD (+1)
+JP: 'どお？これが人間より優れた力！'
+EN: "My power's way greater than a silly old human's!"
+### U06054  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION2_G_MIDDLE_KEYWORD (+1)
+JP: 'これが生命戦維！大いなる意思に導かれたボクの力！'
+EN: "These are the Life Fibers!\nMy power, enhanced by the Fibers' will!"
+### U06055  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_DECISION2_G_LOWER_KEYWORD (+1)
+JP: '沢山味わって下さいね！'
+EN: "I'll give you a good taste of it!"
+### U06056  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_DECISION0_S_UPPER_KEYWORD
+JP: '早くキミたちの力を見せて！'
+EN: "C'mon, then! Let's see what you got!"
+### U06057  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_DECISION0_S_MIDDLE_KEYWORD
+JP: 'ボクはキミたちより強い。だから存分に力を振るってもいいんだよ！'
+EN: "Don't you worry, I'm waaaay stronger than you.\nSo don't hold back, luv!"
+### U06058  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_DECISION0_G_UPPER_KEYWORD
+JP: 'キミたちの力はこんなものじゃないよね？'
+EN: "I don't think you're giving me your all."
+### U06059  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_DECISION1_S_LOWER_KEYWORD
+JP: 'キミたちは前座なんだから！'
+EN: 'You have front row seats!'
+### U06060  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_DECISION2_S_MIDDLE_KEYWORD
+JP: '主役はボク。キミたちは主役を飾るただのゴミ'
+EN: "I'm the main act, you sillies.\nAnd you're just trash that makes me look good!"
+### U06061  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_ARREST_S_KEYWORD (+10)
+JP: 'もっと本気出して、全然足りないよ！'
+EN: "I can totally tell you're holding back.\nC'mon, get serious!"
+### U06062  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_ARREST_P_KEYWORD (+10)
+JP: 'おっそーい！カメよりトロいんじゃない？'
+EN: "No way!\nYou're slower than a turtle!"
+### U06063  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_ARREST_G_KEYWORD (+10)
+JP: '無理無理！その程度でボクは倒せないよ！'
+EN: "Nope, nope, nope!\nYou'll never beat me like that!"
+### U06064  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C031_ARREST_S_KEYWORD (+9)
+JP: 'キミ、ちょっと目障りだよ！'
+EN: "Ew. You're ugly!"
+### U06065  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C031_ARREST_P_KEYWORD (+9)
+JP: '鬱陶しい！誰に向かって言ってるの！？'
+EN: "You're so annoying!\nWho do you think you're talking to?!"
+### U06066  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C031_ARREST_G_KEYWORD (+9)
+JP: 'はぁ？このボクに説教！？'
+EN: "I'm sorry... Are you lecturing me?! "
+### U06067  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_ARREST_S_KEYWORD (+1)
+JP: '全力を見せて下さい。ボクに加減なんて不要ですよ！'
+EN: "Don't hold back!\nGive it everything you got! I can totally take it!"
+### U06068  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_ARREST_P_KEYWORD (+1)
+JP: 'どうしました？動きが鈍いですよ！'
+EN: "You're so slow!\nAre you feeling ill today?"
+### U06069  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_ARREST_G_KEYWORD (+1)
+JP: 'ご存知でしょう？ボクはこの程度じゃ倒れないって！'
+EN: "Aw, that's not enough to take me down!\nYou should know that!"
+### U06070  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_ARREST_S_KEYWORD (+1)
+JP: 'ハダカザルが図に乗るな！'
+EN: "Don't get cocky, you naked apes!"
+### U06071  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_ARREST_P_KEYWORD (+1)
+JP: 'タダの人間風情がボクに勝てるなんて思わないでよね！'
+EN: "You're just plain old, silly old humans!\nYou can never beat me! "
+### U06072  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_ARREST_G_KEYWORD (+1)
+JP: '鬱陶しいなあ……無駄な抵抗はやめなよ！'
+EN: 'Uch. Stop fighting us and submit already.'
+### U06073  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_01_KEYWORD (+1)
+JP: '終わりにしようか！'
+EN: "Let's end this!"
+### U06074  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_02_KEYWORD
+JP: 'ああ、もう！'
+EN: 'Ugh, darn it all!'
+### U06075  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_03_KEYWORD
+JP: '遊びは終わりよ！'
+EN: "Playtime's over!"
+### U06076  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_04_KEYWORD
+JP: 'キミにはもう飽きちゃった'
+EN: "I'm tired of you."
+### U06077  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_05_KEYWORD (+1)
+JP: 'ほんとムカつくなあ！'
+EN: "Ugh, you're pissing me off!"
+### U06078  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_06_KEYWORD (+1)
+JP: 'ようこそ死のランウェイへ'
+EN: 'Welcome to the runway of death!'
+### U06079  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_07_KEYWORD
+JP: 'ふん！'
+EN: 'Hmph!'
+### U06080  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_08_KEYWORD
+JP: 'ああ！'
+EN: 'Ah!'
+### U06081  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_10_KEYWORD
+JP: 'せぇい！'
+EN: 'Yaaah!'
+### U06082  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_11_KEYWORD
+JP: 'もう！'
+EN: 'Ugh!'
+### U06083  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_12_KEYWORD
+JP: 'やああっ！'
+EN: 'Yaaah!'
+### U06084  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_13_KEYWORD
+JP: 'はあっ！'
+EN: 'Haah!'
+### U06085  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_14_KEYWORD
+JP: '鬱陶しい！'
+EN: "You're so annoying!"
+### U06086  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_15_KEYWORD
+JP: 'ぜぇいっ！'
+EN: 'Heeyah!'
+### U06087  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_16_KEYWORD
+JP: 'もう寝ててもいいよ'
+EN: 'You can go to sleep now!'
+### U06088  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_17_KEYWORD (+1)
+JP: '早く消えなさい！'
+EN: 'Disappear already!'
+### U06089  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_FINISHARTS_18_KEYWORD (+1)
+JP: '端役はさっさと退場しなさい！'
+EN: 'Get off the stage, you damn extra!'
+### U06090  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_DEFEAT_01_KEYWORD
+JP: 'こんな事、あるわけない！'
+EN: "This can't be happening!"
+### U06091  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_DEFEAT_02_KEYWORD
+JP: 'このボクが負ける！？'
+EN: 'I...lost?!'
+### U06092  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_DEFEAT_03_KEYWORD
+JP: 'そんな！？人間なんかに……！'
+EN: 'I-I lost to a...human?!'
+### U06093  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_DEFEAT_04_KEYWORD
+JP: 'えー、良いところだったのにー！'
+EN: 'Aw, and I was just getting started!'
+### U06094  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_DEFEAT_05_KEYWORD
+JP: 'もう時間時間切れか、つまんないのー'
+EN: "Time's up already? Oh, bummer."
+### U06095  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_DEFEAT_06_KEYWORD
+JP: 'こんな終わり方、つまんないよ－！'
+EN: "It can't end like this!"
+### U06096  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_VICTORY_01_KEYWORD (+1)
+JP: 'キミに神衣を着る資格はないよ、流子ちゃん'
+EN: "You don't deserve to wear that Kamui. You're not worthy."
+### U06097  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_VICTORY_02_KEYWORD (+1)
+JP: 'こんなんじゃ足りないよ～。もっと遊ぼうよ流子ちゃん'
+EN: "Let's play some more, Ryuko!\nI'm having so much fun, I don't wanna stop!"
+### U06098  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_VICTORY_03_KEYWORD (+1)
+JP: 'この程度じゃ、お父さんの敵を取るのはまだまだ先になりそうだねー'
+EN: "If you keep fighting like that, you'll never avenge your daddy.\nNot for a million-bajillion years!"
+### U06099  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C021_VICTORY_01_KEYWORD (+1)
+JP: '今回は残念だったね。また遊ぼうね、皐月様'
+EN: "Too bad, I win.\nDon't be sad, Lady Satsuki. Let's play again!"
+### U06100  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C021_VICTORY_02_KEYWORD (+1)
+JP: 'んー、今の皐月ちゃんには、ボクを倒すのはまだまだ無理かなー'
+EN: "Hmmm... Y'know, I think it might be too hard for you to beat me now, Satsuki."
+### U06101  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C021_VICTORY_03_KEYWORD (+1)
+JP: 'もっと生命戦維に身を委ねるんだね。じゃないとボクには勝てないよ～'
+EN: "You have to give all of yourself up to the Life Fibers.\nOtherwise, you'll never beat me."
+### U06102  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C031_VICTORY_01_KEYWORD
+JP: '硬いだけの乾物くんのままだと、ボクには勝てないよお？'
+EN: "As long as you're just a big ol' pile of dusty cloth, you're never gonna beat me."
+### U06103  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C031_VICTORY_02_KEYWORD (+4)
+JP: 'その極制服、ちょっと縫い付けが甘いんじゃない？'
+EN: 'What happened?\nMaybe that Goku Uniform has loose stitching...?'
+### U06104  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C031_VICTORY_03_KEYWORD (+3)
+JP: 'ボクに勝ちたいなら、もっと遊び心を覚えないとダメだよ'
+EN: 'If anything, you need to learn to be more playful if you wanna beat me.'
+### U06105  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C041_VICTORY_01_KEYWORD
+JP: '甘い甘いー。多少衣替えしただけでボクに勝てると思った？'
+EN: 'Did you really think you could beat me by just changing your outfit a lil?\nNope, nope, nope!'
+### U06106  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C051_VICTORY_01_KEYWORD
+JP: '譜面通りのつまんない演奏だったね'
+EN: 'That was a boring "by-the-numbers" performance.'
+### U06107  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C061_VICTORY_01_KEYWORD
+JP: 'パソコン画面程度の視野じゃ、ボクを捉えるのは無理だと思うよ？'
+EN: "If you keep looking at your screen, you're never gonna catch me. You silly!"
+### U06108  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_VICTORY_01_KEYWORD
+JP: 'お手合わせありがとうございました、羅暁様'
+EN: 'Thank you sooo much for this opportunity, Lady Ragyo.'
+### U06109  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_VICTORY_02_KEYWORD
+JP: 'お忙しいところ感謝します。羅暁様'
+EN: 'Thank you for your time today, Lady Ragyo. It was fun!'
+### U06110  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_VICTORY_03_KEYWORD
+JP: 'お相手ありがとうございます。楽しかったですよ、羅暁様'
+EN: 'Thank you for the match, Lady Ragyo.\nI hope you had as much fun as I did! '
+### U06111  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C081_VICTORY_01_KEYWORD
+JP: 'キミの這いつくばる姿、劣悪な模造品に相応しい最期だよ'
+EN: 'A crappy little knock-off like you should face your end on your hands and knees.'
+### U06112  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C081_VICTORY_02_KEYWORD
+JP: 'わかった？REVOCS社のグランクチュリエは世界にボク一人！'
+EN: "I told you so! I'm the one and only REVOCS Grand Couturier."
+### U06113  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C081_VICTORY_03_KEYWORD
+JP: 'キミは負けちゃったんだし、もうこの世に未練はないよね！'
+EN: "Since you lost, you've got no reason to hang around this world anymore!"
+### U06114  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C141_VICTORY_02_KEYWORD
+JP: 'これでキミの減らず口も少しはマシになったんじゃない？'
+EN: 'Maybe getting beaten to within an inch of your life will shut you up.'
+### U06115  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C141_VICTORY_03_KEYWORD
+JP: 'ちょうどいいし、キミを餌に流子ちゃんと遊ぶことにするね！'
+EN: 'Sweet! Now you can lure Ryuko to come play with me next!'
+### U06116  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_VICTORY_01_KEYWORD
+JP: '羅暁様に楯突くハダカザルはみーんなボクがやっつけちゃうよ！'
+EN: "I'll beat up all the naked apes who dare defy Lady Ragyo!"
+### U06117  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_VICTORY_02_KEYWORD
+JP: '生命戦維に楯突く愚か者に相応しい末路ね！'
+EN: 'This is the perfect ending for poop heads who stand against the Life Fibers!'
+### U06118  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_VICTORY_03_KEYWORD
+JP: 'キミたちは殺さずに生命戦維の餌にしてあげるね！ボクって優しいでしょ？'
+EN: "I'll keep you boys alive so you can be fed to the Life Fibers. See?\nI'm a nice person after all!"
+### U06119  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_KACHINUKI_START_01_KEYWORD
+JP: '面白いことやってるじゃない。ボクも混ぜてよ！'
+EN: 'This looks soooo interesting. I wanna play!'
+### U06120  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_KACHINUKI_START_02_KEYWORD
+JP: '誰が遊んでくれるのかなー？楽しみ楽しみ！'
+EN: "So who's gonna come play with me?  I can't wait!"
+### U06121  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_KACHINUKI_START_03_KEYWORD
+JP: 'さあ、ボクと遊んでくれるのは誰かな！？'
+EN: 'Who wants to come play with me?! Well? Anyone?! '
+### U06122  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_KACHINUKI_FINISH_EXCELLENT_01_KEYWORD
+JP: 'あー、楽しかった。また遊んであげるね！'
+EN: "Whew, that was fun! Let's play again!"
+### U06123  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_KACHINUKI_FINISH_EXCELLENT_02_KEYWORD
+JP: 'とっても楽しかったよ。またやろうね！'
+EN: "That was a lot of fun! Let's do that again!"
+### U06124  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_KACHINUKI_FINISH_GREAT_01_KEYWORD
+JP: 'ボクにかかればこの程度、おちゃのこさいさいだよ！'
+EN: 'This is easy peasy for me! But still fuuuun!'
+### U06125  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_KACHINUKI_FINISH_GREAT_02_KEYWORD
+JP: 'うん！今日はとってもいい感じ！'
+EN: "Yeah! I'm on a roll today!"
+### U06126  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_KACHINUKI_FINISH_GOOD_01_KEYWORD
+JP: 'むー……そこそこって感じかなぁ'
+EN: 'Eh... I guess that was alright.'
+### U06127  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_KACHINUKI_FINISH_GOOD_02_KEYWORD
+JP: 'おしいなぁ、もう一息って感じなのにな'
+EN: 'Ah, that was so close. I was right there.'
+### U06128  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_KACHINUKI_FINISH_PASS_01_KEYWORD
+JP: 'うーん、ちょっと物足りなかったかなー'
+EN: "Hmm, I guess that wasn't good enough."
+### U06129  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_KACHINUKI_FINISH_PASS_02_KEYWORD
+JP: 'うー……イマイチかなぁ'
+EN: 'Ugh... So disappointing.'
+### U06130  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_KACHINUKI_FINISH_BAD_01_KEYWORD
+JP: '全然つまんない！今日はもう終わり！'
+EN: 'This is soooo boring! I quit!'
+### U06131  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_KACHINUKI_FINISH_BAD_02_KEYWORD
+JP: 'こんな奴らに、このボクが……！'
+EN: "Oh-migosh, they're tough!"
+### U06132  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_START_01_KEYWORD
+JP: 'どれだけ来ようが、纏めてズタボロにしてやるんだから！'
+EN: "Bring it on. I'll happily turn you all into rags."
+### U06133  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_START_02_KEYWORD
+JP: 'みーんな纏めて、ボクが相手をしてあげる！'
+EN: "I'll take on all you poopheads at once!"
+### U06134  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_START_03_KEYWORD
+JP: 'キミたちの仕上がり、ボクがチェックしてあげる！'
+EN: 'Allow me to make sure each and every one of you are good to go!'
+### U06135  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_EXCELLENT_01_KEYWORD
+JP: 'んーキミたち、ちょっと縫い付けが甘いんじゃない？'
+EN: "Hmm, aren't your seams a little loose? Lemmie fix that."
+### U06136  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_EXCELLENT_02_KEYWORD
+JP: 'この程度じゃ、ボクの分身の方が断然強いね'
+EN: "My cute lil' doppelgangers are way better than you."
+### U06137  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_GREAT_01_KEYWORD
+JP: 'どーお？これがボクの実力だよ！'
+EN: 'This is my true power! Hee hee!'
+### U06138  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_GREAT_02_KEYWORD
+JP: '服のことは何だって知ってるんだから、これくらいわけないよ！'
+EN: 'I know everything there is to know about clothing.\nAnd this is a hot mess.'
+### U06139  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_GREAT_03_KEYWORD
+JP: 'うーん……ちょっとキミたち、質が落ちてきたんじゃない？'
+EN: 'Hrm... Is it me, or did you guys fail quality control?'
+### U06140  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_GOOD_01_KEYWORD
+JP: 'うん、満足！今回はこれでお終いね！'
+EN: "Yea, that's super-good! That's it for now!"
+### U06141  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_GOOD_02_KEYWORD
+JP: 'キミたち中々いい線いってたよ。ボク程じゃないけどね！'
+EN: 'You were doing great for awhile there!\nBut then... yeah, not so much.'
+### U06142  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_GOOD_03_KEYWORD
+JP: '上出来上出来。なかなかいい感じだったね'
+EN: "Good going. That wasn't half bad, luv!"
+### U06143  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_PASS_01_KEYWORD
+JP: 'ふん、いい出来してるじゃない！'
+EN: "Yeah, you're put together well!"
+### U06144  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_PASS_02_KEYWORD
+JP: '今回はちょっと調子が出なかっただけなんだから！'
+EN: "Oh, poop. I just wasn't feeling it today!"
+### U06145  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_PASS_03_KEYWORD
+JP: 'ちぇっ、ちょっと手を抜きすぎちゃったかなー'
+EN: 'Eh, I guess I pulled my punches a little too much.'
+### U06146  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_BAD_01_KEYWORD
+JP: 'むー……ここまで一方的だと、ちょっとムカつくなー'
+EN: 'Urgh... This is sooooooo pissing me off!'
+### U06147  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_BAD_02_KEYWORD
+JP: 'キミたち多すぎ！ボクもう疲れちゃった'
+EN: "I'm tired! There's just too darn many of you to handle!"
+### U06148  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_COVERS_FINISH_BAD_03_KEYWORD
+JP: 'あー、もう無理！今回はここまでー！'
+EN: "Ugh, this is ridiculous! I'm done for now!"
+### U06149  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_ENTRY_1P_01_KEYWORD (+1)
+JP: '友情にはぶつかり合いが付き物……という訳で勝負だ、流子ちゃん！'
+EN: "Friendship's all about butting heads... So let's go, Ryuko!"
+### U06150  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_ENTRY_1P_02_KEYWORD (+1)
+JP: 'さあ流子ちゃん、あなたの全ては私が受け止めてあげる！恥ずかしがらずにかかってこーい！'
+EN: "Let's go Ryuko. I'll take you on! Don't be shy and come get some!"
+### U06151  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_ENTRY_2P_01_KEYWORD (+1)
+JP: 'さあ、流子ちゃん！ 私の胸を借りるつもりでどんと飛び込んでおいで！'
+EN: 'Alright, Ryuko! Come at me like you mean it!'
+### U06152  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C011_ENTRY_2P_02_KEYWORD (+1)
+JP: '理由ならあるもん！親友は河原とか雨の中で殴り合ったりするものだってテレビで見たもん！'
+EN: "There's totes a reason! Best friends fight each other\nby the river and in the rain and stuff! I saw it on TV!"
+### U06153  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C021_ENTRY_1P_01_KEYWORD (+1)
+JP: '皐月様と戦うことになるなんて！どーしよー、緊張で膝がガクガクして取れちゃいそうだよー！'
+EN: "I can't believe I'm about to fight Lady Satsuki!\nOh no, my knees are shaking so hard that they're about to pop off!"
+### U06154  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C021_ENTRY_1P_02_KEYWORD (+1)
+JP: '私だってやるときはやるんです！よろしくおねがいします、皐月様！'
+EN: "I can do it if I try! Lady Satsuki, let's battle!"
+### U06155  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C021_ENTRY_2P_01_KEYWORD (+1)
+JP: '皐月様、私にだって引けない時があるのです！'
+EN: "Even I won't back down, Lady Satsuki!"
+### U06156  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C021_ENTRY_2P_02_KEYWORD (+1)
+JP: '無星の根性、皐月様にお見せします！'
+EN: "I'll show you what a No-Star is made of, Lady Satsuki!"
+### U06157  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C031_ENTRY_1P_01_KEYWORD
+JP: '本能字学園の風紀のため、蟇郡先輩のSM趣味は私が治す！'
+EN: 'To restore discipline to Honnouji Academy,\nI will straighten out your BDSM kinks, Gamagoori-senpai!'
+### U06158  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C031_ENTRY_1P_02_KEYWORD
+JP: '今の蟇郡先輩の格好は風紀を乱す変態ですよ！'
+EN: "Gamagoori-senpai, your pervy outfit's a threat to public decency!"
+### U06159  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C031_ENTRY_2P_01_KEYWORD
+JP: '私は倒れません！たとえ倒れても倒れ続ければそのうち起き上がります！'
+EN: "Nuhuh! And even if I do lose, I'll just get back up again!"
+### U06160  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C031_ENTRY_2P_02_KEYWORD
+JP: '私の人生信号はいつも黄色！満艦飾マコは急には止まれません！'
+EN: "The traffic signal of my life is always yellow!\nMako Mankanshoku can't stop, won't stop, never stops!"
+### U06161  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C041_ENTRY_1P_01_KEYWORD
+JP: 'いざ尋常に勝負ですよ、猿投山先輩！さあ、どっからでもかかってこーい！'
+EN: "Let's fight fair and square, Sanageyama-senpai!\nI'll take you on from any angle!"
+### U06162  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C041_ENTRY_1P_02_KEYWORD
+JP: '猿投山先輩は間違ってます！ハチマキは目にするものではありません！'
+EN: "You are mistaken, Sanageyama-senpai!\nBandanas aren't meant to be worn over the eyes!"
+### U06163  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C041_ENTRY_2P_01_KEYWORD
+JP: 'テニス部とは世を忍ぶ仮の姿……今の私は喧嘩部部長、満艦飾マコなのです！'
+EN: 'The tennis club is just a cover!\nI am the Fight Club President, Mako Mankanshoku!'
+### U06164  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C041_ENTRY_2P_02_KEYWORD
+JP: '私も三つ星です。私の心に流子ちゃんという星があるのです。\nそれに殴られればよく星を見ます！'
+EN: "All have you know, I'm also a Three-star. I got a star named Ryuko in my heart!\nI also see stars when I get punched!"
+### U06165  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C051_ENTRY_1P_01_KEYWORD
+JP: 'さあ蛇崩先輩、私の名前を言ってみてください！\n私の名前は劣等生じゃなくて満艦飾マコ、満艦飾マコですよ！'
+EN: "Let's hear you say my name, Jakuzure-senpai!\nMy name isn't failure, it's Mako Mankanshoku. I repeat: Mako Mankanshoku!"
+### U06166  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C051_ENTRY_1P_02_KEYWORD
+JP: 'やったー！蛇崩先輩の演奏を直に聞けるなんてラッキー！でも何で戦うことになってるんだろ？'
+EN: "Yippee! I'm so lucky to I get to hear Jakuzure-senpai's performance up close!\nWait, why am I fighting her again?"
+### U06167  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C051_ENTRY_2P_01_KEYWORD
+JP: '蛇崩先輩！私は劣等生ですけど、満艦飾マコという名前がちゃんとあります！'
+EN: 'Jakuzure-senpai! I know my grades are poopy and all,\nbut I do have a name! Mako Mankanshoku!'
+### U06168  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C051_ENTRY_2P_02_KEYWORD
+JP: '早いのは満艦飾マコの得意技です！早弁、早口、早贄！\n三つ目は意味が違う！ほら、ツッコミも早い！'
+EN: "Being too early is Mako Mankanshoku's specialty! Early lunch, early bird, and early naps!\nI'm so early, you won't see me coming!"
+### U06169  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C061_ENTRY_1P_01_KEYWORD
+JP: '犬牟田先輩！データが欲しいからって女の子を追い回すなんて、ストーカーと同じですよ！\nいえ、むしろ犬牟田先輩は変態のストーカーです！'
+EN: "Inumuta-senpai! You shouldn't chase girls around just because you want data!\nThat's what stalkers do! You're a stalking pervert, Inumuta-senpai!"
+### U06170  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C061_ENTRY_1P_02_KEYWORD
+JP: 'データの収集……もしやストーカー！？\nダメですよ先輩！私には流子ちゃんという心に決めた人がいるんです！'
+EN: "Data collection... Are you saying you're a stalker?! Don't do it, Senpai!\nMy heart belongs to a girl named Ryuko!"
+### U06171  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C061_ENTRY_2P_01_KEYWORD
+JP: 'データの収集……もしやストーカー！？犬牟田先輩の過ちは私が止めてみせる！'
+EN: "Data collection...? Are you saying you're a stalker?!\nI'll stop you in your tracks, Inumuta-senpai!"
+### U06172  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C061_ENTRY_2P_02_KEYWORD
+JP: 'データの収集……もしやストーカー！？\nダメですよ先輩！私には流子ちゃんという心に決めた人がいるんです！'
+EN: "Data collection... Are you saying you're a stalker?!\nDon't do it, Senpai! My heart belongs to a girl named Ryuko!"
+### U06173  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C071_ENTRY_1P_01_KEYWORD (+1)
+JP: 'さすが皐月様のお母様！ぴかぴか光ってちょー派手！まるでうちの看板みたいだね！'
+EN: "Wow, Satsuki's mom is so shiny! Almost like the sign at our house!"
+### U06174  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C071_ENTRY_1P_02_KEYWORD (+1)
+JP: 'うわっまぶしー！皐月様のお母様だけあって直視できない位ぴっかぴかだね！'
+EN: "Whoa, she's so bright! You're so shiny I can't even look straight at you!"
+### U06175  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C081_ENTRY_1P_01_KEYWORD (+1)
+JP: 'うわあ、すごく可愛い子！何年何組？もしかして転校生？'
+EN: 'Whoa, what a cute girl! What grade are you in? Are you a transfer student?'
+### U06176  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C081_ENTRY_1P_02_KEYWORD
+JP: 'そのハサミは流子ちゃんの大事な物なんだって、だから返してあげて'
+EN: 'Ryuko said those scissors are important to her. Do you mind giving them back?'
+### U06177  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C081_ENTRY_2P_02_KEYWORD
+JP: 'なんですと！？よくわかんないけど、あの娘すごく怒ってるよ！もしかしてマコ、大ピンチ！？'
+EN: "Excuse me?! I don't really get what's going on, but that girl\nseems super duper upset! Am I in big trouble?!"
+### U06178  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C141_ENTRY_1P_01_KEYWORD
+JP: 'あれはもしかしなくても頭の中の私！？大変！早く頭の中に戻さなくちゃ！'
+EN: 'Is this the me in my head?! Oh, no! I need to hurry and put her back inside!'
+### U06179  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C141_ENTRY_1P_02_KEYWORD
+JP: '見た目から声まで私にそっくりな子がいる！珍しい事もあるものだね！'
+EN: "There's a girl who looks and talks just like me! Life is so strange!"
+### U06180  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C141_ENTRY_2P_01_KEYWORD
+JP: '私がもう１人！？って私が頭の中の私であっちが頭の外の私で……\nあーもう！わけわかんないからどっちが戻るか勝負だ！'
+EN: "Another me?! Wait, I'm the one inside my head and she's outside...\nUuugh! Let's just fight to decide who goes back inside!"
+### U06181  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C141_ENTRY_2P_02_KEYWORD
+JP: 'これはもしかして分身！？すっごーい！私って忍者だったんだね！'
+EN: "Is she a shadow clone? Oh my gosh! I didn't know I was a ninja!"
+### U06182  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C151_ENTRY_1P_01_KEYWORD
+JP: '美木杉先生とモヒカンさん！？はれんち！はれんち反対です！'
+EN: 'Professor Mikisugi and Mr. Mohawk?! Shameless! So shameless!'
+### U06183  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C151_ENTRY_1P_02_KEYWORD
+JP: 'たのもーたのもー！喧嘩部部長、満艦飾マコ。ここに参上！'
+EN: 'Fight Club President, Mako Mankanshoku has arrived on the scene!!'
+### U06184  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C151_ENTRY_2P_01_KEYWORD
+JP: 'そんな、ふたりとも露出魔だったんですね……\nこれは生徒として、闇医者の娘の端くれとして真人間に戻さないと！'
+EN: 'Aah, so you were both exhibitionists...\nAs a student and daughter of a back-alley doctor, I gotta put you back to normal!'
+### U06185  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_VS_C151_ENTRY_2P_02_KEYWORD
+JP: '女の子の服を剥ぎ取ろうなんて！女の子のオシャレの自由は私が守るんだから！'
+EN: "How dare you try to strip a girl!\nIt's every girl's right to wear whatever she wants!"
+### U06186  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_NEAR_01_KEYWORD
+JP: 'はぁーーーー、えいやーっ！'
+EN: 'Haaaa, eiyaaa!'
+### U06187  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_NEAR_02_KEYWORD
+JP: 'えいえいえいえい、えいっ！'
+EN: 'Wata, wata, wata, wata!'
+### U06188  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_NEAR_03_KEYWORD
+JP: 'パンチパンチパンチ、どうだーっ'
+EN: "Punch, punch, punch! How'd you like that?!"
+### U06189  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_NEAR_04_KEYWORD
+JP: '怒ったよーーー！'
+EN: "I'm super mad now!!"
+### U06190  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_NEAR_05_KEYWORD
+JP: '私はできる子！'
+EN: 'I can do this!'
+### U06191  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_FAR_01_KEYWORD
+JP: '鬼はー外ー！'
+EN: 'Out with the evil!'
+### U06192  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_FAR_02_KEYWORD
+JP: 'ミサイルもー外ー！'
+EN: 'Out with the missiles, too!'
+### U06193  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_FAR_03_KEYWORD
+JP: 'これでも喰らえー'
+EN: 'Take that!'
+### U06194  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_FAR_04_KEYWORD
+JP: '釘バットミサイルー！'
+EN: 'Spike Bat Missile!'
+### U06195  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_FAR_05_KEYWORD
+JP: '逃がさないぞぉ'
+EN: 'Got you locked down!'
+### U06196  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_BREAK_01_KEYWORD
+JP: 'これでも喰らいなさい！'
+EN: 'Eat summa this!'
+### U06197  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_BREAK_02_KEYWORD
+JP: 'あなたに避けられるかな？'
+EN: 'Dodge it if you can!'
+### U06198  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_BREAK_03_KEYWORD
+JP: '私の本気を見せてあげる！'
+EN: "I'll show you everything I got!"
+### U06199  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_BREAK_04_KEYWORD
+JP: '満艦飾マコ、魅せますっ！'
+EN: 'Mako Mankanshoku, here I come!'
+### U06200  [MAK]  KlkResources/S701_MES/MES_141_MAK_ACT:C141_SP_BREAK_05_KEYWORD
+JP: '人生は一度きり！'
+EN: 'YOLO!'

@@ -1,0 +1,600 @@
+### U05801  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION0_S_UPPER_KEYWORD (+13)
+JP: '聞くがいい、愚かな人間よ！'
+EN: 'Behold, you foolish humans!'
+### U05802  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION0_S_MIDDLE_KEYWORD (+13)
+JP: '生命戦維こそ世界の支配者。貴様のような力なきものはその礎となるのだ！'
+EN: 'The Life Fibers are the rulers of this world.\nAnd you weak creatures shall be sacrificed to them!'
+### U05803  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION0_S_LOWER_KEYWORD (+13)
+JP: '光栄に思いたまえ'
+EN: 'You should feel honored.'
+### U05804  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION0_P_UPPER_KEYWORD (+13)
+JP: '貴様、この私を舐めているのか？'
+EN: "I'm sorry. Are you mocking me?"
+### U05805  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION0_P_MIDDLE_KEYWORD (+13)
+JP: '人間風情がこの鬼龍院羅暁を倒せると思っていたのか！'
+EN: 'Did you honestly think a human such as yourself could defeat me?'
+### U05806  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION0_P_LOWER_KEYWORD (+13)
+JP: '身の程を知れ！'
+EN: 'Know your place!'
+### U05807  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION0_G_UPPER_KEYWORD (+11)
+JP: '貴様に教えてやろう。服とは世界だ！'
+EN: "I'll be happy to show you how clothing rules over this planet!"
+### U05808  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION0_G_MIDDLE_KEYWORD (+11)
+JP: '貴様の行いは、大いなる世界の意思に対する反逆だ！'
+EN: "Your actions are an act of rebellion against the Life Fibers' will."
+### U05809  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION0_G_LOWER_KEYWORD (+11)
+JP: '身をもってその罪を贖うがいい！'
+EN: "You'll pay for your transgressions with your flesh!"
+### U05810  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION1_S_UPPER_KEYWORD (+11)
+JP: 'まだ力の差を理解していないようだな！'
+EN: 'Have you not realized the difference in our powers yet?!'
+### U05811  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION1_S_MIDDLE_KEYWORD (+11)
+JP: '貴様ら人間は生命戦維に屈服する下等な存在だ！'
+EN: 'You humans are inferior beings who will submit to the Life Fibers!'
+### U05812  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION1_S_LOWER_KEYWORD (+11)
+JP: '我等の威光に屈服せよ！'
+EN: 'Surrender to our glory!'
+### U05813  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION1_P_UPPER_KEYWORD (+13)
+JP: 'もう倒れても構わんぞ'
+EN: "It's about time you gave up."
+### U05814  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION1_P_MIDDLE_KEYWORD (+13)
+JP: '貴様の趣向は十分愉快だったが、もう見飽きた'
+EN: 'Your strategy was amusing... but this is getting old.'
+### U05815  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION1_P_LOWER_KEYWORD (+13)
+JP: 'そろそろ退場してもらおう！'
+EN: "I'll have you exit the stage!"
+### U05816  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION1_G_UPPER_KEYWORD (+11)
+JP: '貴様に教えてやる。人は服を着た豚だ'
+EN: "I'll teach you that humans are nothing but pigs in clothing."
+### U05817  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION1_G_MIDDLE_KEYWORD (+11)
+JP: '貴様ら人間は生命戦維に食れる家畜に過ぎない！'
+EN: 'You are nothing but livestock for the Life Fibers to consume!'
+### U05818  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION1_G_LOWER_KEYWORD (+13)
+JP: '家畜らしく、分を弁えよ！'
+EN: 'Get in your pen, like the livestock you are!'
+### U05819  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION2_S_UPPER_KEYWORD (+13)
+JP: '無駄な足掻きは醜い事だよ！'
+EN: 'Useless resistance only makes you look pathetic!'
+### U05820  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION2_S_MIDDLE_KEYWORD (+13)
+JP: '全ての人間は生命戦維に取り込まれ、一枚の布となる。これが宇宙の真理だ！'
+EN: 'Humanity will be enveloped by the Life Fibers, uniting under one cloth.\nThis is the truth of the universe!'
+### U05821  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION2_S_LOWER_KEYWORD (+11)
+JP: '貴様に抗う術はない！'
+EN: 'There is no escape!'
+### U05822  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION2_P_UPPER_KEYWORD (+13)
+JP: '貴様の命運は既に尽きている'
+EN: 'Your fate ends here.'
+### U05823  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION2_P_MIDDLE_KEYWORD (+11)
+JP: '貴様がいくら逆らおうと、我等の大望は止められん！'
+EN: 'Protest all you want, you cannot stop my grand ambitions!'
+### U05824  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION2_P_LOWER_KEYWORD (+13)
+JP: '今更できることなどない！'
+EN: 'It is too, too late!'
+### U05825  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION2_G_UPPER_KEYWORD (+11)
+JP: '服と人の差……愚かな貴様でも理解できたであろう！'
+EN: 'Even a fool like you should understand the difference between a human and clothing!'
+### U05826  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION2_G_MIDDLE_KEYWORD (+11)
+JP: 'これがCOVERS、大いなる我等の意思に背いた報いだ！'
+EN: 'This is what you get for defying the COVERS... and our grand will!'
+### U05827  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_DECISION2_G_LOWER_KEYWORD (+11)
+JP: '精々足掻いてみせるがいい！'
+EN: 'Resist! It will do you no good.'
+### U05828  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_DECISION0_G_UPPER_KEYWORD (+1)
+JP: '分かるだろう。服とは世界だ！'
+EN: 'The world is clothing, my dear.'
+### U05829  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_DECISION0_G_MIDDLE_KEYWORD (+1)
+JP: '人間らの行いは、大いなる世界の意思に対する反逆だ！'
+EN: "The actions of these apes is an act of rebellion against the Life Fibers' will."
+### U05830  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_DECISION0_G_LOWER_KEYWORD (+1)
+JP: '身をもってその力を味わうがいい！'
+EN: 'Feel this wrath with your flesh!'
+### U05831  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_DECISION1_S_UPPER_KEYWORD (+1)
+JP: '私の力を理解していないとは言わせない'
+EN: 'I know you understand my power very well.'
+### U05832  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_DECISION1_S_MIDDLE_KEYWORD (+1)
+JP: '人間は生命戦維に屈服する下等な存在だ！'
+EN: 'Humans will inevitably yield to the Life Fibers.'
+### U05833  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_DECISION1_S_LOWER_KEYWORD (+1)
+JP: '我等の威光を見せてやろう！'
+EN: 'I will show you our glory!'
+### U05834  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_DECISION1_G_UPPER_KEYWORD (+1)
+JP: '人は服を着たただの豚だ'
+EN: 'Humans are nothing but pigs in clothing.'
+### U05835  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_DECISION1_G_MIDDLE_KEYWORD (+1)
+JP: '人間は生命戦維に食される家畜に過ぎない！'
+EN: 'Humans are nothing but food for the Life Fibers to consume!'
+### U05836  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_DECISION2_S_LOWER_KEYWORD (+1)
+JP: 'その一部となるんだな！'
+EN: 'You will become part of it!'
+### U05837  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_DECISION2_P_MIDDLE_KEYWORD (+1)
+JP: '束の間の戯れも、そろそろ終わりにしようか！'
+EN: 'Let us put an end to this farce, dear.'
+### U05838  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_DECISION2_G_UPPER_KEYWORD (+1)
+JP: '服と人の差……もちろん理解しているだろう？'
+EN: 'You are aware of the difference between humans and clothing, are you not?'
+### U05839  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_DECISION2_G_MIDDLE_KEYWORD (+1)
+JP: 'これがCOVERS、大いなる我等の意思の恩恵！'
+EN: 'This is the power of the COVERS. And of our great will!'
+### U05840  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_DECISION2_G_LOWER_KEYWORD (+1)
+JP: '最期まで感じさせてやろう！'
+EN: 'You will feel it to the bitter end!'
+### U05841  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_ARREST_S_KEYWORD (+15)
+JP: '痴れ者が！分を弁えよ！'
+EN: 'How foolish! Stay out of this!'
+### U05842  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_ARREST_P_KEYWORD (+3)
+JP: 'どうした、もう倒れてもいいぞ！'
+EN: "What's wrong?\nFeel free to die any time!"
+### U05843  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_ARREST_G_KEYWORD (+15)
+JP: '下らん。誰に向かって意見している！'
+EN: "Absurd. Do you know who you're talking to?!"
+### U05844  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C021_ARREST_S_KEYWORD (+3)
+JP: '無駄だ。貴様の無力を自覚せよ！'
+EN: 'Face it. You are useless and weak!'
+### U05845  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C021_ARREST_P_KEYWORD (+3)
+JP: 'それが親に対する態度か！'
+EN: 'Do you speak to your mother that way?'
+### U05846  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C021_ARREST_G_KEYWORD (+3)
+JP: '愚かな……力の差がわからんわけではあるまい！'
+EN: 'Fool. You are aware of the difference in power between us.. Yes?'
+### U05847  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C031_ARREST_P_KEYWORD (+11)
+JP: '家畜の分際で生意気だぞ！'
+EN: 'You livestock have quite the nerve!'
+### U05848  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_ARREST_S_KEYWORD (+1)
+JP: 'どうした、こんなものではないだろう？'
+EN: "What's wrong? Is that all you've got?"
+### U05849  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_ARREST_P_KEYWORD (+1)
+JP: '愚かな……私に勝てぬことなどわかっているだろう？'
+EN: "Fool. You know you can't win against me."
+### U05850  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_ARREST_G_KEYWORD (+1)
+JP: '手応えがないぞ。もっと私を楽しませろ！'
+EN: "It's like I'm fighting air.\nCan't you give me more of a challenge?"
+### U05851  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C151_ARREST_S_KEYWORD (+1)
+JP: 'ハダカザルが……身の程を知れ！'
+EN: 'Naked apes! Know your place!'
+### U05852  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C151_ARREST_P_KEYWORD (+1)
+JP: 'その程度で我等に刃向かおうとは、片腹痛いぞ'
+EN: 'You dare challenge us with that?\nYou make me laugh!'
+### U05853  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C151_ARREST_G_KEYWORD (+1)
+JP: '無駄な抵抗は止めておけ。大人しく我等の糧となれ！'
+EN: 'Stop this futile resistance!\nAccept your fate as our food!'
+### U05854  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_FINISHARTS_01_KEYWORD
+JP: '幕引きとしよう'
+EN: 'Bring down the curtain!'
+### U05855  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_FINISHARTS_02_KEYWORD
+JP: '貴様の役目は終わった！'
+EN: "I've no use for you now!"
+### U05856  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_FINISHARTS_03_KEYWORD
+JP: '終わりにしよう！'
+EN: 'This shall be the end!'
+### U05857  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_FINISHARTS_04_KEYWORD
+JP: '貴様の命運は既に尽きた'
+EN: 'Your time has come.'
+### U05858  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_FINISHARTS_05_KEYWORD
+JP: 'もう私の舞台に貴様は不要だ！'
+EN: 'You are no longer needed on my stage!'
+### U05859  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_FINISHARTS_06_KEYWORD
+JP: '貴様は世界の意思に背いた'
+EN: "You've turned your back on the will of this world."
+### U05860  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_FINISHARTS_07_KEYWORD
+JP: '安心して逝くがいい！'
+EN: 'Rest in peace!'
+### U05861  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_FINISHARTS_08_KEYWORD
+JP: '端役は大人しく退場するがいい！'
+EN: 'Extras! Clear the stage!'
+### U05862  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_FINISHARTS_09_KEYWORD
+JP: 'その罪、身をもって報いるがいい！'
+EN: 'Your body shall repent for your sins!'
+### U05863  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_FINISHARTS_10_KEYWORD
+JP: '頭が高い！'
+EN: 'Arrogant fool!'
+### U05864  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_DEFEAT_01_KEYWORD
+JP: '馬鹿な！？こんなはずは……'
+EN: "Impossible! This can't be...."
+### U05865  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_DEFEAT_02_KEYWORD
+JP: '今回の勝ちは譲ってやろう……'
+EN: 'Victory is yours, this time...'
+### U05866  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_DEFEAT_03_KEYWORD
+JP: 'これが世界の意思とでもいうのか……'
+EN: "This can't be the will of the world...."
+### U05867  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_VICTORY_01_KEYWORD (+1)
+JP: 'これが私に、いや生命戦維に逆らう愚か者の末路だ'
+EN: 'This is the fate of those who who defy me. No, defy the Life Fibers.'
+### U05868  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_VICTORY_02_KEYWORD (+1)
+JP: 'いくら神衣といえど、着ている者が三流では話にならんな'
+EN: 'You may be wearing a Kamui, but that means little when the wearer is third rate.'
+### U05869  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C011_VICTORY_03_KEYWORD (+1)
+JP: '纏一身最後のあがき、存外に美しかったぞ'
+EN: 'The struggles of the last living Matoi... This was lovely to watch.'
+### U05870  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C021_VICTORY_01_KEYWORD (+1)
+JP: '無様なり鬼龍院皐月。貴様はそこで這いつくばっているがいい！'
+EN: "You're pathetic, Satsuki. Now... grovel before me!"
+### U05871  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C021_VICTORY_02_KEYWORD (+1)
+JP: '皐月、お前は純潔を着こなせてはいない。ただ袖を通しているに過ぎん'
+EN: "You're still not truly wearing Junketsu, Satsuki.\nYou have only put your arms through the sleeves."
+### U05872  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C021_VICTORY_03_KEYWORD (+1)
+JP: '皐月、お前の趣向は十分楽しませてもらったよ'
+EN: "Oh, Satsuki. I've enjoyed your little scheme so very much."
+### U05873  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C031_VICTORY_01_KEYWORD
+JP: 'ふむ。反乱分子を排除する尖兵としては上出来か'
+EN: 'Hmm. I see your value as a first-strike to eliminate the rebels.'
+### U05874  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C031_VICTORY_02_KEYWORD
+JP: '頑強さに自信がある割には、いささか強度が足りないのではないか？'
+EN: "You say you're tough and all, but you seem to be lacking in strength."
+### U05875  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C031_VICTORY_03_KEYWORD
+JP: 'ただの人間にしては丈夫なほうか。合格だ'
+EN: "I suppose you're fairly tough for a human. You pass."
+### U05876  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C041_VICTORY_01_KEYWORD
+JP: '生命戦維でここまで感覚を拡張出来るものがいるとはな。中々興味深かったぞ'
+EN: 'I never knew one could enhance their senses so much using the Life Fibers.\nThat was quite intriguing.'
+### U05877  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C041_VICTORY_02_KEYWORD
+JP: 'この者の生命戦維との親和性は目を見張るものがある。皐月は優秀な手駒を持ったようだな'
+EN: "This young man's synchronicity with the Life Fibers is remarkable.\nSatsuki is blessed to have such a talented devotee."
+### U05878  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C041_VICTORY_03_KEYWORD
+JP: 'お前の心眼の力、存分に見せてもらった。ただの人間にしては上出来だ'
+EN: 'I enjoyed watching the power of your Shingan.\nFor a human, it was most impressive indeed.'
+### U05879  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C051_VICTORY_01_KEYWORD
+JP: 'ただの人間にしては中々のものだったぞ、乃音'
+EN: "For a mere human, Nonon, you weren't half bad."
+### U05880  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C051_VICTORY_02_KEYWORD
+JP: '極制服の力を上手く扱っているようだな。褒めてやるぞ乃音'
+EN: 'You have my respect, Nonon.\nYou seem to be utilizing the Goku Uniform quite well.'
+### U05881  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C051_VICTORY_03_KEYWORD
+JP: '精進したな、乃音。存外楽しめたぞ'
+EN: "You've improved, Nonon. I quite enjoyed that."
+### U05882  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C061_VICTORY_01_KEYWORD
+JP: 'この私を相手にしながら、データ収集にかまける暇があると思っていたか'
+EN: "Did you really think you'd have time to collect data while fighting me? Really!"
+### U05883  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C061_VICTORY_02_KEYWORD
+JP: '流石は皐月の側近といったところか。生命戦維の力をよく引き出している'
+EN: "You're using the power of the Life Fibers efficiently.\nAs expected of Satsuki's advisor."
+### U05884  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C061_VICTORY_03_KEYWORD
+JP: 'そこそこできるようだが、前線に立つには鍛錬が足りんな'
+EN: 'You did fine... but you need more training if you wish to stand on the frontline.'
+### U05885  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C071_VICTORY_01_KEYWORD
+JP: '所詮、劣悪な模造品ということか'
+EN: "So, you were a counterfeit after all. Weren't you."
+### U05886  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C071_VICTORY_02_KEYWORD
+JP: '当然の結果だ。鬼龍院羅暁はこの世界に唯一人、この私だ'
+EN: 'There was no other way this could end.\nThere is only one Ragyo Kiryuin and that is I. '
+### U05887  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C071_VICTORY_03_KEYWORD
+JP: 'この鬼龍院羅暁を騙ったのだ。これは当然の報いだ'
+EN: 'You dared to deceive me. Were you expecting a different result, perhaps?'
+### U05888  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_VICTORY_01_KEYWORD
+JP: '良い余興だったぞ、縫。久しぶりに血が沸いた'
+EN: "You entertained me, Nui. I've worked up quite a sweat."
+### U05889  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_VICTORY_02_KEYWORD
+JP: '最後の縫い付けが甘いとは……縫、お前らしくなかったな'
+EN: "It's not like you to leave the last stitch loose. Mind your craft, Nui."
+### U05890  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C081_VICTORY_03_KEYWORD
+JP: 'お前のわがままに付き合うのも悪くはないな。実に楽しめたぞ'
+EN: 'I forgot how entertaining it was to play with you, Nui. We should do this again.'
+### U05891  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C141_VICTORY_01_KEYWORD
+JP: 'ただの人間にここまで生命戦維との親和性が高い者がいたとはな。意外だったよ'
+EN: "How unexpected. I've never met a human with such high synchronicity with the Life Fibers."
+### U05892  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C141_VICTORY_02_KEYWORD
+JP: '少々おつむが抜けているようだが、戦力としては申し分ない。褒めてやるぞ'
+EN: 'For what you lack in intelligence, you more than make up for in power.\nYou have my respect.'
+### U05893  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C141_VICTORY_03_KEYWORD
+JP: '最初から分かっていたことだ。小人如きがこの鬼龍院羅暁に勝る道理などない！'
+EN: 'I knew our fight would end this way.\nA pipsqueak like you does not stand a chance against me!'
+### U05894  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C151_VICTORY_01_KEYWORD
+JP: 'くだらん。この程度の力で我等を打倒すると公言していたとはな'
+EN: "I can't believe you publicly declared your intent to defeat me, given you're so weak."
+### U05895  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C151_VICTORY_02_KEYWORD
+JP: '骨身に沁みるがいい。己の罪を、裸の醜さを'
+EN: 'Your nudity is ugly. Feel the weight of your sins reverberate through your bones.'
+### U05896  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_VS_C151_VICTORY_03_KEYWORD
+JP: '貴様らが歩む道は２つ、屈服か死。それだけだ'
+EN: 'You either surrender, or die. The choice is yours. Go on... pick. '
+### U05897  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_KACHINUKI_START_01_KEYWORD
+JP: 'この鬼龍院羅暁に挑む愚か者は誰かな？'
+EN: 'Who is the fool that wishes to challenge me... Ragyo Kiryuin?'
+### U05898  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_KACHINUKI_START_02_KEYWORD
+JP: '誰が相手でも結果は同じだ。この私に勝てるものなどいない！'
+EN: 'No matter who you are, the results will be the same. No one can defeat me!'
+### U05899  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_KACHINUKI_START_03_KEYWORD
+JP: '何処の馬の骨か知らんが相手になってやろう！'
+EN: "I don’t know who you are or where you're from, but I'll gladly strike you down."
+### U05900  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_KACHINUKI_FINISH_EXCELLENT_01_KEYWORD
+JP: 'フハハハハ！当然の結果だ！'
+EN: 'Buahahaha! The obvious end result!'
+### U05901  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_KACHINUKI_FINISH_EXCELLENT_02_KEYWORD
+JP: '支配者たる者、結果を出すのは当然の事だ！'
+EN: 'A ruler shall always produce results!'
+### U05902  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_KACHINUKI_FINISH_GREAT_01_KEYWORD
+JP: '良い余興であったぞ'
+EN: 'That was entertaining.'
+### U05903  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_KACHINUKI_FINISH_GREAT_02_KEYWORD
+JP: 'フッ、少しは楽しめたぞ'
+EN: 'Hee hee, I had fun.'
+### U05904  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_KACHINUKI_FINISH_GOOD_01_KEYWORD
+JP: 'フン。手心を加えすぎたか'
+EN: 'Hmph, I was too easy on them.'
+### U05905  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_KACHINUKI_FINISH_GOOD_02_KEYWORD
+JP: 'まずまずの結果だ'
+EN: 'A passable result.'
+### U05906  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_KACHINUKI_FINISH_PASS_01_KEYWORD
+JP: '今日はこのくらいにしておこう'
+EN: "That'll do for today."
+### U05907  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_KACHINUKI_FINISH_PASS_02_KEYWORD
+JP: 'ちっ、このような平凡な結果など……'
+EN: 'Kgh, what mediocre results...'
+### U05908  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_KACHINUKI_FINISH_BAD_01_KEYWORD
+JP: 'この鬼龍院羅暁が凡人如きに遅れを取るとは……'
+EN: 'How could someone like me fall to such small fry?!'
+### U05909  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_KACHINUKI_FINISH_BAD_02_KEYWORD
+JP: '馬鹿な、このような事が……'
+EN: 'Impossible! How can this be...?'
+### U05910  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_START_01_KEYWORD
+JP: 'これもCOVERSの意思というのなら、受けて立つまでだ'
+EN: "If this is the COVERS' will, then I shall accept it."
+### U05911  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_START_02_KEYWORD
+JP: '有象無象などに価値はない。この羅暁が認めたものこそが、美なのだ！'
+EN: 'You scraps are beyond worthless.\nOnly those I acknowledge, shall be deemed beautiful!'
+### U05912  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_START_03_KEYWORD
+JP: 'この鬼龍院羅暁自ら、お前たちの出来を見定めてやろう！'
+EN: 'I shall examine your quality and discard those I deem flawed.'
+### U05913  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_EXCELLENT_01_KEYWORD
+JP: 'フハハハハ！これが力の差だというものだ！出来が違うのだよ！'
+EN: 'Huhahaha! This is the difference in our strength! And quality!'
+### U05914  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_EXCELLENT_02_KEYWORD
+JP: '既製品が唯一無二の存在に勝ることなど、万にひとつもありはしない！'
+EN: 'Mass-produced goods such as yourselves, do not stand a chance against a couture ensemble!'
+### U05915  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_GREAT_01_KEYWORD
+JP: '中々いい仕上がりではないか。もっとも、この私には到底及びはしないがな！'
+EN: "Not too shabby. However... you don't compare to me. Don't even try."
+### U05916  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_GREAT_02_KEYWORD
+JP: 'くだらん！この程度の輩などいくら増えようと結果は変わらん！'
+EN: 'Pathetic! No matter how many of you there are, the results will be the same!'
+### U05917  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_GREAT_03_KEYWORD
+JP: 'どうした、質が落ちてきているぞ！'
+EN: "What's wrong? Your quality seems lacking!"
+### U05918  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_GOOD_01_KEYWORD
+JP: 'まずまずといったところか。今回はこれで良しとしておこう'
+EN: "Not bad. Not bad at all. This'll do for now."
+### U05919  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_GOOD_02_KEYWORD
+JP: 'ふん。少しもの足りんが、悪くはない'
+EN: "Hm. Honestly, I'm a little dissatisfied. "
+### U05920  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_GOOD_03_KEYWORD
+JP: 'この程度では話にもならん。型紙から取り直してくるのだな'
+EN: "This won't do you any good. Off with you. Go back to patterning. "
+### U05921  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_PASS_01_KEYWORD
+JP: '少し甘く見ていたようだ。だが、次はないぞ'
+EN: "It seems I underestimated you. Next time, I won't."
+### U05922  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_PASS_02_KEYWORD
+JP: 'フッ、未だに人を捨てきれていなかったということか'
+EN: "Huh! It seems I haven't completely shed my humanity."
+### U05923  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_PASS_03_KEYWORD
+JP: 'フン、量産品如きが無粋な真似を……！'
+EN: 'Hmph. How dare you mass produced rags defy me.'
+### U05924  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_BAD_01_KEYWORD
+JP: '馬鹿な、私がこのような醜態を晒すなど……'
+EN: 'How could I stoop to such disgraceful behavior.'
+### U05925  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_BAD_02_KEYWORD
+JP: 'この私が量産品に遅れを取るなど、あってはならぬ……'
+EN: "I mustn't fall to these cheap, mass produced rags. Not me!"
+### U05926  [RAG]  KlkResources/S701_MES/MES_071_RAG_ACT:C071_COVERS_FINISH_BAD_03_KEYWORD
+JP: 'くっ、なんという失態だ……'
+EN: 'Kgh! How disgraceful.'
+### U05927  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_SP_NEAR_01_KEYWORD
+JP: 'フハハハ、手も足も出ないようだなぁ！'
+EN: "Buahaha, you can't even lift a finger!"
+### U05928  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_SP_NEAR_02_KEYWORD
+JP: 'どうした！その程度かぁ！'
+EN: "What's wrong?! Is that all you got?!"
+### U05929  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_SP_NEAR_04_KEYWORD
+JP: '止めを刺してやろう！'
+EN: 'Say your prayers!'
+### U05930  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_SP_BREAK_01_KEYWORD
+JP: 'これが力の差というものだ！'
+EN: 'This is the difference in our strength!'
+### U05931  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_SP_BREAK_02_KEYWORD
+JP: '真の神衣の力、思い知るがいい！'
+EN: 'Behold the power of the true Kamui!'
+### U05932  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_SP_BREAK_03_KEYWORD
+JP: 'フハハハ！逃げ場はないぞぉ！'
+EN: "Huhahaha! You can't run from this!"
+### U05933  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_SP_FAR_01_KEYWORD
+JP: 'とっておきをくれてやろう！'
+EN: "I'll show you something special!"
+### U05934  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_SP_FAR_02_KEYWORD
+JP: '私からの餞別だ'
+EN: "Here's a parting gift."
+### U05935  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_SP_FAR_03_KEYWORD
+JP: 'ありがたく思うがいい！'
+EN: 'Be grateful!'
+### U05936  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_SP_FAR_04_KEYWORD
+JP: '感謝するがいい！'
+EN: 'Be thankful!'
+### U05937  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_FINISHARTS_01_KEYWORD
+JP: '我等に服従せよ！'
+EN: 'Bow down!'
+### U05938  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_FINISHARTS_02_KEYWORD
+JP: '我が威光の前に屈服せよ！'
+EN: 'Bend the knee to my glory!'
+### U05939  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_FINISHARTS_04_KEYWORD
+JP: '生命戦維に刃向かう愚か者どもよ、裁きの時は来た'
+EN: 'The moment of truth has come for the fools who dare point their blades at the Life Fibers. '
+### U05940  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_FINISHARTS_06_KEYWORD
+JP: '貴様らの罪、その身ごと雪いでやろう！'
+EN: 'Your sins shall be purged along with your pathetic body!'
+### U05941  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_FINISHARTS_07_KEYWORD
+JP: '生命戦維に刃向かう愚か者どもよ'
+EN: 'The fools who point their blades at the Life Fibers. '
+### U05942  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_DEFEAT_01_KEYWORD
+JP: 'この私が、人間ごときに……！'
+EN: 'How could I be defeated by a human...!'
+### U05943  [RAG]  KlkResources/S701_MES/MES_072_RAG_ACT:C072_DEFEAT_02_KEYWORD
+JP: 'おのれ、人間風情が……！'
+EN: 'Human trash, and yet you dare...!'
+### U05944  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_ENTRY_1P_01_KEYWORD (+1)
+JP: '流子ちゃん、ボクと遊びましょ！'
+EN: 'Hi, Ryuko! Wanna play?'
+### U05945  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_ENTRY_1P_02_KEYWORD (+1)
+JP: '流子ちゃんはボクが憎いんでしょ。お父さんの敵、取りたくないの？'
+EN: "But I thought you hated me.\nDon't you want to avenge your dear, dead daddy?"
+### U05946  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_ENTRY_2P_01_KEYWORD (+1)
+JP: 'その一途な眼、すごくいいよ流子ちゃん！'
+EN: 'I like your spirit, Ryuko! Soooooo fierce!'
+### U05947  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C011_ENTRY_2P_02_KEYWORD
+JP: 'そうやって粋がってられると思わないでね、流子ちゃん！'
+EN: "Let's see how long you can keep up that tough-girl act of yours!"
+### U05948  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C012_ENTRY_2P_01_KEYWORD
+JP: '無理無理。流子ちゃん程度の力じゃ、ボクは倒せないよ！'
+EN: "Nope, nope, nope!\nYou're not strong enough to beat me, Ryuuuuuuko!"
+### U05949  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C021_ENTRY_1P_01_KEYWORD (+1)
+JP: '皐月様ー、たまにはボクと仲良く遊ぼうよー！'
+EN: 'Come on, Satsuki!\nHang out with me next! Please, pleeease!'
+### U05950  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C021_ENTRY_1P_02_KEYWORD (+1)
+JP: 'ちょうど皐月ちゃんと戦いたかったんだ。やっぱりボクたち気が合うね！'
+EN: "I just wanted to have a duel with you!\nI mean, we're so close! Like two peas in a pod."
+### U05951  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C021_ENTRY_2P_01_KEYWORD (+1)
+JP: 'まあた眉間にしわ寄せて。可愛くないよ、皐月様'
+EN: "You're cute, Lady Satsuki.\nThat furrowed brow...? Yeah, not so much."
+### U05952  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C021_ENTRY_2P_02_KEYWORD (+1)
+JP: '怖い怖い。でも、そんな皐月ちゃんも素敵よ'
+EN: 'Ooooooo! Scary.\nBut I like that side of you, Satsuki.'
+### U05953  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C031_ENTRY_1P_01_KEYWORD (+1)
+JP: '皐月様のお気に入りねぇ……少しくらい楽しませてよね'
+EN: "So, you're Lady Satsuki's fave? Hee hee! You better be fuuuuun!"
+### U05954  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C031_ENTRY_1P_02_KEYWORD
+JP: 'キミ、皐月様の盾を名乗ってるんだって？ならボクが本気で戦っても問題無いはずだよね！'
+EN: "I heard you call yourself Lady Satsuki's shield before.\nWell, if you're really that tough, I guess I don't have to hold back on you!"
+### U05955  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C031_ENTRY_2P_01_KEYWORD
+JP: '別に邪魔するつもりは無いんだけどなあ。まあ、面白いからいっか！'
+EN: "I wasn't planning on interfering with anything!\nBut this looks like fun and I'm all about fun!"
+### U05956  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C031_ENTRY_2P_02_KEYWORD
+JP: 'そうそう、ボクに遠慮する必要なんて無いんだよ。全力でかかっておいで！'
+EN: "Okie-dokie! Come at me with everything you got and I mean everything!\nYou don't have to go easy on me."
+### U05957  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C041_ENTRY_1P_01_KEYWORD (+1)
+JP: '皐月様のお気に入りねぇ……少しくらい楽しませてよね'
+EN: "So, you're Lady Satsuki's fave?\nHee hee! You better be fuuuuun!"
+### U05958  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C041_ENTRY_1P_02_KEYWORD
+JP: '多少衣替えして粋がってるみたいだけど、ボクに勝てると思ってるの？'
+EN: 'You think you can beat me just because you changed your outfit?\nOh, you silly boy!'
+### U05959  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C041_ENTRY_2P_01_KEYWORD
+JP: 'そのデリカシーの無い口、二度と開けないように縫い付けてあげるよ！'
+EN: "How rude! Just for that, I'm going to stitch that ugly mouth of your shut!"
+### U05960  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C041_ENTRY_2P_02_KEYWORD
+JP: '無理無理。カメみたいに遅いキミにボクを捉えることなんて出来ないよ！'
+EN: 'Good luck with that, luv.\nNo way is a turtle like you fast enough to keep up with me!'
+### U05961  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C051_ENTRY_1P_02_KEYWORD
+JP: '吹奏楽やってるんだって？ボクにも聴かせてほしいなー'
+EN: 'I heard you play one of the wind instruments.\nPlay something for me, pretty please!'
+### U05962  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C051_ENTRY_2P_01_KEYWORD
+JP: 'つれないなあー……芸術家同士、仲良くしようよー'
+EN: "Aw, don't be like that. We're both artists, so let's be friends!"
+### U05963  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C051_ENTRY_2P_02_KEYWORD
+JP: 'それって、もしかして嫉妬？やめなよ、女の嫉妬は醜いよ？'
+EN: "Jealous much, Nonon?\nTsk, tsk, tsk! Nothing's less cute than a jealous girl!"
+### U05964  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C061_ENTRY_1P_02_KEYWORD
+JP: 'キミみたいにコソコソするタイプ嫌いなんだよねー。正々堂々戦う気はないの？'
+EN: "Sorry luv, but sneaky boys like you are a total turnoff.\nBuuuuut... if you wanna fight me fair and square, I'll take you up on it!"
+### U05965  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C061_ENTRY_2P_01_KEYWORD
+JP: 'ホント、キミはデリカシーの欠片もないね。友達少ないんじゃないの？'
+EN: "Excuse me?! What a mean thing to say to a girl!\nI bet you don't have many friends."
+### U05966  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C061_ENTRY_2P_02_KEYWORD
+JP: 'キミ、当事者のクセに傍観者ぶるの、すごくムカつくよ'
+EN: "You're pissing me off.\nAre you gonna stand there, mumbling. Or, are you gonna do something. "
+### U05967  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_ENTRY_1P_01_KEYWORD
+JP: '羅暁さまと戦えるなんて、楽しみぃ～'
+EN: "I can't wait to fight you, Lady Ragyō."
+### U05968  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_ENTRY_1P_02_KEYWORD
+JP: '偶にはボクのワガママに付き合うのも悪くはないと思いますよ、羅暁様'
+EN: 'I was thinking, Lady Ragyo...\nmaybe it might be a good idea for you to entertain me once in a while!'
+### U05969  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_ENTRY_2P_01_KEYWORD
+JP: 'お手合わせお願いしますね、羅暁様'
+EN: 'Thank you sooo much for this opportunity, Lady Ragyo.'
+### U05970  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C071_ENTRY_2P_02_KEYWORD
+JP: '嬉しいですわ羅暁様。では、全力にて参ります！'
+EN: "You're too kind, Lady Ragyo! Okay, then... here I come!"
+### U05971  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C081_ENTRY_1P_01_KEYWORD
+JP: 'ボクの真似とか、キミ、中々いい度胸してるね'
+EN: "You've got some nerve impersonating me.\nYou're still super cute, though!"
+### U05972  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C081_ENTRY_1P_02_KEYWORD
+JP: '分身とか出した覚えはないんだけどなあ……なんかムカつくね'
+EN: "I don't remember cloning myself lately.\nHumph! This pisses me off."
+### U05973  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C081_ENTRY_2P_01_KEYWORD
+JP: '見た目だけじゃなくて、口調まで同じとかすごいムカつくんだけど'
+EN: 'You look like me, which is annoying.\nBut I haaaaate the fact you sound like me, too.'
+### U05974  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C081_ENTRY_2P_02_KEYWORD
+JP: 'それはボクの台詞だよ。プレタポルテならおとなしく従いな'
+EN: "You took the words right out of my mouth!\nIf you're one of my doppelgangers, then get back with the others!"
+### U05975  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C141_ENTRY_1P_01_KEYWORD
+JP: '皐月様ご自慢の極制服、ボクが品定めしてあげるね！'
+EN: "Lady Satsuki is so proud of her Goku Uniforms.\nLet's put them to the test!"
+### U05976  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C141_ENTRY_1P_02_KEYWORD
+JP: 'キミ、いつもいいところで邪魔するから、ムカついてたんだよね'
+EN: "Uch, it's the annoying one.\nHow come you always appear at the worst possible time?"
+### U05977  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C141_ENTRY_2P_01_KEYWORD
+JP: 'キミ、何言ってるの？鬱陶しいからボクが裁断してあげるね！'
+EN: "What are you talking about?\nUch, never mind you bobble-head. I'm gonna shred you to scraps!"
+### U05978  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C141_ENTRY_2P_02_KEYWORD
+JP: 'やーだよ。これはボクが貰ったんだから。返して欲しかったら力ずくで奪ってみな！'
+EN: "Sorry, luv. Can't do that! They're mine now.\nIf you want them back, you'll just have to take 'em from me!"
+### U05979  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_ENTRY_1P_01_KEYWORD
+JP: '羅暁様の邪魔をするハダカザルは、ボクがまとめて掃除してあげる！'
+EN: "If you naked apes get in Lady Ragyo's way, I'll make a quilt out of your skins!"
+### U05980  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_ENTRY_1P_02_KEYWORD
+JP: 'その不格好な機械で楯突く害虫でも、ボクたちのエサになれるんだから感謝してよね！'
+EN: "Uch, it's those nudie pests again in their ugly machine.\nIt's a good thing the Life Fibers aren't picky about their food!"
+### U05981  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_ENTRY_2P_01_KEYWORD
+JP: 'タダの人間がボクを倒す？思い上がるなハダカザル！出来るものならやってみるといい！'
+EN: "Humans can't beat me, you silly! You're just naked apes, after all.\nBuuuut since you're here, wanna try?"
+### U05982  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_VS_C151_ENTRY_2P_02_KEYWORD
+JP: '駆除されるのはキミたちの方だよ。人類なんて生命戦維の食料に過ぎないんだよ！'
+EN: "Humans are just food for the Life Fibers.\nIf anyone gets exterminated today, it's gonna be you poop-heads!"
+### U05983  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_NEAR_01_KEYWORD
+JP: 'そぉれっ！'
+EN: 'Alley oop!'
+### U05984  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_NEAR_02_KEYWORD
+JP: 'あははっ！'
+EN: 'Ahahaha!'
+### U05985  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_NEAR_03_KEYWORD
+JP: '鬱陶しいよ！'
+EN: 'So annoying!'
+### U05986  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_NEAR_04_KEYWORD (+1)
+JP: 'ハダカの猿に戻りなよー'
+EN: 'Be a good little naked monkey!'
+### U05987  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_NEAR_05_KEYWORD
+JP: 'つっかまえたー！'
+EN: 'I got yooouuu!'
+### U05988  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_NEAR_06_KEYWORD (+1)
+JP: '大人しくさせてあげる！'
+EN: "I'll make you behave!"
+### U05989  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_NEAR_07_KEYWORD
+JP: 'これでお終い！'
+EN: "You're done for!"
+### U05990  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_NEAR_08_KEYWORD
+JP: '終わりだよ！'
+EN: "You're finished!"
+### U05991  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_NEAR_09_KEYWORD
+JP: 'それっ、お仕置きだよ！'
+EN: "That's a time out for you!"
+### U05992  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_FAR_01_KEYWORD
+JP: '覚悟してよね！'
+EN: 'Better be ready!'
+### U05993  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_FAR_02_KEYWORD
+JP: 'いっくよ－！'
+EN: 'Here I come!'
+### U05994  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_FAR_03_KEYWORD
+JP: 'それじゃあ、いってみよっか！'
+EN: "Alright, let's give it a try!"
+### U05995  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_FAR_04_KEYWORD
+JP: 'さあ行きなさい、ボクの可愛い分身たち！'
+EN: "Go get 'em, my cute little doppelgangers!"
+### U05996  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_FAR_05_KEYWORD
+JP: 'さあ、ボクの分身が相手だよ！'
+EN: 'Have fun with my clones!'
+### U05997  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_FAR_06_KEYWORD
+JP: '行きなさい、ボクの分身たち！'
+EN: 'Go, my little minions!'
+### U05998  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_BREAK_01_KEYWORD
+JP: 'とっておきだよ！'
+EN: 'This is my secret special surprise!'
+### U05999  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_BREAK_02_KEYWORD
+JP: 'ボクからの贈り物だよ！'
+EN: 'Got a gift for you!'
+### U06000  [NUI]  KlkResources/S701_MES/MES_081_NUI_ACT:C081_SP_BREAK_03_KEYWORD
+JP: 'ボクからのプレゼントだよ！'
+EN: "Here's a present!"

@@ -1,0 +1,600 @@
+### U05201  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C031_VICTORY_02_KEYWORD
+JP: '蟇郡、俺の方が一枚上手だったようだな'
+EN: 'Tough luck, Gamagoori. I guess I was the better man today.'
+### U05202  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C031_VICTORY_03_KEYWORD
+JP: '俺に貫かれる程度では、皐月様の盾は名乗れんぞ！'
+EN: "You can't be Lady Satsuki's shield if you let me punch through you!"
+### U05203  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C041_VICTORY_01_KEYWORD
+JP: '己の力は知り尽くしている。同じ条件ならば倒せない道理はない！'
+EN: 'I know my strengths and my weaknesses.\nI got your number, buddy! Big time!'
+### U05204  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C041_VICTORY_02_KEYWORD
+JP: '俺の眼はすべてを見通す。まがい物如きに遅れはとらん！'
+EN: "I can see everything. I'm not gonna let a fake me beat me!"
+### U05205  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C041_VICTORY_03_KEYWORD
+JP: '何処の馬の骨とも知らん奴に負けるわけにはいかん！'
+EN: "I don't know where you came from, but there's no way you're gonna win!"
+### U05206  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C051_VICTORY_01_KEYWORD
+JP: '雑音で聴覚を封じた所で俺の心眼を封じることはできん！'
+EN: "You can make me deaf with your noise, but you can't blind my Shingan!"
+### U05207  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C051_VICTORY_02_KEYWORD
+JP: '随分早い幕引きだな。いつものしつこさはどうした！'
+EN: "That was a short performance!\nWhat's the matter? Run out of notes?"
+### U05208  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C051_VICTORY_03_KEYWORD
+JP: 'よく判らん演奏を聴く趣味は俺にはない'
+EN: "I don't wanna hear any more of your sucky music."
+### U05209  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C061_VICTORY_01_KEYWORD
+JP: 'お前のよくわからんデータを俺が上回っただけの事だ'
+EN: "All I did was beat your lousy data. That's all on you."
+### U05210  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C061_VICTORY_02_KEYWORD
+JP: '予測がどうとか言ってる割に、見通しが甘かったみたいだな'
+EN: "Your calculations weren't very well calculated. Wait, what?"
+### U05211  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C061_VICTORY_03_KEYWORD
+JP: 'データ収集にかまけて修練が足らんようだな。出直してこい！'
+EN: 'Dude, you geek out way too much on data. You need to train more!'
+### U05212  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C071_VICTORY_01_KEYWORD
+JP: '危なかった……まさか理事長がこれほどの強者だったとは'
+EN: 'That was close... I never knew the Director was that strong.'
+### U05213  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C071_VICTORY_02_KEYWORD
+JP: '正に怪物。この母あって、あの娘……尋常ではなかったな'
+EN: "She's a beast. I can't believe Lady Satsuki's her daughter. I mean, dayum."
+### U05214  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C071_VICTORY_03_KEYWORD
+JP: 'この勝負、俺の勝ちだな'
+EN: "I won... and that's that."
+### U05215  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C081_VICTORY_01_KEYWORD
+JP: '皐月様が警戒する相手だと聞いたが、拍子抜けだったな'
+EN: 'I heard you were a threat to Lady Satsuki, but... man! What a let down.'
+### U05216  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C081_VICTORY_02_KEYWORD
+JP: 'いつぞやの借り、返させてもらったぞ！'
+EN: 'I paid my dues! And punched your ticket!'
+### U05217  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C081_VICTORY_03_KEYWORD
+JP: '化け物じみていようが同じ人間。倒せないはずはない！'
+EN: "You might look like a monster, but you're still a human.\nOf course I beat you!"
+### U05218  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C141_VICTORY_01_KEYWORD
+JP: '型は滅茶苦茶だったが、悪くはなかったぞ'
+EN: "Your form was a mess... but you didn't do half bad."
+### U05219  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C141_VICTORY_02_KEYWORD
+JP: '満艦飾、お前の勇気は認めよう。だが未熟だったな'
+EN: "You're a brave chick, Mankanshoku.\nBut in the end, you need more experience to fight me."
+### U05220  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C141_VICTORY_03_KEYWORD
+JP: '無星の底力、見せてもらったぞ'
+EN: "Thanks for showing me what a No-Star's capable of."
+### U05221  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_VICTORY_01_KEYWORD
+JP: '貴様らのようなふざけた奴が、俺に勝てると思ったか！'
+EN: "You guys thought you could beat me? In that?! You're a joke!"
+### U05222  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_VICTORY_02_KEYWORD
+JP: 'ご自慢のよく判らん機械は虚仮威しだったようだな'
+EN: "Looks like that dumb ass mech you're so proud of was just for show."
+### U05223  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_VS_C151_VICTORY_03_KEYWORD
+JP: '貴様らがいくら徒党を組もうと、我等の地盤は揺るぎはせん！'
+EN: "I don't care what kind of kinky shit you're into, don't screw with us Elites!"
+### U05224  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_KACHINUKI_START_01_KEYWORD
+JP: '誰であろうと、俺の剣から逃れることはできん！'
+EN: "Run all you want. But you can't escape my sword! "
+### U05225  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_KACHINUKI_START_02_KEYWORD
+JP: 'さあ、俺の相手は何処のどいつだ！'
+EN: "All right... Who's next?"
+### U05226  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_KACHINUKI_START_03_KEYWORD
+JP: '誰が相手だろうと、正々堂々戦うだけだ！'
+EN: "It doesn't matter who I'm up against, I fight fair and square!"
+### U05227  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_KACHINUKI_FINISH_EXCELLENT_01_KEYWORD
+JP: '鍛錬の成果が出ただけだ。何も驚くことはない。'
+EN: "Yeah, I'm not surprised. It pays to train my ass off."
+### U05228  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_KACHINUKI_FINISH_EXCELLENT_02_KEYWORD
+JP: '俺にかかればこの程度、造作もないことだ'
+EN: "I don't mean to brag, but this is a piece of cake for me. "
+### U05229  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_KACHINUKI_FINISH_GREAT_01_KEYWORD
+JP: 'ふむ、悪くない結果だ'
+EN: 'Hm. Not bad.'
+### U05230  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_KACHINUKI_FINISH_GREAT_02_KEYWORD
+JP: 'まだ足りん！俺はまだ全力を出し切れていないぞ！'
+EN: "Oh, c'mon! I was just getting warmed up over here!"
+### U05231  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_KACHINUKI_FINISH_GOOD_01_KEYWORD
+JP: 'こんなところか'
+EN: 'I guess that does it.'
+### U05232  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_KACHINUKI_FINISH_GOOD_02_KEYWORD
+JP: '及第点だな。次は万全の態勢で臨もう'
+EN: "A passing grade, nothing special.\nNext time, I'll be more on point."
+### U05233  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_KACHINUKI_FINISH_PASS_01_KEYWORD
+JP: '俺もまだ修行が足りんな'
+EN: 'Dammit. I need to train more.'
+### U05234  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_KACHINUKI_FINISH_PASS_02_KEYWORD
+JP: '俺もまだまだ、ということか'
+EN: 'I guess I still got a long way to go.'
+### U05235  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_KACHINUKI_FINISH_BAD_01_KEYWORD
+JP: '不覚……だが結果は結果だ'
+EN: "That's such B.S.! But it is what it is."
+### U05236  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_KACHINUKI_FINISH_BAD_02_KEYWORD
+JP: 'くっ……無念！'
+EN: 'Kgh... Dammit.'
+### U05237  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_START_01_KEYWORD
+JP: '貴様ら全部、俺の剣の錆にしてくれる！'
+EN: "I'll cut you all up into itty-bitty pieces!"
+### U05238  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_START_02_KEYWORD
+JP: 'ふん、数を揃えれば俺が怖気づくとでも思ったか！'
+EN: "Ha! Go ahead, call all your pals! You don't scare me! "
+### U05239  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_START_03_KEYWORD
+JP: '心眼通を会得した今、貴様ら布切れなど物の数ではない！'
+EN: 'Now that I got my Shingantsu, you scraps of cloth are dead!'
+### U05240  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_EXCELLENT_01_KEYWORD
+JP: '立ち塞がる敵は全て叩き切るまでだ！'
+EN: "Any of you that gets in my way's goin' down!"
+### U05241  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_EXCELLENT_02_KEYWORD
+JP: '貴様ら布切れなど、剣の装・改の前では障子紙も同然だ！'
+EN: "I'll make paper screens out of you with my Blade Regalia Mark Two!"
+### U05242  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_GREAT_01_KEYWORD
+JP: '当然だ！この程度の手合に遅れなど取らん！'
+EN: "I'll never give in to a bunch of dirty old rags!"
+### U05243  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_GREAT_02_KEYWORD
+JP: '徒党を組んでこの程度か。期待外れにも程があるぞ！'
+EN: "So, that's what you're gonna do...?\nGang up on me? Man, you guys are lame!"
+### U05244  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_GREAT_03_KEYWORD
+JP: '皐月様に比べれば、布切れの相手など容易いものだ'
+EN: "Compared to Lady Satsuki, fighting scraps like you's a breeze!"
+### U05245  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_GOOD_01_KEYWORD
+JP: 'ざっと、こんなところか'
+EN: 'I guess that does it.'
+### U05246  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_GOOD_02_KEYWORD
+JP: '少しもの足りんが、今回はこれで良しとするか'
+EN: "I wish I did better. But that's cool for now."
+### U05247  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_GOOD_03_KEYWORD
+JP: 'ふっ、いい手応えだ。悪くない'
+EN: 'Hah! You tagged me. Not bad.'
+### U05248  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_PASS_01_KEYWORD
+JP: 'ふっ、こんな体たらくでは他の連中に笑われそうだ'
+EN: "Heh! If the others saw that, they'd laugh their asses off."
+### U05249  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_PASS_02_KEYWORD
+JP: '結果は結果だ……次は上手くやってみせよう'
+EN: "The results are what they are. I'll do better next time."
+### U05250  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_PASS_03_KEYWORD
+JP: '布切れ如きに手こずるとは、まだまだ修練が足りないな'
+EN: "If I'm struggling against these guys, I'm gonna need to train way more."
+### U05251  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_BAD_01_KEYWORD
+JP: '馬鹿な、この俺が……'
+EN: 'What?! You gotta be kidding!'
+### U05252  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_BAD_02_KEYWORD
+JP: 'まだ奢りを捨てきれていなかったか。無念……'
+EN: 'Dammit. I better work on my technique some more.'
+### U05253  [SAN]  KlkResources/S701_MES/MES_041_SAN_ACT:C041_COVERS_FINISH_BAD_03_KEYWORD
+JP: 'このような半端な結果で終わるとは……'
+EN: "I can't believe I did that bad. "
+### U05254  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_ENTRY_1P_01_KEYWORD
+JP: '今日こそ吠え面かかせてあげるわ、転校生！'
+EN: "I'm gonna send you home crying, transfer student!"
+### U05255  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_ENTRY_1P_02_KEYWORD
+JP: 'たっぷり遊んであげるわ！覚悟なさい、転校生！'
+EN: 'Get ready, new girl! When I start playing, bones start breaking!'
+### U05256  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_ENTRY_2P_01_KEYWORD
+JP: '誰であろうと私の演奏を止めることはできないわ！転校生、アンタでもね！'
+EN: 'No one can stop my performance!\nEspecially an uncultured transfer student like you!'
+### U05257  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_ENTRY_2P_02_KEYWORD
+JP: '私を差し置いて生意気よ！アンタには、キツイお灸を据えてあげるわ！'
+EN: "You got some nerve! Looks like someone's gotta be punished!"
+### U05258  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C012_ENTRY_1P_01_KEYWORD
+JP: 'あーら転校生、新しいハサミを自慢しにきたのかしら？まるでオモチャ見せびらかす子供ね！'
+EN: 'Awwwwwww! Did the new girl come to show off her new scissors?\nYou look about as threatening as a kid with a new toy.'
+### U05259  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C012_ENTRY_1P_02_KEYWORD
+JP: 'ハサミなんて増やしたところで同じこと！一方的に叩きのめしてあげる！'
+EN: "I don't care how many scissors you have!\nI'm gonna crush you flatter than a cymbal!"
+### U05260  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C012_ENTRY_2P_01_KEYWORD
+JP: '転校生、演奏中の途中退室は許さないわよ。最後まで楽しんでいきなさい！'
+EN: "Hey, new girl. Just warning you... No exits allowed mid-performance.\nYou're gonna have to stick around till the end!"
+### U05261  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C012_ENTRY_2P_02_KEYWORD
+JP: '私の演奏は誰にも止められない。やれるものならやってみなさい！'
+EN: "No one interrupts me when I'm sharing my talents with the world! NO ONE!"
+### U05262  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_ENTRY_1P_01_KEYWORD (+1)
+JP: '知ってる？貴方の横にいる間にどれだけ私が成長したか'
+EN: "Satsuki... Do you know how much I've matured since I started hanging out with you?"
+### U05263  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_ENTRY_1P_02_KEYWORD (+1)
+JP: '私の音楽の全て、皐月様になら聴かせてあげる'
+EN: "I'll let you listen to all my music, Satsuki. Every single note."
+### U05264  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_ENTRY_2P_01_KEYWORD
+JP: '本気でなくちゃ面白くないでしょ、皐月様も私も'
+EN: "It's no fun if it's not for real. For me, or for you."
+### U05265  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_ENTRY_2P_02_KEYWORD
+JP: 'だったらお聴かせするわ。対鬼龍院皐月用のスペシャルメドレーを！'
+EN: "In that case... I'll play you my Anti-Satsuki Kiryuin special repertoire!"
+### U05266  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C022_ENTRY_2P_01_KEYWORD
+JP: '皐月様のお願いとあれば、応えないわけにはいかないわね！'
+EN: "If that's what you want, Satsuki. I'll try to live up to your expectations!"
+### U05267  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C022_ENTRY_2P_02_KEYWORD
+JP: 'なら皐月様の期待に応えて、アップテンポな曲を披露してあげるわ！'
+EN: "Then I'll make sure to perform something with a tempo that's a little more... up-BEAT!"
+### U05268  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C031_ENTRY_1P_01_KEYWORD
+JP: 'いい機会だし、蟇ちゃんにはとっておきの演奏を聴かせてあげる！'
+EN: 'I came up with a special tune, Gama! Just for you! I hope you like it!'
+### U05269  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C031_ENTRY_1P_02_KEYWORD
+JP: '蟇ちゃんと私、どっちが皐月様に並び立つに相応しいか、この際ハッキリさせましょ！'
+EN: "Y'know, Gama... standing near Satsuki is an honor for us Elites.\nLet's see which one of us deserves that honor more!"
+### U05270  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C031_ENTRY_2P_01_KEYWORD
+JP: 'よくってよ。蟇ちゃんにはとっておきの演奏を披露してあげる！'
+EN: 'Okay, Gama. I happen to have the perfect show lined up for you!'
+### U05271  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C031_ENTRY_2P_02_KEYWORD
+JP: '蟇ちゃんはいつも気を引き締めすぎよ。私の演奏でリラックスさせてあげるわ'
+EN: "Jeez, Gama. Could you be anymore uptight?\nI know! Why don't you chill out to my BEAT!"
+### U05272  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C041_ENTRY_1P_01_KEYWORD
+JP: '猿くんには音楽の奥深さを身体に刻み込んであげる！感謝なさい！'
+EN: "It's high time I taught you about the true depth of music, monkey brain!\nYou best be grateful!"
+### U05273  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C041_ENTRY_1P_02_KEYWORD
+JP: 'ご自慢の眼と私の制圧力、どっちが優れてるか勝負しましょう！'
+EN: "Let's see which is stronger.... your beady eyes, or my overwhelming pressure!"
+### U05274  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C041_ENTRY_2P_01_KEYWORD
+JP: '私の演奏を雑音扱いとか、猿くんのくせに生意気よ！'
+EN: "NOISE?! Oh, I'll show you noise, you backwoods monkey!"
+### U05275  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C041_ENTRY_2P_02_KEYWORD
+JP: '遠慮しなくてもいいわよ。最終的にたっぷり聴くことになるんだから！'
+EN: "I'm gonna make you listen to the whole thing, even if I have to kill you to do it!"
+### U05276  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C051_ENTRY_1P_01_KEYWORD
+JP: '私のマネをするなんて、アンタいい度胸してるじゃない！'
+EN: "You've got some nerve, copying me! You think you're all that?!"
+### U05277  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C051_ENTRY_1P_02_KEYWORD
+JP: '蛇崩乃音は２人も要らないわ。偽物は失せなさい！'
+EN: "The world doesn't need two Nonons! Get lost, fake!"
+### U05278  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C051_ENTRY_2P_01_KEYWORD
+JP: '見た目はそっくりでも演奏の方はどうかしら？'
+EN: 'We may look alike, but how about our performances?'
+### U05279  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C051_ENTRY_2P_02_KEYWORD
+JP: 'それはこっちの台詞よ！ボッコボコにして、アンタの正体暴いてあげる！'
+EN: "You totally stole my line!\nI'll kick your ass and prove to everyone that you're the fake!"
+### U05280  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C061_ENTRY_1P_01_KEYWORD
+JP: '犬くんが私の演奏を聴きたいなんて、珍しいじゃない'
+EN: "I didn't think you'd be interested in hearing my performance, Inu!"
+### U05281  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C061_ENTRY_1P_02_KEYWORD
+JP: '偶には録音じゃない生演奏ってのもいいと思わない？'
+EN: "How about a live performance for a change?\nI promise, it'll be a blast!"
+### U05282  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C061_ENTRY_2P_01_KEYWORD
+JP: '勝手になさい。犬くんの無粋なデータなんかで私の演奏を測れないわ！'
+EN: "Be my guest. \nYour poopy data won't be enough to see through my sophisticated performance!"
+### U05283  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C061_ENTRY_2P_02_KEYWORD
+JP: '失礼な犬くんには耳に残るようなキレッキレのサウンドをプレゼントしてあげるわ！'
+EN: "You're such a loser. Now, sit back... Relax... and bleed to the rhythm of my crisp! BEATS!"
+### U05284  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C071_ENTRY_1P_01_KEYWORD (+1)
+JP: '羅暁おば様が相手でも、乃音は容赦しませんよ！'
+EN: "I won't hold back, Auntie Ragyo. Not even against you!"
+### U05285  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C071_ENTRY_1P_02_KEYWORD (+1)
+JP: '覚悟してくださいね羅暁おば様。手加減はできませんよ！'
+EN: "I hope you're ready, Auntie Ragyo.\nJust so you know, I won't be holding baaaaack!"
+### U05286  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C081_ENTRY_1P_01_KEYWORD (+1)
+JP: '誰だろうと、皐月様の邪魔はさせない！'
+EN: "No matter who you are, I won't let you defy Lady Satsuki!"
+### U05287  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C081_ENTRY_1P_02_KEYWORD
+JP: 'アンタと皐月様との関係は知らないけど、邪魔をするならただじゃおかないわよ！'
+EN: "I don't know what your deal is with Satsuki, but if you get in our way, you're gonna regret it."
+### U05288  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C081_ENTRY_2P_02_KEYWORD
+JP: 'よくってよ。骨身にしみるまでたっぷり聴かせてあげるわ！'
+EN: "Of course! I'll make sure you feel the tingle all the way down to your bones!"
+### U05289  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C141_ENTRY_1P_01_KEYWORD
+JP: '劣等生、アンタに私の相手が務まるかしら？'
+EN: "Hey, slacker-doodle... do you honestly think you're worthy to fight me?!"
+### U05290  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C141_ENTRY_1P_02_KEYWORD
+JP: '止めときなさい劣等生。アンタが私に勝つなんて百億万年早いわ！'
+EN: "I wouldn't do this if I were you, loser.\nYou couldn't beat me in a gazillion years!"
+### U05291  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C141_ENTRY_2P_01_KEYWORD
+JP: '劣等生は劣等生でしょ。御託はいいから、ちゃっちゃとかかって来なさい！'
+EN: "A weenie's a weenie and that's that.\nSo, let's get down to business... weenie!"
+### U05292  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C141_ENTRY_2P_02_KEYWORD
+JP: '劣等生といえどお客。最高のもてなしをしてあげる！'
+EN: "I'll treat you to a magnificent performance!\nYou're a loser, but you're still the audience."
+### U05293  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_ENTRY_1P_01_KEYWORD (+1)
+JP: 'アンタたちはいい加減、服を着なさい！服を！'
+EN: "God! Why don't you guys put some pants on already! EW!"
+### U05294  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_ENTRY_1P_02_KEYWORD
+JP: 'いつぞやは逃げられたけど、今回は逃さないわよ！'
+EN: "I let you run away the first time, but I won't this time."
+### U05295  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_ENTRY_2P_02_KEYWORD
+JP: '反逆者はアンタたちよ！皐月様に刃向かう事、それ自体が罪と知りなさい！'
+EN: "You're the traitors!\nIf you defy Lady Satsuki, then you deserve a pounding! So, get ready!\\"
+### U05296  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_NEAR_01_KEYWORD
+JP: '開演よ！'
+EN: 'Begin the movement!'
+### U05297  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_NEAR_02_KEYWORD
+JP: 'とっておきを見せてあげる！'
+EN: "I'll show you something special!"
+### U05298  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_NEAR_03_KEYWORD
+JP: '礼儀がなってないわね！'
+EN: 'Work on your manners!'
+### U05299  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_NEAR_04_KEYWORD
+JP: '私のとっておき、見せてあげるわ！'
+EN: "Here's something special!"
+### U05300  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_NEAR_05_KEYWORD
+JP: 'じっくり堪能してちょうだい！'
+EN: 'Enjoy that!'
+### U05301  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_NEAR_06_KEYWORD
+JP: '演奏中の立ち歩きはマナー違反よ！'
+EN: "Don't you dare get up during the performance!"
+### U05302  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_NEAR_07_KEYWORD (+14)
+JP: 'さあ、お聴きなさい！'
+EN: 'Listen to the sound of pain!'
+### U05303  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_NEAR_08_KEYWORD
+JP: '存分に楽しんでちょうだい！'
+EN: 'Enjoy it till the end!'
+### U05304  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_NEAR_09_KEYWORD
+JP: 'そこに這いつくばってなさい！'
+EN: 'Stay there on your knees!'
+### U05305  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_BREAK_01_KEYWORD
+JP: 'どこへ逃げても無駄よ！'
+EN: 'No point in running!'
+### U05306  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_BREAK_02_KEYWORD
+JP: 'キツイのをお見舞いしてあげる！'
+EN: "I got something that'll hurt!"
+### U05307  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_BREAK_03_KEYWORD
+JP: 'フォルティッシモでいくわよ！'
+EN: "Let's make it a fortissimo!"
+### U05308  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_BREAK_04_KEYWORD
+JP: 'さあ、喰らいなさい！'
+EN: 'Now take this!'
+### U05309  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_BREAK_05_KEYWORD
+JP: '受けてみなさい！'
+EN: "How's this!"
+### U05310  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_BREAK_06_KEYWORD
+JP: 'これでも、喰らえええっ'
+EN: 'Take thaaat!'
+### U05311  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_FAR_01_KEYWORD
+JP: 'いくわよ！'
+EN: 'Here I come!'
+### U05312  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_FAR_02_KEYWORD
+JP: '最っ高の曲目よ！'
+EN: 'This is the best part!'
+### U05313  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_FAR_03_KEYWORD
+JP: 'テンポを上げるわよ！'
+EN: "Let's raise the tempo!"
+### U05314  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_FAR_04_KEYWORD
+JP: 'さあ、踊りなさい！'
+EN: 'Now, dance!'
+### U05315  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_FAR_05_KEYWORD
+JP: '華麗に踊りなさい！'
+EN: 'Dance with grace!'
+### U05316  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SP_FAR_06_KEYWORD
+JP: 'さあ、逃げ回りなさい！'
+EN: 'Run around!'
+### U05317  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SSP_FAR_01_KEYWORD
+JP: 'さあ、躱してみなさい'
+EN: 'Can you dodge this?'
+### U05318  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SSP_FAR_02_KEYWORD
+JP: '一方的に倒してあげるわ！'
+EN: "This'll be one-sided!"
+### U05319  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SSP_FAR_03_KEYWORD
+JP: '盛大にいくわよ！'
+EN: "Let's make this big!"
+### U05320  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SSP_FAR_04_KEYWORD
+JP: '逃げ切れるものならね！'
+EN: 'Lets see you escape this!'
+### U05321  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SSP_FAR_05_KEYWORD
+JP: '精々あがいてみせなさい！'
+EN: 'Resist while you can!'
+### U05322  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SSP_FAR_06_KEYWORD
+JP: '躱せるものなら躱してみなさい！'
+EN: 'Try and dodge it if you can!'
+### U05323  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SSP_FAR_07_KEYWORD
+JP: 'これでトドメよ！'
+EN: 'This is the final blow!'
+### U05324  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SSP_FAR_08_KEYWORD
+JP: 'ほらほら、まだあるわよ！'
+EN: "C'mon, c'mon! I ain't done yet!"
+### U05325  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_SSP_FAR_09_KEYWORD
+JP: 'これはオマケよ、とっときなさい！'
+EN: "Here's a freebie for ya!"
+### U05326  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION0_S_UPPER_KEYWORD (+9)
+JP: 'お聴きなさい、独奏会の開演よ！'
+EN: 'Quiet! My solo performance is starting!'
+### U05327  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION0_S_MIDDLE_KEYWORD (+9)
+JP: '陽気に軽快に、一方的に倒してあげるわ！'
+EN: "I'll take you down cheerfully, jauntily and convincingly!"
+### U05328  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION0_S_LOWER_KEYWORD (+9)
+JP: 'さあ、覚悟なさい！'
+EN: 'Geeeeet ready!'
+### U05329  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION0_P_UPPER_KEYWORD (+9)
+JP: '黙りなさい！私語はマナー違反よ！'
+EN: 'Silence! Chatting during a performance is rude!'
+### U05330  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION0_P_MIDDLE_KEYWORD (+9)
+JP: 'アンタは這いつくばって、私の演奏を聴いていればいいの！'
+EN: "Get on your hands and knees like a good lil' audience and listen to my performance!"
+### U05331  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION0_G_UPPER_KEYWORD (+13)
+JP: '何かしら？少し音が足りないわね'
+EN: "Hmmm... there's something missing from this piece."
+### U05332  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION0_G_MIDDLE_KEYWORD (+8)
+JP: 'あ、そうか！アンタの悲鳴の音が足りないのねぇ！'
+EN: "Oh, I know what's missing!\nTHE SWEET SOUND OF YOUR SCREAMS!"
+### U05333  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION0_G_LOWER_KEYWORD (+9)
+JP: 'じゃあ、いい声出させてあげる！'
+EN: "Now.... let's hear you scream!"
+### U05334  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION1_S_UPPER_KEYWORD (+9)
+JP: 'なにをしようが全部無駄よ！'
+EN: "Gimmie all you got, but it won't work!"
+### U05335  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION1_S_MIDDLE_KEYWORD (+13)
+JP: '何処へ行こうと私の演奏からは絶対に逃げられない！'
+EN: "Go ahead and run if you want. You can't escape my performance!"
+### U05336  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION1_S_LOWER_KEYWORD (+9)
+JP: 'さあ、這いつくばってお聴きなさい！'
+EN: 'Get on your knees and listen to your doom!'
+### U05337  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION1_P_UPPER_KEYWORD (+9)
+JP: '鬱陶しい！本当に目障りよ！'
+EN: "God, you're so annoying. Get lost!"
+### U05338  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION1_P_MIDDLE_KEYWORD (+8)
+JP: 'アンタの存在は私達を乱す不要な不協和音！'
+EN: 'Your life is like dissonance in a classical composition. USELESS!'
+### U05339  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION1_P_LOWER_KEYWORD (+9)
+JP: 'すぐにかき消してあげる！'
+EN: "I'll blast you out of here in a jiffy!"
+### U05340  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION1_G_UPPER_KEYWORD (+9)
+JP: 'いいわ、もっと踊らせてあげる！'
+EN: "Okay. I'll make you dance some more!"
+### U05341  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION1_G_MIDDLE_KEYWORD (+8)
+JP: '今のアンタの姿、とっても無様で滑稽だわ！'
+EN: 'Ha ha! You look so funny right now! And pathetic!'
+### U05342  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION1_G_LOWER_KEYWORD (+9)
+JP: 'もっといい声で鳴かせてあげる！'
+EN: "I'm gonna make you cry even harder!"
+### U05343  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION2_S_UPPER_KEYWORD (+9)
+JP: '残念だけど、演奏会はもうお終いよ'
+EN: 'Unfortunately, the performance is about to end.'
+### U05344  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION2_S_MIDDLE_KEYWORD (+9)
+JP: 'この曲のフィナーレと共にアンタの命運も終わるの！'
+EN: "It's time for this song's finale!\nALONG WITH YOURS."
+### U05345  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION2_S_LOWER_KEYWORD (+9)
+JP: 'さあ、ひれ伏しなさい！'
+EN: 'Now, get down and stay down!'
+### U05346  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION2_P_UPPER_KEYWORD (+9)
+JP: 'もうその音色は聴き飽きたわ！'
+EN: "I'm sooooo tired of that sound!"
+### U05347  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION2_P_MIDDLE_KEYWORD (+8)
+JP: 'アンタは今すぐかき消してあげる！聴きなさい！喰らいなさい！'
+EN: "I'll edit you out of the composition! Listen and tremble!"
+### U05348  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION2_P_LOWER_KEYWORD (+8)
+JP: 'これがアンタへのレクイエムよ！'
+EN: 'This is your requiem!'
+### U05349  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION2_G_UPPER_KEYWORD (+11)
+JP: 'これでフィナーレにしてあげる！'
+EN: 'This is the finale!'
+### U05350  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION2_G_MIDDLE_KEYWORD (+8)
+JP: 'アンタの悲鳴は飽きるほど堪能させてもらったわ'
+EN: "Thanks for your performance, but I've enjoyed enough of your screams for one day."
+### U05351  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_DECISION2_G_LOWER_KEYWORD (+9)
+JP: 'とっとと消えなさい！'
+EN: 'Now get off the stage!'
+### U05352  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION0_S_UPPER_KEYWORD (+3)
+JP: '蛇崩乃音、独奏会の開演よ！'
+EN: 'Your conductor, Nonon Jakuzure, will now take the stage!'
+### U05353  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION0_S_MIDDLE_KEYWORD (+3)
+JP: '陽気に軽快に、たくさん踊って下さいまし！'
+EN: 'Now dance merrily, gracefully and painfully!'
+### U05354  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION0_S_LOWER_KEYWORD (+3)
+JP: 'さあ、お楽しみ下さいな！'
+EN: 'Hope you enjoy the show!'
+### U05355  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION0_P_UPPER_KEYWORD (+1)
+JP: '皐月様とはいえ、私語はマナー違反よ！'
+EN: 'Mind the rules, Satsuki! No talking during the performance!'
+### U05356  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION0_P_MIDDLE_KEYWORD (+3)
+JP: '私の演奏、しっかりみっちりその身体で受け止めて下さいね！'
+EN: 'Let my performance reverberate through your body!\nAND YOUR BONES.'
+### U05357  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION0_G_MIDDLE_KEYWORD (+3)
+JP: 'あ、そうか！観客の悲鳴が足りないのね！もっといい演奏をみせてあげるわ'
+EN: "Oh, I know what's missing! The sweet sound of the audience screaming!\nTime to crank the volume of this performance!"
+### U05358  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION0_G_LOWER_KEYWORD (+3)
+JP: 'さあ、耳かっぽじってよーく聴きなさい！'
+EN: 'Open those ears holes and feel the BEAT!'
+### U05359  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION1_S_UPPER_KEYWORD (+1)
+JP: 'ダメよ、皐月様'
+EN: 'Not happening, Lady Satsuki.'
+### U05360  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION1_S_LOWER_KEYWORD (+3)
+JP: 'もっといい演奏を聴かせてあげるね！'
+EN: "I'll show you an even better performance!"
+### U05361  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION1_P_UPPER_KEYWORD (+3)
+JP: '貴方とはいえ、演奏の邪魔はダメよ'
+EN: 'No one disrupts my performance. Not even you.'
+### U05362  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION1_P_MIDDLE_KEYWORD (+3)
+JP: 'この演奏にはきれいな和音だけで十分なの、分かりますでしょ？'
+EN: 'Only pleasant consonants are allowed in my tunes. Got it?'
+### U05363  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION1_P_LOWER_KEYWORD (+3)
+JP: '綺麗な音だけ奏でましょうね！'
+EN: "Now let's play a tune with the RIGHT SOUNDS!"
+### U05364  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION1_G_UPPER_KEYWORD (+3)
+JP: 'さすがですわ、素敵なステップね！'
+EN: "Ooooo! That's a nice step you have there!"
+### U05365  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION1_G_MIDDLE_KEYWORD (+3)
+JP: '音に合わせて動くのは楽しいの。もっともっと踊って下さいな'
+EN: "Isn't it fun, moving to the beat of the music? C'mon, dance some more!"
+### U05366  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION1_G_LOWER_KEYWORD (+3)
+JP: 'さあ、私のための踊りを見せて！'
+EN: "That's it! DANCE FOR ME!"
+### U05367  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION2_S_UPPER_KEYWORD (+3)
+JP: '残念だけど、演奏会はもうおわり'
+EN: 'Unfortunately, the performance is about to end.'
+### U05368  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION2_S_MIDDLE_KEYWORD (+3)
+JP: 'この曲のフィナーレで勝敗が決まるの！'
+EN: 'The finale will decide who wins this battle!'
+### U05369  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION2_S_LOWER_KEYWORD (+3)
+JP: '最後まで聴いて、演奏の感想聞かせてね！'
+EN: 'Listen to the very end... and give me your honest opinion!'
+### U05370  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION2_P_UPPER_KEYWORD (+3)
+JP: 'そろそろ演奏会も終幕ですわ'
+EN: 'The performance is coming to a close. '
+### U05371  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION2_P_MIDDLE_KEYWORD (+1)
+JP: '皐月ちゃんのためならアンコールも受け付けるわよ！'
+EN: "But I'd be happy to include an encore for you, Satsuki!"
+### U05372  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION2_P_LOWER_KEYWORD (+3)
+JP: 'さあ、いかがかしら！'
+EN: 'So how about it? WANT ONE?!'
+### U05373  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION2_G_MIDDLE_KEYWORD (+1)
+JP: '皐月ちゃんの悲鳴、たくさん堪能させてもらったわ'
+EN: 'I loved hearing you scream, Satsuki! You have perfect pitch!'
+### U05374  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_DECISION2_G_LOWER_KEYWORD (+3)
+JP: 'でも、これで最後よ！'
+EN: 'But this scream is your last!'
+### U05375  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C071_DECISION0_P_UPPER_KEYWORD
+JP: '羅暁おばさまとはいえ、私語はマナー違反ですわよ！'
+EN: 'Mind the rules, Satsuki! No talking during the performance!'
+### U05376  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C071_DECISION1_S_UPPER_KEYWORD
+JP: 'ダメですわ、羅暁おばさま'
+EN: 'Not happening, Lady Satsuki.'
+### U05377  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C071_DECISION2_P_MIDDLE_KEYWORD
+JP: '羅暁おばさまのためならアンコールも受け付けますわ！'
+EN: "But I'd be happy to include an encore for you, Satsuki!"
+### U05378  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C071_DECISION2_G_UPPER_KEYWORD
+JP: 'これでフィナーレですわ！'
+EN: 'This is the finale!'
+### U05379  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C071_DECISION2_G_MIDDLE_KEYWORD
+JP: '羅暁おばさまの悲鳴、たくさん堪能させてもらったもの'
+EN: 'I loved hearing you scream, Satsuki! You have perfect pitch!'
+### U05380  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C072_DECISION0_P_UPPER_KEYWORD
+JP: '羅暁おばさまとはいえ、私語はマナー違反ですわよ！'
+EN: 'Mind the rules, Auntie Ragyo! No talking during the performance!'
+### U05381  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C072_DECISION1_S_UPPER_KEYWORD
+JP: 'ダメですわ、羅暁おばさま'
+EN: 'Not happening, Auntie Ragyo.'
+### U05382  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C072_DECISION2_P_MIDDLE_KEYWORD
+JP: '羅暁おばさまのためならアンコールも受け付けますわ！'
+EN: "But I'd be happy to include an encore for you, Auntie Ragyo!"
+### U05383  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C072_DECISION2_G_UPPER_KEYWORD
+JP: 'これでフィナーレですわ！'
+EN: "The finale's coming up!"
+### U05384  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C072_DECISION2_G_MIDDLE_KEYWORD
+JP: '羅暁おばさまの悲鳴、たくさん堪能させてもらったもの'
+EN: 'I loved hearing you scream, Auntie Ragyo! You have nice resonance.'
+### U05385  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_DECISION0_G_MIDDLE_KEYWORD
+JP: 'あ、そうか！アンタたちの悲鳴の音が足りないのねぇ！'
+EN: "Oh, silly me! That's what's missing! The sweet sounds of your screams!"
+### U05386  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_DECISION1_P_MIDDLE_KEYWORD
+JP: 'アンタたちの存在は私達を乱す不要な不協和音！'
+EN: 'Your life is like dissonance in a classical composition. USELESS!'
+### U05387  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_DECISION1_G_MIDDLE_KEYWORD
+JP: '今のアンタたちの姿、とっても無様で滑稽だわ！'
+EN: 'Ha ha! You look so funny right now! And pathetic!'
+### U05388  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_DECISION2_P_MIDDLE_KEYWORD
+JP: 'アンタたちは今すぐかき消してあげる！聴きなさい！喰らいなさい！'
+EN: "I'll edit you out of the composition! Listen and tremble!"
+### U05389  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_DECISION2_P_LOWER_KEYWORD
+JP: 'これがアンタたちへのレクイエムよ！'
+EN: 'This is your requiem!'
+### U05390  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C151_DECISION2_G_MIDDLE_KEYWORD
+JP: 'アンタたちの悲鳴は飽きるほど堪能させてもらったわ'
+EN: "Thanks for your performance, but I've enjoyed enough of your screams for one day."
+### U05391  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_ARREST_S_KEYWORD (+2)
+JP: 'お黙り、私語は慎みなさい！'
+EN: 'Shut up, you! No chatting!'
+### U05392  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_ARREST_P_KEYWORD (+2)
+JP: 'アンタ不快よ、失せなさい！'
+EN: 'You make me sick! Get lost!'
+### U05393  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C011_ARREST_G_KEYWORD (+2)
+JP: '調子に乗んじゃないわよ！'
+EN: "Don't get cocky, new girl!"
+### U05394  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_ARREST_S_KEYWORD (+1)
+JP: '気を抜くと、足元をすくわれるわよ！'
+EN: "If you let your guard down, you'll be sorry!"
+### U05395  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_ARREST_P_KEYWORD (+1)
+JP: 'どうしました？貴方の本気はこんなものじゃないでしょ！'
+EN: "What's wrong?\nI know you can do way better than that!"
+### U05396  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C021_ARREST_G_KEYWORD (+1)
+JP: '今の私は貴方の敵、手加減は無用よ！'
+EN: "I'm your opponent now.\nSo you don't have to pull your punches!"
+### U05397  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C031_ARREST_S_KEYWORD (+2)
+JP: '無駄よ、アンタに私を捉えられやしないわ！'
+EN: "Nice try! But you'll never catch me!"
+### U05398  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C031_ARREST_P_KEYWORD (+2)
+JP: 'どうしたの！粋がってた割には呆気ないじゃない！'
+EN: 'Aww, is something wrong?\nYou fizzled out way too fast there.'
+### U05399  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C031_ARREST_G_KEYWORD (+2)
+JP: 'こんな程度じゃ皐月様を守れやしないわよ、鍛え直しなさい！'
+EN: "Go back to the gym!\nYou're not strong enough to protect Lady Satsuki! "
+### U05400  [JYA]  KlkResources/S701_MES/MES_051_JYA_ACT:C051_VS_C051_ARREST_S_KEYWORD
+JP: 'お黙り、私語は慎みなさい！'
+EN: "Nice try! But you'll never catch me!"

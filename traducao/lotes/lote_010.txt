@@ -1,0 +1,600 @@
+### U02001  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_040
+JP: '羅暁、ひいては鬼龍院一族の宿願。全ての人類を生命戦維の布へと変え、その布で地球を覆い尽くし、\n地球を生命戦維の繭星にするという計画。繭星となった地球はエネルギー源として爆発させられ、\n風に舞うタンポポの種子のように、その勢いを利用して生命戦維は新たな種子を宇宙へ拡散する。'
+EN: 'The ultimate objective of Ragyo and the Kiryuin family. It is a plan to turn all\nhumans into Life Fiber cloths and engulf the planet, making Earth a Cocoon Star for the Life Fibers. \nThe Cocoon Star will then explode as a source of energy, whereby new Life Fibers \nwill be sent to float about the universe like dandelion seeds in search for a new host planet.'
+### U02002  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_041
+JP: '黄長瀬が使用するヌーディストビーチの対生命戦維兵器のひとつ。\nミシンのような形状をしたニードルガンで生命戦維の活動を抑制させる効果を持った、\n針状のジャミング弾が装填されている。'
+EN: "One of Nudist Beach's anti-Life Fiber weapons that Kinagase uses. \nIt is a needle gun that resembles a sewing machine. \nIt comes loaded with special needle-shaped jammer bullets \nthat are designed to incapacitate Life Fibers."
+### U02003  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_042
+JP: '本能字学園において、極制服を与えられていない学内で最下級ランクの劣等生を指す俗称。\n無星の生徒およびその家族は、本能町のスラム街に住むことを強いられる。\nその他に生徒に対しては、一学期につき一回の「ノー遅刻デー」などの即退学に直結する厳しい\n学校行事への参加する義務などが発生する。'
+EN: 'A term referring to the lowest class of students at Honnouji Academy who have not been given \na Goku Uniform. The No-Star students and their families are forced to live in the slums of Honnou-cho. \nFurthermore, these students are required to participate in the once-a-semester "No-Late Day" event \nthat can result in their immediate expulsion.'
+### U02004  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_043
+JP: '本能字学園に作られた巨大なスタジアム。\n本能字学園大文化体育祭を行うために建造された。\n建造の指揮は生徒会四天王が直々に執り行った。'
+EN: 'A large stadium built at Honnouji Academy. It was created to hold the\nHonnouji Academy Cultural & Sports Grand Festival.\nThe Student Council Elite Four directed the building of this stadium.'
+### U02005  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_044
+JP: '鬼龍院財閥のアパレルメーカー。\n世界の90％の国に展開し、アパレル産業の70％の売上を独占する大企業。\nCEOは鬼龍院財閥の総帥である羅暁が務めている。会社が私的に監視衛星を所持、銃を所持した\nエージェントを雇い入れているなど、アパレルメーカーの様相を逸脱している。\nREVOCS社の目的は生命戦維を全人類に着させる事であり、\nこの会社が販売する服には生命戦維が織り込まれている。\nREVOCSとはCOVERSのアナグラムであり、生命戦維の総称でもある。'
+EN: "An apparel manufacturer of the Kiryuin Conglomerate. They have established a presence \nin 90% of the countries in the world, and hold stock in 70% of the global apparel industry. \nThe CEO is the head of the Kiryuin Conglomerate, Ragyo. The company has \ntheir own surveillance satellite, and they keep a team of armed agents under contract.\nREVOCS' ultimate goal is to make all of humanity wear Life Fibers. \nAll of the products that they sell have Life Fibers sewn into them. REVOCS is an anagram for COVERS."
+### U02006  [-]  message/MES_COMMON:GLOSSARY_TERMINOLOGICAL_INFO_045
+JP: 'ヌーディストビーチの主力を担う二足歩行機動兵器。\nパイロットはほぼ全裸で機体の胴体部に固定され、身体を地面とほぼ水平に伸ばした体勢で操縦する。\nその為、背後から見ると股間が丸見えになるなど、\n搭乗型兵器にもかかわらず生身の大半が露出している。その珍妙な見た目とは裏腹に、\n絶壁を軽々登る機動力や右腕のミシンガンの砲台による攻撃力など、兵器としての性能は高い。\n主な操縦者である美木杉はこの兵器の名称をひどく嫌っており、DTRと呼称している。\nDTRの名称はスポンサーの宝多金男が命名した。'
+EN: "The Nudist Beach's trademark bipedal mecha. \nThe pilot is practically naked when affixed to the unit's torso, \ncontrolling the machine while stretching parallel to the ground. \nThus, the pilot's crotch is largely exposed from behind, leaving the lower half of them exposed. \nThe main pilot, Mikisugi, despises its name, preferring to call it the DTR. \nIts name came from one of Nudist Beach's sponsors, Kane Takarada."
+### U02007  [-]  message/MES_COMMON:GALLERY_TEXT_DESC_000
+JP: 'キャラクターモデルを配置して鑑賞できます。'
+EN: 'Admire and pose character models.'
+### U02008  [-]  message/MES_COMMON:GALLERY_TEXT_DESC_001
+JP: '保存しているバトルのリプレイの管理と視聴ができます。'
+EN: 'Manage and view saved replay data.'
+### U02009  [-]  message/MES_COMMON:GALLERY_TEXT_DESC_002
+JP: 'ストーリーモードで見たアニメシーンの視聴ができます。'
+EN: 'Watch the anime cutscenes from Story Mode.'
+### U02010  [-]  message/MES_COMMON:GALLERY_TEXT_DESC_003
+JP: 'ゲームのBGMが視聴ができます。'
+EN: "Listen to the game's soundtrack."
+### U02011  [-]  message/MES_COMMON:GALLERY_TEXT_DESC_004
+JP: '各キャラクターのボイスが視聴ができます。'
+EN: 'Listen to voice clips for each character.'
+### U02012  [-]  message/MES_COMMON:GALLERY_TEXT_DESC_005
+JP: 'キルラキルの用語集を閲覧できます。'
+EN: 'Take a look at the Kill la Kill glossary.'
+### U02013  [-]  message/MES_COMMON:GALLERY_TEXT_COMMON_00
+JP: '【%d GP】を消費して\n【%ls】をアンロックしますか？\n%ls：アンロック\u3000%ls：キャンセル'
+EN: 'Spend %d GP to unlock %ls?\n%ls: Unlock %ls: Cancel'
+### U02014  [-]  message/MES_COMMON:GALLERY_TEXT_COMMON_01
+JP: 'ギャラリーポイントが不足しています。\n%ls：閉じる'
+EN: "You don't have enough Gallery Points. \n%ls: Close"
+### U02015  [-]  message/MES_COMMON:GALLERY_TEXT_COMMON_02
+JP: '？？？？？'
+EN: '?????'
+### U02016  [-]  message/MES_COMMON:GALLERY_TEXT_COMMON_03
+JP: '%d GP'
+EN: '%d GP'
+### U02017  [-]  message/MES_COMMON:GALLERY_TEXT_COMMON_04
+JP: '【%d GP】を消費して\n【%ls %ls】をアンロックしますか？\n%ls：アンロック\u3000%ls：キャンセル'
+EN: 'Spend %d GP to unlock %ls?\n%ls: Unlock %ls: Cancel'
+### U02018  [-]  message/MES_COMMON:GALLERY_DL_RANKER_REPLAY
+JP: 'このプレイヤーのリプレイをダウンロードしますか？'
+EN: "Download this player's replay data?"
+### U02019  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_OFF_00_00
+JP: '再生'
+EN: 'Replay'
+### U02020  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_OFF_01_00
+JP: '保護'
+EN: 'Protect'
+### U02021  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_OFF_01_01
+JP: '保護を解除'
+EN: 'Unprotect'
+### U02022  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_OFF_02_00
+JP: 'オンラインストレージにアップ'
+EN: 'Upload to Online Storage'
+### U02023  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_OFF_02_01
+JP: 'オンラインストレージから削除'
+EN: 'Delete from Online Storage'
+### U02024  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_ON_00_00
+JP: '本体ストレージにコピー'
+EN: 'Copy to Console Storage'
+### U02025  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_ON_01_00
+JP: 'このプレイヤーの他のリプレイを見る'
+EN: "View this Player's Other Replays"
+### U02026  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_TUS_00_00
+JP: 'NO DATA'
+EN: 'NO DATA'
+### U02027  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_TUS_00_01
+JP: '対'
+EN: 'VS.'
+### U02028  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_FIL_00_00
+JP: 'キャラクター1'
+EN: 'Character 1'
+### U02029  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_FIL_00_01 (+1)
+JP: 'キャラクター'
+EN: 'Character'
+### U02030  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_FIL_01_00
+JP: 'キャラクター2'
+EN: 'Character 2'
+### U02031  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_FIL_02_00
+JP: '対戦モード'
+EN: 'Battle Mode'
+### U02032  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_FIL_03_00
+JP: 'フィルターを適応'
+EN: 'Apply Filter'
+### U02033  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_FIL_ALL
+JP: 'すべて'
+EN: 'All'
+### U02034  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_HEL_00_00
+JP: 'オンライン上にアップしたリプレイ'
+EN: 'Uploaded Replays'
+### U02035  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_HEL_01_00
+JP: '保護したリプレイ'
+EN: 'Protected Replays'
+### U02036  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_HEL_02_00
+JP: 'オンライン上からコピーしたリプレイ'
+EN: 'Downloaded Replays'
+### U02037  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_INIT_ERR_00
+JP: 'ネットワーク機能が使用できない状態ではサーバーへのリプレイのアップと\nランキングリストへの切り替えができません。\n再度接続を試みますか？'
+EN: 'You cannot upload replays onto the server or switch to the leaderboards while offline. \nAttempt to reconnect to the internet?'
+### U02038  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_INIT_ERR_01
+JP: 'ネットワーク機能が使用できないため、\nランキングリストへの切り替えができません。\n再度接続を試みますか？'
+EN: 'You cannot switch to the leaderboards while offline. \nAttempt to reconnect to the internet?'
+### U02039  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_INIT_ERR_02
+JP: '年齢制限のためランキングリストへの切り替えはできません。'
+EN: "The ranking list can't be changed due to age restrictions."
+### U02040  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_INIT_ERR_SEL_00
+JP: '試みる'
+EN: 'Try Again'
+### U02041  [-]  message/MES_COMMON:GALLERY_TEXT_REPLAY_POP_INIT_ERR_SEL_01
+JP: '閉じる'
+EN: 'Exit'
+### U02042  [-]  message/MES_COMMON:REPLAY_INIT_NETWORK
+JP: 'ネットワーク機能使用準備中'
+EN: 'Preparing network functions.'
+### U02043  [-]  message/MES_COMMON:REPLAY_SYNC_STORAGE
+JP: '同期中'
+EN: 'Synchronizing...'
+### U02044  [-]  message/MES_COMMON:REPLAY_EMPTY
+JP: 'リプレイデータは存在しません。'
+EN: 'The replay data does not exist.'
+### U02045  [-]  message/MES_COMMON:REPLAY_LIST_LOADING
+JP: 'リプレイリスト読み込み中'
+EN: 'Reading replay list.'
+### U02046  [-]  message/MES_COMMON:RANKING_BOARDLOADING
+JP: 'ランキングデータ取得中'
+EN: 'Downloading leaderboard data.'
+### U02047  [-]  message/MES_COMMON:RANKING_RANKER_LOADING
+JP: '情報取得中'
+EN: 'Retrieving information.'
+### U02048  [-]  message/MES_COMMON:RANKING_EMPTY
+JP: 'ランキング情報が存在しません。'
+EN: 'Leaderboard information does not exist.'
+### U02049  [-]  message/MES_COMMON:REPLYA_PLAY_READY
+JP: 'リプレイデータ読み込み中'
+EN: 'Loading replay data.'
+### U02050  [-]  message/MES_COMMON:REPLAY_UPLAODING
+JP: 'リプレイをストレージにアップロード中'
+EN: 'Uploading replay to storage.'
+### U02051  [-]  message/MES_COMMON:REPLAY_DELEATING_STORAGE
+JP: 'リプレイをストレージから削除中'
+EN: 'Deleting replay from storage.'
+### U02052  [-]  message/MES_COMMON:REPLAY_DELEATING
+JP: 'リプレイを削除中'
+EN: 'Deleting replay.'
+### U02053  [-]  message/MES_COMMON:REPLYA_GET_STORAGE_LIST
+JP: 'リプレイリスト取得中'
+EN: 'Downloading replay list.'
+### U02054  [-]  message/MES_COMMON:REPLYA_DOWNLOAD_REPLAY
+JP: 'リプレイデータ取得中'
+EN: 'Downloading replay data.'
+### U02055  [-]  message/MES_COMMON:GALLERY_TEXT_RANKING_DESC_NONE
+JP: 'ランキングにスコアを登録していません。'
+EN: 'Your score is not registered in the rankings.'
+### U02056  [-]  message/MES_COMMON:GALLERY_TEXT_RANKING_DESC_00
+JP: 'あなたの総合勝利数 %d勝'
+EN: 'Your overall win count: %d win(s).'
+### U02057  [-]  message/MES_COMMON:GALLERY_TEXT_RANKING_DESC_01
+JP: 'あなたの連勝数 %d連勝'
+EN: 'Your win streak: %d win(s).'
+### U02058  [-]  message/MES_COMMON:GALLERY_TEXT_RANKING_DESC_02
+JP: 'あなたの月間勝利数 %d勝'
+EN: 'Your monthly win count: %d win(s).'
+### U02059  [-]  message/MES_COMMON:GALLERY_TEXT_RANKING_DESC_03
+JP: 'あなたの月間勝率 %.2f％ 勝率は10戦まで集計されません。'
+EN: 'Your monthly win rate: %.2f％ (Win rate is not calculated for 10 battles.)'
+### U02060  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_000
+JP: '【セット枠%d】の情報を削除しますか？\n獲得したフィギュアや背景は消滅しません。\n%ls：データ削除\u3000%ls：キャンセル'
+EN: "Delete Diorama %d?\nThe figures and backgrounds you've obtained will not be deleted.\n%ls: Delete data %ls: Cancel"
+### U02061  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_001
+JP: '【%d GP】を消費して【セット枠%d】をアンロックしますか？\n%ls：アンロック\u3000%ls：キャンセル'
+EN: 'Spend %d GP to unlock set frame %d?\n%ls: Unlock %ls: Cancel'
+### U02062  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_PRE_00
+JP: '読み込み中'
+EN: 'Reading'
+### U02063  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_PRE_01
+JP: '未設定'
+EN: 'Unselected'
+### U02064  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_PRE_02
+JP: 'ロックされています'
+EN: 'Locked'
+### U02065  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_SET_NAME_000
+JP: 'セット枠1'
+EN: 'Diorama 1'
+### U02066  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_SET_NAME_001
+JP: 'セット枠2'
+EN: 'Diorama 2'
+### U02067  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_SET_NAME_002
+JP: 'セット枠3'
+EN: 'Diorama 3'
+### U02068  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_SET_NAME_003
+JP: 'セット枠4'
+EN: 'Diorama 4'
+### U02069  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_SET_NAME_004
+JP: 'セット枠5'
+EN: 'Diorama 5'
+### U02070  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_TAB_001
+JP: 'ポーズ'
+EN: 'Pose'
+### U02071  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_TAB_002
+JP: '表情'
+EN: 'Expression'
+### U02072  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_TAB_003
+JP: '移動 / 回転'
+EN: 'Move / Turn'
+### U02073  [-]  message/MES_COMMON:GALLERY_TEXT_BG_TAB_000
+JP: '背景'
+EN: 'Background'
+### U02074  [-]  message/MES_COMMON:GALLERY_TEXT_BG_TAB_001
+JP: '回転'
+EN: 'Turn'
+### U02075  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_001
+JP: '皐月（人衣圧倒）'
+EN: 'Satsuki (Life Fiber Override)'
+### U02076  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_002
+JP: '皐月（人衣圧倒\u3000二刀流）'
+EN: 'Satsuki (Life Fiber Override, Dual Wield)'
+### U02077  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_003
+JP: '皐月（純潔神髄）'
+EN: 'Satsuki (Junketsu Shinzui)'
+### U02078  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_004
+JP: '流子（人衣一体）'
+EN: 'Ryuko (Life Fiber Synchronize)'
+### U02079  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_005
+JP: '流子（人衣一体\u3000二刀流）'
+EN: 'Ryuko (Life Fiber Synchronize, Dual Wield)'
+### U02080  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_006
+JP: '流子（鮮血更衣）'
+EN: 'Ryuko (Senketsu Kisaragi)'
+### U02081  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_007
+JP: '蟇郡（縛り＆死縛の装）'
+EN: 'Gamagoori (Shackle & Scourge Regalia)'
+### U02082  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_008
+JP: '猿投山（剣の装・改）'
+EN: 'Sanageyama (Blade Regalia MKII)'
+### U02083  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_009
+JP: '犬牟田（探の装）'
+EN: 'Inumuta (Probe Regalia)'
+### U02084  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_010
+JP: '蛇崩（奏の装・ダ・カーポ）'
+EN: 'Jakuzure (Symphony Regalia Da Capo)'
+### U02085  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_011
+JP: '縫（片太刀ばさみ）'
+EN: 'Nui (Scissor Blade)'
+### U02086  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_012
+JP: '縫（分身）'
+EN: 'Nui (Clone)'
+### U02087  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_013
+JP: '縫（戦維腕）'
+EN: 'Nui (Life Fiber Arm)'
+### U02088  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_014
+JP: '羅暁（ドレス）'
+EN: 'Ragyo (Dress)'
+### U02089  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_015
+JP: '羅暁（神羅纐纈）'
+EN: 'Ragyo (Shinra-Kouketsu)'
+### U02090  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_016
+JP: '一つ星生徒'
+EN: 'One-Star Student'
+### U02091  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_017
+JP: 'カバーズ'
+EN: 'COVERS'
+### U02092  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_018
+JP: '強化カバーズ'
+EN: 'Enhanced COVERS'
+### U02093  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_NAME_019
+JP: 'マコ（喧嘩部極制服）'
+EN: 'Mako (Fight Club Goku Uniform)'
+### U02094  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_001
+JP: 'ポーズ1'
+EN: 'Pose 1'
+### U02095  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_002
+JP: 'ポーズ2'
+EN: 'Pose 2'
+### U02096  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_003
+JP: 'ポーズ3'
+EN: 'Pose 3'
+### U02097  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_004
+JP: 'ポーズ4'
+EN: 'Pose 4'
+### U02098  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_005
+JP: 'ポーズ5'
+EN: 'Pose 5'
+### U02099  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_006
+JP: 'ポーズ6'
+EN: 'Pose 6'
+### U02100  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_007
+JP: 'ポーズ7'
+EN: 'Pose 7'
+### U02101  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_008
+JP: 'ポーズ8'
+EN: 'Pose 8'
+### U02102  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_009
+JP: 'ポーズ9'
+EN: 'Pose 9'
+### U02103  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_010
+JP: 'ポーズ10'
+EN: 'Pose 10'
+### U02104  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_011
+JP: 'ポーズ11'
+EN: 'Pose 11'
+### U02105  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_012
+JP: 'ポーズ12'
+EN: 'Pose 12'
+### U02106  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_013
+JP: 'ポーズ13'
+EN: 'Pose 13'
+### U02107  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_014
+JP: 'ポーズ14'
+EN: 'Pose 14'
+### U02108  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_015
+JP: 'ポーズ15'
+EN: 'Pose 15'
+### U02109  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_016
+JP: 'ポーズ16'
+EN: 'Pose 16'
+### U02110  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_017
+JP: 'ポーズ17'
+EN: 'Pose 17'
+### U02111  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_018
+JP: 'ポーズ18'
+EN: 'Pose 18'
+### U02112  [-]  message/MES_COMMON:GALLERY_TEXT_POSTURE_NAME_019
+JP: 'ポーズ19'
+EN: 'Pose 19'
+### U02113  [-]  message/MES_COMMON:GALLERY_TEXT_FACE_NAME_001
+JP: '表情1'
+EN: 'Expression 1'
+### U02114  [-]  message/MES_COMMON:GALLERY_TEXT_FACE_NAME_002
+JP: '表情2'
+EN: 'Expression 2'
+### U02115  [-]  message/MES_COMMON:GALLERY_TEXT_FACE_NAME_003
+JP: '表情3'
+EN: 'Expression 3'
+### U02116  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_STAGE_NAME_000
+JP: '背景\u3000本能字学園'
+EN: 'Background Honnouji Academy'
+### U02117  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_TITLE_00
+JP: 'フィギュア%dの変更を行います。'
+EN: 'Changing figure "%d."'
+### U02118  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_TITLE_01
+JP: '背景の変更を行います。'
+EN: 'Changing background.'
+### U02119  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_TITLE_02
+JP: 'カメラの変更を行います。'
+EN: 'Change the camera.'
+### U02120  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_EDIT_DESC_00
+JP: 'デジタルフィギュア画面 編集メニュー トップ'
+EN: 'Digital Figure Mode\nEdit Menu - Top'
+### U02121  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_EDIT_DESC_01
+JP: 'デジタルフィギュア画面 編集メニュー フィギュア選択'
+EN: 'Digital Figure Mode\nEdit Menu - Figure Select'
+### U02122  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_EDIT_DESC_02
+JP: 'デジタルフィギュア画面 編集メニュー ポーズ選択'
+EN: 'Digital Figure Mode\nEdit Menu - Pose Select'
+### U02123  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_EDIT_DESC_03
+JP: 'デジタルフィギュア画面 編集メニュー 表情選択'
+EN: 'Digital Figure Mode\nEdit Menu - Expression Select'
+### U02124  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_EDIT_DESC_04
+JP: 'デジタルフィギュア画面 編集メニュー フィギュア移動'
+EN: 'Digital Figure Mode\nEdit Menu - Move Figure'
+### U02125  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_EDIT_DESC_05
+JP: 'デジタルフィギュア画面 編集メニュー 背景選択'
+EN: 'Digital Figure Mode\nEdit Menu - Background Select'
+### U02126  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_EDIT_DESC_06
+JP: 'デジタルフィギュア画面 編集メニュー 背景移動'
+EN: 'Digital Figure screen\nEdit Menu - Move Background'
+### U02127  [-]  message/MES_COMMON:GALLERY_TEXT_FIGURE_EDIT_DESC_07
+JP: 'デジタルフィギュア画面 編集メニュー カメラ操作'
+EN: 'Digital Figure Mode\nEdit Menu - Camera Control'
+### U02128  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_01
+JP: '開放条件\u3000皐月編\u3000第一話\u3000クリア'
+EN: 'Unlock Criteria: Clear Satsuki Chapter, Episode 1.'
+### U02129  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_02
+JP: '開放条件\u3000皐月編\u3000第五話\u3000クリア'
+EN: 'Unlock Criteria: Clear Satsuki Chapter, Episode 5.'
+### U02130  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_03
+JP: '開放条件\u3000皐月編\u3000第十話\u3000クリア'
+EN: 'Unlock Criteria: Clear Satsuki Chapter, Episode 10.'
+### U02131  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_04
+JP: '開放条件\u3000流子編\u3000第一話\u3000クリア'
+EN: 'Unlock Criteria: clear Ryuko Chapter, Episode 1.'
+### U02132  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_05
+JP: '開放条件\u3000流子編\u3000第七話\u3000クリア'
+EN: 'Unlock Criteria: clear Ryuko Chapter, Episode 5.'
+### U02133  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_06
+JP: '開放条件\u3000流子編\u3000第十話\u3000クリア'
+EN: 'Unlock Criteria: clear Ryuko Chapter, Episode 10.'
+### U02134  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_07
+JP: '開放条件\u3000フリー対戦で【蟇郡】を使用する'
+EN: 'Unlock Criteria: Use Gamagoori in Free Battle.'
+### U02135  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_08
+JP: '開放条件\u3000フリー対戦で【猿投山】を使用する'
+EN: 'Unlock Criteria: Use Sanageyama in Free Battle.'
+### U02136  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_09
+JP: '開放条件\u3000フリー対戦で【犬牟田】を使用する'
+EN: 'Unlock Criteria: Use Inumuta in Free Battle.'
+### U02137  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_10
+JP: '開放条件\u3000フリー対戦で【蛇崩】を使用する'
+EN: 'Unlock Criteria: Use Jakuzure in Free Battle.'
+### U02138  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_11
+JP: '開放条件\u3000フリー対戦で【縫】を使用する'
+EN: 'Unlock Criteria: Use Nui in Free Battle.'
+### U02139  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_12
+JP: '開放条件\u3000勝ち抜きチャレンジで【縫】を使用する'
+EN: 'Unlock Criteria: Use Nui in Survival Challenge.'
+### U02140  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_13
+JP: '開放条件\u3000カバーズチャレンジで【縫】を使用する'
+EN: 'Unlock Criteria: Use Nui in COVERS Challenge.'
+### U02141  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_14
+JP: '開放条件\u3000フリー対戦で【羅暁】を使用する'
+EN: 'Unlock Criteria: Use Ragyo in Free Battle.'
+### U02142  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_15
+JP: '開放条件\u3000勝ち抜きチャレンジで【羅暁】を使用する'
+EN: 'Unlock Criteria: Use Ragyo in Survival Challenge.'
+### U02143  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_16
+JP: '開放条件\u3000流子編\u3000第二話\u3000クリア'
+EN: 'Unlock Criteria: Clear Ryuko Chapter, Episode 2'
+### U02144  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_17
+JP: '開放条件\u3000流子編\u3000第四話\u3000クリア'
+EN: 'Unlock Criteria: Clear Ryuko Chapter, Episode 4'
+### U02145  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_18
+JP: '開放条件\u3000流子編\u3000第六話\u3000クリア'
+EN: 'Unlock Criteria: Clear Ryuko Chapter, Episode 6'
+### U02146  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_19
+JP: '開放条件\u3000フリー対戦で【マコ】を使用する'
+EN: 'Unlock Criteria: Use Mako in Free Battle.'
+### U02147  [-]  message/MES_COMMON:GALLERY_FIGURE_OPEN_CONDITION_20
+JP: '開放条件\u3000フリー対戦で【ヌーディストビーチ】を使用する'
+EN: 'Unlock Criteria: Use Nudist Beach in Free Battle.'
+### U02148  [-]  message/MES_COMMON:GALLERY_FIGURE_STAGE_OPEN_CONDITION_00
+JP: '開放条件\u3000皐月編\u3000第一話\u3000クリア'
+EN: 'Unlock Criteria: Clear Satsuki Chapter, Episode 1'
+### U02149  [-]  message/MES_COMMON:GALLERY_FIGURE_STAGE_OPEN_CONDITION_01
+JP: '開放条件\u3000皐月編\u3000第四話\u3000クリア'
+EN: 'Unlock Criteria: Clear Satsuki Chapter, Episode 4'
+### U02150  [-]  message/MES_COMMON:GALLERY_FIGURE_STAGE_OPEN_CONDITION_02
+JP: '開放条件\u3000皐月編\u3000第六話\u3000クリア'
+EN: 'Unlock Criteria: Clear Satsuki Chapter, Episode 6'
+### U02151  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_COMMON_00
+JP: 'このアニメはロックされています。\nストーリーモードを進めることでアンロックされます。\n%ls：閉じる'
+EN: 'This anime is locked. \nYou can unlock it by progressing in Story Mode. \n%ls: Close'
+### U02152  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_GALLERY_DESC_000
+JP: 'アニメ画面説明'
+EN: "Watch anime scenes you've unlocked."
+### U02153  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_000
+JP: 'ＯＰアニメ'
+EN: 'Opening'
+### U02154  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_001
+JP: '皐月編\u3000第一話'
+EN: 'Satsuki Chapter - Episode 1'
+### U02155  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_002
+JP: '皐月編\u3000第二話'
+EN: 'Satsuki Chapter - Episode 2'
+### U02156  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_003
+JP: '皐月編\u3000第三話'
+EN: 'Satsuki Chapter - Episode 3'
+### U02157  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_004
+JP: '皐月編\u3000第四話'
+EN: 'Satsuki Chapter - Episode 4'
+### U02158  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_005
+JP: '皐月編\u3000第五話'
+EN: 'Satsuki Chapter - Episode 5'
+### U02159  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_006
+JP: '皐月編\u3000第六話'
+EN: 'Satsuki Chapter - Episode 6'
+### U02160  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_007
+JP: '皐月編\u3000第七話'
+EN: 'Satsuki Chapter - Episode 7'
+### U02161  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_008
+JP: '皐月編\u3000第八話'
+EN: 'Satsuki Chapter - Episode 8'
+### U02162  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_009
+JP: '皐月編\u3000第九話'
+EN: 'Satsuki Chapter - Episode 9'
+### U02163  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_010
+JP: '皐月編\u3000第十話'
+EN: 'Satsuki Chapter - Episode 10'
+### U02164  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_011
+JP: '次回予告 皐月編'
+EN: 'Next Episode Preview - Satsuki'
+### U02165  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_012
+JP: '流子編\u3000第一話'
+EN: 'Ryuko Chapter - Episode 1'
+### U02166  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_013
+JP: '流子編\u3000第二話'
+EN: 'Ryuko Chapter - Episode 2'
+### U02167  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_014
+JP: '流子編\u3000第三話'
+EN: 'Ryuko Chapter - Episode 3'
+### U02168  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_015
+JP: '流子編\u3000第四話'
+EN: 'Ryuko Chapter - Episode 4'
+### U02169  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_016
+JP: '流子編\u3000第五話'
+EN: 'Ryuko Chapter - Episode 5'
+### U02170  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_017
+JP: '流子編\u3000第六話'
+EN: 'Ryuko Chapter - Episode 6'
+### U02171  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_018
+JP: '流子編\u3000第七話'
+EN: 'Ryuko Chapter - Episode 7'
+### U02172  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_019
+JP: '流子編\u3000第八話'
+EN: 'Ryuko Chapter - Episode 8'
+### U02173  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_020
+JP: '流子編\u3000第九話'
+EN: 'Ryuko Chapter - Episode 9'
+### U02174  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_021
+JP: '流子編\u3000第十話'
+EN: 'Ryuko Chapter - Episode 10'
+### U02175  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_022
+JP: 'エンディングスタッフロール'
+EN: 'Ending Credits'
+### U02176  [-]  message/MES_COMMON:GALLERY_TEXT_ANIME_NAME_023 
+JP: '次回予告 流子編'
+EN: 'Next Episode Preview - Ryuko'
+### U02177  [-]  message/MES_COMMON:GALLERY_TEXT_PLAYING_SOUND_NAME_00
+JP: '【%ls】再生中'
+EN: '[%ls]'
+### U02178  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_000
+JP: 'シリウス'
+EN: 'Sirius'
+### U02179  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_001
+JP: 'Before my body is dry'
+EN: 'Before my body is dry'
+### U02180  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_002
+JP: 'goriLLA蛇L'
+EN: 'goriLLAJAL'
+### U02181  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_003
+JP: '犬Kあ３L'
+EN: 'INUKA3L'
+### U02182  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_004
+JP: 'Blumenkranz'
+EN: 'Blumenkranz'
+### U02183  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_005
+JP: '鬼龍G@キLL'
+EN: 'KIRYUG@KILL'
+### U02184  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_006
+JP: 'KILL7la切ル'
+EN: 'KILL7laKILL'
+### U02185  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_007
+JP: 'キ龍ha着LL'
+EN: 'KiRYU ha KiLL'
+### U02186  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_008
+JP: 'Kiる厭KiLL'
+EN: 'KiLL LA KiLL'
+### U02187  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_009
+JP: '日常劇場型3☆極★服'
+EN: 'Daily Theater Type Three-Star Goku Uniform'
+### U02188  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_010
+JP: '多分裸SBOSS-型9☆極★服'
+EN: 'Probable Last Boss Type Nine-Star Goku Uniform'
+### U02189  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_011
+JP: '対戦ルームのテーマ'
+EN: 'Battle Room Theme'
+### U02190  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_012
+JP: 'マッチングロビーのテーマ'
+EN: 'Matching Lobby Theme'
+### U02191  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_013
+JP: '鬼龍院 皐月のテーマ（イントロ＆ループ）'
+EN: 'Satsuki Kiryuin Theme (Intro & Loop)'
+### U02192  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_014
+JP: '鬼龍院 皐月のテーマ 最終戦Remix（イントロ＆ループ）'
+EN: 'Satsuki Kiryuin Theme - Final Battle Remix (Intro & Loop)'
+### U02193  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_015
+JP: '鬼龍院 皐月のテーマ 血威圧倒Remix（イントロ＆ループ）'
+EN: 'Satsuki Kiryuin Theme - Bloody Valor Overpowered Remix (Intro & Loop)'
+### U02194  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_016
+JP: '鬼龍院 皐月の勝利曲（イントロ＆ループ）'
+EN: 'Satsuki Kiryuin Victory Theme (Theme & Loop)'
+### U02195  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_017
+JP: '纏 流子のテーマ（イントロ＆ループ）'
+EN: 'Ryuko Matoi Theme (Intro & Loop)'
+### U02196  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_018
+JP: '纏 流子のテーマ 最終戦Remix（イントロ＆ループ）'
+EN: 'Ryuko Matoi Theme - Final Battle Remix (Intro & Loop)'
+### U02197  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_019
+JP: '纏 流子のテーマ 血威圧倒Remix（イントロ＆ループ）'
+EN: 'Ryuko Matoi Theme - Bloody Valor Overpowered Remix (Intro & Loop)'
+### U02198  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_020
+JP: '纏 流子の勝利曲（イントロ＆ループ）'
+EN: 'Ryuko Matoi Victory Theme (Intro & Loop)'
+### U02199  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_021
+JP: '蟇郡 苛のテーマ（イントロ＆ループ）'
+EN: 'Ira Gamagoori Theme (Intro & Loop)'
+### U02200  [-]  message/MES_COMMON:GALLERY_TEXT_SOUND_NAME_022
+JP: '蟇郡 苛のテーマ 最終戦Remix（イントロ＆ループ）'
+EN: 'Ira Gamagoori Theme - Final Battle Remix (Intro & Loop)'

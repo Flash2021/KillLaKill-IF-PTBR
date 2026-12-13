@@ -1,0 +1,600 @@
+### U02401  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_321
+JP: '勝利演出\u3000VS 蟇郡 苛 VerA'
+EN: 'Win Quote VS Ira Gamagoori Ver. A'
+### U02402  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_322
+JP: '勝利演出\u3000VS 蟇郡 苛 VerＢ'
+EN: 'Win Quote VS Ira Gamagoori Ver. B'
+### U02403  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_323
+JP: '勝利演出\u3000VS 蟇郡 苛 VerＣ'
+EN: 'Win Quote VS Ira Gamagoori Ver. C'
+### U02404  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_324
+JP: '勝利演出\u3000VS 蟇郡 苛 VerＤ'
+EN: 'Win Quote VS Ira Gamagoori Ver. D'
+### U02405  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_325
+JP: '勝利演出\u3000VS 蟇郡 苛 VerＥ'
+EN: 'Win Quote VS Ira Gamagoori Ver. E'
+### U02406  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_326
+JP: '勝利演出\u3000VS 蟇郡 苛 VerＦ'
+EN: 'Win Quote VS Ira Gamagoori Ver. F'
+### U02407  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_330
+JP: '勝利演出\u3000VS 猿投山 渦'
+EN: 'Win Quote VS Uzu Sanageyama'
+### U02408  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_331
+JP: '勝利演出\u3000VS 猿投山 渦 VerA'
+EN: 'Win Quote VS Uzu Sanageyama Ver. A'
+### U02409  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_332
+JP: '勝利演出\u3000VS 猿投山 渦 VerＢ'
+EN: 'Win Quote VS Uzu Sanageyama Ver. B'
+### U02410  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_333
+JP: '勝利演出\u3000VS 猿投山 渦 VerＣ'
+EN: 'Win Quote VS Uzu Sanageyama Ver. C'
+### U02411  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_334
+JP: '勝利演出\u3000VS 猿投山 渦 VerＤ'
+EN: 'Win Quote VS Uzu Sanageyama Ver. D'
+### U02412  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_335
+JP: '勝利演出\u3000VS 猿投山 渦 VerＥ'
+EN: 'Win Quote VS Uzu Sanageyama Ver. E'
+### U02413  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_336
+JP: '勝利演出\u3000VS 猿投山 渦 VerＦ'
+EN: 'Win Quote VS Uzu Sanageyama Ver. F'
+### U02414  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_340
+JP: '勝利演出\u3000VS 犬牟田 宝火'
+EN: 'Win Quote VS Houka Inumuta'
+### U02415  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_341
+JP: '勝利演出\u3000VS 犬牟田 宝火 VerA'
+EN: 'Win Quote VS Houka Inumuta Ver. A'
+### U02416  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_342
+JP: '勝利演出\u3000VS 犬牟田 宝火 VerＢ'
+EN: 'Win Quote VS Houka Inumuta Ver. B'
+### U02417  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_343
+JP: '勝利演出\u3000VS 犬牟田 宝火 VerＣ'
+EN: 'Win Quote VS Houka Inumuta Ver. C'
+### U02418  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_344
+JP: '勝利演出\u3000VS 犬牟田 宝火 VerＤ'
+EN: 'Win Quote VS Houka Inumuta Ver. D'
+### U02419  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_345
+JP: '勝利演出\u3000VS 犬牟田 宝火 VerＥ'
+EN: 'Win Quote VS Houka Inumuta Ver. E'
+### U02420  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_346
+JP: '勝利演出\u3000VS 犬牟田 宝火 VerＦ'
+EN: 'Win Quote VS Houka Inumuta Ver. F'
+### U02421  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_350
+JP: '勝利演出\u3000VS 蛇崩 乃音'
+EN: 'Win Quote VS Nonon Jakuzure'
+### U02422  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_351
+JP: '勝利演出\u3000VS 蛇崩 乃音 VerA'
+EN: 'Win Quote VS Nonon Jakuzure Ver. A'
+### U02423  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_352
+JP: '勝利演出\u3000VS 蛇崩 乃音 VerＢ'
+EN: 'Win Quote VS Nonon Jakuzure Ver. B'
+### U02424  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_353
+JP: '勝利演出\u3000VS 蛇崩 乃音 VerＣ'
+EN: 'Win Quote VS Nonon Jakuzure Ver. C'
+### U02425  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_354
+JP: '勝利演出\u3000VS 蛇崩 乃音 VerＤ'
+EN: 'Win Quote VS Nonon Jakuzure Ver. D'
+### U02426  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_355
+JP: '勝利演出\u3000VS 蛇崩 乃音 VerＥ'
+EN: 'Win Quote VS Nonon Jakuzure Ver. E'
+### U02427  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_356
+JP: '勝利演出\u3000VS 蛇崩 乃音 VerＦ'
+EN: 'Win Quote VS Nonon Jakuzure Ver. F'
+### U02428  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_360
+JP: '勝利演出\u3000VS 針目 縫'
+EN: 'Win Quote VS Nui Harime'
+### U02429  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_361
+JP: '勝利演出\u3000VS 針目 縫 VerA'
+EN: 'Win Quote VS Nui Harime Ver. A'
+### U02430  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_362
+JP: '勝利演出\u3000VS 針目 縫 VerＢ'
+EN: 'Win Quote VS Nui Harime Ver. B'
+### U02431  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_363
+JP: '勝利演出\u3000VS 針目 縫 VerＣ'
+EN: 'Win Quote VS Nui Harime Ver. C'
+### U02432  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_364
+JP: '勝利演出\u3000VS 針目 縫 VerＤ'
+EN: 'Win Quote VS Nui Harime Ver. D'
+### U02433  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_365
+JP: '勝利演出\u3000VS 針目 縫 VerＥ'
+EN: 'Win Quote VS Nui Harime Ver. E'
+### U02434  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_366
+JP: '勝利演出\u3000VS 針目 縫 VerＦ'
+EN: 'Win Quote VS Nui Harime Ver. F'
+### U02435  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_370
+JP: '勝利演出\u3000VS 鬼龍院 羅暁'
+EN: 'Win Quote VS Ragyo Kiryuin'
+### U02436  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_371
+JP: '勝利演出\u3000VS 鬼龍院 羅暁 VerA'
+EN: 'Win Quote VS Ragyo Kiryuin Ver. A'
+### U02437  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_372
+JP: '勝利演出\u3000VS 鬼龍院 羅暁 VerＢ'
+EN: 'Win Quote VS Ragyo Kiryuin Ver. B'
+### U02438  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_373
+JP: '勝利演出\u3000VS 鬼龍院 羅暁 VerＣ'
+EN: 'Win Quote VS Ragyo Kiryuin Ver. C'
+### U02439  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_374
+JP: '勝利演出\u3000VS 鬼龍院 羅暁 VerＤ'
+EN: 'Win Quote VS Ragyo Kiryuin Ver. D'
+### U02440  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_375
+JP: '勝利演出\u3000VS 鬼龍院 羅暁 VerＥ'
+EN: 'Win Quote VS Ragyo Kiryuin Ver. E'
+### U02441  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_376
+JP: '勝利演出\u3000VS 鬼龍院 羅暁 VerＦ'
+EN: 'Win Quote VS Ragyo Kiryuin Ver. F'
+### U02442  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_380
+JP: '勝利演出\u3000VS 満艦飾 マコ'
+EN: 'Win Quote VS Mako Mankanshoku'
+### U02443  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_381
+JP: '勝利演出\u3000VS 満艦飾 マコ VerA'
+EN: 'Win Quote VS Mako Mankanshoku Ver. A'
+### U02444  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_382
+JP: '勝利演出\u3000VS 満艦飾 マコ VerＢ'
+EN: 'Win Quote VS Mako Mankanshoku Ver. B'
+### U02445  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_383
+JP: '勝利演出\u3000VS 満艦飾 マコ VerＣ'
+EN: 'Win Quote VS Mako Mankanshoku Ver. C'
+### U02446  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_384
+JP: '勝利演出\u3000VS 満艦飾 マコ VerＤ'
+EN: 'Win Quote VS Mako Mankanshoku Ver. D'
+### U02447  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_385
+JP: '勝利演出\u3000VS 満艦飾 マコ VerＥ'
+EN: 'Win Quote VS Mako Mankanshoku Ver. E'
+### U02448  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_386
+JP: '勝利演出\u3000VS 満艦飾 マコ VerＦ'
+EN: 'Win Quote VS Mako Mankanshoku Ver. F'
+### U02449  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_390
+JP: '勝利演出\u3000VS ヌーディストビーチ'
+EN: 'Win Quote VS Nudist Beach'
+### U02450  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_391
+JP: '勝利演出\u3000VS ヌーディストビーチ VerA'
+EN: 'Win Quote VS Nudist Beach Ver. A'
+### U02451  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_392
+JP: '勝利演出\u3000VS ヌーディストビーチ VerＢ'
+EN: 'Win Quote VS Nudist Beach Ver. B'
+### U02452  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_393
+JP: '勝利演出\u3000VS ヌーディストビーチ VerＣ'
+EN: 'Win Quote VS Nudist Beach Ver. C'
+### U02453  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_394
+JP: '勝利演出\u3000VS ヌーディストビーチ VerＤ'
+EN: 'Win Quote VS Nudist Beach Ver. D'
+### U02454  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_395
+JP: '勝利演出\u3000VS ヌーディストビーチ VerＥ'
+EN: 'Win Quote VS Nudist Beach Ver. E'
+### U02455  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_396
+JP: '勝利演出\u3000VS ヌーディストビーチ VerＦ'
+EN: 'Win Quote VS Nudist Beach Ver. F'
+### U02456  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_900
+JP: '【おまけ】購入ユーザー様に向けて一言'
+EN: '[Bonus] A message to the player'
+### U02457  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_901
+JP: '【おまけ】ゲームの収録を終えた感想'
+EN: '[Bonus] Reflecting on the recording sessions'
+### U02458  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_902
+JP: '【おまけ】「キルラキル」を一言で表すと'
+EN: '[Bonus] Kill la Kill in one word'
+### U02459  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_903
+JP: '【おまけ】ゲームをクリアしたあなたへの称賛の言葉'
+EN: '[Bonus] A word of congratulations to you who beat the game'
+### U02460  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_904
+JP: '【おまけ】過酷な現代を生きるあなたに向けた応援の言葉'
+EN: '[Bonus] A word of encouragement to you who live in this cruel world'
+### U02461  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_905
+JP: 'タイトルコール'
+EN: 'Title Call'
+### U02462  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_906
+JP: '【おまけ】購入ユーザー様に向けて一言（流子）'
+EN: '[Bonus] A message to the player (Ryuko)'
+### U02463  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_907
+JP: '【おまけ】ゲームの収録を終えた感想（流子）'
+EN: '[Bonus] Reflecting on the recording sessions (Ryuko)'
+### U02464  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_908
+JP: '【おまけ】「キルラキル」を一言で表すと（流子）'
+EN: '[Bonus] Kill la Kill in one word (Ryuko)'
+### U02465  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_909
+JP: '【おまけ】ゲームをクリアしたあなたへの称賛の言葉（流子）'
+EN: '[Bonus] A word of congratulations to you who beat the game (Ryuko)'
+### U02466  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_910
+JP: '【おまけ】過酷な現代を生きるあなたに向けた応援の言葉（流子）'
+EN: '[Bonus] A word of encouragement to you who live in this cruel world (Ryuko)'
+### U02467  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_911
+JP: 'タイトルコール（流子）'
+EN: 'Title Call (Ryuko)'
+### U02468  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_912
+JP: '【おまけ】購入ユーザー様に向けて一言（鮮血）'
+EN: '[Bonus] A message to the player (Senketsu)'
+### U02469  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_913
+JP: '【おまけ】ゲームの収録を終えた感想（鮮血）'
+EN: '[Bonus] Reflecting on the recording sessions (Senketsu)'
+### U02470  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_914
+JP: '【おまけ】「キルラキル」を一言で表すと（鮮血）'
+EN: '[Bonus] Kill la Kill in one word (Senketsu)'
+### U02471  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_915
+JP: '【おまけ】ゲームをクリアしたあなたへの称賛の言葉（鮮血）'
+EN: '[Bonus] A word of congratulations to you who beat the game (Senketsu)'
+### U02472  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_916
+JP: '【おまけ】過酷な現代を生きるあなたに向けた応援の言葉（鮮血）'
+EN: '[Bonus] A word of encouragement to you who live in this cruel world (Senketsu)'
+### U02473  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_917
+JP: 'タイトルコール（鮮血）'
+EN: 'Title Call (Senketsu)'
+### U02474  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_918
+JP: '【おまけ】購入ユーザー様に向けて一言（美木杉）'
+EN: '[Bonus] A message to the player (Mikisugi)'
+### U02475  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_919
+JP: '【おまけ】ゲームの収録を終えた感想（美木杉）'
+EN: '[Bonus] Reflecting on the recording sessions (Mikisugi)'
+### U02476  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_920
+JP: '【おまけ】「キルラキル」を一言で表すと（美木杉）'
+EN: '[Bonus] Kill la Kill in one word (Mikisugi)'
+### U02477  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_921
+JP: '【おまけ】ゲームをクリアしたあなたへの称賛の言葉（美木杉）'
+EN: '[Bonus] A word of congratulations to you who beat the game (Mikisugi)'
+### U02478  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_922
+JP: '【おまけ】過酷な現代を生きるあなたに向けた応援の言葉（美木杉）'
+EN: '[Bonus] A word of encouragement to you who live in this cruel world (Mikisugi)'
+### U02479  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_923
+JP: '【おまけ】購入ユーザー様に向けて一言（黄長瀬）'
+EN: '[Bonus] A message to the player (Kinagase)'
+### U02480  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_924
+JP: '【おまけ】ゲームの収録を終えた感想（黄長瀬）'
+EN: '[Bonus] Reflecting on the recording sessions (Kinagase)'
+### U02481  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_925
+JP: '【おまけ】「キルラキル」を一言で表すと（黄長瀬）'
+EN: '[Bonus] Kill la Kill in one word (Kinagase)'
+### U02482  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_926
+JP: '【おまけ】ゲームをクリアしたあなたへの称賛の言葉（黄長瀬）'
+EN: '[Bonus] A word of congratulations to you who beat the game (Kinagase)'
+### U02483  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_927
+JP: '【おまけ】過酷な現代を生きるあなたに向けた応援の言葉（黄長瀬）'
+EN: '[Bonus] A word of encouragement to you who live in this cruel world (Kinagase)'
+### U02484  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_232
+JP: '血威表明縁絶 反論 愚弄 対 蛇崩'
+EN: 'Bloody Valor - Defend - Taunt VS Jakuzure'
+### U02485  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_233
+JP: '血威表明縁絶 反論 挑発 対 蛇崩'
+EN: 'Bloody Valor - Defend - Provoke VS Jakuzure'
+### U02486  [-]  message/MES_COMMON:GALLERY_TEXT_VOICE_NAME_234
+JP: '血威表明縁絶 反論 罵倒 対 蛇崩'
+EN: 'Bloody Valor - Defend - Mock VS Jakuzure'
+### U02487  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:A_98_SAT_01
+JP: 'ああ、実にいい。\nこれが神衣の力だ。この力を手にして、その程度の動きしか出来ないのか、纏！'
+EN: "Oh,Very good.\nThis is a KAMUI's Power.Whether you can not move to that extent with this power in hand, MATOI!"
+### U02488  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:A_98_RYU_01
+JP: 'なんだと！'
+EN: 'what!'
+### U02489  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:A_98_RYU_02
+JP: 'うおっ！'
+EN: 'Ho!'
+### U02490  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:A_98_SAT_02
+JP: 'だったら貴様は、ただその神衣の中に無自覚な肉体を突っ込んでいるだけに過ぎない！'
+EN: 'Then you are just merely plunging an unnatural body into that godshibit!'
+### U02491  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:A_98_RYU_03
+JP: 'だったらてめえはどうだって言うんだ！'
+EN: "Well then I'm telling you how!"
+### U02492  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:A_98_SAT_03
+JP: '私は貴様とは違う。すでに着こなしているのだよ、この神衣・純潔を'
+EN: 'I am different from you. I already have been dressed, this gods and purity'
+### U02493  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:A_98_RYU_04
+JP: '教えてもらうぜ、鬼龍院皐月。お前がとうさんを殺したのか'
+EN: 'Tell me, Koryuin Temporary. Did you kill the lizard?'
+### U02494  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:A_98_SAT_04
+JP: 'それを知ってどうする'
+EN: 'Knowing it and doing what'
+### U02495  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:A_98_OTH_01
+JP: 'うわあああああああ！'
+EN: 'Wow Aa ah ah ah!'
+### U02496  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:A_98_SAT_05
+JP: 'そんな志なき者に語る言葉はない！'
+EN: 'There is no word to tell those who do not have that!'
+### U02497  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:A_98_SRB_01
+JP: 'うおおおおおおおおお！'
+EN: 'Oooooooooooo!'
+### U02498  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:A_98_SAT_06
+JP: '燕雀安んぞ鴻鵠の志を知らんや！'
+EN: "Do not know Hisashi's sword!"
+### U02499  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:A_98_SAT_07
+JP: 'この本能字学園は私の王国だ。それを貴様一人が倒すというのなら、受けて立とう。'
+EN: 'This instinctive character school is my kingdom. If you say that one person will beat it, accept it.'
+### U02500  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:REV_SAT_WIN_02
+JP: '小賢しい！'
+EN: ''
+### U02501  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:REV_SAT_LOS_01
+JP: 'それを知ってどうする？'
+EN: ''
+### U02502  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:REV_SAT_LOS_02
+JP: 'くだらん！'
+EN: ''
+### U02503  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:REV_RYU_WIN_01
+JP: '教えてもらうぜ、鬼龍院皐月！'
+EN: ''
+### U02504  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:REV_RYU_WIN_02
+JP: 'お前が父さんを殺したのか？'
+EN: ''
+### U02505  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:REV_RYU_LOS_01
+JP: 'それはどうかな？'
+EN: ''
+### U02506  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:REV_RYU_LOS_02
+JP: 'ぶっ潰してやるよ'
+EN: ''
+### U02507  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:SAT_WIN_END_01
+JP: 'すべて我が野望のための必然'
+EN: ''
+### U02508  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:RYU_WIN_END_01
+JP: 'すべてを話してもらうぞ'
+EN: ''
+### U02509  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:MOC_DRAW
+JP: '引き分け'
+EN: ''
+### U02510  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:MOC_TIMEUP
+JP: 'タイムアップ！'
+EN: ''
+### U02511  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:MOC_DOUBLE_DOWN
+JP: '相打ち'
+EN: ''
+### U02512  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R01A_1_A
+JP: '父の仇、片太刀バサミの女を捜す纏流子は\n本能字学園でその鍵を握る生徒会長、鬼龍院皐月に巡り合う'
+EN: 'While searching for the girl with the Scissor Blade who killed her father,\nRyuko Matoi crosses paths with Satsuki Kiryuin…\nthe Student Council President of Honnouji Academy.'
+### U02513  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R01A_1_B
+JP: '父のことを問う流子だったが\n極制服を着た本能字学園の生徒によって退けられてしまう'
+EN: 'Ryuko demands answers about her father, but the students of the Academy,\nequipped with Goku Uniforms, chase her away.'
+### U02514  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R01A_1_C
+JP: '失意の中、流子は偶然か必然か、神衣鮮血を手に入れる'
+EN: 'Then... due to fate, or perhaps coincidence…\nRyuko acquires Kamui Senketsu.'
+### U02515  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R01A_1_D
+JP: 'そして、流子の反撃が始まる……'
+EN: 'She returns to the Academy, but this time, she has an ally…'
+### U02516  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R01A_18_A
+JP: '壊惨総戦挙？'
+EN: "The hell's a Naturals Election..."
+### U02517  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R01A_41_A
+JP: 'わ、わ'
+EN: 'Whoaaa!'
+### U02518  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R01A_47_A
+JP: 'あいつ、またこんなやり方を……'
+EN: "That sneaky--!\nShe's makin' this up as she goes!"
+### U02519  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R01A_48_A
+JP: '上等だ！'
+EN: 'Well, so can I!'
+### U02520  [GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R01A_80_A
+JP: '纏、お前のわがままもここまでだ'
+EN: 'Enough of your posturing, Matoi! '
+### U02521  [GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R01A_80_B
+JP: '俺は皐月様の絶対の盾'
+EN: "I am Lady Satsuki's impenetrable shield!\nI challenge you! And I will crush you!"
+### U02522  [GAM]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R01A_80_C
+JP: '貴様ごときここで打ち砕く！'
+EN: "I am Lady Satsuki's impenetrable shield!\nI challenge you! And I will crush you!"
+### U02523  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R01A_81_A
+JP: '受けて立つぜ'
+EN: 'Ha! Good luck with that!'
+### U02524  [-]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R02A_83_A
+JP: '必殺戦維喪失！'
+EN: 'Finishing Move: SEN-I-SOSHITSU!'
+### U02525  [INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R02A_85_A
+JP: 'さて、次の相手は俺ということになるね'
+EN: "That's one down.\nWhich means I will be your next opponent..."
+### U02526  [INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R02A_86_A
+JP: '纏くん'
+EN: '...Matoi.'
+### U02527  [JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R03A_89_A
+JP: 'まったく、犬くんも情けないわね'
+EN: 'Jeez, Inu. Could you get any lamer?'
+### U02528  [JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R03A_90_A
+JP: '転校生、一方的に私にやられなさい！'
+EN: 'Prepare to be pummeled cheerfully, jauntily, and utterly one-sidedly!'
+### U02529  [SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R04A_92_A
+JP: 'くくく、それでこそ纏流子'
+EN: 'I like how you evolved, Matoi.'
+### U02530  [SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R04A_92_B
+JP: '今度こそ、俺が貴様を打ち倒す'
+EN: "Even so, it's no match for what I've got goin' on!"
+### U02531  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_095_A
+JP: '流子ちゃんやったぁ！すごい！'
+EN: "You did it, Ryuko! You're soooo awesome!"
+### U02532  [GAM/MAK/INU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_097_A
+JP: 'それにしても、彼女、想像以上だな'
+EN: "Huh. She's even stronger than I anticipated."
+### U02533  [SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_098_A
+JP: '確かに纏は強い'
+EN: "That Matoi chick's a tough cookie, all right.\nBut she's nothing compared to Lady Satsuki."
+### U02534  [SAN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_098_B
+JP: 'だが、それでも皐月様には敵うまい'
+EN: "That Matoi chick's a tough cookie, all right.\nBut she's nothing compared to Lady Satsuki."
+### U02535  [JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_099_A
+JP: '当たり前でしょ'
+EN: "Well, DUH!\nWe don't need a monkey to tell us that."
+### U02536  [JYA]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_099_B
+JP: 'お猿さんに言われるまでもないわ'
+EN: "Well, DUH!\nWe don't need a monkey to tell us that."
+### U02537  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_105_A
+JP: 'ううむ……'
+EN: 'Hmmm...'
+### U02538  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_105_B
+JP: 'どうした、鮮血'
+EN: "What's wrong, Senketsu?"
+### U02539  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_105_C
+JP: '流子、違和感はないか？'
+EN: "Doesn't something feel... off?"
+### U02540  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_106_A
+JP: 'いいや、むしろいつもより調子がいいくらいだぜ'
+EN: 'Nah, I feel great. Better than usual, actually.'
+### U02541  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_106_B
+JP: 'まるで圧縮された濃密度の時間を過ごしているようだったぞ'
+EN: 'Odd. To me, it feels as though time has been... compressed.'
+### U02542  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_107_A
+JP: 'しかも、あれだけの連戦にも関わらず\n流子の疲労がない…'
+EN: "What's even more strange is that after all those battles, you're not even winded."
+### U02543  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_108_A
+JP: '四天王とか言ってたが\n結局、口ほどにもなかったってことじゃねーの？'
+EN: "For a bunch calling themselves the Elite Four,\nI guess they're not as big a deal after all."
+### U02544  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_108_B
+JP: 'いや、相手が弱いというよりは'
+EN: "No. It's not so much that they're weak."
+### U02545  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_109_A
+JP: '流子が強すぎるような…'
+EN: "Perhaps you're just too strong."
+### U02546  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_109_B
+JP: '鮮血、考えるのは後にしろ'
+EN: "Let's talk about it later, Senketsu.\nIt's time to deal with the boss bitch."
+### U02547  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_109_C
+JP: 'いよいよボス猿の登場だ'
+EN: "Let's talk about it later, Senketsu.\nIt's time to deal with the boss bitch."
+### U02548  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_119B_A
+JP: 'ふふ、我ながら柄にもないことだが'
+EN: 'Well, well... It seems when one allows their instincts to guide them,\nthey are led to some amusing surprises.'
+### U02549  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_119B_B
+JP: 'こういった直感が、意外に人生をいろどるものなのだよ'
+EN: 'Well, well... It seems when one allows their instincts to guide them,\nthey are led to some amusing surprises.'
+### U02550  [RAG]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_121_A
+JP: '原初生命戦維が純潔に対して、何か感じ取ったのかと思ったが…'
+EN: "I thought the Primordial Life Fiber was reacting to Junketsu.\nBut that couldn't be further from the truth."
+### U02551  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_123_A
+JP: 'なんだぁ？'
+EN: 'Say what?!'
+### U02552  [AS_HAN_SAT_001/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_127_A
+JP: 'どうした、纏流子'
+EN: "What's wrong, Matoi?\nAre you exhausted from fighting the Elite Four?"
+### U02553  [AS_HAN_SAT_001/SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_127_B
+JP: '四天王との戦いで疲れているのか？'
+EN: "What's wrong, Matoi?\nAre you exhausted from fighting the Elite Four?"
+### U02554  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_128_B
+JP: '不味い、鬼龍院皐月がここまで強いとは'
+EN: "I didn't think Satsuki Kiryuin would be this strong."
+### U02555  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_128_C
+JP: 'このままでは流子が負けるのは時間の問題だ'
+EN: "If she keeps this up, it's only a matter of time before she beats us."
+### U02556  [SAT]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_129_A
+JP: '生半可な覚悟で私の前に立つなど言語道断！'
+EN: 'How dare you challenge me and not have the will to follow through!'
+### U02557  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_130_A
+JP: '流子、ここは一旦退け！'
+EN: 'Ryuko! We better retreat!'
+### U02558  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_133_A
+JP: '何故だ？何故、トドメを刺さない？'
+EN: "She could've easily ripped me to shreds if she wanted to. "
+### U02559  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R05A_133_B
+JP: 'その気があれば、いつでも私をバラバラにすることすらできたはず…'
+EN: "So, why didn't she finish me off when she had the chance? "
+### U02560  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_134A
+JP: ''
+EN: 'A few days later'
+### U02561  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_136_A
+JP: '行きたかったなー'
+EN: "Aw, maaaan!\nI wish I coulda gone! I didn't really wanna go, but still!"
+### U02562  [MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_136_B
+JP: 'もう行っちゃったけど、行きたかったなー'
+EN: "Aw, maaaan!\nI wish I coulda gone! I didn't really wanna go, but still!"
+### U02563  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_137_A
+JP: 'いい加減諦めろって、マコ'
+EN: 'Jeez, Mako. Would you forget about it?'
+### U02564  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_137_B
+JP: 'でも、流子ちゃん、タダなんだよ'
+EN: "But it was free!\nI coulda gone for free! Free trips don't come along every day, ya know!"
+### U02565  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_137_C
+JP: 'タダでいけるなら行きたかったなー'
+EN: "But it was free!\nI coulda gone for free! Free trips don't come along every day, ya know!"
+### U02566  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_137_D
+JP: 'けどさ、三都制圧襲学旅行って戦争みたいなもんなんだろ？'
+EN: "It's no vacation.\nAin't the Tri-City Schools Raid Trip supposed to be a big-ass war?"
+### U02567  [RYU/MAK]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_137_E
+JP: 'うん、全国の学園を支配するんだって\n皐月様が言ってた'
+EN: "Mm hm!\nLady Satsuki said they're gonna take over ALLL the schools in the country!"
+### U02568  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_138_A
+JP: '鬼龍院皐月、か……'
+EN: 'Satsuki Kiryuin... eh.'
+### U02569  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_140_A
+JP: '鮮血、私はどうすれば皐月に勝てる？'
+EN: 'Senketsu. Got any ideas on how to beat her?'
+### U02570  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_140_B
+JP: '神衣である私と純潔にそれほど差があるとは思えない'
+EN: "Junketsu is a Kamui, just like me.\nWe're not that all different from one another. "
+### U02571  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_140_C
+JP: 'ならば……'
+EN: 'Which means…'
+### U02572  [RYU/SEN/TS_R06_RYU05_2]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_140_D
+JP: '私と鬼龍院皐月の力量差ってわけか'
+EN: 'The difference comes down to how strong me and her are.'
+### U02573  [RYU/SEN/TS_R06_RYU05_2]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_140_E
+JP: '肉体的にも精神的にも今より強くなるしかない'
+EN: 'You have to become stronger.\nNot just physically, but mentally, too.'
+### U02574  [RYU/SEN/TS_R06_RYU05_2]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_140_F
+JP: '日々の地道な鍛錬により、私をよりよく着ることで…'
+EN: 'If you train every day, you should be able to make better use of me.'
+### U02575  [RYU/SEN/TS_R06_RYU05_2]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_140_G
+JP: 'そういうのはいいから、もっと一気に強くなる方法はないか'
+EN: 'So, now I gotta figure out how to get super strong, super fast.'
+### U02576  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_141_A
+JP: 'ただ、この前の鬼龍院皐月の強さはどこかおかしかった'
+EN: "To be honest, Satsuki Kiryuin's power the other day felt... strange."
+### U02577  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_141_B
+JP: 'どういうことだ、鮮血？'
+EN: 'Whaddya mean, strange?'
+### U02578  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_142_A
+JP: '流子ちゃん、強くなりたいの？'
+EN: 'Did I hear you say you wanted to get stronger?'
+### U02579  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_142_B
+JP: 'それなら耳寄りな情報があるよ'
+EN: 'I think I can help you with that!'
+### U02580  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_144_A
+JP: 'てめえはこの前の…'
+EN: "You're that creepy chick!"
+### U02581  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_145_A
+JP: 'ボクは針目縫'
+EN: "I'm Nui Harime!"
+### U02582  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_145_B
+JP: 'よろしくね、流子ちゃん'
+EN: "It's nice to meet you, Ryuko."
+### U02583  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_146_A
+JP: 'その針目縫とやらが、何の用だ'
+EN: 'So? What do ya want.'
+### U02584  [RYU/NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_146_B
+JP: '強くなりたいんでしょ？'
+EN: "You want to get stronger, don't you?"
+### U02585  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_147_A
+JP: 'それがお前になんの関係がある？'
+EN: "And what's that got to do with you?"
+### U02586  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_148_A
+JP: 'キミ、いい線いってるんだけど'
+EN: "If you want to beat Satsuki, you're on the right track."
+### U02587  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_148_B
+JP: '皐月様と戦うには今一つだもんね'
+EN: "You just need a little help.\nThat's where I come in!"
+### U02588  [RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_149_A
+JP: 'なんだと！'
+EN: 'What the hell?!'
+### U02589  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_150_A
+JP: 'ほら、隙だらけ'
+EN: 'You left yourself wide open for that.'
+### U02590  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_151_A
+JP: '気をつけろ、流子!'
+EN: 'Watch out, Ryuko!'
+### U02591  [SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_151_B
+JP: 'こいつはただ者ではない'
+EN: "She's no ordinary girl."
+### U02592  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_152_A
+JP: '……どうすりゃいい？'
+EN: 'Then what should I do?'
+### U02593  [RYU/SEN]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_152_B
+JP: '流子'
+EN: 'Ryuko--!'
+### U02594  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_153_A
+JP: 'お前、まさか'
+EN: "Don't trust her!"
+### U02595  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_153_B
+JP: '鮮血、お前は黙ってろ'
+EN: 'Shut up, Senketsu.'
+### U02596  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_153_C
+JP: '針目縫と言ったな'
+EN: 'Okay, Nui.\nWhat do I gotta do to get strong enough to beat Satsuki?'
+### U02597  [SEN/RYU]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_153_D
+JP: 'どうすれば、私が皐月に勝てるくらい強くなれる？'
+EN: 'Okay, Nui.\nWhat do I gotta do to get strong enough to beat Satsuki?'
+### U02598  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_154_A
+JP: '簡単なことだよ'
+EN: "Oh, that's easy!"
+### U02599  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_154_B
+JP: '人間をやめちゃうだけ、死ぬかもしれないけど'
+EN: "All you have to do is give up your humanity.\nThere is a chance you'll die, though."
+### U02600  [NUI]  KlkStory/STY_MS_0000/MES_ALL_0000:STS_R06A_155_A
+JP: 'やってみる？'
+EN: 'Wanna try it?'

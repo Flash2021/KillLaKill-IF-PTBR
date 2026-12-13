@@ -1,0 +1,600 @@
+### U01001  [-]  message/MES_CMD_LIST:SHTCOMBO_08_1_SKILL
+JP: 'ジュッデ・マリオネット'
+EN: "Jeux de marionnettes (Let's Play with Dolls!)"
+### U01002  [-]  message/MES_CMD_LIST:SHTCOMBO_08_1_INPUT (+1)
+JP: '{LA}長押し ⇒ {CA}'
+EN: '{LA} Hold\u3000⇒\u3000{CA}'
+### U01003  [-]  message/MES_CMD_LIST:SHTCOMBO_08_2_SKILL
+JP: 'ヴクードゥ・マリオネット'
+EN: 'Beaucoup de marionnettes (A Bunch of Dolls)'
+### U01004  [-]  message/MES_CMD_LIST:SHTCOMBO_08_2_INPUT
+JP: '{LA} ⇒ {CA} ⇒ {LA} ⇒ {CA}'
+EN: '{LA}\u3000⇒\u3000{CA}\u3000⇒\u3000{LA}\u3000⇒\u3000{CA}'
+### U01005  [-]  message/MES_CMD_LIST:SHTCOMBO_08_3_SKILL
+JP: 'レミーヤ・キャドー'
+EN: 'Le meilleur cadeau (A Big Surprise)'
+### U01006  [-]  message/MES_CMD_LIST:SHTCOMBO_08_4_SKILL
+JP: 'ポンデマリオネット\n⇒ドンソン・アンサンブレ'
+EN: "Pont de marionnettes (Bridge of Dolls)\n⇒Dansons ensemble (Let's Dance!)"
+### U01007  [-]  message/MES_CMD_LIST:SHTCOMBO_08_5_SKILL
+JP: 'ミ ジュリー マリオネット'
+EN: 'Mes jolies marionettes (My Cute Little Dolls)'
+### U01008  [-]  message/MES_CMD_LIST:BRKCOMBO_08_1_SKILL
+JP: 'トゥーデ・トペッツ\n⇒追撃ダッシュ'
+EN: 'Tour des tempêtes (Tower of Storms)\n⇒Homing Dash'
+### U01009  [-]  message/MES_CMD_LIST:BRKCOMBO_08_2_SKILL
+JP: 'ロンドロンド'
+EN: 'Ronde ronde (Spin Spin)'
+### U01010  [-]  message/MES_CMD_LIST:BRKCOMBO_08_2_POSITION
+JP: '地上\n(SPゲージ25％消費)'
+EN: 'Ground (Requires 25% SP Gauge)'
+### U01011  [-]  message/MES_CMD_LIST:BRKCOMBO_08_2_INPUT (+1)
+JP: '{BR} + {LA}'
+EN: '{BR} + {LA}'
+### U01012  [-]  message/MES_CMD_LIST:BRKCOMBO_08_3_SKILL
+JP: 'ジュトゥーバッツ\n⇒追撃ダッシュ'
+EN: "Je te bats! (I'll Strike You!)\n⇒Homing Dash"
+### U01013  [-]  message/MES_CMD_LIST:BRKCOMBO_08_4_SKILL
+JP: 'クチュール'
+EN: 'Couture (Sew)'
+### U01014  [-]  message/MES_CMD_LIST:BRKCOMBO_08_5_SKILL
+JP: 'シェーセレシャス\n⇒追撃ダッシュ'
+EN: "Chasse à la chasse (Chase 'Em Down!)\n⇒Homing Dash"
+### U01015  [-]  message/MES_CMD_LIST:KILLERMOVE_08_1_SKILL
+JP: 'ジュシーラ'
+EN: 'Je suis là ! (Over Here!)'
+### U01016  [-]  message/MES_CMD_LIST:KILLERMOVE_08_2_SKILL
+JP: 'モアサンブレ・ポージョリー'
+EN: 'Rassembler pour jouer (Gathering the Toys)'
+### U01017  [-]  message/MES_CMD_LIST:KILLERMOVE_08_3_SKILL
+JP: 'アーチクルデリヴライゾン'
+EN: 'Articles de livraison (Items on Delivery)'
+### U01018  [-]  message/MES_CMD_LIST:SUPERKILLERMOVE_08_1_SKILL
+JP: 'モンミニョン・プレタポルテ'
+EN: 'Mon mignon prêt-à-porter \n(My Cute Ready-made Clothes)'
+### U01019  [-]  message/MES_CMD_LIST:ARCANUM_08_1_SKILL
+JP: 'アブソリューヴーズ・アンパードナブル'
+EN: "Absolument, vous êtes impardonnable \n(I'll Never Forgive You)"
+### U01020  [-]  message/MES_CMD_LIST:ABILITY_08
+JP: 'EX分身攻撃\nSPゲージを25％消費して発動できる分身との連携攻撃\n攻撃後もコンボを繋げられる近接攻撃型とガードブレイク可能なブレイク攻撃型がある'
+EN: 'EX Clone Attack\nConduct clone attacks by using 25% of your SP gauge.\nCombos can be done using clone attacks, and some clone attacks can cause guard breaks.'
+### U01021  [-]  message/MES_CMD_LIST:ABILITYACTION_08_INDEX
+JP: '●EX分身攻撃 (SPゲージ25％消費)'
+EN: '●EX Clone Attack (Requires 25% SP Gauge)'
+### U01022  [-]  message/MES_CMD_LIST:CHARACTER_14-1
+JP: '満艦飾 マコ (喧嘩部極制服)'
+EN: 'Mako Mankanshoku (Fight Club Goku Uniform)'
+### U01023  [-]  message/MES_CMD_LIST:POINT_14_1
+JP: 'ちょっとヘンテコな動きが多いインファイター！\nガンガン攻めるほどテンションが上がってぐんぐんパワーアップ！'
+EN: "A close-in fighter with unusual moves!\nDon't just rush in, build tension for greater power!"
+### U01024  [-]  message/MES_CMD_LIST:ABILITY_14_1
+JP: 'テンション上がってパワーアップ！\n体力ゲージの下にあるマコのテンションレベルが高いほど移動や攻撃の性能が高くなる\nテンションは敵を吹っ飛ばす攻撃をたくさん当てると上がりやすく、\n逆に何度も吹っ飛ばされたりダウンしたりすると下がっていく'
+EN: "Raise your tension and power up!\nThe higher the tension level under Mako's life meter is, the better her movement, attacks, and abilities.\nIt goes up faster if you hit enemies with knockback attacks,\nand it decreases if you get knocked back or brought down."
+### U01025  [-]  message/MES_CMD_LIST:ABILITY_14_2
+JP: '転がりアクション\nステップ後のよろけ中にステップ入力をしたり、特定の攻撃後にころころ転がって移動を始める\n転がり中は移動・ジャンプ・攻撃が通常時とは違う性能に変化'
+EN: "Rolling Actions\nIf you sidestep while staggered after a sidestep, or use special attacks, you'll start rolling.\nMovement, jumps and attacks change while rolling."
+### U01026  [-]  message/MES_CMD_LIST:BUILDUP_14_1
+JP: '血威レベル1\nテンションレベルによるアクションの強化になんだかよくわからない効果が色々追加される\nテンションレベルが上がりやすく、かつ下がりにくくなる\nテンションレベル1～2の時、レベル3に上昇する'
+EN: 'Valor Level 1\nTension level improves actions and adds all sorts of baffling effects.\nTension level rises more easily and falls less.\nTension level 1 or 2 is boosted to 3.'
+### U01027  [-]  message/MES_CMD_LIST:BUILDUP_14_2
+JP: '血威レベル2\n必殺ブレイクが超必殺技にパワーアップ\nテンションレベル1～2の時、レベル3に上昇する'
+EN: 'Valor Level 2\nSpecial break attacks powered up to super attacks.\nTension level 1 or 2 is boosted to 3.'
+### U01028  [-]  message/MES_CMD_LIST:BUILDUP_14_3
+JP: '血威レベル3\n血威圧倒状態になり、SPゲージが自動上昇\nテンションレベルが最大になる\n戦維喪失奥義 解禁'
+EN: 'Valor Level 3\nEnter Bloody Valor Overpowered state and gain a boost to your SP gauge.\nTension level is maxed.\nSen-I-Soshitsu Secret Art unsealed.'
+### U01029  [-]  message/MES_CMD_LIST:ABILITYACTION_14_1_SKILL
+JP: '転がり移動'
+EN: 'Rolling Movement'
+### U01030  [-]  message/MES_CMD_LIST:ABILITYACTION_14_1_POSITION
+JP: 'ステップ後のよろけ中'
+EN: 'While staggered\nafter sidestep'
+### U01031  [-]  message/MES_CMD_LIST:ABILITYACTION_14_2_SKILL
+JP: '高速転がり移動'
+EN: 'Fast Rolling Movement'
+### U01032  [-]  message/MES_CMD_LIST:ABILITYACTION_14_2_POSITION
+JP: '転がり移動中'
+EN: 'While rolling'
+### U01033  [-]  message/MES_CMD_LIST:ABILITYACTION_14_3_SKILL
+JP: '転がりタックル'
+EN: 'Rolling Tackle'
+### U01034  [-]  message/MES_CMD_LIST:ABILITYACTION_14_3_POSITION
+JP: '高速転がり移動中'
+EN: 'During\nfast rolling movement'
+### U01035  [-]  message/MES_CMD_LIST:ABILITYACTION_14_4_SKILL
+JP: '転がりヒッププレス'
+EN: 'Rolling Hip Drop'
+### U01036  [-]  message/MES_CMD_LIST:ABILITYACTION_14_4_POSITION
+JP: '各転がり移動中'
+EN: 'While rolling'
+### U01037  [-]  message/MES_CMD_LIST:ATKCOMBO_14_1_SKILL
+JP: 'これはとうちゃんの分！\n⇒これはガッツの分！\n⇒最後は私の分！！'
+EN: 'This is for Dad!\n⇒This is for Guts!\n⇒And last is for me!'
+### U01038  [-]  message/MES_CMD_LIST:ATKCOMBO_14_2_SKILL
+JP: 'これはかあちゃんの分！\n⇒これはガッツの分！\n⇒これは頭の中の私の分！'
+EN: 'This is for Mom!\n⇒This is for Guts!\n⇒And this is for the me in my head!'
+### U01039  [-]  message/MES_CMD_LIST:ATKCOMBO_14_3_SKILL
+JP: 'これは又郎の分！\n⇒これはガッツの分！\n⇒これは私の心の流子ちゃんの分！'
+EN: 'This is for Mataro!\n⇒This is for Guts!\n⇒And this is for the Ryuko in my heart!'
+### U01040  [-]  message/MES_CMD_LIST:ATKCOMBO_14_4_SKILL
+JP: '空も飛べそうだよ！\n⇒これはガッツの分！\n⇒最後は私の分！！'
+EN: 'I think I can fly!\n⇒This is for Guts!\n⇒And last is for me!'
+### U01041  [-]  message/MES_CMD_LIST:ATKCOMBO_14_5_SKILL
+JP: '急には止まれません！'
+EN: "I can't make sudden stops!"
+### U01042  [-]  message/MES_CMD_LIST:ATKCOMBO_14_6_SKILL
+JP: 'さあ、私を受け止めて！'
+EN: 'Alright, try to catch me!'
+### U01043  [-]  message/MES_CMD_LIST:ATKCOMBO_14_6_POSITION (+2)
+JP: '転がりアクション中'
+EN: 'During rolling actions'
+### U01044  [-]  message/MES_CMD_LIST:SHTCOMBO_14_1_SKILL
+JP: '豪速球、いっくよ～！'
+EN: 'Here comes an ultra fastball!'
+### U01045  [-]  message/MES_CMD_LIST:SHTCOMBO_14_2_SKILL
+JP: 'どんどん投げちゃうよ'
+EN: 'Throw and throw and throw!'
+### U01046  [-]  message/MES_CMD_LIST:SHTCOMBO_14_3_SKILL
+JP: 'い～っぱい投げるよ'
+EN: 'Just keep on throwing!'
+### U01047  [-]  message/MES_CMD_LIST:SHTCOMBO_14_4_SKILL
+JP: 'てきとーに投げるよ'
+EN: 'Just throw at random!'
+### U01048  [-]  message/MES_CMD_LIST:SHTCOMBO_14_5_SKILL
+JP: '投げました！でもコケました！'
+EN: 'I threw! But I fell over!'
+### U01049  [-]  message/MES_CMD_LIST:SHTCOMBO_14_6_SKILL
+JP: '転んでもタダでは起きません！'
+EN: "If I fall, I won't get up normally!"
+### U01050  [-]  message/MES_CMD_LIST:BRKCOMBO_14_1_SKILL
+JP: 'テニス部で鍛えたフルスイング！'
+EN: 'Tennis club power stroke!'
+### U01051  [-]  message/MES_CMD_LIST:BRKCOMBO_14_2_SKILL
+JP: '鬼に金棒、マコに釘バット！'
+EN: 'Wings on a tiger! Mako with a nail bat!'
+### U01052  [-]  message/MES_CMD_LIST:BRKCOMBO_14_3_SKILL
+JP: 'バットも釘も打つものです！'
+EN: 'Bats and nails are made for hitting!'
+### U01053  [-]  message/MES_CMD_LIST:BRKCOMBO_14_4_SKILL
+JP: '人生は七転び八起き！'
+EN: 'Always rise after a fall!'
+### U01054  [-]  message/MES_CMD_LIST:KILLERMOVE_14_1_SKILL
+JP: 'この拳の痛みは私の心の痛みです！'
+EN: 'My fist hurts like my heart!'
+### U01055  [-]  message/MES_CMD_LIST:KILLERMOVE_14_2_SKILL
+JP: '喧嘩はなんでもあり！'
+EN: 'Anything goes in a fight!'
+### U01056  [-]  message/MES_CMD_LIST:KILLERMOVE_14_3_SKILL
+JP: 'なんだかよくわからないラ～ッシュ'
+EN: "I don't really get it rush!"
+### U01057  [-]  message/MES_CMD_LIST:SUPERKILLERMOVE_14_1_SKILL
+JP: 'なんだかよくわからないすっごいラ～ッシュ'
+EN: "I don't really get it mega rush!"
+### U01058  [-]  message/MES_CMD_LIST:ARCANUM_14_1_SKILL
+JP: 'これが本気の満艦飾マコ！！'
+EN: 'This is what Mako Mankanshoku can do!'
+### U01059  [-]  message/MES_CMD_LIST:CHARACTER_15-1
+JP: 'ヌーディストビーチ (DTR)'
+EN: 'Nudist Beach (DTR)'
+### U01060  [-]  message/MES_CMD_LIST:POINT_15_1
+JP: '二人一組、変則チームの大型ロボ！\n動きは重たいが遠近問わず戦えるマルチレンジなキャラクター'
+EN: 'Giant robot team!\nMulti-range characters. Equally effective from short or long distances.'
+### U01061  [-]  message/MES_CMD_LIST:BUILDUP_15_1
+JP: '血威レベル1\n武器を用いたアクションの性能強化\nステップや追尾ダッシュに一定のダメージを耐えるアーマーが付与される'
+EN: 'Valor Level 1\nEnhances weapon actions.\nProvides armor that prevents some damage when sidestepping and performing pursuit dashes.'
+### U01062  [-]  message/MES_CMD_LIST:ABILITY_15
+JP: '手榴弾\nブレイク攻撃が初段で手榴弾を設置し、追加入力で起爆させる設置技となっている\n投げた手榴弾を当ててもガードブレイクできないが、爆発でガードブレイクを狙える\n手榴弾は最大10個まで設置でき、投げる際に方向入力しておくことで方向や距離の投げ分けも可能'
+EN: 'Grenade\nA break attack that places a grenade with the initial input and detonates it with a subsequent input.\nHitting an opponent with a thrown grenade will not break their guard, but detonating it can.\nYou can have up to ten grenades out, and can control the direction and distance you throw them.'
+### U01063  [-]  message/MES_CMD_LIST:ATKCOMBO_15_1_SKILL
+JP: 'ジッパーンチ\n⇒スッパダガー'
+EN: 'Zipper Punch\n⇒ Nu-dagger'
+### U01064  [-]  message/MES_CMD_LIST:ATKCOMBO_15_1_INPUT
+JP: '{CA}{CA} ⇒ {CA}'
+EN: '{CA}{CA}\u3000⇒\u3000{CA}'
+### U01065  [-]  message/MES_CMD_LIST:ATKCOMBO_15_2_SKILL
+JP: 'ビューティフルMKSG\n⇒マルハダガー'
+EN: 'Beautiful MKSG\n⇒ Nake-dagger'
+### U01066  [-]  message/MES_CMD_LIST:ATKCOMBO_15_3_SKILL
+JP: 'ナイスヒップ\n⇒スッポンボン'
+EN: 'Nice Butt\n⇒ Au Naturel'
+### U01067  [-]  message/MES_CMD_LIST:ATKCOMBO_15_4_SKILL
+JP: 'スーツノーセンキュー'
+EN: 'No Suit Please'
+### U01068  [-]  message/MES_CMD_LIST:ATKCOMBO_15_5_SKILL
+JP: 'ローリングヌーディスト'
+EN: 'Rolling Nudist'
+### U01069  [-]  message/MES_CMD_LIST:SHTCOMBO_15_1_SKILL
+JP: 'チャコペンミサイル・アース'
+EN: 'Marking Pencil Missile (Earth)'
+### U01070  [-]  message/MES_CMD_LIST:SHTCOMBO_15_2_SKILL
+JP: 'ミシンガン・アース\n⇒リッパーライフル・アース'
+EN: 'Machine Gun (Earth)\n⇒ Ripper Rifle (Earth)'
+### U01071  [-]  message/MES_CMD_LIST:SHTCOMBO_15_3_SKILL
+JP: 'チャコペンミサイル・スカイ'
+EN: 'Marking Pencil Missile (Sky)'
+### U01072  [-]  message/MES_CMD_LIST:SHTCOMBO_15_4_SKILL
+JP: 'ミシンガン・スカイ\n⇒チャコペンミサイル・アース'
+EN: 'Machine Gun (Sky)\n⇒ Marking Pencil Missile (Earth)'
+### U01073  [-]  message/MES_CMD_LIST:SHTCOMBO_15_5_SKILL
+JP: 'ミシンガン・ダッシュ\n⇒リッパーライフル・アース'
+EN: 'Machine Gun (Dash)\n⇒ Ripper Rifle (Earth)'
+### U01074  [-]  message/MES_CMD_LIST:BRKCOMBO_15_1_SKILL
+JP: 'ボビン型手榴弾・アース\n⇒テイクオフ！(※服を脱ぐ)'
+EN: 'Bobbin Grenade (Earth)\n⇒ Take It Off! (Remove Clothing)'
+### U01075  [-]  message/MES_CMD_LIST:BRKCOMBO_15_1_INPUT (+1)
+JP: '{BR} ⇒ {BR}連打'
+EN: '{BR}\u3000⇒\u3000Mash {BR}'
+### U01076  [-]  message/MES_CMD_LIST:BRKCOMBO_15_2_SKILL
+JP: 'ボビン型手榴弾・スカイ\n⇒プルオフ！(※服を脱ぐ)'
+EN: 'Bobbin Grenade (Sky)\n⇒ Pull It Off! (Remove Clothing)'
+### U01077  [-]  message/MES_CMD_LIST:BRKCOMBO_15_3_SKILL
+JP: 'ボビン型手榴弾・トリプル\n⇒キックオフ！(※服を脱ぐ)'
+EN: 'Bobbin Grenade (Triple)\n⇒ Kick It Off! (Remove Clothing)'
+### U01078  [-]  message/MES_CMD_LIST:BRKCOMBO_15_3_INPUT
+JP: '{BR} ⇒ {BR}'
+EN: '{BR}\u3000⇒ {BR}'
+### U01079  [-]  message/MES_CMD_LIST:BRKCOMBO_15_4_SKILL
+JP: 'キャストオフ！(※服を脱ぐ)'
+EN: 'Cast It Off! (Remove Clothing)'
+### U01080  [-]  message/MES_CMD_LIST:BRKCOMBO_15_4_POSITION
+JP: '地上/空中\n(設置手榴弾がある時)'
+EN: 'Ground/Aerial\n(When grenade(s) are set.)'
+### U01081  [-]  message/MES_CMD_LIST:BRKCOMBO_15_4_INPUT
+JP: '{GD} + {BR}'
+EN: '{GD} + {BR}'
+### U01082  [-]  message/MES_CMD_LIST:KILLERMOVE_15_1_SKILL
+JP: 'チビグレートマッパダガー'
+EN: 'Lesser Great Disrobe-dagger'
+### U01083  [-]  message/MES_CMD_LIST:KILLERMOVE_15_2_SKILL
+JP: 'ヌーディストビーチ総決算'
+EN: 'Nudist Beach Inventory'
+### U01084  [-]  message/MES_CMD_LIST:KILLERMOVE_15_3_SKILL
+JP: 'セクシーエクスプロージョン\n⇒キャストオフ！(※服を脱ぐ)'
+EN: 'Sexy Explosion\n⇒ Cast It Off! (Remove Clothing)'
+### U01085  [-]  message/MES_CMD_LIST:KILLERMOVE_15_3_INPUT
+JP: '{SP} + {BR}\n⇒{BR}'
+EN: '{SP} + {BR}\n⇒{BR}'
+### U01086  [-]  message/MES_CMD_LIST:SUPERKILLERMOVE_15_1_SKILL
+JP: 'ノーヌードノーライフ'
+EN: 'No Nude, No Life'
+### U01087  [-]  message/MES_CMD_LIST:ARCANUM_15_1_SKILL
+JP: 'ヌードトゥハート\u3000ハートトゥヌード'
+EN: 'Nude to Heart, Heart to Nude'
+### U01088  [-]  message/MES_COMMON:NETWORK_ERROR_000
+JP: '異常なし'
+EN: 'No errors.'
+### U01089  [-]  message/MES_COMMON:NETWORK_ERROR_001
+JP: 'ネットワークエラーが発生しました。'
+EN: 'An unknown network error has occurred.'
+### U01090  [-]  message/MES_COMMON:NETWORK_ERROR_002
+JP: 'ネットワークに接続されていません。'
+EN: 'Not connected to the network.'
+### U01091  [-]  message/MES_COMMON:NETWORK_ERROR_003
+JP: 'ネットワークが切断されました。'
+EN: 'The connection has been terminated.'
+### U01092  [-]  message/MES_COMMON:NETWORK_ERROR_004
+JP: 'PlayStation™Networkにサインインしてください。'
+EN: 'Please sign in to PlayStation™Network.'
+### U01093  [-]  message/MES_COMMON:NETWORK_ERROR_004_STEAM
+JP: 'Steamでサインインを行ってください。'
+EN: 'Please sign in to your Steam account.'
+### U01094  [-]  message/MES_COMMON:NETWORK_ERROR_005
+JP: 'サーバーメンテナンス中です。'
+EN: 'Server is currently under maintenance.'
+### U01095  [-]  message/MES_COMMON:NETWORK_ERROR_006
+JP: 'あなたのPlayStation™Networkのアカウントは\n年齢制限のためネットワーク機能を利用できません。'
+EN: 'You are unable to use the network functions due to the age setting on your Account of PlayStation™Network.'
+### U01096  [-]  message/MES_COMMON:NETWORK_ERROR_007
+JP: 'この機能をご利用になるには\nPlayStationⓇPlusに加入する必要があります。'
+EN: 'You will need to enroll into PlayStation®Plus in order to use this function.'
+### U01097  [-]  message/MES_COMMON:NETWORK_ERROR_008
+JP: '新しいバージョンのシステムソフトウェアアップデートファイルが存在するため、\nネットワーク機能を利用できません。\nシステムソフトウェアのアップデートを行ってください。'
+EN: 'You are unable to use the network functions. A new version of the system software update exists. Please update your system software.'
+### U01098  [-]  message/MES_COMMON:NETWORK_ERROR_009
+JP: '新しいバージョンのパッチパッケージが存在するため、\nネットワーク機能を利用できません。\n最新パッチのインストールを行ってください。'
+EN: 'You are unable to use the network functions. A new patch exists. Please install the latest patch.'
+### U01099  [-]  message/MES_COMMON:NETWORK_ERROR_100
+JP: 'ルームに空きがありませんでした。'
+EN: 'The room is full.'
+### U01100  [-]  message/MES_COMMON:NETWORK_ERROR_101
+JP: 'ルームを見失いました。'
+EN: 'Disconnected from the room.'
+### U01101  [-]  message/MES_COMMON:NETWORK_ERROR_102
+JP: '対戦相手からの応答がなくなりました。'
+EN: 'The opponent is not responding.'
+### U01102  [-]  message/MES_COMMON:NETWORK_ERROR_103
+JP: 'このルームは解散されました。'
+EN: 'This room has been disbanded.'
+### U01103  [-]  message/MES_COMMON:NETWORK_ERROR_104
+JP: 'ルームが見つかりませんでした。\n時間を空ける、条件を変えるなどして再検索が必要です。'
+EN: 'Room not found. Please try again later or change your search conditions.'
+### U01104  [-]  message/MES_COMMON:NETWORK_ERROR_105
+JP: 'パスワードが違います。'
+EN: 'The password is incorrect.'
+### U01105  [-]  message/MES_COMMON:NETWORK_ERROR_200
+JP: '通信処理に失敗しました。'
+EN: 'Failed to connect.'
+### U01106  [-]  message/MES_COMMON:NETWORK_ERROR_201
+JP: 'ダウンロードに失敗しました。'
+EN: 'Failed to download.'
+### U01107  [-]  message/MES_COMMON:NETWORK_ERROR_202
+JP: 'アップロードに失敗しました。'
+EN: 'Failed to upload.'
+### U01108  [-]  message/MES_COMMON:NETWORK_ERROR_203
+JP: '削除に失敗しました。'
+EN: 'Failed to delete.'
+### U01109  [-]  message/MES_COMMON:NETWORK_ERROR_204
+JP: '取得に失敗しました。'
+EN: 'Failed to retrieve data.'
+### U01110  [-]  message/MES_COMMON:NETWORK_ERROR_205
+JP: 'データは未登録です。'
+EN: 'The data is unregistered.'
+### U01111  [-]  message/MES_COMMON:NETWORK_ERROR_206
+JP: 'リプレイは100個以上保存できません。'
+EN: 'You can only save 100 replays.'
+### U01112  [-]  message/MES_COMMON:NETWORK_ERROR_300
+JP: 'ランキングスコアの取得に失敗しました。'
+EN: 'Failed to retrieve ranking score.'
+### U01113  [-]  message/MES_COMMON:NETWORK_ERROR_301
+JP: 'リプレイ登録に失敗しました。'
+EN: 'Failed to register replay.'
+### U01114  [-]  message/MES_COMMON:NETWORK_ERROR_302
+JP: 'ランキングボードの取得に失敗しました。'
+EN: 'Failed to retrieve leaderboard data.'
+### U01115  [-]  message/MES_COMMON:NETWORK_ERROR_303
+JP: 'リプレイの取得に失敗しました。'
+EN: 'Failed to retrieve replay.'
+### U01116  [-]  message/MES_COMMON:NETWORK_ERROR_400
+JP: 'このリプレイデータは保護されているため削除できません。'
+EN: 'This replay data cannot be deleted because it is protected.'
+### U01117  [-]  message/MES_COMMON:NETWORK_ERROR_401
+JP: 'ネットワークにアップロードできるリプレイデータは3つまでです。\nこのデータをアップする場合はすでに上げているデータを削除してください。'
+EN: 'You can upload up to 3 replays to the network. You must delete one of your uploaded replays before uploading this one.'
+### U01118  [-]  message/MES_COMMON:NETWORK_ERROR_402
+JP: 'リプレイファイルが破損しているため読み込みに失敗しました。再度試みるか削除してください。'
+EN: 'The file is corrupted and cannot be read. Please try again or delete the file.'
+### U01119  [-]  message/MES_COMMON:NETWORK_ERROR_403
+JP: 'リプレイデータが見つからないため読み込みに失敗しました。再度試みるか削除してください。'
+EN: 'The replay data was not found. Please try again or delete the file.'
+### U01120  [-]  message/MES_COMMON:NETWORK_ERROR_404
+JP: 'アップロードしているリプレイを削除する場合はネットワークに接続してください。'
+EN: 'Please connect to the network to delete an uploaded replay.'
+### U01121  [-]  message/MES_COMMON:NETWORK_ERROR_405
+JP: '選択されたスロットのリプレイデータがぞんざいしません。再度リストを読み直してみてください。'
+EN: 'The replay data in the selected slot does not exist. Please try reloading the list.'
+### U01122  [-]  message/MES_COMMON:NETWORK_ERROR_406
+JP: 'リプレイデータのゲームバージョンが現在のゲームバージョンと一致しないため、\n再生することができません。'
+EN: 'The replay cannot be played because its game version does not match the current game version.'
+### U01123  [-]  message/MES_COMMON:NETWORK_ERROR_407
+JP: '180秒を超えるバトル、SHARE機能が不許可になっているバトルはリプレイに保存できません。'
+EN: 'You may not save battles that exceed 180 seconds in length or those that prohibit the SHARE function.'
+### U01124  [-]  message/MES_COMMON:NETWORK_ERROR_407_STEAM
+JP: '180秒を超えるバトルはリプレイに保存できません。'
+EN: 'Battles lasting more than 180 seconds cannot be saved for replay.'
+### U01125  [-]  message/MES_COMMON:NETWORK_ERROR_408
+JP: 'すでに保存されています。'
+EN: "You've already saved this data."
+### U01126  [-]  message/MES_COMMON:NETWORK_ERROR_900
+JP: '不明なネットワークエラーが発生しました。'
+EN: 'An unknown network error has occurred.'
+### U01127  [-]  message/MES_COMMON:NETWORK_ERROR_901
+JP: 'この先の画面は現在作業中のため前の画面に戻します。'
+EN: 'The next screen is under maintenance. Returning to the previous screen.'
+### U01128  [-]  message/MES_COMMON:NETWORK_ERROR_902
+JP: 'ネットワーク接続がされていないため、ダミー情報を使って動作させます。'
+EN: 'Since you are not connected to the network, dummy info will be used.'
+### U01129  [-]  message/MES_COMMON:BTN_ENTER_PS4 (+2)
+JP: '○'
+EN: '○'
+### U01130  [-]  message/MES_COMMON:BTN_CANCEL_PS4 (+2)
+JP: '×'
+EN: '×'
+### U01131  [-]  message/MES_COMMON:BTN_SQU_PS4
+JP: '□'
+EN: '□'
+### U01132  [-]  message/MES_COMMON:BTN_TRI_PS4
+JP: '△'
+EN: '△'
+### U01133  [-]  message/MES_COMMON:BTN_LEFT_PS4 (+1)
+JP: '←'
+EN: '←'
+### U01134  [-]  message/MES_COMMON:BTN_RIGHT_PS4 (+1)
+JP: '→'
+EN: '→'
+### U01135  [-]  message/MES_COMMON:BTN_UP_PS4 (+1)
+JP: '↑'
+EN: '↑'
+### U01136  [-]  message/MES_COMMON:BTN_DOWN_PS4 (+1)
+JP: '↓'
+EN: '↓'
+### U01137  [-]  message/MES_COMMON:BTN_L1_PS4
+JP: 'L1'
+EN: 'L1'
+### U01138  [-]  message/MES_COMMON:BTN_L2_PS4
+JP: 'L2'
+EN: 'L2'
+### U01139  [-]  message/MES_COMMON:BTN_L3_PS4 (+2)
+JP: 'L3'
+EN: 'L3'
+### U01140  [-]  message/MES_COMMON:BTN_LSTICK_PS4 (+1)
+JP: '左スティック'
+EN: 'Left Stick'
+### U01141  [-]  message/MES_COMMON:BTN_R1_PS4
+JP: 'R1'
+EN: 'R1'
+### U01142  [-]  message/MES_COMMON:BTN_R2_PS4
+JP: 'R2'
+EN: 'R2'
+### U01143  [-]  message/MES_COMMON:BTN_R3_PS4 (+2)
+JP: 'R3'
+EN: 'R3'
+### U01144  [-]  message/MES_COMMON:BTN_RSTICK_PS4 (+1)
+JP: '右スティック'
+EN: 'Right Stick'
+### U01145  [-]  message/MES_COMMON:BTN_START_PS4
+JP: 'OPTIONS'
+EN: 'OPTIONS'
+### U01146  [-]  message/MES_COMMON:BTN_SELECT_PS4
+JP: 'SHARE'
+EN: 'SHARE'
+### U01147  [-]  message/MES_COMMON:BTN_LR_PS4 (+3)
+JP: '←→'
+EN: '←→'
+### U01148  [-]  message/MES_COMMON:BTN_UD_PS4 (+2)
+JP: '↑↓'
+EN: '↑↓'
+### U01149  [-]  message/MES_COMMON:BTN_RSTICK_LR_PS4 (+1)
+JP: '右スティック←→'
+EN: 'Right Stick←→'
+### U01150  [-]  message/MES_COMMON:BTN_RSTICK_UD_PS4 (+1)
+JP: '右スティック↑↓'
+EN: 'Right Stick↑↓'
+### U01151  [-]  message/MES_COMMON:BTN_L1_PLUS_RSTICK_UD_PS4
+JP: 'L1+右スティック↑↓'
+EN: 'L1+Right Stick↑↓'
+### U01152  [-]  message/MES_COMMON:BTN_L2_OR_R2_PS4
+JP: 'L2/R2'
+EN: 'L2/R2'
+### U01153  [-]  message/MES_COMMON:BTN_CANCEL_PRESS_PS4
+JP: '× 長押し'
+EN: 'Hold the × button'
+### U01154  [-]  message/MES_COMMON:BTN_OPTION_PRESS_PS4
+JP: '△ 長押し'
+EN: 'Hold the △ button'
+### U01155  [-]  message/MES_COMMON:BTN_ENTER_XBOX (+1)
+JP: 'B'
+EN: 'B'
+### U01156  [-]  message/MES_COMMON:BTN_CANCEL_XBOX (+2)
+JP: 'A'
+EN: 'A'
+### U01157  [-]  message/MES_COMMON:BTN_SQU_XBOX
+JP: 'X'
+EN: 'X'
+### U01158  [-]  message/MES_COMMON:BTN_TRI_XBOX
+JP: 'Y'
+EN: 'Y'
+### U01159  [-]  message/MES_COMMON:BTN_L1_XBOX
+JP: 'LB'
+EN: 'LB'
+### U01160  [-]  message/MES_COMMON:BTN_L2_XBOX
+JP: 'LT'
+EN: 'LT'
+### U01161  [-]  message/MES_COMMON:BTN_R1_XBOX
+JP: 'RB'
+EN: 'RB'
+### U01162  [-]  message/MES_COMMON:BTN_R2_XBOX
+JP: 'RT'
+EN: 'RT'
+### U01163  [-]  message/MES_COMMON:BTN_START_XBOX
+JP: 'START'
+EN: 'START'
+### U01164  [-]  message/MES_COMMON:BTN_SELECT_XBOX
+JP: 'BACK'
+EN: 'BACK'
+### U01165  [-]  message/MES_COMMON:BTN_L1_PLUS_RSTICK_UD_XBOX
+JP: 'LB+右スティック↑↓'
+EN: 'LB+Right Stick↑↓'
+### U01166  [-]  message/MES_COMMON:BTN_L2_OR_R2_XBOX
+JP: 'LT/RT'
+EN: 'LT/RT'
+### U01167  [-]  message/MES_COMMON:BTN_CANCEL_PRESS_XBOX
+JP: 'A 長押し'
+EN: 'Hold the A Button'
+### U01168  [-]  message/MES_COMMON:BTN_OPTION_PRESS_XBOX
+JP: 'Y 長押し'
+EN: 'Hold the Y Button'
+### U01169  [-]  message/MES_COMMON:BTN_ENTER_KB
+JP: 'ENTER'
+EN: 'ENTER'
+### U01170  [-]  message/MES_COMMON:BTN_CANCEL_KB
+JP: 'BS'
+EN: 'BS'
+### U01171  [-]  message/MES_COMMON:BTN_CIR_KB
+JP: 'O'
+EN: 'O'
+### U01172  [-]  message/MES_COMMON:BTN_X_KB
+JP: 'J'
+EN: 'J'
+### U01173  [-]  message/MES_COMMON:BTN_SQU_KB
+JP: 'U'
+EN: 'U'
+### U01174  [-]  message/MES_COMMON:BTN_TRI_KB
+JP: 'I'
+EN: 'I'
+### U01175  [-]  message/MES_COMMON:BTN_RIGHT_KB
+JP: 'D'
+EN: 'D'
+### U01176  [-]  message/MES_COMMON:BTN_UP_KB
+JP: 'W'
+EN: 'W'
+### U01177  [-]  message/MES_COMMON:BTN_DOWN_KB
+JP: 'S'
+EN: 'S'
+### U01178  [-]  message/MES_COMMON:BTN_L1_KB
+JP: 'Q'
+EN: 'Q'
+### U01179  [-]  message/MES_COMMON:BTN_L2_KB
+JP: 'E'
+EN: 'E'
+### U01180  [-]  message/MES_COMMON:BTN_LSTICK_KB
+JP: 'WASD'
+EN: 'WASD'
+### U01181  [-]  message/MES_COMMON:BTN_R1_KB
+JP: 'N'
+EN: 'N'
+### U01182  [-]  message/MES_COMMON:BTN_R2_KB
+JP: 'M'
+EN: 'M'
+### U01183  [-]  message/MES_COMMON:BTN_RSTICK_KB
+JP: '↑↓←→'
+EN: '↑↓←→'
+### U01184  [-]  message/MES_COMMON:BTN_START_KB
+JP: 'SPACE'
+EN: 'SPACE'
+### U01185  [-]  message/MES_COMMON:BTN_LR_KB
+JP: 'AD'
+EN: 'AD'
+### U01186  [-]  message/MES_COMMON:BTN_UD_KB
+JP: 'WS'
+EN: 'WS'
+### U01187  [-]  message/MES_COMMON:BTN_L1_PLUS_RSTICK_UD_KB
+JP: 'Q+↑↓'
+EN: 'Q+↑↓'
+### U01188  [-]  message/MES_COMMON:BTN_L2_OR_R2_KB
+JP: 'E/M'
+EN: 'E/M'
+### U01189  [-]  message/MES_COMMON:BTN_CANCEL_PRESS_KB
+JP: 'BS 長押し'
+EN: 'Hold the BS Button'
+### U01190  [-]  message/MES_COMMON:BTN_OPTION_PRESS_KB
+JP: 'I 長押し'
+EN: 'Hold the I Button'
+### U01191  [-]  message/MES_COMMON:KEYDESC_DECISION
+JP: '決定'
+EN: 'Enter'
+### U01192  [-]  message/MES_COMMON:KEYDESC_BACK (+1)
+JP: '戻る'
+EN: 'Return'
+### U01193  [-]  message/MES_COMMON:KEYDESC_OPTION (+2)
+JP: 'オプション'
+EN: 'Options'
+### U01194  [-]  message/MES_COMMON:KEYDESC_START
+JP: '開始'
+EN: 'Select'
+### U01195  [-]  message/MES_COMMON:KEYDESC_END (+1)
+JP: '終了'
+EN: 'End'
+### U01196  [-]  message/MES_COMMON:KEYDESC_OPEN
+JP: '開く'
+EN: 'Open'
+### U01197  [-]  message/MES_COMMON:KEYDESC_CLOSE (+1)
+JP: '閉じる'
+EN: 'Close'
+### U01198  [-]  message/MES_COMMON:KEYDESC_NEXT
+JP: '次へ'
+EN: 'Next'
+### U01199  [-]  message/MES_COMMON:KEYDESC_PLAY
+JP: '再生'
+EN: 'Play'
+### U01200  [-]  message/MES_COMMON:KEYDESC_PAUSE
+JP: '一時停止'
+EN: 'Pause'
