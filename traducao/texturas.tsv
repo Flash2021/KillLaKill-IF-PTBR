@@ -8,14 +8,14 @@ mtex_MainMenu	PIC_MAIN_FONT_PRA_OFF_00	PRÁTICA
 mtex_MainMenu	PIC_MAIN_FONT_PRA_ON_00	PRÁTICA
 mtex_MainMenu	PIC_MAIN_FONT_GALL_OFF_00	GALERIA
 mtex_MainMenu	PIC_MAIN_FONT_GALL_ON_00	GALERIA
-mtex_MainMenu	PIC_FONT_VS_FREE_ON_00	BATALHA LIVRE	f=anton
-mtex_MainMenu	PIC_FONT_VS_ONLINE_ON_00	PARTIDA DE JOGADORES	f=anton
-mtex_MainMenu	PIC_FONT_VS_RANKING_ON_00	PARTIDA RANQUEADA	f=anton
-mtex_MainMenu	PIC_FONT_VS_TOURNAMENT_ON_00	SOBREVIVÊNCIA	f=anton
-mtex_MainMenu	PIC_PRA_FONT_CO_00	DESAFIO COVERS	f=anton
-mtex_MainMenu	PIC_PRA_FONT_TOUR_00	VITÓRIAS SEGUIDAS	f=anton
-mtex_MainMenu	PIC_PRA_FONT_TRA_00	TREINO	f=anton
-mtex_MainMenu	PIC_PRA_FONT_TUTO_00	TUTORIAL	f=anton
+mtex_MainMenu	PIC_FONT_VS_FREE_ON_00	BATALHA LIVRE	f=cond
+mtex_MainMenu	PIC_FONT_VS_ONLINE_ON_00	PARTIDA DE JOGADORES	f=cond
+mtex_MainMenu	PIC_FONT_VS_RANKING_ON_00	PARTIDA RANQUEADA	f=cond
+mtex_MainMenu	PIC_FONT_VS_TOURNAMENT_ON_00	SOBREVIVÊNCIA	f=cond
+mtex_MainMenu	PIC_PRA_FONT_CO_00	DESAFIO COVERS	f=cond
+mtex_MainMenu	PIC_PRA_FONT_TOUR_00	VITÓRIAS SEGUIDAS	f=cond
+mtex_MainMenu	PIC_PRA_FONT_TRA_00	TREINO	f=cond
+mtex_MainMenu	PIC_PRA_FONT_TUTO_00	TUTORIAL	f=cond
 mtex_BattleMenu	PIC_FONT_VS_CPU_ON_00	VS\nCPU
 # ---- HUD de batalha
 mtex_ActionHud_Base	OPE_SP0_00	ESPECIAL CORPO A CORPO	f=montb
@@ -24,74 +24,74 @@ mtex_ActionHud_Base	OPE_SP2_00	ESPECIAL À DISTÂNCIA	f=montb
 mtex_ActionHud_Base	OPE_SP2_01	SUPERESPECIAL À DISTÂNCIA	f=montb
 mtex_ActionHud_Base	OPE_SP4_00	BREAK ESPECIAL	f=montb
 mtex_ActionHud_Base	OPE_SP4_01	BREAK SUPERESPECIAL	f=montb
-mtex_ActionHud_Base	PIC_FONT_COMMANDLIST_00	LISTA DE COMANDOS
-mtex_ActionHud_Base	PIC_FONT_DIF_RE_00	MUDAR DIFICULDADE E TENTAR DE NOVO
-mtex_ActionHud_Base	PIC_FONT_TRA_OP_00	OPÇÕES DE TREINO
-mtex_ActionHud_Base	PIC_OP_FONT_MUBOSHI_OFF_00	SEM ESTRELA
-mtex_ActionHud_Base	PIC_OP_FONT_MUBOSHI_ON_00	SEM ESTRELA
+mtex_ActionHud_Base	PIC_FONT_COMMANDLIST_00	LISTA DE COMANDOS	f=bruta
+mtex_ActionHud_Base	PIC_FONT_DIF_RE_00	MUDAR DIFICULDADE E TENTAR DE NOVO	f=bruta
+mtex_ActionHud_Base	PIC_FONT_TRA_OP_00	AJUSTES DE TREINO	f=bruta
+mtex_ActionHud_Base	PIC_OP_FONT_MUBOSHI_OFF_00	SEM ESTRELA	f=bruta
+mtex_ActionHud_Base	PIC_OP_FONT_MUBOSHI_ON_00	SEM ESTRELA	f=bruta
 mtex_ActionHud_Challenge	PIC_FONT_BG_KYOUTEKI_01	SURGE UM INIMIGO PODEROSO	f=monti
-mtex_ActionHud_Challenge	PIC_FONT_CO_KILL_00	ABATES
+mtex_ActionHud_Challenge	PIC_FONT_CO_KILL_00	ABATES	f=bruta
 mtex_ActionHud_Challenge	PIC_FONT_DAM_HO_00	AJUSTE DE DANO
 mtex_ActionHud_Challenge	PIC_FONT_IN_DIF_00	DIFICULDADE
-mtex_ActionHud_Challenge	PIC_FONT_IN_HITOTUBOSHI_00	UMA ESTRELA	f=anton
-mtex_ActionHud_Challenge	PIC_FONT_IN_HUTATUBOSHI_00	DUAS ESTRELAS	f=anton
-mtex_ActionHud_Challenge	PIC_FONT_IN_MITUBOSHI_00	TRÊS ESTRELAS	f=anton
-mtex_ActionHud_Challenge	PIC_FONT_IN_MUBOSHI_00	SEM ESTRELA	f=anton
+mtex_ActionHud_Challenge	PIC_FONT_IN_HITOTUBOSHI_00	UMA ESTRELA	f=brutacond
+mtex_ActionHud_Challenge	PIC_FONT_IN_HUTATUBOSHI_00	DUAS ESTRELAS	f=brutacond
+mtex_ActionHud_Challenge	PIC_FONT_IN_MITUBOSHI_00	TRÊS ESTRELAS	f=brutacond
+mtex_ActionHud_Challenge	PIC_FONT_IN_MUBOSHI_00	SEM ESTRELA	f=brutacond
 mtex_ActionHud_Challenge	PIC_FONT_KE_LEV_00	NÍVEL DE KETSUI
 mtex_ActionHud_Network	PIC_FONT_IN_DANI_00	GRADUAÇÃO
 mtex_ActionHud_Network	PIC_FONT_IN_GATI_00	CONTAGEM DE FIOS
-mtex_ActionHud_Network	PIC_FONT_IN_DANI1_00	RECRUTA DE 3ª CLASSE	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI2_00	RECRUTA DE 2ª CLASSE	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI3_00	RECRUTA DE 1ª CLASSE	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI4_00	RESERVA	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI5_00	TITULAR	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI6_00	VICE-PRESIDENTE DO CLUBE	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI7_00	PRESIDENTE\nDO CLUBE	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI8_00	MAJOR	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI9_00	TENENTE-CORONEL	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI10_00	CORONEL	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI11_00	GENERAL DE BRIGADA	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI12_00	GENERAL DE DIVISÃO	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI13_00	GENERAL DE EXÉRCITO	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI14_00	ELITE DOS QUATRO	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI15_00	PRESIDENTE DO\nCONSELHO ESTUDANTIL	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI16_00	PRESIDENTE HONORÁRIO\nDO CONSELHO	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_DANI17_00	PRESIDENTE ETERNO\nDO CONSELHO	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_HITOTUBOSHI_00	UMA ESTRELA	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_HUTATUBOSHI_00	DUAS ESTRELAS	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_MITUBOSHI_00	TRÊS ESTRELAS	f=anton
-mtex_ActionHud_Network	PIC_FONT_IN_MUBOSHI_00	SEM ESTRELA	f=anton
+mtex_ActionHud_Network	PIC_FONT_IN_DANI1_00	RECRUTA DE 3ª CLASSE	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI2_00	RECRUTA DE 2ª CLASSE	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI3_00	RECRUTA DE 1ª CLASSE	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI4_00	RESERVA	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI5_00	TITULAR	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI6_00	VICE-PRESIDENTE DO CLUBE	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI7_00	PRESIDENTE\nDO CLUBE	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI8_00	MAJOR	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI9_00	TENENTE-CORONEL	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI10_00	CORONEL	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI11_00	GENERAL DE BRIGADA	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI12_00	GENERAL DE DIVISÃO	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI13_00	GENERAL DE EXÉRCITO	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI14_00	ELITE DOS QUATRO	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI15_00	PRESIDENTE DO\nCONSELHO ESTUDANTIL	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI16_00	PRESIDENTE HONORÁRIO\nDO CONSELHO	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_DANI17_00	PRESIDENTE ETERNO\nDO CONSELHO	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_HITOTUBOSHI_00	UMA ESTRELA	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_HUTATUBOSHI_00	DUAS ESTRELAS	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_MITUBOSHI_00	TRÊS ESTRELAS	f=brutacond
+mtex_ActionHud_Network	PIC_FONT_IN_MUBOSHI_00	SEM ESTRELA	f=brutacond
 mtex_ActionHud_Training	PIC_FONT_COMBO_00	DANO DO COMBO
 mtex_ActionHud_Training	PIC_FONT_DA_00	DANO
 mtex_ActionHud_Training	PIC_FONT_SA_COMBO_DA_00	DANO MÁXIMO DO COMBO
 mtex_ActionHud_Tutorial	PIC_FONT_COMP_00	CONCLUÍDO
 mtex_ActionHud_Tutorial	PIC_NAME_IORI_00_00	PRESIDENTE DO CLUBE DE COSTURA
-mtex_action_font	AC_CUT_FONT_P1_00_00	CONTRA-ATAQUE	f=anton
-mtex_action_font	AC_CUT_FONT_P1_01_00	QUEBRA DE DEFESA	f=anton
-mtex_action_font	AC_CUT_FONT_P2_00_00	CONTRA-ATAQUE	f=anton
-mtex_action_font	AC_CUT_FONT_P2_01_00	QUEBRA DE DEFESA	f=anton
+mtex_action_font	AC_CUT_FONT_P1_00_00	CONTRA-ATAQUE	f=brutacond
+mtex_action_font	AC_CUT_FONT_P1_01_00	QUEBRA DE DEFESA	f=brutacond
+mtex_action_font	AC_CUT_FONT_P2_00_00	CONTRA-ATAQUE	f=brutacond
+mtex_action_font	AC_CUT_FONT_P2_01_00	QUEBRA DE DEFESA	f=brutacond
 # ---- resultados
-mtex_ActionResult	PIC_CO_RES_KILL_00_00	ABATES
-mtex_ActionResult	PIC_CO_RES_KILL_TIME_00_00	TEMPO DE ABATE
-mtex_ActionResult	PIC_FONT_CHAP_00	EPISÓDIO
-mtex_ActionResult	PIC_FONT_CLEAR_00	CONCLUÍDO
-mtex_ActionResult	PIC_FONT_DIF_RE_00	MUDAR DIFICULDADE E TENTAR DE NOVO
-mtex_ActionResult	PIC_FONT_OFFEN_00	OFENSIVA	f=anton
-mtex_ActionResult	PIC_FONT_PHY_00	VIDA	f=anton
-mtex_ActionResult	PIC_FONT_RESULT_BA_00	AÇÕES BÁSICAS	f=anton
-mtex_ActionResult	PIC_FONT_RESULT_BR_00	ATAQUE BREAK	f=anton
-mtex_ActionResult	PIC_FONT_RESULT_CA_00	ATAQUES CORPO A CORPO	f=anton
-mtex_ActionResult	PIC_FONT_RESULT_LA_00	ATAQUES À DISTÂNCIA	f=anton
-mtex_ActionResult	PIC_FONT_RESULT_OA_00	ATAQUES TÉCNICOS	f=anton
-mtex_ActionResult	PIC_FONT_RESULT_SA_00	ATAQUES ESPECIAIS	f=anton
-mtex_ActionResult	PIC_FONT_RESULT_TUTO_00	TUTORIAL	f=anton
+mtex_ActionResult	PIC_CO_RES_KILL_00_00	ABATES	f=bruta
+mtex_ActionResult	PIC_CO_RES_KILL_TIME_00_00	TEMPO DE ABATE	f=bruta
+mtex_ActionResult	PIC_FONT_CHAP_00	EPISÓDIO	f=bruta
+mtex_ActionResult	PIC_FONT_CLEAR_00	CONCLUÍDO	f=bruta
+mtex_ActionResult	PIC_FONT_DIF_RE_00	MUDAR DIFICULDADE E TENTAR DE NOVO	f=bruta
+mtex_ActionResult	PIC_FONT_OFFEN_00	OFENSIVA	f=brutacond
+mtex_ActionResult	PIC_FONT_PHY_00	VIDA	f=brutacond
+mtex_ActionResult	PIC_FONT_RESULT_BA_00	AÇÕES BÁSICAS	f=brutacond
+mtex_ActionResult	PIC_FONT_RESULT_BR_00	ATAQUE BREAK	f=brutacond
+mtex_ActionResult	PIC_FONT_RESULT_CA_00	ATAQUES CORPO A CORPO	f=brutacond
+mtex_ActionResult	PIC_FONT_RESULT_LA_00	ATAQUES À DISTÂNCIA	f=brutacond
+mtex_ActionResult	PIC_FONT_RESULT_OA_00	ATAQUES TÉCNICOS	f=brutacond
+mtex_ActionResult	PIC_FONT_RESULT_SA_00	ATAQUES ESPECIAIS	f=brutacond
+mtex_ActionResult	PIC_FONT_RESULT_TUTO_00	TUTORIAL	f=brutacond
 mtex_ActionResult	PIC_FONT_RE_NEWREC_00	NOVO RECORDE!!
 mtex_ActionResult	PIC_FONT_RE_NEWREC_CHARA_00	NOVO RECORDE DO PERSONAGEM!!
 mtex_ActionResult	PIC_FONT_RE_NEWREC_TOTAL_00	NOVO RECORDE GERAL!!
-mtex_ActionResult	PIC_FONT_RE_REN_00	VITÓRIAS\nSEGUIDAS	f=anton
-mtex_ActionResult	PIC_FONT_TIME_00	TEMPO	f=anton
-mtex_ActionResult	PIC_FONT_TOTAL_00	AVALIAÇÃO\nGERAL	f=anton
-mtex_ActionResult	PIC_OP_FONT_MUBOSHI_ON_00	SEM ESTRELA
+mtex_ActionResult	PIC_FONT_RE_REN_00	VITÓRIAS\nSEGUIDAS	f=brutacond
+mtex_ActionResult	PIC_FONT_TIME_00	TEMPO	f=brutacond
+mtex_ActionResult	PIC_FONT_TOTAL_00	AVALIAÇÃO\nGERAL	f=brutacond
+mtex_ActionResult	PIC_OP_FONT_MUBOSHI_ON_00	SEM ESTRELA	f=bruta
 # ---- seleção de personagem
 mtex_CharacterSelect	PIC_CHARA_CUR_CPU_00	CPU
 mtex_CharacterSelect	PIC_FONT_KILL_NUM_00	Nº DE ABATES	f=bebas
@@ -127,7 +127,7 @@ mtex_common	PIC_FONT_KC_SP_ON_00	ESPECIAL
 mtex_common	PIC_FONT_KC_VIB_OFF_00	VIBRAÇÃO
 mtex_common	PIC_FONT_KC_VIB_ON_00	VIBRAÇÃO
 mtex_common	PIC_FONT_KEYCONFIG_00	CONFIGURAR BOTÕES
-mtex_common	PIC_OP_FONT_BG1_00	OPÇÕES	f=anton
+mtex_common	PIC_OP_FONT_BG1_00	OPÇÕES	f=cond
 mtex_common	PIC_OP_FONT_CUS_OFF_00	PERSONALIZADO
 mtex_common	PIC_OP_FONT_CUS_ON_00	PERSONALIZADO
 mtex_common	PIC_OP_FONT_DEF_OFF_00	PADRÃO
@@ -149,12 +149,12 @@ mtex_common	PIC_OP_FONT_VL_ON_00	IDIOMA DAS VOZES
 mtex_common	PIC_OP_FONT_VOICE_OFF_00	VOZES
 mtex_common	PIC_OP_FONT_VOICE_ON_00	VOZES
 # ---- Ketsui Hyoumei Enzetsu (só os textos sem kanji)
-mtex_Ketsui	PIC_KE3KOUKABA_00	RECUPERA VIDA	f=montb
-mtex_Ketsui	PIC_KE3KOUKAGU_00	DANO ADICIONAL	f=montb
-mtex_Ketsui	PIC_KE3KOUKATYO_00	AUMENTA O MEDIDOR DE SP	f=montb
-mtex_Ketsui	PIC_KERE2BA_01	RECUPERA VIDA	f=montb
-mtex_Ketsui	PIC_KERE2GU_01	DANO ADICIONAL	f=montb
-mtex_Ketsui	PIC_KERE2TYO_01	AUMENTA O MEDIDOR DE SP	f=montb
+mtex_Ketsui	PIC_KE3KOUKABA_00	RECUPERA VIDA	f=ketsui
+mtex_Ketsui	PIC_KE3KOUKAGU_00	DANO ADICIONAL	f=ketsui
+mtex_Ketsui	PIC_KE3KOUKATYO_00	AUMENTA O MEDIDOR DE SP	f=ketsui
+mtex_Ketsui	PIC_KERE2BA_01	RECUPERA VIDA	f=ketsui
+mtex_Ketsui	PIC_KERE2GU_01	DANO ADICIONAL	f=ketsui
+mtex_Ketsui	PIC_KERE2TYO_01	AUMENTA O MEDIDOR DE SP	f=ketsui
 mtex_Ketsui	PIC_KERE2LEV_00	NÍVEL DE KETSUI
 # ---- online
 mtex_OnlineMenu_Back	PIC_FONT_GATI_00	CONTAGEM DE FIOS
@@ -166,27 +166,27 @@ mtex_OnlineMenu_Back	PIC_FONT_SAI_00	RECORDE DE VITÓRIAS SEGUIDAS
 mtex_OnlineMenu_Back	PIC_FONT_TOTAL_REN_00	TOTAL DE VITÓRIAS SEGUIDAS
 mtex_OnlineMenu_Back	PIC_FONT_TOTAL_VIC_00	TOTAL DE VITÓRIAS
 mtex_OnlineMenu_Back	PIC_FONT_TYO_00	ÚLTIMO VENCEDOR
-mtex_OnlineMenu_Back	PIC_FONT_DANI1_00	RECRUTA DE 3ª CLASSE	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI2_00	RECRUTA DE 2ª CLASSE	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI3_00	RECRUTA DE 1ª CLASSE	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI4_00	RESERVA	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI5_00	TITULAR	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI6_00	VICE-PRESIDENTE DO CLUBE	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI7_00	PRESIDENTE DO CLUBE	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI8_00	MAJOR	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI9_00	TENENTE-CORONEL	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI10_00	CORONEL	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI11_00	GENERAL DE BRIGADA	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI12_00	GENERAL DE DIVISÃO	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI13_00	GENERAL DE EXÉRCITO	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI14_00	ELITE DOS QUATRO	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI15_00	PRESIDENTE DO CONSELHO	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI16_00	PRESIDENTE HONORÁRIO DO CONSELHO	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_DANI17_00	PRESIDENTE ETERNO DO CONSELHO	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_HITOTUBOSHI_00	UMA ESTRELA	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_HUTATUBOSHI_00	DUAS ESTRELAS	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_MITUBOSHI_00	TRÊS ESTRELAS	f=monti	gira=1
-mtex_OnlineMenu_Back	PIC_FONT_MUBOSHI_00	SEM ESTRELA	f=monti	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI1_00	RECRUTA DE 3ª CLASSE	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI2_00	RECRUTA DE 2ª CLASSE	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI3_00	RECRUTA DE 1ª CLASSE	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI4_00	RESERVA	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI5_00	TITULAR	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI6_00	VICE-PRESIDENTE DO CLUBE	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI7_00	PRESIDENTE DO CLUBE	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI8_00	MAJOR	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI9_00	TENENTE-CORONEL	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI10_00	CORONEL	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI11_00	GENERAL DE BRIGADA	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI12_00	GENERAL DE DIVISÃO	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI13_00	GENERAL DE EXÉRCITO	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI14_00	ELITE DOS QUATRO	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI15_00	PRESIDENTE DO CONSELHO	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI16_00	PRESIDENTE HONORÁRIO DO CONSELHO	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_DANI17_00	PRESIDENTE ETERNO DO CONSELHO	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_HITOTUBOSHI_00	UMA ESTRELA	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_HUTATUBOSHI_00	DUAS ESTRELAS	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_MITUBOSHI_00	TRÊS ESTRELAS	f=brutaital	gira=1
+mtex_OnlineMenu_Back	PIC_FONT_MUBOSHI_00	SEM ESTRELA	f=brutaital	gira=1
 mtex_OnlineMenu_Front	PIC_FONT_LO_NAME_RYUKO_00	MATOI RYUKO
 mtex_OnlineMenu_Front	PIC_FONT_LO_NAME_SATSUKI_00	KIRYUIN SATSUKI
 mtex_OnlineMenu_Front	PIC_FONT_LO_NAME_IRA_00	GAMAGORI IRA
@@ -196,18 +196,18 @@ mtex_OnlineMenu_Front	PIC_FONT_LO_NAME_INU_00	INUMUTA HOUKA
 mtex_OnlineMenu_Front	PIC_FONT_LO_NAME_RAGYO_00	KIRYUIN RAGYO
 mtex_OnlineMenu_Front	PIC_FONT_LO_NAME_NUI_00	HARIME NUI
 mtex_OnlineMenu_Front	PIC_FONT_LO_NAME_MAKO_00	MANKANSHOKU MAKO
-mtex_OnlineMenu_Front	PIC_FONT_MENU_CHARA_OFF_00	ESCOLHA DE PERSONAGEM	f=anton
-mtex_OnlineMenu_Front	PIC_FONT_MENU_CHARA_ON_00	ESCOLHA DE PERSONAGEM	f=anton
-mtex_OnlineMenu_Front	PIC_FONT_MENU_HANDI_OFF_00	AJUSTE DE VANTAGEM	f=anton
-mtex_OnlineMenu_Front	PIC_FONT_MENU_HANDI_ON_00	AJUSTE DE VANTAGEM	f=anton
-mtex_OnlineMenu_Front	PIC_FONT_MENU_KICK_OFF_00	EXPULSAR	f=anton
-mtex_OnlineMenu_Front	PIC_FONT_MENU_KICK_ON_00	EXPULSAR	f=anton
-mtex_OnlineMenu_Front	PIC_FONT_MENU_ROOM_OFF_00	CONFIGURAR SALA	f=anton
-mtex_OnlineMenu_Front	PIC_FONT_MENU_ROOM_ON_00	CONFIGURAR SALA	f=anton
-mtex_OnlineMenu_Front	PIC_FONT_MENU_START_OFF_00	PRONTO	f=anton
-mtex_OnlineMenu_Front	PIC_FONT_MENU_START_ON_00	PRONTO	f=anton
-mtex_OnlineMenu_Front	PIC_FONT_MENU_TRA_OFF_00	TREINO	f=anton
-mtex_OnlineMenu_Front	PIC_FONT_MENU_TRA_ON_00	TREINO	f=anton
+mtex_OnlineMenu_Front	PIC_FONT_MENU_CHARA_OFF_00	ESCOLHA DE PERSONAGEM	f=cond
+mtex_OnlineMenu_Front	PIC_FONT_MENU_CHARA_ON_00	ESCOLHA DE PERSONAGEM	f=cond
+mtex_OnlineMenu_Front	PIC_FONT_MENU_HANDI_OFF_00	AJUSTE DE VANTAGEM	f=cond
+mtex_OnlineMenu_Front	PIC_FONT_MENU_HANDI_ON_00	AJUSTE DE VANTAGEM	f=cond
+mtex_OnlineMenu_Front	PIC_FONT_MENU_KICK_OFF_00	EXPULSAR	f=cond
+mtex_OnlineMenu_Front	PIC_FONT_MENU_KICK_ON_00	EXPULSAR	f=cond
+mtex_OnlineMenu_Front	PIC_FONT_MENU_ROOM_OFF_00	CONFIGURAR SALA	f=cond
+mtex_OnlineMenu_Front	PIC_FONT_MENU_ROOM_ON_00	CONFIGURAR SALA	f=cond
+mtex_OnlineMenu_Front	PIC_FONT_MENU_START_OFF_00	PRONTO	f=cond
+mtex_OnlineMenu_Front	PIC_FONT_MENU_START_ON_00	PRONTO	f=cond
+mtex_OnlineMenu_Front	PIC_FONT_MENU_TRA_OFF_00	TREINO	f=cond
+mtex_OnlineMenu_Front	PIC_FONT_MENU_TRA_ON_00	TREINO	f=cond
 mtex_OnlineMenu_Front	PIC_FONT_ROOM_INFO_00	INFORMAÇÕES DA SALA
 # ---- prática
 mtex_PracticeMenu	PIC_FONT_CO_100_OFF_00	100 INIMIGOS\nANIQUILAÇÃO
@@ -217,28 +217,28 @@ mtex_PracticeMenu	PIC_FONT_CO_1MIN_ON_00	1 MINUTO\nANIQUILAÇÃO
 mtex_PracticeMenu	PIC_FONT_CO_ENDLESS_OFF_00	SEM FIM\nANIQUILAÇÃO
 mtex_PracticeMenu	PIC_FONT_CO_ENDLESS_ON_00	SEM FIM\nANIQUILAÇÃO
 # ---- história
-mtex_StoryMenu	PIC_STORY_EP01_00	EPISÓDIO 1	f=anton
-mtex_StoryMenu	PIC_STORY_EP02_00	EPISÓDIO 2	f=anton
-mtex_StoryMenu	PIC_STORY_EP03_00	EPISÓDIO 3	f=anton
-mtex_StoryMenu	PIC_STORY_EP04_00	EPISÓDIO 4	f=anton
-mtex_StoryMenu	PIC_STORY_EP05_00	EPISÓDIO 5	f=anton
-mtex_StoryMenu	PIC_STORY_EP06_00	EPISÓDIO 6	f=anton
-mtex_StoryMenu	PIC_STORY_EP07_00	EPISÓDIO 7	f=anton
-mtex_StoryMenu	PIC_STORY_EP08_00	EPISÓDIO 8	f=anton
-mtex_StoryMenu	PIC_STORY_EP09_00	EPISÓDIO 9	f=anton
-mtex_StoryMenu	PIC_STORY_EP10_00	EPISÓDIO 10	f=anton
+mtex_StoryMenu	PIC_STORY_EP01_00	EPISÓDIO 1	f=cond
+mtex_StoryMenu	PIC_STORY_EP02_00	EPISÓDIO 2	f=cond
+mtex_StoryMenu	PIC_STORY_EP03_00	EPISÓDIO 3	f=cond
+mtex_StoryMenu	PIC_STORY_EP04_00	EPISÓDIO 4	f=cond
+mtex_StoryMenu	PIC_STORY_EP05_00	EPISÓDIO 5	f=cond
+mtex_StoryMenu	PIC_STORY_EP06_00	EPISÓDIO 6	f=cond
+mtex_StoryMenu	PIC_STORY_EP07_00	EPISÓDIO 7	f=cond
+mtex_StoryMenu	PIC_STORY_EP08_00	EPISÓDIO 8	f=cond
+mtex_StoryMenu	PIC_STORY_EP09_00	EPISÓDIO 9	f=cond
+mtex_StoryMenu	PIC_STORY_EP10_00	EPISÓDIO 10	f=cond
 mtex_StoryMenu	PIC_STORY_RANK_ON_00	AVALIAÇÃO
 # ---- galeria (gerado)
-mtex_Gallery_Cmp	PIC_FONT_ANIME_C00_00	OUTROS	f=anton
-mtex_Gallery_Cmp	PIC_FONT_ANIME_C01_00	CAPÍTULO\nRYUKO	f=anton
-mtex_Gallery_Cmp	PIC_FONT_ANIME_C02_00	CAPÍTULO\nSATSUKI	f=anton
-mtex_Gallery_Cmp	PIC_FONT_BG00_OFF_00	ACADEMIA HONNOUJI	f=anton
-mtex_Gallery_Cmp	PIC_FONT_BG02_OFF_00	CIDADE HONNOU	f=anton
-mtex_Gallery_Cmp	PIC_FONT_FE00_OFF_00	EXPRESSÃO 1
-mtex_Gallery_Cmp	PIC_FONT_FE01_OFF_00	EXPRESSÃO 2
-mtex_Gallery_Cmp	PIC_FONT_FE02_OFF_00	EXPRESSÃO 3
-mtex_Gallery_Cmp	PIC_FONT_FE03_OFF_00	EXPRESSÃO 4
-mtex_Gallery_Cmp	PIC_FONT_FE04_OFF_00	EXPRESSÃO 5
+mtex_Gallery_Cmp	PIC_FONT_ANIME_C00_00	OUTROS	f=cond
+mtex_Gallery_Cmp	PIC_FONT_ANIME_C01_00	CAPÍTULO\nRYUKO	f=cond
+mtex_Gallery_Cmp	PIC_FONT_ANIME_C02_00	CAPÍTULO\nSATSUKI	f=cond
+mtex_Gallery_Cmp	PIC_FONT_BG00_OFF_00	ACADEMIA HONNOUJI	f=cond
+mtex_Gallery_Cmp	PIC_FONT_BG02_OFF_00	CIDADE HONNOU	f=cond
+mtex_Gallery_Cmp	PIC_FONT_FE00_OFF_00	EXPRESSÃO 1	f=cond
+mtex_Gallery_Cmp	PIC_FONT_FE01_OFF_00	EXPRESSÃO 2	f=cond
+mtex_Gallery_Cmp	PIC_FONT_FE02_OFF_00	EXPRESSÃO 3	f=cond
+mtex_Gallery_Cmp	PIC_FONT_FE03_OFF_00	EXPRESSÃO 4	f=cond
+mtex_Gallery_Cmp	PIC_FONT_FE04_OFF_00	EXPRESSÃO 5	f=cond
 mtex_Gallery_Cmp	PIC_FONT_FIG00_OFF_00	SATSUKI\nJINNI ATTOU
 mtex_Gallery_Cmp	PIC_FONT_FIG01_OFF_00	SATSUKI\nDUAS LÂMINAS
 mtex_Gallery_Cmp	PIC_FONT_FIG03_OFF_00	RYUKO\nJINNI ITTAI
@@ -255,8 +255,8 @@ mtex_Gallery_Cmp	PIC_FONT_FIG14_OFF_00	RAGYO\nSHINRA-KOKETSU
 mtex_Gallery_Cmp	PIC_FONT_FIG15_OFF_00	ALUNO UMA ESTRELA
 mtex_Gallery_Cmp	PIC_FONT_FIG17_OFF_00	COVERS REFORÇADO
 mtex_Gallery_Cmp	PIC_FONT_FIG18_OFF_00	MAKO\nUNIFORME GOKU DO CLUBE DA BRIGA
-mtex_Gallery_Cmp	PIC_FONT_FIGURE_00	FIGURA	f=anton
-mtex_Gallery_Cmp	PIC_FONT_GLO_00	GLOSSÁRIO	f=anton
+mtex_Gallery_Cmp	PIC_FONT_FIGURE_00	FIGURA	f=cond
+mtex_Gallery_Cmp	PIC_FONT_GLO_00	GLOSSÁRIO	f=cond
 mtex_Gallery_Cmp	PIC_FONT_GLO_CHARA_OFF_00	PERSONAGENS
 mtex_Gallery_Cmp	PIC_FONT_GLO_CLOTH_OFF_00	ROUPAS
 mtex_Gallery_Cmp	PIC_FONT_GLO_TERM_OFF_00	TERMOS
@@ -268,8 +268,8 @@ mtex_Gallery_Cmp	PIC_FONT_RP_G_WIN_OFF_00	RANKING ONLINE\nVITÓRIAS NO MÊS
 mtex_Gallery_Cmp	PIC_FONT_RP_MODE_00	MODO
 mtex_Gallery_Cmp	PIC_FONT_RP_T_REN_OFF_00	RANKING ONLINE\nTOTAL DE VITÓRIAS SEGUIDAS
 mtex_Gallery_Cmp	PIC_FONT_RP_T_WIN_OFF_00	RANKING ONLINE\nTOTAL DE VITÓRIAS
-mtex_Gallery_Cmp	PIC_FONT_SOUND_00	SOM	f=anton
-mtex_Gallery_Cmp	PIC_FONT_VOICE_00	VOZES	f=anton
+mtex_Gallery_Cmp	PIC_FONT_SOUND_00	SOM	f=cond
+mtex_Gallery_Cmp	PIC_FONT_VOICE_00	VOZES	f=cond
 mtex_Gallery_Cmp	PIC_FONT_VOICE_NAME_C01_OFF_	MATOI\nRYUKO
 mtex_Gallery_Cmp	PIC_FONT_VOICE_NAME_C02_OFF_	KIRYUIN\nSATSUKI
 mtex_Gallery_Cmp	PIC_FONT_VOICE_NAME_C03_OFF_	GAMAGORI\nIRA
@@ -280,13 +280,13 @@ mtex_Gallery_Cmp	PIC_FONT_VOICE_NAME_C07_OFF_	KIRYUIN\nRAGYO
 mtex_Gallery_Cmp	PIC_FONT_VOICE_NAME_C08_OFF_	HARIME\nNUI
 mtex_Gallery_Cmp	PIC_FONT_VOICE_NAME_C09_OFF_	IORI\nSHIROU
 mtex_Gallery_Cmp	PIC_FONT_VOICE_NAME_C10_OFF_	MANKANSHOKU\nMAKO
-mtex_Gallery	PIC_FONT_BG00_ON_00	ACADEMIA HONNOUJI	f=anton
-mtex_Gallery	PIC_FONT_BG02_ON_00	CIDADE HONNOU	f=anton
-mtex_Gallery	PIC_FONT_FE00_ON_00	EXPRESSÃO 1
-mtex_Gallery	PIC_FONT_FE01_ON_00	EXPRESSÃO 2
-mtex_Gallery	PIC_FONT_FE02_ON_00	EXPRESSÃO 3
-mtex_Gallery	PIC_FONT_FE03_ON_00	EXPRESSÃO 4
-mtex_Gallery	PIC_FONT_FE04_ON_00	EXPRESSÃO 5
+mtex_Gallery	PIC_FONT_BG00_ON_00	ACADEMIA HONNOUJI	f=cond
+mtex_Gallery	PIC_FONT_BG02_ON_00	CIDADE HONNOU	f=cond
+mtex_Gallery	PIC_FONT_FE00_ON_00	EXPRESSÃO 1	f=cond
+mtex_Gallery	PIC_FONT_FE01_ON_00	EXPRESSÃO 2	f=cond
+mtex_Gallery	PIC_FONT_FE02_ON_00	EXPRESSÃO 3	f=cond
+mtex_Gallery	PIC_FONT_FE03_ON_00	EXPRESSÃO 4	f=cond
+mtex_Gallery	PIC_FONT_FE04_ON_00	EXPRESSÃO 5	f=cond
 mtex_Gallery	PIC_FONT_FIG00_ON_00	SATSUKI\nJINNI ATTOU
 mtex_Gallery	PIC_FONT_FIG01_ON_00	SATSUKI\nDUAS LÂMINAS
 mtex_Gallery	PIC_FONT_FIG03_ON_00	RYUKO\nJINNI ITTAI
@@ -321,11 +321,11 @@ mtex_Gallery	PIC_FONT_VOICE_NAME_C07_ON_0	KIRYUIN\nRAGYO
 mtex_Gallery	PIC_FONT_VOICE_NAME_C08_ON_0	HARIME\nNUI
 mtex_Gallery	PIC_FONT_VOICE_NAME_C09_ON_0	IORI\nSHIROU
 mtex_Gallery	PIC_FONT_VOICE_NAME_C10_ON_0	MANKANSHOKU\nMAKO
-mtex_Gallery	PIC_GALL_FONT_FIG_00	FIGURA DIGITAL	f=anton
-mtex_Gallery	PIC_GALL_FONT_GLO_00	GLOSSÁRIO	f=anton
-mtex_Gallery	PIC_GALL_FONT_REPLAY_00	LISTA DE REPLAYS	f=anton
-mtex_Gallery	PIC_GALL_FONT_SOUND_00	TESTE DE SOM	f=anton
-mtex_Gallery	PIC_GALL_FONT_VOICE_00	BIBLIOTECA DE VOZES	f=anton
+mtex_Gallery	PIC_GALL_FONT_FIG_00	FIGURA DIGITAL	f=cond
+mtex_Gallery	PIC_GALL_FONT_GLO_00	GLOSSÁRIO	f=cond
+mtex_Gallery	PIC_GALL_FONT_REPLAY_00	LISTA DE REPLAYS	f=cond
+mtex_Gallery	PIC_GALL_FONT_SOUND_00	TESTE DE SOM	f=cond
+mtex_Gallery	PIC_GALL_FONT_VOICE_00	BIBLIOTECA DE VOZES	f=cond
 # ---- legendas pequenas sobre kanji (modo=leg: apaga o inglês e escreve o PT)
 mtex_ActionHud_Base	PIC_KETSUI_OFF_1P_00	KETSUI	f=monti	modo=leg	caixa=31,37,152,51	contorno=40,2,0,172,67
 mtex_ActionHud_Base	PIC_KETSUI_ON_1P_00	KETSUI	f=monti	modo=leg	caixa=36,42,164,56
@@ -364,7 +364,7 @@ mtex_Ketsui	PIC_KERE5_01	FIM	f=monti	modo=leg	caixa=445,27,580,53
 MTE_COM_SP91	SPS_text00	SEN'I SOUSHITSU (PERDA DE FIBRAS)	f=monti
 MTE_RYU_SP90	SPS_text00	SEN'I SOUSHITSU (PERDA DE FIBRAS)	f=monti
 MTE_SAT_SP21	SPS_text00	SEN'I SOUSHITSU (PERDA DE FIBRAS)	f=monti
-MTE_RYU_SP03	sp2_text00	LÂMINA-TESOURA: MODO DECAPITAÇÃO	f=monti
+MTE_RYU_SP03	sp2_text00	LÂMINA-TESOURA: MODO DECAPITAÇÃO	f=golpe
 MTE_KET_COM00	PIC_KERE6_5_00	KETSUI AVASSALADOR	f=monti
 MTE_KET_COM00	PIC_KESTART_01	COMEÇA O KETSUI HYOUMEI ENZETSU	f=monti	modo=leg	caixa=297,1,684,34
 MTE_BG_M102	PIC_STORY_TITLE2_00	PELOS DIAS QUE NÃO VOLTAM	f=monti	modo=leg	caixa=200,159,701,202
@@ -408,3 +408,6 @@ mtex_CharSel_C08	NAME_S	HARIME NUI
 mtex_CharSel_C14	NAME_S	MANKANSHOKU MAKO
 # ---- tela de título
 mtex_TitleLayout	PIC_FONT_PRESS_00	APERTE QUALQUER BOTÃO
+# ---- faltavam (revisão 17/12)
+mtex_CharacterSelect	PIC_FONT_NO_RE_00	SEM RECORDE	f=recorde
+mtex_common	PIC_FONT_NOWLOADING_00	CARREGANDO

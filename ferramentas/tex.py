@@ -267,10 +267,35 @@ APELIDOS = {
     'bebas': ('BebasNeue-Regular.ttf', None), 'mont': ('Montserrat[wght].ttf', 900),
     'montb': ('Montserrat[wght].ttf', 800), 'monti': ('Montserrat-Italic[wght].ttf', 800),
     'impact': (r'C:\Windows\Fonts\impact.ttf', None),
+    # alfabetos com as letras originais do jogo (ferramentas/alfabetos, gerados por alfabetos_klk.py)
+    'cond': ('alfa:klk_cond', None), 'bruta': ('alfa:klk_bruta', None), 'brutacond': ('alfa:klk_brutacond', None),
+    'brutaital': ('alfa:klk_brutacond', 'ital'), 'ketsui': ('alfa:klk_ketsui', None), 'recorde': ('alfa:klk_recorde', None),
+    'golpe': ('alfa:klk_golpe', None),
 }
+
+_alfs = {}
+def _alfabeto(nome):
+    if nome not in _alfs:
+        from alfabeto import Alfabeto
+        _alfs[nome] = Alfabeto.carrega(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'alfabetos', nome))
+    return _alfs[nome]
+
+def mascara_alfa(txt, nome, peso, cap_alvo, larg_max, sx_min=0.70, estica=1.0):
+    """igual a mascara_linha, mas com as letras originais (alfabeto); comprime na horizontal antes de diminuir"""
+    alf = _alfabeto(nome)
+    k = 0.2 if peso == 'ital' else None
+    sx = estica; cap = cap_alvo
+    while True:
+        m, ytop, _ = alf.render(txt, cap, sx=sx, k=k)
+        w = m.shape[1]
+        if w <= larg_max or cap <= 8: break
+        if sx > sx_min: sx = max(sx_min, sx * larg_max / w * 0.995)
+        else: cap *= 0.97
+    return np.pad(m, 4), ytop + 4
 
 def mascara_linha(txt, fnome, peso, cap_alvo, larg_max, sx_min=0.70, estica=1.0):
     """renderiza 1 linha com altura de maiúscula = cap_alvo; comprime na horizontal se preciso"""
+    if fnome.startswith('alfa:'): return mascara_alfa(txt, fnome[5:], peso, cap_alvo, larg_max, sx_min, estica)
     S = 4  # supersampling
     ref = fonte(fnome, 200, peso); bb = ref.getbbox('H'); cap200 = bb[3] - bb[1]
     tam = max(6, int(round(200 * cap_alvo / cap200)))
@@ -323,7 +348,7 @@ def desenha(orig, texto, fnome=None, peso=None, est=None, cap_escala=1.0, estica
             if y + ti < cima: y = cima - ti
             if y + tf > baixo: y = baixo - tf
             if y + ti >= cima - 1 and y + tf <= baixo + 1: break
-            esc *= 0.93
+            esc *= max(0.85, min(0.985, (baixo - cima + 1) / (tf - ti + 1)))   # diminui só o necessário para caber
         if est['alin'] == 'e': x = max(marg, est['x0'])
         else: x = (W - mw) // 2
         sx0, sy0 = max(0, -x), max(0, -y); dx0, dy0 = max(0, x), max(0, y)

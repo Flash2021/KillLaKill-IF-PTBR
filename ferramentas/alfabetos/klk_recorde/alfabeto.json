@@ -1,0 +1,30 @@
+{
+ "nome": "klk_recorde",
+ "k": 0.0,
+ "traco": 20.64516129032258,
+ "gap": 10.32258064516129,
+ "H0": 160,
+ "TOPO": 70,
+ "BAIXO": 50,
+ "espaco": 56.0,
+ "letras": {
+  "N": "U004E.png",
+  "O": "U004F.png",
+  "R": "U0052.png",
+  "E": "U0045.png",
+  "C": "U0043.png",
+  "D": "U0044.png",
+  "S": "U0053.png",
+  "M": "U004D.png"
+ },
+ "fontes": {
+  "N": "CharacterSelect NO RECORD",
+  "O": "CharacterSelect NO RECORD",
+  "R": "CharacterSelect NO RECORD",
+  "E": "CharacterSelect NO RECORD",
+  "C": "CharacterSelect NO RECORD",
+  "D": "CharacterSelect NO RECORD",
+  "S": "metades do C + barra",
+  "M": "hastes do N + V no meio"
+ }
+}
