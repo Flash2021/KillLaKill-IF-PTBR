@@ -46,11 +46,14 @@ Encontrou um erro? Abra uma *issue* dizendo onde aparece e como está.
 
 ## Como gerar a tradução a partir do código
 
-Requer Python 3.12 e o jogo instalado.
+Requer Python 3.12 com Pillow e numpy, Inno Setup 6 e o jogo da Steam instalado. Execute na pasta do repositório.
 
-1. `python ferramentas/build.py` — gera os `.mes` em português.
-2. `python ferramentas/tex.py gera ...`, `ferramentas/tex_evento.py` — geram as texturas (precisam de Pillow e numpy).
-3. `python ferramentas/build_instalador.py` e compile `instalador/KillLaKill_PTBR.iss` no Inno Setup 6.
+1. `python ferramentas/copia_originais.py "<pasta do jogo>"` — copia para `backup/EN` (textos) e `backup/tex` (texturas) os arquivos originais que a tradução usa, conferindo o SHA-1 de cada um. Se o jogo já tiver a tradução, usa os originais guardados em `PTBR_Traducao/originais`.
+2. `python ferramentas/build.py` — gera os `.mes` em português em `build/ResourceWin` (`valida.py` confere variáveis e larguras).
+3. Na pasta `ferramentas`: `python tex.py gera ../backup/tex ../build_tex ../traducao/texturas.tsv` e `python tex_evento.py ../backup/tex ../build_tex` — geram as texturas em `build_tex`.
+4. `python ferramentas/build_instalador.py` — copia tudo para `instalador/arquivos` e gera `hashes.iss` e `arquivos.iss`. Compile `instalador/KillLaKill_PTBR.iss` no Inno Setup 6.
+
+Seguindo esses passos, os 74 arquivos saem iguais (mesmo SHA-1) aos do instalador publicado.
 
 ## Aviso
 
